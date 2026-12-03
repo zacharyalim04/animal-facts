@@ -191,6 +191,7 @@
 🐟 Blobfish: Blobfish have jelly-like bodies that help them float above the seafloor without using much energy.
 🐟 Flying Fish: Flying fish can glide over 200 meters above the water.
 🐟 Electric Eel: Electric eels can produce shocks of up to about 860 volts.
+🐟 Electric Eel: Electric eels aren't true eels; they're a kind of knifefish.
 🐟 Electric Eel: Some electric eels hunt in groups, which scientists once thought they never did.
 🐟 Red-bellied Piranha: Many piranha species eat mostly plants, seeds, and insects.
 🐟 Arapaima: Arapaima are among the largest freshwater fish in the world, reaching about 3 meters.
@@ -495,6 +496,7 @@
 🦊 Arctic Fox: Arctic foxes can survive temperatures as low as -50°C.
 🦊 Arctic Fox: One young Arctic fox walked about 4,400 kilometers from Svalbard, Norway, to Canada in 76 days.
 🐭 Norway Lemming: Lemmings don't jump off cliffs; that myth was spread by a staged 1958 film.
+🐇 Arctic Hare: Arctic hares can hop on their hind legs like kangaroos.
 🦦 Giant Otter: Giant otters can grow up to about 1.8 meters long, the longest of all otters.
 🦦 Giant Otter: Giant otters are very vocal, with at least 22 different sounds.
 🐈 Fishing Cat: Fishing cats have partly webbed paws and dive into water to catch fish.
@@ -1015,6 +1017,7 @@
 🐺 Coyote: Coyotes can run at about 65 kilometers per hour.
 🐺 Coyote: Coyotes in the eastern US often carry some wolf DNA.
 🐺 Coyote: Coyotes eat rodents, rabbits, fruit, insects, and carrion.
+🐆 Mountain Lion: Mountain lions live from Canada to the southern tip of South America.
 🐆 Mountain Lion: Mountain lions can leap up to about 5 meters high.
 🐈 Bobcat: Bobcats can run at about 50 kilometers per hour.
 🐈 Canada Lynx: Canada lynx are listed as threatened in the lower 48 United States.
@@ -1127,6 +1130,7 @@
 🦇 Egyptian Fruit Bat: Egyptian fruit bats can navigate using mental maps over 20 kilometers.
 🐂 Gaur: The gaur is the largest wild cattle species in the world.
 🐂 Gaur: Gaur bulls can weigh over 1,000 kilograms.
+🐂 Banteng: Male bantengs turn dark brown or black, while females stay reddish.
 🐂 Banteng: A herd of feral bantengs lives in northern Australia, descended from animals brought in the 1800s.
 🐃 Wild Water Buffalo: Wild water buffaloes have the widest horns of any living bovid, spanning up to about 2 meters.
 🐃 Wild Water Buffalo: Wild water buffaloes are endangered, with only a few thousand left.
@@ -1161,6 +1165,7 @@
 🐿️ Indian Giant Squirrel: Indian giant squirrels can leap about 6 meters between trees.
 🐿️ Japanese Giant Flying Squirrel: Japanese giant flying squirrels can glide about 160 meters.
 🐗 Bornean Bearded Pig: Bornean bearded pigs have bushy whiskers on their snouts.
+🐃 Lowland Anoa: Anoas live only on the Indonesian island of Sulawesi.
 🐃 Tamaraw: Fewer than about 600 tamaraws remain.
 🦏 Javan Rhinoceros: There are thought to be fewer than 80 Javan rhinos left.
 🦏 Javan Rhinoceros: The last Javan rhino in Vietnam was killed by poachers in 2010.
@@ -1347,6 +1352,7 @@
 🪶 Little Egret: Little egrets have black legs with bright yellow feet.
 🪶 Little Egret: Little egrets have spread north into Britain since the 1990s.
 🪶 Cattle Egret: Cattle egrets spread from Africa to the Americas on their own in the late 1800s.
+🪶 Grey Heron: Grey herons sometimes eat ducklings, rats, and moles.
 🪶 Scarlet Ibis: Scarlet ibises get their bright red color from pigments in the crabs and shrimp they eat.
 🪶 Eurasian Spoonbill: Eurasian spoonbills returned to breed in Britain in 2010 after hundreds of years.
 🪶 Wood Stork: Wood storks snap their bills shut on fish in about 25 milliseconds, one of the fastest reflexes of any vertebrate.
@@ -1486,6 +1492,7 @@
 🐦 White-crowned Sparrow: White-crowned sparrows in San Francisco changed their songs during the quiet of the 2020 lockdown.
 🐦 Eurasian Skylark: Skylarks can sing over 300 different syllables.
 🐦 Cliff Swallow: Cliff swallows build gourd-shaped nests out of about 1,000 mud pellets each.
+🐦 Tree Swallow: Tree swallows eat bayberries in winter, unlike most swallows.
 🐦 Common Hill Myna: Wild common hill mynas don't usually imitate other species.
 🐦 Eurasian Golden Oriole: Golden orioles sing a flute-like "weela-weeoo."
 🐦 Indian Paradise Flycatcher: Male Indian paradise flycatchers have tail streamers up to about 30 centimeters long.
@@ -1516,12 +1523,15 @@
 🐍 Bushmaster: The bushmaster is the longest viper in the Americas, reaching over 3 meters.
 🐍 Massasauga: The eastern massasauga lives in wetlands and is threatened.
 🐍 Massasauga: Massasaugas are small rattlesnakes, usually under 1 meter long.
+🐍 Temple Pit Viper: Temple pit vipers live in trees and hunt birds and lizards.
 🐍 Spider-tailed Horned Viper: The spider-tailed horned viper was described as a new species in 2006.
 🐍 Burmese Python: Burmese pythons are one of the largest snakes in the world, reaching over 5 meters.
 🐍 Burmese Python: Burmese python hearts and other organs grow larger after a big meal.
 🐍 African Rock Python: The African rock python is Africa's largest snake, reaching over 6 meters.
+🐍 Eastern Coral Snake: Eastern coral snakes are shy and rarely bite people.
 🐍 Boomslang: In 1957, herpetologist Karl Schmidt died after being bitten by a boomslang.
 🐍 Black Rat Snake: Black rat snakes can reach over 2 meters long.
+🐍 Bullsnake: Bullsnakes are excellent burrowers and dig into gopher tunnels.
 🐍 Bullsnake: Bullsnakes can reach over 2 meters long.
 🐍 Scarlet Kingsnake: Scarlet kingsnakes are small, usually under 50 centimeters.
 🦎 Water Monitor: Asian water monitors are the second-largest lizards in the world, reaching about 2 meters or more.
@@ -1590,10 +1600,12 @@
 🐸 Marsupial Frog: Marsupial frogs have declined greatly in recent decades.
 🐸 Long-nosed Rain Frog: Long-nosed rain frogs are small, about 2 centimeters long.
 🐸 Mutable Rain Frog: Mutable rain frogs were described in 2015.
+🐸 Bornean Foot-flagging Frog: Bornean foot-flagging frogs wave their legs to signal each other.
 🐸 Bornean Foot-flagging Frog: Bornean foot-flagging frogs live near loud waterfalls.
 🐸 Bornean Flat-headed Frog: Bornean flat-headed frogs were rediscovered in 2007 after decades.
 🐸 American Toad: American toads have warts and poison glands.
 🐸 American Toad: American toads hibernate underground in winter.
+🐸 Eastern Spadefoot: Eastern spadefoots dig into soil with spade-like hind feet.
 🐸 Couch's Spadefoot: Couch's spadefoot tadpoles can turn into toads in as little as 8 days.
 🐸 Pacific Tree Frog: Pacific tree frogs make the "ribbit" sound used in many movies.
 🐸 Pacific Tree Frog: The Pacific tree frog is the state amphibian of Washington.
@@ -1646,6 +1658,7 @@
 🐟 Pacific Bluefin Tuna: Pacific bluefin tuna can weigh over 450 kilograms.
 🐟 Humphead Parrotfish: Humphead parrotfish eat about 5 tons of coral a year each.
 🐟 Copperband Butterflyfish: Copperband butterflyfish eat aiptasia anemones.
+🐟 Yellowhead Jawfish: Male yellowhead jawfish carry eggs in their mouths.
 🐟 Pygmy Seahorse: Pygmy seahorses are smaller than 2 centimeters.
 🐟 Pygmy Seahorse: Pygmy seahorses were discovered by accident in a sea fan collected for a museum.
 🐟 Longhorn Cowfish: Longhorn cowfish release toxin when stressed.
@@ -1829,6 +1842,7 @@
 🕷️ Redback Spider: Redback antivenom was developed in 1956.
 🕷️ Huntsman Spiders: Giant huntsman spiders have leg spans of about 30 centimeters.
 🕷️ Golden Wheel Spider: Golden wheel spiders roll at about 44 turns per second.
+🕷️ Golden Wheel Spider: Golden wheel spiders live in the Namib Desert.
 🕷️ Pirate Spiders: Pirate spiders don't spin webs.
 🦂 Deathstalker: Deathstalkers live in deserts.
 🕷️ Ticks: Ticks can swell up to 100 times.
@@ -1912,6 +1926,7 @@
 🐒 Bearded Capuchin: Bearded capuchins have used stone tools for at least 3,000 years.
 🐒 Hairy-eared Dwarf Lemur: Hairy-eared dwarf lemurs were rediscovered in 1989.
 🐒 Golden Bamboo Lemur: Golden bamboo lemurs were discovered in 1985.
+🐀 Giant Golden Mole: Giant golden moles live in forests.
 🐀 Round-eared Sengi: Round-eared sengis run fast.
 🐀 Etruscan Shrew: Etruscan shrews are among the smallest mammals by weight, at about 1.8 grams.
 🐀 Etruscan Shrew: Etruscan shrew hearts beat up to about 1,500 times a minute.
@@ -1943,6 +1958,7 @@
 🦖 Spinosaurus: Spinosaurus was longer than T. rex, reaching about 14 meters.
 🦖 Spinosaurus: The first Spinosaurus fossils were destroyed in a 1944 bombing raid in Munich.
 🦖 Giganotosaurus: Giganotosaurus was found by an amateur fossil hunter in 1993.
+🦖 Carnotaurus: Carnotaurus had two horns like a bull.
 🦕 Parasaurolophus: Scientists have built models of the crest to recreate its sound.
 🦕 Pachycephalosaurus: Pachycephalosaurus had a dome of bone up to about 25 centimeters thick.
 🦕 Iguanodon: Iguanodon was one of the first dinosaurs ever named, in 1825.
@@ -2002,6 +2018,7 @@
 🦐 Anomalocaris: Anomalocaris was one of the first large predators, about 1 meter long.
 🦐 Anomalocaris: Anomalocaris lived about 508 million years ago.
 🪱 Hallucigenia: Hallucigenia lived about 508 million years ago.
+🦐 Opabinia: Opabinia had five eyes.
 🦐 Opabinia: Scientists laughed when Opabinia was first shown.
 🦂 Sea Scorpions: The largest sea scorpions were about 2.5 meters long.
 🦂 Sea Scorpions: Sea scorpions lived about 470–250 million years ago.
@@ -2055,6 +2072,7 @@
 🦜 Major Mitchell's Cockatoo: Major Mitchell's cockatoos can live over 80 years.
 🐧 Erect-crested Penguin: Erect-crested penguins have upright yellow crests.
 🐧 Erect-crested Penguin: Erect-crested penguins are endangered.
+🐧 Snares Penguin: Snares penguins nest in forests.
 🐟 Smalltooth Sawfish: Smalltooth sawfish were the first marine fish listed as endangered in the United States, in 2003.
 🐟 Atlantic Sturgeon: Atlantic sturgeon can live about 60 years.
 🐟 Beluga Sturgeon: Beluga sturgeon are among the largest freshwater fish, with records over 1,500 kilograms.
@@ -2206,6 +2224,7 @@
 🐍 Beaked Sea Snake: Beaked sea snakes cause most sea snake bites.
 🦎 Short-tailed Monitor: Short-tailed monitors are about 20 centimeters long.
 🦎 Mertens' Water Monitor: Mertens' water monitors eat fish and crabs.
+🦎 Common Wall Lizard: Common wall lizards are invasive in Ohio.
 🦎 Italian Wall Lizard: Italian wall lizards evolved new gut valves in 36 years on an island.
 🦎 Secret Toadhead Agama: Secret toadhead agamas live in deserts.
 🦎 Black Spiny-tailed Iguana: Black spiny-tailed iguanas are the fastest lizards, at about 35 km/h.
@@ -2245,6 +2264,7 @@
 🐿️ European Ground Squirrel: European ground squirrels hibernate.
 🐿️ Gunnison's Prairie Dog: Gunnison's prairie dogs hibernate.
 🐿️ Utah Prairie Dog: Utah prairie dogs hibernate.
+🐇 Antelope Jackrabbit: Antelope jackrabbits run fast.
 🐇 Riverine Rabbit: Riverine rabbits are critically endangered.
 🐇 Hispid Hare: Hispid hares live in tall grass.
 🦇 Indiana Bat: Indiana bats hibernate in clusters.
@@ -2262,6 +2282,7 @@
 🪸 Mushroom Coral: Mushroom corals are single polyps.
 🪸 Black Coral: Black corals can live over 4,000 years.
 🌸 Giant Green Anemone: Giant green anemones can live over 80 years.
+🐦 Wattled Starling: Wattled starlings wander widely.
 🐦 Wallcreeper: Wallcreepers flash red wings.
 🐦 Sedge Warbler: Sedge warblers improvise songs.
 🐦 Marsh Warbler: Marsh warblers mimic about 200 bird species.
@@ -2269,6 +2290,7 @@
 🐦 Cetti's Warbler: Cetti's warblers colonized Britain in the 1970s.
 🐦 Bushtit: Bushtits weigh about 5 grams.
 🐦 Marsh Wren: Marsh wrens destroy other birds' eggs.
+🐦 Mistle Thrush: Mistle thrushes sing in storms.
 🐦 Mistle Thrush: Mistle thrushes are called stormcocks.
 🐦 Lark Bunting: Lark buntings sing in flight.
 🐦 Yellowhammer: Yellowhammers are bright yellow.
@@ -2304,6 +2326,7 @@
 🦌 Hirola: Fewer than about 500 hirolas remain.
 🦌 Giant Eland: Giant elands can jump high despite their size.
 🦌 Goitered Gazelle: Goitered gazelles migrate.
+🐐 Goral: Gorals live in mountains.
 🐂 Kouprey: Koupreys were described in 1937.
 🐫 Wild Bactrian Camel: Wild Bactrian camels are a separate species from domestic camels.
 🐗 Chacoan Peccary: Chacoan peccaries were known only from fossils until 1975.
@@ -2320,9 +2343,34 @@
 🐒 Fat-tailed Dwarf Lemur: Fat-tailed dwarf lemurs hibernate up to 7 months.
 🐒 Fat-tailed Dwarf Lemur: Fat-tailed dwarf lemurs were the first tropical primates found to hibernate.
 🦅 Hawaiian Hawk: Hawaiian hawks are called io.
+🦅 Mississippi Kite: Mississippi kites migrate to South America.
 🦅 Spanish Imperial Eagle: Spanish imperial eagles recovered from about 30 pairs.
 🦅 Tawny Eagle: Tawny eagles live on savannas.
 🦅 Pygmy Falcon: Pygmy falcons weigh about 60 grams.
 🦉 Eurasian Scops Owl: Eurasian scops owls beep like sonar.
 🦉 Northern Hawk Owl: Northern hawk owls can spot voles 800 meters away.
 🦉 Oriental Bay Owl: Oriental bay owls are related to barn owls.
+🐟 Peruvian Anchoveta: Peruvian anchoveta support the world's largest single-species fishery.
+🐟 Peruvian Anchoveta: Peruvian anchoveta feed on plankton.
+🐟 Ling: Ling can reach 2 meters.
+🐟 Spanish Mackerel: Spanish mackerel eat small fish.
+🐟 King Mackerel: King mackerel are long.
+🐟 Southern Bluefin Tuna: Southern bluefin tuna can live 40 years.
+🐟 Bluefish: Bluefish bite swimmers.
+🐟 Yellowtail Amberjack: Yellowtail amberjacks are strong.
+🐟 Ladyfish: Ladyfish have eel-like larvae.
+🐟 Black Drum: Black drum can live 60 years.
+🐟 Sheepshead: Sheepshead eat barnacles.
+🐟 Emperor Red Snapper: Emperor red snapper juveniles hide among sea urchins.
+🐟 Yellowtail Snapper: Yellowtail snappers have forked tails.
+🐟 Dusky Grouper: Dusky groupers can live 50 years.
+🐟 European Sea Bass: European sea bass are called branzino.
+🐟 Shortnose Sturgeon: Shortnose sturgeon live in rivers.
+🐟 White Sturgeon: White sturgeon can live over 100 years.
+🐟 White Sturgeon: White sturgeon can reach 6 meters.
+🐟 Sterlet: Sterlets live in the Danube.
+🐟 Sterlet: Sterlets were served to Russian tsars.
+🐟 Chinese Paddlefish: Chinese paddlefish were declared extinct in 2022.
+🐟 Chinese Paddlefish: Chinese paddlefish could reach 7 meters.
+🐟 Common Barbel: Common barbel eggs are poisonous.
+🐟 Blue Catfish: Blue catfish can weigh over 50 kilograms.

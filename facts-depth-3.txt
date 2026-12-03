@@ -37,6 +37,7 @@
 🐦 Resplendent Quetzal: Male quetzals have tail feathers up to about a meter long.
 🐦 Resplendent Quetzal: The ancient Maya and Aztecs considered quetzal feathers sacred.
 🦅 Andean Condor: The Andean condor is a national symbol of several South American countries.
+🐦 Whooping Crane: People once taught young whooping cranes new migration routes by leading them with ultralight aircraft.
 🐦 Woodpeckers: A woodpecker's tongue wraps around its skull when not in use.
 🐦 Black-capped Chickadee: Chickadees hide thousands of seeds and remember where they put them.
 🦋 Blue Morpho Butterfly: Blue morpho wings aren't actually blue; tiny scales reflect light to create the color.
@@ -66,6 +67,7 @@
 🦓 Grevy's Zebra: Grevy's zebra is endangered, with most of the population living in northern Kenya.
 🐒 Bonobo: Bonobos live only in the Democratic Republic of the Congo, south of the Congo River.
 🐒 Bonobo: Bonobos are known for being more peaceful than chimpanzees, often resolving tension through social bonding.
+🐾 Spotted Hyena: Spotted hyenas are skilled hunters that catch most of their own food rather than just scavenging.
 🐾 Spotted Hyena: Despite looking like dogs, hyenas are more closely related to cats and mongooses.
 🐗 Warthog: The "warts" on a warthog's face are thick pads that protect it during fights.
 🐾 Fossa: Fossas have ankles that can rotate, letting them climb down trees headfirst.
@@ -131,7 +133,6 @@
 🐾 South American Tapir: The South American tapir is the largest native land mammal in the Amazon.
 🐾 Nine-banded Armadillo: Armadillos can hold their breath for about six minutes and walk along the bottom of streams.
 🐭 Long-tailed Chinchilla: Chinchillas take dust baths to keep their thick fur clean.
-🦔 Short-beaked Echidna: Echidnas are egg-laying mammals, like the platypus.
 🦔 Short-beaked Echidna: A female echidna lays a single egg directly into her pouch.
 🐿️ Sugar Glider: Sugar gliders glide between trees using a skin flap stretched between their wrists and ankles.
 🐇 Greater Bilby: Bilbies have huge rabbit-like ears and live in burrows in the Australian desert.
@@ -198,6 +199,7 @@
 🐒 Slow Lorises: Slow lorises' large eyes help them see at night.
 🐒 Slow Lorises: A slow loris bite can cause pain and swelling in people.
 🐒 Philippine Tarsier: Tarsiers grip branches with long fingers that have sticky pads.
+🐒 Philippine Tarsier: Philippine tarsiers live on islands such as Bohol, Samar, Leyte, and Mindanao.
 🐻 Sun Bear: Sun bears sleep in nests in trees.
 🐻 Sun Bear: Sun bears have loose skin that lets them twist around if grabbed by a predator.
 🐻 Sloth Bear: Sloth bears are found mainly in India and Sri Lanka.
@@ -345,6 +347,7 @@
 🐈 Asian Golden Cat: Asian golden cats are about twice the size of a house cat.
 🐈 Asian Golden Cat: In parts of Thailand, the Asian golden cat is called the "fire cat."
 🐈 Leopard Cat: The leopard cat is the most widespread small wild cat in Asia.
+🐈 Leopard Cat: The Tsushima leopard cat lives only on Japan's Tsushima Island.
 🐈 Flat-headed Cat: Flat-headed cats hunt fish and frogs and have partly webbed feet.
 🐈 Flat-headed Cat: Flat-headed cats have sharp back teeth that help grip slippery fish.
 🐈 Jungle Cat: Jungle cats often live in reeds and wetlands, not jungles.
@@ -396,7 +399,6 @@
 🐀 Coypu: Coypu mothers have nipples high on their sides so babies can nurse while they float.
 🐀 Muskrat: Muskrats build lodges out of plants and mud, like small beaver lodges.
 🐀 Muskrat: Muskrats can close their lips behind their teeth to gnaw underwater.
-🦇 Hoary Bat: Hoary bats are the most widespread bats in the Americas.
 🦇 Hoary Bat: Hoary bats migrate long distances.
 🦇 Pallid Bat: Pallid bats have large ears and pale fur.
 🐈 Jaguarundi: Jaguarundis are more active during the day than most wild cats.
@@ -936,7 +938,6 @@
 🦈 Blue Shark: Blue sharks migrate across entire oceans, following currents in a huge loop around the Atlantic.
 🦈 Blue Shark: Blue sharks are one of the most heavily fished sharks in the world.
 🦈 Oceanic Whitetip Shark: Oceanic whitetip sharks were once among the most common large animals on Earth.
-🦈 Oceanic Whitetip Shark: Oceanic whitetip numbers have dropped sharply because their fins are valuable.
 🦈 Oceanic Whitetip Shark: Oceanic whitetips often follow pilot whales to find food.
 🦈 Goblin Shark: Goblin sharks can shoot their jaws forward to catch prey.
 🦈 Goblin Shark: Goblin sharks have long, flat snouts covered in sensors.
@@ -1031,6 +1032,7 @@
 🐟 Mariana Snailfish: Mariana snailfish are top predators in the deep trench.
 🐟 Telescopefish: Telescopefish have tubular eyes pointing forward.
 🐟 Oscar: Oscars have eyespots on their tails.
+🐟 Freshwater Angelfish: Freshwater angelfish are popular pets.
 🐟 Discus: Discus are round and flat.
 🐟 Discus: Discus live in the Amazon.
 🐟 Neon Tetra: Neon tetras live in blackwater streams.
@@ -1065,7 +1067,6 @@
 🐟 Asian Arowana: Asian arowanas are believed to bring luck.
 🐟 Asian Arowana: Asian arowanas are nicknamed "dragon fish."
 🐟 Payara: Payara are nicknamed "vampire fish."
-🐟 Payara: Payara hunt piranhas.
 🐟 Somalian Cavefish: Somalian cavefish are blind.
 🐟 Mosquitofish: Mosquitofish were introduced around the world to control mosquitoes.
 🐟 Green Swordtail: Male green swordtails have sword-like tail extensions.
@@ -1144,7 +1145,6 @@
 ⭐ Pacific Blood Star: Pacific blood stars are bright red.
 ⭐ Cushion Stars: Cushion stars eat coral.
 ⭐ Purple Sea Urchin: Purple sea urchins dig holes in rocks.
-⭐ Slate Pencil Urchin: Slate pencil urchins are red.
 ⭐ Slate Pencil Urchin: Slate pencil urchins live on reefs.
 ⭐ Fire Urchin: Fire urchins host small crabs and shrimp.
 ⭐ Flower Urchin: Flower urchins live on reefs.
@@ -1162,6 +1162,7 @@
 🐚 Blue Mussel: Blue mussels filter water.
 🧽 Giant Barrel Sponge: Giant barrel sponges are called "redwoods of the reef."
 🧽 Giant Barrel Sponge: Giant barrel sponges filter water.
+🐚 Sea Squirts: Sea squirts are eaten in Korea.
 🪱 Arrow Worms: Arrow worms are see-through predators.
 🪱 Ribbon Worms: Ribbon worms can regenerate.
 🪼 Giant Siphonophore: Giant siphonophores live in deep water.
@@ -1228,7 +1229,6 @@
 🦗 Helicopter Damselflies: Helicopter damselflies breed in tree holes.
 🦗 Devil's Flower Mantis: Devil's flower mantises flash colors to scare predators.
 🦗 Chinese Mantis: Chinese mantises sometimes catch hummingbirds.
-🦗 European Mole Cricket: European mole crickets dig with mole-like front legs.
 🦗 European Mole Cricket: Male mole crickets sing from burrows shaped like megaphones.
 🦗 European Mole Cricket: European mole crickets are rare in Britain.
 🦗 Eastern Lubber Grasshopper: Eastern lubber grasshoppers can't fly.
@@ -1312,7 +1312,6 @@
 🕷️ Harvestmen: Harvestmen can't make silk.
 🦂 Vinegaroons: Vinegaroons spray vinegar-like acid.
 🦂 Pseudoscorpions: Pseudoscorpions have venom in claws.
-🦂 Pseudoscorpions: Pseudoscorpions eat book lice.
 🦂 Deathstalker: Deathstalker venom is studied for cancer.
 🦂 Arizona Bark Scorpion: Arizona bark scorpions are the most venomous scorpions in North America.
 🦂 Arizona Bark Scorpion: Arizona bark scorpions glow under UV light.
@@ -1336,7 +1335,6 @@
 🦏 Elasmotherium: Elasmotherium was a giant rhino nicknamed the "Siberian unicorn."
 🦏 Paraceratherium: Paraceratherium was one of the largest land mammals ever.
 🦏 Paraceratherium: Paraceratherium was a hornless rhino.
-🦥 Jefferson's Ground Sloth: Megalonyx is the state fossil of West Virginia.
 🦍 Gigantopithecus: Gigantopithecus is known mostly from teeth and jaws.
 🦏 Western Black Rhinoceros: Western black rhinos lived in Cameroon.
 🐘 Sri Lankan Elephant: Sri Lankan elephants gather at Minneriya National Park each year.
@@ -1405,7 +1403,6 @@
 🦇 Northern Ghost Bat: Northern ghost bats roost under palm leaves.
 🦇 Madagascar Sucker-footed Bat: Madagascar sucker-footed bats roost in rolled leaves.
 🦇 New Zealand Long-tailed Bat: New Zealand long-tailed bats are critically endangered.
-🦕 Brontosaurus: Brontosaurus was thought to be the same as Apatosaurus for over a century.
 🦕 Argentinosaurus: Argentinosaurus is known only from a few bones.
 🦖 Spinosaurus: Spinosaurus had a sail on its back made of long spines.
 🦖 Allosaurus: Allosaurus is the state fossil of Utah.
@@ -1542,7 +1539,6 @@
 🦜 Kākā: Kākā drink nectar and sap.
 🦜 Kākā: Kākā are returning to Wellington.
 🐦 New Zealand Fantail: New Zealand fantails spread their tails like fans.
-🐦 New Zealand Fantail: New Zealand fantails are called pīwakawaka.
 🐧 Erect-crested Penguin: Erect-crested penguins lay two eggs but usually raise only one.
 🐧 Snares Penguin: Snares penguins have yellow crests.
 🐟 Lake Sturgeon: Lake sturgeon have four barbels under their snouts.
@@ -1979,7 +1975,6 @@
 🐀 Eastern Woodrat: Eastern woodrats are declining.
 🐭 Field Vole: Field voles eat grass.
 🐭 Field Vole: Field voles have short tails.
-🐭 Bank Vole: Bank voles live in woods.
 🐭 Bank Vole: Bank voles eat berries.
 🐭 Collared Lemming: Collared lemmings live in the Arctic.
 🐀 Bushy-tailed Cloud Rat: Bushy-tailed cloud rats have bushy tails.
@@ -2000,7 +1995,6 @@
 🐿️ Hoary Marmot: Hoary marmots live in mountains.
 🐿️ Gunnison's Prairie Dog: Gunnison's prairie dog calls describe the color of a human's clothes.
 🐿️ Gunnison's Prairie Dog: Gunnison's prairie dogs are prey for ferrets.
-🐿️ Gunnison's Prairie Dog: Gunnison's prairie dogs live in colonies.
 🐿️ Utah Prairie Dog: Utah prairie dogs live only in Utah.
 🐇 Mountain Hare: Mountain hares are also called blue hares.
 🐇 Mountain Hare: Mountain hares are protected in Scotland.
@@ -2030,7 +2024,6 @@
 🐚 Giant Pacific Chiton: Giant Pacific chitons look like meatloaf.
 🐚 Giant Pacific Chiton: Giant Pacific chitons have hidden shell plates.
 🐚 Zebra Mussel: Zebra mussels arrived in ship ballast water.
-🦪 Pacific Oyster: Pacific oysters filter water.
 🐚 Lion's Paw Scallop: Lion's paw scallops have knobby shells.
 🐚 Lion's Paw Scallop: Lion's paw scallops are red.
 🐚 Electric Flame Scallop: Electric flame scallops aren't true scallops.
@@ -2132,6 +2125,7 @@
 🐦 White Ibis: White ibises nest in colonies.
 🐦 Hadada Ibis: Hadada ibises eat insects.
 🐦 Hadada Ibis: Hadada ibises have green shine.
+🦩 Chilean Flamingo: Chilean flamingos nest in colonies.
 🦢 Tundra Swan: Tundra swans nest in the Arctic.
 🦆 Red-breasted Goose: Red-breasted geese are colorful geese.
 🦆 Eurasian Teal: Eurasian teals migrate.
@@ -2189,6 +2183,7 @@
 🐈 Fanaloka: Fanalokas eat frogs.
 🦡 Ring-tailed Vontsira: Ring-tailed vontsiras eat lemurs.
 🦡 Yellow Mongoose: Yellow mongooses live in colonies.
+🦡 Marsh Mongoose: Marsh mongooses smash crabs on rocks.
 🦡 White-tailed Mongoose: White-tailed mongooses are the largest mongooses.
 🦡 Crab-eating Mongoose: Crab-eating mongooses eat crabs.
 🦌 Bontebok: Bonteboks live in fynbos.
@@ -2222,7 +2217,6 @@
 🦌 Eld's Deer: Eld's deer are called sangai in India.
 🦌 Tufted Deer: Tufted deer bark.
 🦌 Key Deer: Key deer swim between islands.
-🦌 Pampas Deer: Pampas deer are small.
 🦌 Taruca: Tarucas live high in the Andes.
 🦌 Taruca: Tarucas live in groups.
 🦌 Javan Mouse-deer: Javan mouse-deer are hoofed mammals.
@@ -2327,3 +2321,57 @@
 🦉 Australian Masked Owl: Australian masked owls have heart-shaped faces.
 🦉 Australian Masked Owl: Australian masked owls nest in tree hollows.
 🦉 Oriental Bay Owl: Oriental bay owls are rarely seen.
+🐟 European Sprat: European sprats are canned as brisling.
+🐟 Rainbow Smelt: Rainbow smelt run up rivers to spawn.
+🐟 Eulachon: Dried eulachon were burned like candles.
+🐟 Eulachon: Eulachon oil was traded on "grease trails."
+🐟 Haddock: Haddock have black lateral lines.
+🐟 Alaska Pollock: Alaska pollock is used in fish sticks.
+🐟 Alaska Pollock: Alaska pollock is made into imitation crab.
+🐟 Whiting: Whiting live in the North Sea.
+🐟 Ling: Ling are long cod relatives.
+🐟 Ling: Ling are dried as stockfish.
+🐟 European Hake: European hake are Spain's favorite fish.
+🐟 European Hake: European hake have sharp teeth.
+🐟 Grenadier: Grenadiers have big heads.
+🐟 Summer Flounder: Summer flounder have both eyes on their left side.
+🐟 Spanish Mackerel: Spanish mackerel migrate.
+🐟 King Mackerel: King mackerel can contain mercury.
+🐟 Yellowtail Amberjack: Yellowtail amberjacks have yellow tails.
+🐟 Ladyfish: Ladyfish leap when hooked.
+🐟 Ladyfish: Ladyfish live near coasts.
+🐟 Common Snook: Common snook have black stripes.
+🐟 Red Drum: Red drum are called redfish.
+🐟 Red Drum: Red drum were overfished by blackened redfish fans.
+🐟 Black Drum: Black drum make loud drumming sounds.
+🐟 Totoaba: Totoabas live in the Gulf of California.
+🐟 Atlantic Croaker: Atlantic croakers are common.
+🐟 Atlantic Croaker: Atlantic croakers are drum fish.
+🐟 Mangrove Red Snapper: Mangrove red snappers enter rivers.
+🐟 Mangrove Red Snapper: Mangrove red snappers are farmed.
+🐟 Yellowtail Snapper: Yellowtail snappers have yellow stripes.
+🐟 Yellowtail Snapper: Yellowtail snappers live on reefs.
+🐟 Red Grouper: Red groupers are reddish.
+🐟 European Sea Bass: European sea bass are farmed in Greece.
+🐟 European Sea Bass: European sea bass are silver.
+🐟 European Sea Bass: European sea bass enter estuaries.
+🐟 Smallmouth Bass: Smallmouth bass jump when hooked.
+🐟 Smallmouth Bass: Smallmouth bass are bronze.
+🐟 Pumpkinseed: Pumpkinseeds are invasive in Europe.
+🐟 Black Crappie: Black crappies eat minnows.
+🐟 Black Crappie: Black crappies are popular for ice fishing.
+🐟 Rock Bass: Rock bass have red eyes.
+🐟 Chain Pickerel: Chain pickerels are pike.
+🐟 Chinese Paddlefish: Chinese paddlefish had sword-like snouts.
+🐟 Crucian Carp: Crucian carp make alcohol to survive.
+🐟 Common Rudd: Common rudds have red fins.
+🐟 Common Rudd: Common rudds feed at the surface.
+🐟 Chub: Chub have big mouths.
+🐟 Common Dace: Common dace are silver.
+🐟 Common Dace: Common dace swim in schools.
+🐟 Common Barbel: Common barbels feed on riverbeds.
+🐟 Asp: Asps hunt fish.
+🐟 Asp: Asps strike at the surface.
+🐟 Flathead Catfish: Flathead catfish are invasive in the east.
+🐟 Blue Catfish: Blue catfish have forked tails.
+🐟 Banjo Catfish: Banjo catfish are shaped like banjos.

@@ -1,0 +1,61 @@
+# New fish (batch x29): Name | Scientific name | rank | meaning
+European Sprat | Sprattus sprattus | | English sprat.
+Peruvian Anchoveta | Engraulis ringens | | Greek engraulis "anchovy"; Latin "grinning".
+Rainbow Smelt | Osmerus mordax | | Greek osme "smell"; Latin "biting".
+Eulachon | Thaleichthys pacificus | | Greek thaleia "rich" + ichthys.
+Pacific Cod | Gadus macrocephalus | | Greek "big head".
+Haddock | Melanogrammus aeglefinus | | Greek "black line".
+Pollock | Pollachius pollachius | | English pollack.
+Alaska Pollock | Gadus chalcogrammus | | Greek "bronze line".
+Whiting | Merlangius merlangus | | Latin "whiting".
+Ling | Molva molva | | Old English.
+European Hake | Merluccius merluccius | | Latin "sea pike".
+Grenadier | Macrouridae | family | Greek makros "long" + oura "tail".
+Summer Flounder | Paralichthys dentatus | | Greek "beside fish"; Latin "toothed".
+Spanish Mackerel | Scomberomorus maculatus | | Latin "spotted".
+King Mackerel | Scomberomorus cavalla | | Spanish caballa.
+Albacore | Thunnus alalunga | | Greek thynnos; Latin "long wing".
+Bigeye Tuna | Thunnus obesus | | Latin "fat".
+Southern Bluefin Tuna | Thunnus maccoyii | | Honors McCoy.
+Atlantic Bonito | Sarda sarda | | Latin "sardine".
+Bluefish | Pomatomus saltatrix | | Greek "lid cut"; Latin "dancer".
+Yellowtail Amberjack | Seriola lalandi | | Honors Lalande.
+Bluefin Trevally | Caranx melampygus | | Greek "black rump".
+Roosterfish | Nematistius pectoralis | | Greek "thread sail".
+Ladyfish | Elops saurus | | Greek elops, a fish.
+Common Snook | Centropomus undecimalis | | Greek "spine lid"; Latin "eleven".
+Red Drum | Sciaenops ocellatus | | Greek skiaina "drum fish".
+Black Drum | Pogonias cromis | | Greek "bearded".
+Spotted Seatrout | Cynoscion nebulosus | | Greek "dog fish"; Latin "cloudy".
+Totoaba | Totoaba macdonaldi | | Spanish; honors McDonald.
+Atlantic Croaker | Micropogonias undulatus | | Greek "small beard"; Latin "wavy".
+Sheepshead | Archosargus probatocephalus | | Greek "sheep head".
+Emperor Red Snapper | Lutjanus sebae | | Honors Seba.
+Mangrove Red Snapper | Lutjanus argentimaculatus | | Latin "silver-spotted".
+Yellowtail Snapper | Ocyurus chrysurus | | Greek "swift tail"; "gold tail".
+Gag Grouper | Mycteroperca microlepis | | Greek "snout perch".
+Red Grouper | Epinephelus morio | | Greek "cloudy".
+Dusky Grouper | Epinephelus marginatus | | Latin "bordered".
+Black Sea Bass | Centropristis striata | | Greek "spine saw".
+European Sea Bass | Dicentrarchus labrax | | Greek labrax "bass".
+Striped Bass | Morone saxatilis | | Latin "rock-dwelling".
+White Perch | Morone americana | | "American".
+Smallmouth Bass | Micropterus dolomieu | | Greek "small fin"; honors Dolomieu.
+Pumpkinseed | Lepomis gibbosus | | Latin "humped".
+Black Crappie | Pomoxis nigromaculatus | | Greek "lid sharp"; "black-spotted".
+Rock Bass | Ambloplites rupestris | | Latin "of rocks".
+Chain Pickerel | Esox niger | | Latin "black".
+Longnose Gar | Lepisosteus osseus | | Greek "scale bone"; Latin "bony".
+Shortnose Sturgeon | Acipenser brevirostrum | | Latin "short-nosed".
+White Sturgeon | Acipenser transmontanus | | Latin "beyond the mountains".
+Sterlet | Acipenser ruthenus | | Latin "Russian".
+Chinese Paddlefish | Psephurus gladius | | Greek "pebble tail"; Latin "sword".
+Crucian Carp | Carassius carassius | | Latin.
+Common Rudd | Scardinius erythrophthalmus | | Greek "red-eyed".
+Chub | Squalius cephalus | | Latin "head".
+Common Dace | Leuciscus leuciscus | | Greek leukiskos "whitish".
+Common Barbel | Barbus barbus | | Latin "bearded".
+Asp | Leuciscus aspius | | Greek aspis.
+Flathead Catfish | Pylodictis olivaris | | Greek "mud fish".
+Blue Catfish | Ictalurus furcatus | | Latin "forked".
+Banjo Catfish | Aspredinidae | family | Latin asper "rough".

@@ -1,0 +1,362 @@
+# category: fish
+# Batch x29: food fish, game fish and freshwater fish
+
+@ European Sprat | 🐟 | oceans, europe | Norway, United Kingdom, Denmark, Poland | britannica
+- European sprats are small herring relatives.
+- European sprats are canned as brisling.
+- European sprats swim in huge schools.
+- European sprats live in the Baltic Sea.
+
+@ Peruvian Anchoveta | 🐟 | oceans, south-america | Peru, Chile | noaa, britannica
+- Peruvian anchoveta support the world's largest single-species fishery.
+- Peruvian anchoveta are ground into fishmeal.
+- Peruvian anchoveta crash during El Niño.
+- Peruvian anchoveta feed on plankton.
+
+@ Rainbow Smelt | 🐟 | north-america, oceans | United States, Canada | britannica
+- Rainbow smelt smell like cucumbers.
+- Rainbow smelt run up rivers to spawn.
+- Rainbow smelt are invasive in the Great Lakes.
+- Rainbow smelt shimmer.
+
+@ Eulachon | 🐟 | oceans, north-america | United States, Canada | noaa, britannica
+- Eulachon are called candlefish.
+- Dried eulachon were burned like candles.
+- Eulachon oil was traded on "grease trails."
+- Eulachon are threatened.
+
+@ Pacific Cod | 🐟 | oceans | United States, Russia, Japan, Korea | noaa, britannica
+- Pacific cod have chin barbels.
+- Pacific cod are fished in Alaska.
+- Pacific cod eat crabs.
+- Pacific cod live near the bottom.
+
+@ Haddock | 🐟 | oceans | Norway, Iceland, United Kingdom, Canada | noaa, britannica
+- Haddock have a dark "thumbprint" spot.
+- Haddock are popular for fish and chips.
+- Haddock have black lateral lines.
+- Haddock eat bottom animals.
+
+@ Pollock | 🐟 | oceans, europe | United Kingdom, Norway, France, Ireland | britannica
+- Pollock have jutting lower jaws.
+- Pollock live near wrecks.
+- Pollock are game fish.
+- Pollock eat small fish.
+
+@ Alaska Pollock | 🐟 | oceans | United States, Russia, Japan | noaa, britannica
+- Alaska pollock is one of the most caught fish.
+- Alaska pollock is used in fish sticks.
+- Alaska pollock is made into imitation crab.
+- Alaska pollock live in the Bering Sea.
+
+@ Whiting | 🐟 | oceans, europe | United Kingdom, Norway, France, Ireland | britannica
+- Whiting are cod relatives.
+- Whiting have a dark spot at their fins.
+- Whiting eat shrimp.
+- Whiting live in the North Sea.
+
+@ Ling | 🐟 | oceans, europe | Norway, Iceland, United Kingdom | britannica
+- Ling are long cod relatives.
+- Ling can reach 2 meters.
+- Ling are dried as stockfish.
+- Ling lay millions of eggs.
+
+@ European Hake | 🐟 | oceans, europe | Spain, France, Portugal, Ireland | britannica
+- European hake are Spain's favorite fish.
+- European hake have sharp teeth.
+- European hake hunt at night.
+- European hake live in deep water.
+
+@ Grenadier | 🐟 | oceans | United States, Japan, New Zealand, Norway | mbari, britannica
+- Grenadiers are called rattails.
+- Grenadiers are among the most common deep-sea fish.
+- Grenadiers have big heads.
+- Grenadiers scavenge.
+
+@ Summer Flounder | 🐟 | oceans | United States | noaa, britannica
+- Summer flounder are called fluke.
+- Summer flounder have both eyes on their left side.
+- Summer flounder change color.
+- Summer flounder ambush prey.
+
+@ Spanish Mackerel | 🐟 | oceans | United States, Mexico | noaa, britannica
+- Spanish mackerel have gold spots.
+- Spanish mackerel are fast.
+- Spanish mackerel migrate.
+- Spanish mackerel eat small fish.
+
+@ King Mackerel | 🐟 | oceans | United States, Mexico, Brazil | noaa, britannica
+- King mackerel are called kingfish.
+- King mackerel leap from the water.
+- King mackerel can contain mercury.
+- King mackerel are long.
+
+@ Albacore | 🐟 | oceans | United States, Japan, Spain, South Africa | noaa, britannica
+- Albacore are sold as white tuna.
+- Albacore have very long pectoral fins.
+- Albacore migrate across oceans.
+- Albacore are fast.
+
+@ Bigeye Tuna | 🐟 | oceans | Japan, United States, Indonesia | noaa, britannica
+- Bigeye tuna have big eyes.
+- Bigeye tuna dive deep during the day.
+- Bigeye tuna are prized for sashimi.
+- Bigeye tuna are warm-blooded.
+
+@ Southern Bluefin Tuna | 🐟 | oceans | Australia, Indonesia, South Africa | ausmus, britannica
+- Southern bluefin tuna spawn south of Java.
+- Southern bluefin tuna can live 40 years.
+- Southern bluefin tuna are ranched in Australia.
+- Southern bluefin tuna are endangered.
+
+@ Atlantic Bonito | 🐟 | oceans | Spain, Turkey, United States, Morocco | britannica
+- Atlantic bonito have slanted stripes.
+- Atlantic bonito are tuna relatives.
+- Atlantic bonito are fished in Turkey.
+- Atlantic bonito swim in schools.
+
+@ Bluefish | 🐟 | oceans | United States, Australia, Turkey, South Africa | noaa, britannica
+- Bluefish have sharp teeth.
+- Bluefish attack schools of fish.
+- Bluefish bite swimmers.
+- Bluefish are called tailor in Australia.
+
+@ Yellowtail Amberjack | 🐟 | oceans | Australia, New Zealand, Japan, South Africa | britannica
+- Yellowtail amberjacks are called kingfish.
+- Yellowtail amberjacks are farmed in Japan.
+- Yellowtail amberjacks have yellow tails.
+- Yellowtail amberjacks are strong.
+
+@ Bluefin Trevally | 🐟 | oceans | Australia, Indonesia, United States | britannica
+- Bluefin trevallies have blue fins.
+- Bluefin trevallies hunt with eels.
+- Bluefin trevallies live on reefs.
+- Bluefin trevallies are called omilu in Hawaii.
+
+@ Roosterfish | 🐟 | oceans | Mexico, Costa Rica, Panama, Ecuador | britannica
+- Roosterfish have comb-like fins.
+- Roosterfish are game fish.
+- Roosterfish live near beaches.
+- Roosterfish are fast.
+
+@ Ladyfish | 🐟 | oceans | United States, Mexico, Brazil | floridamus, britannica
+- Ladyfish leap when hooked.
+- Ladyfish are called poor man's tarpon.
+- Ladyfish have eel-like larvae.
+- Ladyfish live near coasts.
+
+@ Common Snook | 🐟 | oceans | United States, Mexico, Brazil | floridamus, britannica
+- Common snook have black stripes.
+- Common snook change sex.
+- Common snook hide under docks.
+- Common snook can't survive cold water.
+
+@ Red Drum | 🐟 | oceans | United States, Mexico | noaa, britannica
+- Red drum have a black spot on their tails.
+- Red drum make drumming sounds.
+- Red drum are called redfish.
+- Red drum were overfished by blackened redfish fans.
+
+@ Black Drum | 🐟 | oceans | United States, Mexico, Argentina | noaa, britannica
+- Black drum make loud drumming sounds.
+- Black drum crush oysters.
+- Black drum have chin barbels.
+- Black drum can live 60 years.
+
+@ Spotted Seatrout | 🐟 | oceans | United States, Mexico | noaa, britannica
+- Spotted seatrout aren't trout.
+- Spotted seatrout have black spots.
+- Spotted seatrout croak.
+- Spotted seatrout live in seagrass.
+
+@ Totoaba | 🐟 | oceans | Mexico | britannica
+- Totoabas are poached for their swim bladders.
+- Totoaba fishing nets kill vaquitas.
+- Totoabas live in the Gulf of California.
+- Totoabas are large.
+
+@ Atlantic Croaker | 🐟 | oceans | United States, Mexico, Brazil | noaa, britannica
+- Atlantic croakers croak.
+- Atlantic croakers live on muddy bottoms.
+- Atlantic croakers are common.
+- Atlantic croakers are drum fish.
+
+@ Sheepshead | 🐟 | oceans | United States, Mexico, Brazil | noaa, britannica
+- Sheepshead have human-like teeth.
+- Sheepshead eat barnacles.
+- Sheepshead have black stripes.
+- Sheepshead live near piers.
+
+@ Emperor Red Snapper | 🐟 | oceans | Australia, Indonesia, India, Kenya | britannica
+- Emperor red snappers have red bands.
+- Emperor red snapper juveniles hide among sea urchins.
+- Emperor red snappers live on reefs.
+- Emperor red snappers are prized food.
+
+@ Mangrove Red Snapper | 🐟 | oceans, asia, oceania | Australia, Indonesia, India, Philippines | britannica
+- Mangrove red snappers live in mangroves.
+- Mangrove red snappers enter rivers.
+- Mangrove red snappers are farmed.
+- Mangrove red snappers have silver spots.
+
+@ Yellowtail Snapper | 🐟 | oceans | United States, Bahamas, Brazil | noaa, britannica
+- Yellowtail snappers have yellow stripes.
+- Yellowtail snappers have forked tails.
+- Yellowtail snappers live on reefs.
+- Yellowtail snappers swim in schools.
+
+@ Gag Grouper | 🐟 | oceans | United States, Mexico | noaa, britannica
+- Gag groupers change from female to male.
+- Gag groupers live on reefs.
+- Gag groupers are overfished.
+- Gag groupers eat fish.
+
+@ Red Grouper | 🐟 | oceans | United States, Mexico, Brazil | noaa, britannica
+- Red groupers dig holes on the seafloor.
+- Red grouper holes give homes to other animals.
+- Red groupers are reddish.
+- Red groupers change sex.
+
+@ Dusky Grouper | 🐟 | oceans, europe | Spain, Italy, Croatia, Brazil | britannica
+- Dusky groupers live in the Mediterranean.
+- Dusky groupers start as females.
+- Dusky groupers live in caves.
+- Dusky groupers can live 50 years.
+
+@ Black Sea Bass | 🐟 | oceans | United States | noaa, britannica
+- Black sea bass change from female to male.
+- Black sea bass have blue humps.
+- Black sea bass live near rocks.
+- Black sea bass are popular food.
+
+@ European Sea Bass | 🐟 | oceans, europe | United Kingdom, France, Greece, Turkey | britannica
+- European sea bass are farmed in Greece.
+- European sea bass are called branzino.
+- European sea bass are silver.
+- European sea bass enter estuaries.
+
+@ Striped Bass | 🐟 | oceans, north-america | United States, Canada | noaa, britannica
+- Striped bass swim up rivers to spawn.
+- Striped bass have black stripes.
+- Striped bass were taken to California by train.
+- Striped bass are game fish.
+
+@ White Perch | 🐟 | north-america | United States, Canada | britannica
+- White perch aren't perch.
+- White perch are temperate basses.
+- White perch are invasive in the Great Lakes.
+- White perch live in brackish water.
+
+@ Smallmouth Bass | 🐟 | north-america | United States, Canada | britannica
+- Smallmouth bass jump when hooked.
+- Smallmouth bass live in clear rivers.
+- Smallmouth bass are bronze.
+- Male smallmouth bass guard nests.
+
+@ Pumpkinseed | 🐟 | north-america, europe | United States, Canada | britannica
+- Pumpkinseeds have orange spots.
+- Pumpkinseeds eat snails.
+- Pumpkinseeds are invasive in Europe.
+- Pumpkinseeds guard nests.
+
+@ Black Crappie | 🐟 | north-america | United States, Canada | britannica
+- Black crappies have black spots.
+- Black crappies eat minnows.
+- Black crappies are popular for ice fishing.
+- Black crappies live in schools.
+
+@ Rock Bass | 🐟 | north-america | United States, Canada | britannica
+- Rock bass have red eyes.
+- Rock bass live near rocks.
+- Rock bass are sunfish.
+- Rock bass eat crayfish.
+
+@ Chain Pickerel | 🐟 | north-america | United States, Canada | britannica
+- Chain pickerels have chain-like patterns.
+- Chain pickerels are pike.
+- Chain pickerels ambush prey.
+- Chain pickerels live in weedy ponds.
+
+@ Longnose Gar | 🐟 | north-america | United States, Canada | britannica
+- Longnose gars have long snouts.
+- Longnose gars breathe air.
+- Longnose gar eggs are toxic.
+- Longnose gars have armor scales.
+
+@ Shortnose Sturgeon | 🐟 | north-america, oceans | United States, Canada | noaa, britannica
+- Shortnose sturgeon are endangered.
+- Shortnose sturgeon live in rivers.
+- Shortnose sturgeon are small sturgeons.
+- Shortnose sturgeon have armor plates.
+
+@ White Sturgeon | 🐟 | north-america, oceans | United States, Canada | noaa, britannica
+- White sturgeon are North America's largest freshwater fish.
+- White sturgeon can live over 100 years.
+- White sturgeon live in the Columbia River.
+- White sturgeon can reach 6 meters.
+
+@ Sterlet | 🐟 | europe, asia | Russia, Hungary, Serbia, Romania | britannica
+- Sterlets are small sturgeons.
+- Sterlets live in the Danube.
+- Sterlets were served to Russian tsars.
+- Sterlets are vulnerable.
+
+@ Chinese Paddlefish | 🐟 | asia | China | natgeo, britannica
+- Chinese paddlefish were declared extinct in 2022.
+- Chinese paddlefish could reach 7 meters.
+- Chinese paddlefish lived in the Yangtze.
+- Chinese paddlefish had sword-like snouts.
+
+@ Crucian Carp | 🐟 | europe, asia | Sweden, Poland, Russia, United Kingdom | britannica
+- Crucian carp survive months without oxygen.
+- Crucian carp make alcohol to survive.
+- Crucian carp grow deeper bodies when predators are around.
+- Crucian carp live in ponds.
+
+@ Common Rudd | 🐟 | europe, asia | United Kingdom, Germany, Poland, Russia | britannica
+- Common rudds have red fins.
+- Common rudds feed at the surface.
+- Common rudds live in lakes.
+- Common rudds eat plants.
+
+@ Chub | 🐟 | europe | United Kingdom, France, Germany, Poland | britannica
+- Chub eat almost anything.
+- Chub have big mouths.
+- Chub live in rivers.
+- Chub are wary.
+
+@ Common Dace | 🐟 | europe | United Kingdom, France, Germany, Russia | britannica
+- Common dace are fast.
+- Common dace live in rivers.
+- Common dace are silver.
+- Common dace swim in schools.
+
+@ Common Barbel | 🐟 | europe | United Kingdom, France, Germany, Hungary | britannica
+- Common barbels have four barbels.
+- Common barbels feed on riverbeds.
+- Common barbel eggs are poisonous.
+- Common barbels are popular with anglers.
+
+@ Asp | 🐟 | europe, asia | Germany, Poland, Russia, Hungary | britannica
+- Asps hunt fish.
+- Asps strike at the surface.
+- Asps are predatory carp.
+- Asps live in rivers.
+
+@ Flathead Catfish | 🐟 | north-america | United States, Mexico | britannica
+- Flathead catfish have flat heads.
+- Flathead catfish eat live fish.
+- Flathead catfish are caught by hand in "noodling."
+- Flathead catfish are invasive in the east.
+
+@ Blue Catfish | 🐟 | north-america | United States, Mexico | britannica
+- Blue catfish are the largest North American catfish.
+- Blue catfish are invasive in Chesapeake Bay.
+- Blue catfish can weigh over 50 kilograms.
+- Blue catfish have forked tails.
+
+@ Banjo Catfish | 🐟 | south-america | Brazil, Peru, Colombia, Venezuela | britannica
+- Banjo catfish are shaped like banjos.
+- Banjo catfish bury in sand.
+- Banjo catfish look like leaves.
+- Banjo catfish carry eggs on their bellies.

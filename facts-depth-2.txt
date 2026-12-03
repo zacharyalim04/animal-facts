@@ -20,7 +20,6 @@
 🦢 Mute Swan: Mute swans are among the heaviest flying birds.
 🦢 Mute Swan: In the UK, the monarch holds a traditional claim to unmarked mute swans on open water.
 🦢 Mute Swan: Swan wings make a loud throbbing sound in flight.
-🐦 Whooping Crane: People once taught young whooping cranes new migration routes by leading them with ultralight aircraft.
 🐦 Black-capped Chickadee: The more "dee" notes in a chickadee's call, the more dangerous the threat.
 🐦 Black-capped Chickadee: Chickadees grow new brain cells each fall to help remember their hidden food.
 🐦 Blue-footed Booby: Bluer feet signal a healthier booby.
@@ -52,7 +51,6 @@
 🦑 Colossal Squid: Colossal squid have rotating hooks on their arms.
 🐚 Chambered Nautilus: A nautilus controls its depth by adjusting gas and liquid in the chambers of its shell.
 🐒 Bonobo: Bonobo groups are usually led by females.
-🐾 Spotted Hyena: Spotted hyenas are skilled hunters that catch most of their own food rather than just scavenging.
 🐾 Spotted Hyena: Hyena clans are ruled by females, which are larger than the males.
 🐾 Spotted Hyena: A spotted hyena's "laugh" is actually a call that can signal excitement or frustration.
 🐾 Spotted Hyena: Hyenas have extremely strong jaws that can crunch through bones.
@@ -212,7 +210,6 @@
 🦧 Sumatran Orangutan: Sumatran orangutans eat more insects, such as termites, than their Bornean cousins.
 🐒 Slow Lorises: Slow lorises eat tree gum, nectar, fruit, and insects.
 🐒 Philippine Tarsier: Tarsiers have very long ankle bones, which gave them their name (from "tarsus," meaning ankle).
-🐒 Philippine Tarsier: Philippine tarsiers live on islands such as Bohol, Samar, Leyte, and Mindanao.
 🐒 Philippine Tarsier: Tarsiers are easily stressed by handling and noise.
 🐻 Sun Bear: Sun bears are vulnerable because of deforestation in Southeast Asia.
 🐻 Sun Bear: Sun bears have extremely long claws for ripping open logs and termite nests.
@@ -358,7 +355,6 @@
 🐈 Leopard Cat: Leopard cats are about the size of house cats and have spotted coats.
 🐈 Leopard Cat: Leopard cats are good swimmers.
 🐈 Leopard Cat: The Bengal cat breed came from crossing leopard cats with domestic cats.
-🐈 Leopard Cat: The Tsushima leopard cat lives only on Japan's Tsushima Island.
 🐾 Asian Palm Civet: Asian palm civets often live in roofs and attics in towns.
 🦇 Sunda Colugo: Colugos have a gliding membrane that stretches from their necks to the tips of their tails.
 🐿️ Common Treeshrew: A close relative, the pen-tailed treeshrew, drinks fermented palm nectar every night without getting drunk.
@@ -1045,7 +1041,6 @@
 🐟 Lanternfishes: Lanternfishes have glowing spots.
 🐟 Oscar: Oscars are popular aquarium fish.
 🐟 Oscar: Oscars live in the Amazon.
-🐟 Freshwater Angelfish: Freshwater angelfish are popular pets.
 🐟 Discus: Discus are called "kings of the aquarium."
 🐟 Neon Tetra: Neon tetras have glowing blue and red stripes.
 🐟 Cardinal Tetra: Cardinal tetras have a red stripe running the full length of their bodies.
@@ -1177,7 +1172,6 @@
 🐚 Noble Pen Shell: Noble pen shells are critically endangered.
 🧽 Venus's Flower Basket: Venus's flower basket has glass skeletons.
 🧽 Venus's Flower Basket: Venus's flower basket glass fibers transmit light.
-🐚 Sea Squirts: Sea squirts are eaten in Korea.
 🐟 Lancelets: Lancelets look like tiny fish without fins.
 🐟 Lancelets: Lancelets bury in sand.
 🪸 Bryozoans: Bryozoans are tiny animals that live in colonies.
@@ -1473,7 +1467,6 @@
 🦆 King Eider: Male king eiders have orange knobs on their foreheads.
 🦆 King Eider: King eiders breed on Arctic tundra.
 🦆 King Eider: King eiders gather in huge flocks at sea.
-🦆 Common Merganser: Common merganser chicks ride on their mothers' backs.
 🦆 Torrent Duck: Torrent ducks swim in fast mountain rivers.
 🦆 Muscovy Duck: Muscovy ducks were domesticated in South America.
 🐦 Great Hornbill: Female great hornbills seal themselves inside tree holes to nest.
@@ -2120,7 +2113,6 @@
 🦩 Chilean Flamingo: Chilean flamingos have gray legs with pink knees.
 🦩 Chilean Flamingo: Chilean flamingos filter food.
 🦩 Chilean Flamingo: Chilean flamingos live in lakes.
-🦩 Chilean Flamingo: Chilean flamingos nest in colonies.
 🦢 Tundra Swan: Tundra swans are called Bewick's swans in Europe.
 🦆 Garganey: Garganeys migrate to Africa.
 🦆 Garganey: Garganeys have white eyebrows.
@@ -2182,7 +2174,6 @@
 🦡 Egyptian Mongoose: Egyptian mongooses live in Spain.
 🦡 Egyptian Mongoose: Egyptian mongooses walk in lines.
 🦡 Egyptian Mongoose: Egyptian mongooses eat snakes.
-🦡 Marsh Mongoose: Marsh mongooses smash crabs on rocks.
 🦡 Marsh Mongoose: Marsh mongooses swim.
 🦡 White-tailed Mongoose: White-tailed mongooses have white tails.
 🦌 Bontebok: Bonteboks have white faces.
@@ -2327,3 +2318,60 @@
 🦉 Powerful Owl: Powerful owls live in Melbourne and Sydney parks.
 🦉 Southern Boobook: Southern boobooks live in cities.
 🦉 Oriental Bay Owl: Oriental bay owls live in forests.
+🐟 Rainbow Smelt: Rainbow smelt smell like cucumbers.
+🐟 Rainbow Smelt: Rainbow smelt are invasive in the Great Lakes.
+🐟 Pacific Cod: Pacific cod have chin barbels.
+🐟 Pacific Cod: Pacific cod eat crabs.
+🐟 Pacific Cod: Pacific cod live near the bottom.
+🐟 Pollock: Pollock have jutting lower jaws.
+🐟 Pollock: Pollock live near wrecks.
+🐟 Pollock: Pollock are game fish.
+🐟 Alaska Pollock: Alaska pollock is one of the most caught fish.
+🐟 Whiting: Whiting eat shrimp.
+🐟 European Hake: European hake live in deep water.
+🐟 Grenadier: Grenadiers are called rattails.
+🐟 Grenadier: Grenadiers are among the most common deep-sea fish.
+🐟 Summer Flounder: Summer flounder change color.
+🐟 Albacore: Albacore migrate across oceans.
+🐟 Albacore: Albacore are fast.
+🐟 Bluefish: Bluefish are called tailor in Australia.
+🐟 Bluefin Trevally: Bluefin trevallies live on reefs.
+🐟 Bluefin Trevally: Bluefin trevallies are called omilu in Hawaii.
+🐟 Common Snook: Common snook change sex.
+🐟 Black Drum: Black drum crush oysters.
+🐟 Spotted Seatrout: Spotted seatrout aren't trout.
+🐟 Totoaba: Totoaba fishing nets kill vaquitas.
+🐟 Atlantic Croaker: Atlantic croakers croak.
+🐟 Sheepshead: Sheepshead have black stripes.
+🐟 Emperor Red Snapper: Emperor red snappers have red bands.
+🐟 Emperor Red Snapper: Emperor red snappers live on reefs.
+🐟 Emperor Red Snapper: Emperor red snappers are prized food.
+🐟 Gag Grouper: Gag groupers live on reefs.
+🐟 Red Grouper: Red groupers dig holes on the seafloor.
+🐟 Red Grouper: Red grouper holes give homes to other animals.
+🐟 Dusky Grouper: Dusky groupers live in the Mediterranean.
+🐟 Black Sea Bass: Black sea bass live near rocks.
+🐟 Black Sea Bass: Black sea bass are popular food.
+🐟 Striped Bass: Striped bass have black stripes.
+🐟 White Perch: White perch aren't perch.
+🐟 White Perch: White perch are temperate basses.
+🐟 White Perch: White perch live in brackish water.
+🐟 Pumpkinseed: Pumpkinseeds eat snails.
+🐟 Black Crappie: Black crappies live in schools.
+🐟 Rock Bass: Rock bass live near rocks.
+🐟 Rock Bass: Rock bass eat crayfish.
+🐟 Chain Pickerel: Chain pickerels ambush prey.
+🐟 Chain Pickerel: Chain pickerels live in weedy ponds.
+🐟 Longnose Gar: Longnose gars have armor scales.
+🐟 Shortnose Sturgeon: Shortnose sturgeon are endangered.
+🐟 White Sturgeon: White sturgeon are North America's largest freshwater fish.
+🐟 Chinese Paddlefish: Chinese paddlefish lived in the Yangtze.
+🐟 Crucian Carp: Crucian carp grow deeper bodies when predators are around.
+🐟 Crucian Carp: Crucian carp live in ponds.
+🐟 Common Rudd: Common rudds live in lakes.
+🐟 Common Barbel: Common barbels have four barbels.
+🐟 Asp: Asps are predatory carp.
+🐟 Asp: Asps live in rivers.
+🐟 Flathead Catfish: Flathead catfish have flat heads.
+🐟 Blue Catfish: Blue catfish are the largest North American catfish.
+🐟 Banjo Catfish: Banjo catfish bury in sand.

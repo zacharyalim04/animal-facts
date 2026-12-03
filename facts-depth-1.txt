@@ -1861,6 +1861,7 @@
 🦢 Whooper Swan: Whooper swans migrate from Iceland to Britain and Ireland.
 🦢 Brant: Brant geese breed in the high Arctic.
 🦆 Long-tailed Duck: Male long-tailed ducks have long tail feathers.
+🦆 Common Merganser: Common merganser chicks ride on their mothers' backs.
 🦆 Northern Pintail: Northern pintails are fast fliers.
 🦆 Northern Pintail: Northern pintails dabble for food.
 🦆 Torrent Duck: Torrent ducks live in the Andes.
@@ -2327,3 +2328,50 @@
 🦉 Eurasian Scops Owl: Eurasian scops owls look like bark.
 🦉 Morepork: Moreporks are called ruru in Māori.
 🦉 Australian Masked Owl: Australian masked owls are barn owls.
+🐟 Eulachon: Eulachon are threatened.
+🐟 Haddock: Haddock eat bottom animals.
+🐟 Pollock: Pollock eat small fish.
+🐟 Alaska Pollock: Alaska pollock live in the Bering Sea.
+🐟 Whiting: Whiting are cod relatives.
+🐟 European Hake: European hake hunt at night.
+🐟 Spanish Mackerel: Spanish mackerel are fast.
+🐟 King Mackerel: King mackerel leap from the water.
+🐟 Albacore: Albacore are sold as white tuna.
+🐟 Albacore: Albacore have very long pectoral fins.
+🐟 Bigeye Tuna: Bigeye tuna have big eyes.
+🐟 Bigeye Tuna: Bigeye tuna dive deep during the day.
+🐟 Bigeye Tuna: Bigeye tuna are warm-blooded.
+🐟 Southern Bluefin Tuna: Southern bluefin tuna are ranched in Australia.
+🐟 Atlantic Bonito: Atlantic bonito are tuna relatives.
+🐟 Atlantic Bonito: Atlantic bonito swim in schools.
+🐟 Bluefish: Bluefish attack schools of fish.
+🐟 Yellowtail Amberjack: Yellowtail amberjacks are farmed in Japan.
+🐟 Roosterfish: Roosterfish are game fish.
+🐟 Roosterfish: Roosterfish live near beaches.
+🐟 Roosterfish: Roosterfish are fast.
+🐟 Common Snook: Common snook hide under docks.
+🐟 Red Drum: Red drum have a black spot on their tails.
+🐟 Spotted Seatrout: Spotted seatrout have black spots.
+🐟 Spotted Seatrout: Spotted seatrout live in seagrass.
+🐟 Totoaba: Totoabas are large.
+🐟 Atlantic Croaker: Atlantic croakers live on muddy bottoms.
+🐟 Sheepshead: Sheepshead have human-like teeth.
+🐟 Mangrove Red Snapper: Mangrove red snappers live in mangroves.
+🐟 Mangrove Red Snapper: Mangrove red snappers have silver spots.
+🐟 Gag Grouper: Gag groupers eat fish.
+🐟 Dusky Grouper: Dusky groupers start as females.
+🐟 Black Sea Bass: Black sea bass have blue humps.
+🐟 Striped Bass: Striped bass were taken to California by train.
+🐟 Smallmouth Bass: Smallmouth bass live in clear rivers.
+🐟 Rock Bass: Rock bass are sunfish.
+🐟 Longnose Gar: Longnose gars have long snouts.
+🐟 Longnose Gar: Longnose gars breathe air.
+🐟 Longnose Gar: Longnose gar eggs are toxic.
+🐟 Shortnose Sturgeon: Shortnose sturgeon are small sturgeons.
+🐟 Shortnose Sturgeon: Shortnose sturgeon have armor plates.
+🐟 Crucian Carp: Crucian carp survive months without oxygen.
+🐟 Chub: Chub eat almost anything.
+🐟 Common Dace: Common dace are fast.
+🐟 Flathead Catfish: Flathead catfish eat live fish.
+🐟 Blue Catfish: Blue catfish are invasive in Chesapeake Bay.
+🐟 Banjo Catfish: Banjo catfish look like leaves.
