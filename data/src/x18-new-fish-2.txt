@@ -1,0 +1,887 @@
+# category: fish
+# Batch x18: more fish
+
+@ Winghead Shark | 🦈 | oceans, asia, oceania | India, Thailand, Indonesia, Australia, Malaysia | britannica
+- Winghead sharks have the widest heads of any hammerhead, up to half their body length.
+- Winghead sharks' wide heads may help them sense prey.
+- Winghead sharks live in shallow coastal waters of the Indo-Pacific.
+- Winghead sharks are endangered by fishing.
+
+@ Smalltooth Sawfish | 🐟 | oceans, north-america | United States, Bahamas, Cuba, Brazil | noaa, floridamus
+- Smalltooth sawfish swipe their saw-like snouts to stun fish.
+- Smalltooth sawfish snouts are covered with sensors that detect prey.
+- Smalltooth sawfish were the first marine fish listed as endangered in the United States, in 2003.
+- Smalltooth sawfish are rays, not sharks.
+
+@ Atlantic Sturgeon | 🐟 | north-america, oceans | United States, Canada | noaa, britannica
+- Atlantic sturgeon can live about 60 years.
+- Atlantic sturgeon leap high out of rivers.
+- Atlantic sturgeon have bony plates called scutes instead of scales.
+- Atlantic sturgeon were nearly wiped out by caviar fishing.
+
+@ Beluga Sturgeon | 🐟 | europe, asia | Russia, Kazakhstan, Iran, Romania, Azerbaijan | wwf, britannica
+- Beluga sturgeon are among the largest freshwater fish, with records over 1,500 kilograms.
+- Beluga caviar is one of the most expensive foods in the world.
+- Beluga sturgeon can live over 100 years.
+- Beluga sturgeon are critically endangered.
+
+@ Lake Sturgeon | 🐟 | north-america | United States, Canada | usfws, britannica
+- Lake sturgeon can live over 150 years.
+- Lake sturgeon can weigh over 90 kilograms.
+- Lake sturgeon have four barbels under their snouts.
+- Lake sturgeon gather to spawn in Wisconsin's Wolf River.
+
+@ Spotted Gar | 🐟 | north-america | United States, Canada | britannica
+- Spotted gar can breathe air with their swim bladders.
+- Spotted gar eggs are poisonous to people.
+- Spotted gar have long, toothy snouts.
+- Spotted gar have hard, diamond-shaped scales.
+
+@ Bowfin | 🐟 | north-america | United States, Canada | britannica
+- Bowfins are the last survivors of an ancient fish group.
+- Bowfins can breathe air.
+- Male bowfins guard their young.
+- Bowfins have a long fin along their backs.
+
+@ Australian Lungfish | 🐟 | oceania | Australia | ausmus, britannica
+- Australian lungfish have a single lung.
+- An Australian lungfish named Granddad lived over 90 years at Chicago's Shedd Aquarium.
+- Australian lungfish have barely changed in about 100 million years.
+- Australian lungfish live in Queensland rivers.
+
+@ Marbled Lungfish | 🐟 | africa | Uganda, Kenya, Tanzania, Sudan, Congo | britannica
+- Marbled lungfish can survive for years in dried mud cocoons.
+- Marbled lungfish have thread-like fins.
+- Marbled lungfish breathe air.
+
+@ Reedfish | 🐟 | africa | Nigeria, Cameroon, Benin | britannica
+- Reedfish have snake-like bodies.
+- Reedfish can breathe air.
+- Reedfish can wriggle across land.
+- Reedfish are related to bichirs.
+
+@ Indonesian Coelacanth | 🐟 | oceans, asia | Indonesia | natgeo, britannica
+- The Indonesian coelacanth was found at a fish market in 1997.
+- Indonesian coelacanths are brown with gold speckles.
+- Indonesian coelacanths live in deep caves.
+- Indonesian coelacanths give birth to live young.
+
+@ Laced Moray | 🐟 | oceans | Indonesia, Maldives, Red Sea, Australia | britannica
+- Laced morays have honeycomb-like patterns.
+- Laced morays can reach about 3 meters long.
+- Laced morays hide in reef holes.
+- Laced morays hunt at night.
+
+@ Green Moray | 🐟 | oceans | United States, Bahamas, Brazil, Mexico | floridamus, britannica
+- Green morays are brown but look green because of yellow mucus.
+- Green morays can reach about 2.5 meters long.
+- Green morays open and close their mouths to breathe.
+- Green morays live on Caribbean reefs.
+
+@ American Eel | 🐟 | north-america, oceans | United States, Canada, Mexico | usfws, britannica
+- American eels are born in the Sargasso Sea.
+- American eels travel thousands of kilometers to rivers.
+- American eels can slither over land.
+- American eels return to the Sargasso Sea to spawn and die.
+
+@ Japanese Eel | 🐟 | asia, oceans | Japan, China, Korea, Taiwan | britannica
+- Japanese eels are eaten as unagi.
+- Japanese eels spawn near the Mariana Islands.
+- Japanese eels are endangered.
+- Japanese eels can't yet be bred on a large scale in captivity.
+
+@ European Conger | 🐟 | oceans, europe | United Kingdom, France, Spain, Portugal, Ireland | nhm, britannica
+- European congers can reach about 3 meters long.
+- European congers have no scales.
+- European congers live in shipwrecks.
+- European congers spawn once and die.
+
+@ Sea Lamprey | 🐟 | oceans, north-america, europe | United States, Canada, France, Portugal, United Kingdom | usfws, britannica
+- Sea lampreys have sucker mouths with rings of teeth.
+- Sea lampreys invaded the Great Lakes through shipping canals.
+- Sea lampreys drink the blood of other fish.
+- Lamprey pie was a royal dish in England.
+
+@ Pacific Hagfish | 🐟 | oceans | United States, Canada, Mexico | mbay, britannica
+- Pacific hagfish produce huge amounts of slime when threatened.
+- Pacific hagfish tie themselves in knots to clean off slime.
+- A truck carrying hagfish spilled on an Oregon highway in 2017.
+- Pacific hagfish have skulls but no backbones.
+
+@ Dorab Wolf-herring | 🐟 | oceans | India, Indonesia, Thailand, Australia | britannica
+- Dorab wolf-herrings have fang-like teeth.
+- Dorab wolf-herrings can reach about 1 meter long.
+- Dorab wolf-herrings are related to herrings.
+- Dorab wolf-herrings leap when hooked.
+
+@ Milkfish | 🐟 | oceans, asia | Philippines, Indonesia, Taiwan | britannica
+- Milkfish is the national fish of the Philippines.
+- Milkfish have been farmed for hundreds of years.
+- Milkfish are full of tiny bones.
+- Milkfish are called bangus in the Philippines.
+
+@ Silver Dollars | 🐟 | south-america | Brazil, Peru, Colombia | britannica
+- Silver dollars are round, flat, and silver.
+- Silver dollars are related to piranhas.
+- Silver dollars eat plants.
+- Silver dollars swim in schools.
+
+@ Black Ghost Knifefish | 🐟 | south-america | Brazil, Peru, Colombia, Venezuela | britannica
+- Black ghost knifefish sense with weak electric fields.
+- Black ghost knifefish swim forward and backward with a long belly fin.
+- Black ghost knifefish are black with white noses.
+- Some Amazonian peoples believe black ghost knifefish hold the spirits of the dead.
+
+@ Banded Knifefish | 🐟 | south-america, north-america | Brazil, Argentina, Colombia, Mexico | britannica
+- Banded knifefish make weak electric signals.
+- Banded knifefish breathe air.
+- Banded knifefish swim backward easily.
+- Banded knifefish have stripes.
+
+@ Electric Catfish | 🐟 | africa | Egypt, Nigeria, Congo, Senegal, Chad | britannica
+- Electric catfish can produce up to about 350 volts.
+- Ancient Egyptians drew electric catfish on tomb walls.
+- Electric catfish use shocks to catch prey.
+- Electric catfish live in the Nile.
+
+@ Glass Catfish | 🐟 | asia | Thailand, Malaysia, Indonesia | britannica
+- Glass catfish are see-through.
+- Glass catfish show their bones and organs.
+- Glass catfish swim in schools.
+- Glass catfish are popular aquarium fish.
+
+@ Redtail Catfish | 🐟 | south-america | Brazil, Peru, Colombia, Venezuela, Bolivia | britannica
+- Redtail catfish have bright red tails.
+- Redtail catfish can reach about 1.8 meters long.
+- Redtail catfish eat almost anything.
+- Redtail catfish outgrow home aquariums.
+
+@ Piraíba | 🐟 | south-america | Brazil, Peru, Colombia, Venezuela | britannica
+- Piraíba are among the largest catfish, reaching about 3.6 meters.
+- Piraíba can weigh over 200 kilograms.
+- Piraíba migrate long distances in the Amazon.
+- Piraíba are called "goliath catfish."
+
+@ Walking Catfish | 🐟 | asia, north-america | Thailand, India, Indonesia, United States | usfws, britannica
+- Walking catfish can wriggle across land.
+- Walking catfish breathe air.
+- Walking catfish are invasive in Florida.
+- Walking catfish can survive in muddy water.
+
+@ Zebra Pleco | 🐟 | south-america | Brazil | britannica
+- Zebra plecos have black and white stripes.
+- Zebra plecos live only in the Xingu River.
+- Zebra plecos are threatened by a dam.
+- Zebra plecos are armored catfish.
+
+@ Tiger Barb | 🐟 | asia | Indonesia, Malaysia | britannica
+- Tiger barbs have four black stripes.
+- Tiger barbs nip other fish's fins.
+- Tiger barbs swim in schools.
+- Tiger barbs are popular aquarium fish.
+
+@ Harlequin Rasbora | 🐟 | asia | Thailand, Malaysia, Indonesia | britannica
+- Harlequin rasboras have a black triangle patch.
+- Harlequin rasboras lay eggs under leaves.
+- Harlequin rasboras swim in schools.
+- Harlequin rasboras live in blackwater streams.
+
+@ Pearl Gourami | 🐟 | asia | Thailand, Malaysia, Indonesia | britannica
+- Pearl gouramis have pearl-like spots.
+- Male pearl gouramis build bubble nests.
+- Pearl gouramis breathe air.
+- Pearl gouramis make croaking sounds.
+
+@ Kissing Gourami | 🐟 | asia | Thailand, Indonesia, Malaysia, Cambodia | britannica
+- Kissing gouramis press their lips together.
+- Kissing gourami "kisses" are actually contests.
+- Kissing gouramis scrape algae.
+- Kissing gouramis are farmed for food.
+
+@ Climbing Perch | 🐟 | asia | India, Bangladesh, Thailand, Vietnam, Indonesia | britannica
+- Climbing perch can walk across land.
+- Climbing perch breathe air.
+- Climbing perch were said to climb trees, though this is unlikely.
+- Climbing perch are invasive in Australia's Torres Strait.
+
+@ Olympic Mudminnow | 🐟 | north-america | United States | britannica
+- Olympic mudminnows live only in Washington State.
+- Olympic mudminnows can breathe air.
+- Olympic mudminnows live in wetlands.
+- Olympic mudminnows are small.
+
+@ Common Molly | 🐟 | north-america | Mexico, Guatemala, Honduras | britannica
+- Common mollies give birth to live young.
+- Common mollies can live in fresh or salt water.
+- Common mollies eat algae.
+- Common mollies are popular aquarium fish.
+
+@ Amazon Molly | 🐟 | north-america | Mexico, United States | britannica
+- Amazon mollies are all female.
+- Amazon mollies need sperm from other species to start their eggs.
+- Amazon mollies are clones of their mothers.
+- Amazon mollies are named after the female warriors of Greek myth.
+
+@ Southern Platyfish | 🐟 | north-america | Mexico, Guatemala, Belize | britannica
+- Southern platyfish give birth to live young.
+- Southern platyfish come in many colors.
+- Southern platyfish helped scientists study cancer.
+- Southern platyfish are popular aquarium fish.
+
+@ Endler's Livebearer | 🐟 | south-america | Venezuela | britannica
+- Endler's livebearers are related to guppies.
+- Male Endler's livebearers are very colorful.
+- Endler's livebearers give birth to live young.
+- Endler's livebearers live in a Venezuelan lagoon.
+
+@ Boeseman's Rainbowfish | 🐟 | oceania | Indonesia | britannica
+- Boeseman's rainbowfish are blue in front and orange behind.
+- Boeseman's rainbowfish live in a few lakes in New Guinea.
+- Boeseman's rainbowfish are endangered.
+- Boeseman's rainbowfish swim in schools.
+
+@ Convict Cichlid | 🐟 | north-america | Guatemala, Costa Rica, Honduras, Nicaragua | britannica
+- Convict cichlids have black stripes like prison uniforms.
+- Convict cichlid parents guard their young.
+- Convict cichlids dig nests in sand.
+- Convict cichlids are aggressive.
+
+@ Lake Malawi Cichlids | 🐟 | africa | Malawi, Mozambique, Tanzania | britannica
+- Lake Malawi has more fish species than any other lake.
+- Lake Malawi cichlids hold eggs in their mouths.
+- Lake Malawi cichlids are colorful.
+- Lake Malawi cichlids evolved quickly into hundreds of species.
+
+@ Frontosa | 🐟 | africa | Tanzania, Burundi, Zambia | britannica
+- Frontosas have humps on their foreheads.
+- Frontosas live in Lake Tanganyika.
+- Frontosas have black and white bands.
+- Frontosas hold eggs in their mouths.
+
+@ Jewel Cichlid | 🐟 | africa | Congo, Nigeria, Ghana | britannica
+- Jewel cichlids turn bright red when breeding.
+- Jewel cichlids have blue spots.
+- Jewel cichlid parents guard young.
+- Jewel cichlids are aggressive.
+
+@ Shell-dwelling Cichlid | 🐟 | africa | Tanzania, Zambia, Burundi | britannica
+- Shell-dwelling cichlids live in empty snail shells.
+- Shell-dwelling cichlids are tiny.
+- Shell-dwelling cichlids live in Lake Tanganyika.
+- Shell-dwelling cichlids dig around shells.
+
+@ Peacock Bass | 🐟 | south-america, north-america | Brazil, Venezuela, Colombia, United States | britannica
+- Peacock bass have eyespots on their tails.
+- Peacock bass are prized by anglers.
+- Peacock bass were introduced to Florida.
+- Peacock bass are cichlids.
+
+@ Giant Barb | 🐟 | asia | Thailand, Cambodia, Laos, Vietnam | britannica
+- Giant barbs are the largest carp, reaching about 3 meters.
+- Giant barbs live in the Mekong River.
+- Giant barbs eat plants.
+- Giant barbs are critically endangered.
+
+@ Golden Mahseer | 🐟 | asia | India, Nepal, Pakistan, Bhutan | britannica
+- Golden mahseers are called "tigers of the river."
+- Golden mahseers can reach about 2.7 meters long.
+- Golden mahseers live in Himalayan rivers.
+- Golden mahseers are endangered.
+
+@ Taimen | 🐟 | asia | Mongolia, Russia, China | britannica
+- Taimen are the largest salmon relatives.
+- Taimen can reach about 2 meters long.
+- Taimen eat rodents and birds.
+- Taimen can live over 50 years.
+
+@ Huchen | 🐟 | europe | Austria, Slovakia, Romania, Slovenia | britannica
+- Huchens live in the Danube River.
+- Huchens can reach about 1.5 meters long.
+- Huchens are endangered.
+- Huchens eat fish.
+
+@ Lake Trout | 🐟 | north-america | Canada, United States | britannica
+- Lake trout can live over 60 years.
+- Lake trout live in deep, cold lakes.
+- Lake trout are actually char.
+- Lake trout are invasive in Yellowstone Lake.
+
+@ Cutthroat Trout | 🐟 | north-america | United States, Canada | nps, britannica
+- Cutthroat trout have red slashes under their jaws.
+- Cutthroat trout are named after explorer William Clark.
+- Cutthroat trout live in mountain streams.
+- Cutthroat trout are state fish of several western states.
+
+@ Golden Trout | 🐟 | north-america | United States | britannica
+- Golden trout are bright gold and red.
+- Golden trout live in high Sierra Nevada streams.
+- Golden trout are California's state fish.
+- Golden trout are small.
+
+@ Pink Salmon | 🐟 | north-america, asia, oceans | United States, Canada, Russia, Japan | noaa, britannica
+- Pink salmon are the smallest Pacific salmon.
+- Male pink salmon grow humps when spawning.
+- Pink salmon have a two-year life cycle.
+- Pink salmon are the most abundant Pacific salmon.
+
+@ Chum Salmon | 🐟 | north-america, asia, oceans | United States, Canada, Russia, Japan | noaa, britannica
+- Chum salmon grow large teeth when spawning.
+- Chum salmon are called dog salmon.
+- Chum salmon have purple stripes when spawning.
+- Chum salmon migrate far up the Yukon River.
+
+@ Snailfishes | 🐟 | oceans, polar | United States, Japan, Russia, Norway | britannica
+- Snailfishes live from tide pools to the deepest trenches.
+- Snailfishes have suction discs.
+- Snailfishes have jelly-like bodies.
+- Some snailfishes glow in the Arctic.
+
+@ Muskellunge | 🐟 | north-america | United States, Canada | britannica
+- Muskellunge are called "fish of 10,000 casts."
+- Muskellunge can reach about 1.8 meters long.
+- Muskellunge ambush prey.
+- Muskellunge are Wisconsin's state fish.
+
+@ European Perch | 🐟 | europe, asia | United Kingdom, Germany, Sweden, Russia, Finland | britannica
+- European perch have dark stripes.
+- European perch have spiny back fins.
+- European perch swim in schools.
+- European perch are popular with anglers.
+
+@ Zander | 🐟 | europe, asia | Germany, Hungary, Netherlands, Russia, Finland | britannica
+- Zander have big, glassy eyes.
+- Zander hunt at dusk.
+- Zander are popular food fish.
+- Zander are related to walleyes.
+
+@ Ruffe | 🐟 | europe, asia, north-america | Germany, Russia, United Kingdom, United States | britannica
+- Ruffe are small, spiny fish.
+- Ruffe are invasive in the Great Lakes.
+- Ruffe are slimy.
+- Ruffe eat fish eggs.
+
+@ Roach | 🐟 | europe, asia | United Kingdom, Germany, Netherlands, Russia | britannica
+- Roach have red eyes.
+- Roach are among the most common fish in Britain.
+- Roach swim in schools.
+- Roach are popular with anglers.
+
+@ Eurasian Minnow | 🐟 | europe, asia | United Kingdom, Germany, Sweden, Russia | britannica
+- Eurasian minnows release a fear chemical when injured.
+- Eurasian minnows swim in schools.
+- Eurasian minnows live in clear streams.
+- Eurasian minnows are small.
+
+@ European Bitterling | 🐟 | europe | Germany, Poland, Hungary, Czech Republic | britannica
+- European bitterlings lay eggs inside freshwater mussels.
+- Female bitterlings have long egg-laying tubes.
+- Male bitterlings turn red and purple.
+- Bitterlings taste bitter.
+
+@ Gudgeon | 🐟 | europe | United Kingdom, Germany, France, Poland | britannica
+- Gudgeon have whiskers.
+- Gudgeon live on river bottoms.
+- Gudgeon are small.
+- Gudgeon were once fried and eaten in France.
+
+@ Three-spined Stickleback | 🐟 | europe, north-america, asia | United Kingdom, Canada, United States, Japan | britannica
+- Male three-spined sticklebacks build nests.
+- Male sticklebacks turn red when breeding.
+- Sticklebacks evolve fast.
+- Sticklebacks have three spines.
+
+@ European Bullhead | 🐟 | europe | United Kingdom, Germany, France, Poland | britannica
+- European bullheads have wide heads.
+- European bullheads live under stones.
+- Male bullheads guard eggs.
+- European bullheads indicate clean water.
+
+@ Baikal Oilfish | 🐟 | asia | Russia | britannica
+- Baikal oilfish are see-through.
+- Baikal oilfish are about 40% fat.
+- Baikal oilfish give birth to live young.
+- Baikal oilfish live only in Lake Baikal.
+
+@ Arctic Grayling | 🐟 | north-america, polar, asia | Canada, United States, Russia | nps, britannica
+- Arctic graylings have huge sail-like back fins.
+- Arctic graylings live in cold northern rivers.
+- Arctic graylings are popular with fly fishermen.
+- Arctic graylings eat insects.
+
+@ Inconnu | 🐟 | north-america, asia | Canada, United States, Russia | britannica
+- Inconnu means "unknown" in French.
+- Inconnu are the largest whitefish.
+- Inconnu migrate far up rivers.
+- Inconnu are called sheefish.
+
+@ Lake Whitefish | 🐟 | north-america | Canada, United States | britannica
+- Lake whitefish are an important food fish.
+- Lake whitefish have small mouths.
+- Lake whitefish live in cold lakes.
+- Lake whitefish eggs are sold as caviar.
+
+@ Atlantic Menhaden | 🐟 | oceans, north-america | United States, Canada | noaa, britannica
+- Atlantic menhaden are called "the most important fish in the sea."
+- Atlantic menhaden filter plankton.
+- Atlantic menhaden are food for whales and ospreys.
+- Atlantic menhaden are ground for fish oil.
+
+@ Alewife | 🐟 | north-america, oceans | United States, Canada | noaa, britannica
+- Alewives migrate up rivers to spawn.
+- Alewives invaded the Great Lakes.
+- Alewives swim in schools.
+- Alewives are herring relatives.
+
+@ Pacific Herring | 🐟 | oceans | United States, Canada, Russia, Japan | noaa, britannica
+- Pacific herring spawn turns coastal water milky white.
+- Pacific herring eggs stick to seaweed.
+- Pacific herring are food for whales and salmon.
+- Pacific herring communicate by farting bubbles.
+
+@ Pacific Sardine | 🐟 | oceans | United States, Mexico, Peru, Chile | noaa, britannica
+- The Pacific sardine collapse in the 1950s closed Cannery Row.
+- Pacific sardines filter plankton.
+- Pacific sardines swim in huge schools.
+- Pacific sardine numbers rise and fall with ocean temperatures.
+
+@ Atlantic Saury | 🐟 | oceans | United States, Canada, Portugal, United Kingdom | britannica
+- Atlantic sauries have long beaks.
+- Atlantic sauries skip across the surface.
+- Atlantic sauries swim in schools.
+- Atlantic sauries are related to flying fish.
+
+@ Needlefishes | 🐟 | oceans | United States, Australia, Indonesia, Philippines | britannica
+- Needlefishes have long, needle-like jaws.
+- Needlefishes leap out of the water.
+- Leaping needlefishes have injured people.
+- Needlefishes have green bones.
+
+@ Halfbeaks | 🐟 | oceans | Australia, Indonesia, United States, Japan | britannica
+- Halfbeaks have long lower jaws.
+- Halfbeaks skip across the surface.
+- Halfbeaks eat seagrass.
+- Halfbeaks are related to flying fish.
+
+@ Largehead Hairtail | 🐟 | oceans | China, Japan, South Korea, India | britannica
+- Largehead hairtails have ribbon-like bodies.
+- Largehead hairtails swim upright.
+- Largehead hairtails have fang-like teeth.
+- Largehead hairtails are popular in Asian cooking.
+
+@ Escolar | 🐟 | oceans | United States, Japan, Australia | britannica
+- Escolar contain oily wax esters people can't digest.
+- Escolar is sometimes falsely sold as "white tuna."
+- Escolar live in deep water.
+- Escolar are related to mackerel.
+
+@ Atlantic Pomfret | 🐟 | oceans | Portugal, Spain, Norway, United Kingdom | britannica
+- Atlantic pomfrets are deep-bodied.
+- Atlantic pomfrets live in open ocean.
+- Atlantic pomfrets have big eyes.
+- Atlantic pomfrets migrate north in summer.
+
+@ Cobia | 🐟 | oceans | United States, Brazil, India, Australia | noaa, britannica
+- Cobia follow sharks, rays, and turtles.
+- Cobia look like sharks.
+- Cobia are farmed in Asia.
+- Cobia grow fast.
+
+@ Greater Amberjack | 🐟 | oceans | United States, Mexico, Brazil, Spain, Japan | noaa, britannica
+- Greater amberjacks are the largest jacks.
+- Greater amberjacks can reach about 1.9 meters.
+- Greater amberjacks hunt in groups.
+- Greater amberjacks are prized by anglers.
+
+@ Japanese Amberjack | 🐟 | oceans, asia | Japan, South Korea, Taiwan | britannica
+- Japanese amberjack are called hamachi or buri.
+- Japanese amberjack have different names at each age.
+- Japanese amberjack are farmed in Japan.
+- Japanese amberjack are popular in sushi.
+
+@ Florida Pompano | 🐟 | oceans, north-america | United States, Mexico, Brazil | floridamus, britannica
+- Florida pompano are prized food fish.
+- Florida pompano surf the waves.
+- Florida pompano dig for crabs.
+- Florida pompano are silver and yellow.
+
+@ Permit | 🐟 | oceans, north-america | United States, Belize, Mexico, Bahamas | floridamus, britannica
+- Permit are prized by fly fishermen.
+- Permit are hard to catch.
+- Permit eat crabs.
+- Permit have deep bodies.
+
+@ Red Snapper | 🐟 | oceans, north-america | United States, Mexico | noaa, britannica
+- Red snapper can live over 50 years.
+- Red snapper are bright red.
+- Red snapper live near reefs and wrecks.
+- Red snapper are popular food fish.
+
+@ Mutton Snapper | 🐟 | oceans | United States, Bahamas, Belize, Brazil | floridamus, britannica
+- Mutton snapper gather to spawn at full moon.
+- Mutton snapper have a black spot.
+- Mutton snapper are olive-colored.
+- Mutton snapper eat crabs.
+
+@ Bluestripe Snapper | 🐟 | oceans | United States, Australia, Red Sea, Maldives | britannica
+- Bluestripe snappers have blue stripes.
+- Bluestripe snappers were introduced to Hawaii.
+- Bluestripe snappers swim in schools.
+- Bluestripe snappers are yellow.
+
+@ Nassau Grouper | 🐟 | oceans | Bahamas, Belize, Cayman Islands, Cuba | noaa, britannica
+- Nassau groupers gather to spawn at full moon in winter.
+- Nassau groupers change colors quickly.
+- Nassau groupers are critically endangered.
+- Nassau groupers can live about 30 years.
+
+@ Leopard Coral Grouper | 🐟 | oceans | Australia, Indonesia, Philippines, Fiji | ausmus, britannica
+- Leopard coral groupers are red with blue spots.
+- Leopard coral groupers are popular food fish.
+- Leopard coral groupers are called coral trout.
+
+@ Black-and-white Snapper | 🐟 | oceans | Indonesia, Philippines, Australia, Maldives | britannica
+- Young black-and-white snappers mimic toxic flatworms.
+- Black-and-white snappers have bold patterns.
+- Black-and-white snappers gather in schools.
+- Black-and-white snappers feed at night.
+
+@ Oriental Sweetlips | 🐟 | oceans | Indonesia, Maldives, Australia, Philippines | britannica
+- Oriental sweetlips have thick lips.
+- Young oriental sweetlips wiggle like flatworms.
+- Oriental sweetlips have stripes and spots.
+- Oriental sweetlips rest under ledges.
+
+@ Spanish Hogfish | 🐟 | oceans | Bahamas, United States, Brazil, Mexico | floridamus, britannica
+- Spanish hogfish are purple and yellow.
+- Young Spanish hogfish clean other fish.
+- Spanish hogfish change sex.
+- Spanish hogfish live on reefs.
+
+@ Hogfish | 🐟 | oceans | United States, Bahamas, Mexico, Brazil | floridamus, britannica
+- Hogfish root in sand with pig-like snouts.
+- Hogfish change sex from female to male.
+- Hogfish change color.
+- Hogfish are speared by divers.
+
+@ California Sheephead | 🐟 | oceans | United States, Mexico | mbay, britannica
+- California sheephead all start as females.
+- California sheephead eat sea urchins.
+- California sheephead protect kelp forests.
+- California sheephead have big teeth.
+
+@ Ballan Wrasse | 🐟 | oceans, europe | United Kingdom, Ireland, Norway, France | nhm, britannica
+- Ballan wrasse are used to clean lice off farmed salmon.
+- Ballan wrasse change sex.
+- Ballan wrasse can live about 29 years.
+- Ballan wrasse have thick lips.
+
+@ Cuckoo Wrasse | 🐟 | oceans, europe | United Kingdom, Ireland, Norway, Spain | nhm, britannica
+- Male cuckoo wrasse are blue and orange.
+- Female cuckoo wrasse are pink.
+- Cuckoo wrasse change sex.
+- Cuckoo wrasse live on rocky reefs.
+
+@ Sixline Wrasse | 🐟 | oceans | Indonesia, Red Sea, Hawaii, Australia | britannica
+- Sixline wrasses have six blue stripes.
+- Sixline wrasses eat parasites.
+- Sixline wrasses are small.
+
+@ Bicolor Angelfish | 🐟 | oceans | Indonesia, Philippines, Australia, Fiji | britannica
+- Bicolor angelfish are yellow and blue.
+- Bicolor angelfish change sex.
+- Bicolor angelfish eat algae.
+- Bicolor angelfish live in groups.
+
+@ Regal Angelfish | 🐟 | oceans | Indonesia, Red Sea, Maldives, Philippines | britannica
+- Regal angelfish have orange, white, and blue stripes.
+- Regal angelfish eat sponges.
+- Regal angelfish live on reefs.
+- Regal angelfish are hard to keep.
+
+@ Powder Blue Tang | 🐟 | oceans | Maldives, Seychelles, Indonesia, Kenya | britannica
+- Powder blue tangs are bright blue.
+- Powder blue tangs have yellow back fins.
+- Powder blue tangs graze algae.
+- Powder blue tangs have tail spines.
+
+@ Unicornfishes | 🐟 | oceans | Hawaii, Indonesia, Red Sea, Australia | britannica
+- Some unicornfishes have horns on their foreheads.
+- Unicornfishes have tail spines.
+- Unicornfishes eat algae.
+- Unicornfishes change color.
+
+@ Convict Surgeonfish | 🐟 | oceans | Hawaii, Indonesia, Mexico, Australia | britannica
+- Convict surgeonfish have black bars.
+- Convict surgeonfish graze in schools.
+- Convict surgeonfish overwhelm defensive fish.
+- Convict surgeonfish are called manini in Hawaii.
+
+@ Foxface Rabbitfish | 🐟 | oceans | Indonesia, Philippines, Australia, Fiji | britannica
+- Foxface rabbitfish have venomous spines.
+- Foxface rabbitfish have fox-like faces.
+- Foxface rabbitfish eat algae.
+- Foxface rabbitfish change color at night.
+
+@ Raccoon Butterflyfish | 🐟 | oceans | Hawaii, Indonesia, Red Sea, Australia | britannica
+- Raccoon butterflyfish have raccoon-like masks.
+- Raccoon butterflyfish feed at night.
+- Raccoon butterflyfish eat anemones.
+- Raccoon butterflyfish live in pairs.
+
+@ Longnose Butterflyfish | 🐟 | oceans | Hawaii, Indonesia, Mexico, Red Sea | britannica
+- Longnose butterflyfish have long snouts.
+- Longnose butterflyfish pick food from cracks.
+- Longnose butterflyfish are yellow.
+- Longnose butterflyfish have fake eyespots.
+
+@ Pennant Bannerfish | 🐟 | oceans | Indonesia, Maldives, Red Sea, Australia | britannica
+- Pennant bannerfish have long back fins.
+- Pennant bannerfish look like Moorish idols.
+- Pennant bannerfish swim in groups.
+- Pennant bannerfish eat plankton.
+
+@ Garibaldi | 🐟 | oceans | United States, Mexico | mbay, britannica
+- Garibaldis are bright orange.
+- The garibaldi is California's state marine fish.
+- Male garibaldis tend algae gardens for nests.
+- Garibaldis are named after an Italian general.
+
+@ Blue-green Chromis | 🐟 | oceans | Indonesia, Red Sea, Australia, Philippines | britannica
+- Blue-green chromis hover above coral.
+- Blue-green chromis dive into coral when scared.
+- Blue-green chromis are shiny green.
+- Blue-green chromis eat plankton.
+
+@ Sergeant Major | 🐟 | oceans | United States, Bahamas, Brazil, Mexico | floridamus, britannica
+- Sergeant majors have black stripes.
+- Male sergeant majors guard eggs.
+- Sergeant majors turn blue when guarding.
+- Sergeant majors are common on reefs.
+
+@ Domino Damselfish | 🐟 | oceans | Indonesia, Red Sea, Maldives, Australia | britannica
+- Domino damselfish have three white spots.
+- Young domino damselfish live with anemones.
+- Domino damselfish lose spots with age.
+- Domino damselfish are aggressive.
+
+@ Maroon Clownfish | 🐟 | oceans | Indonesia, Philippines, Australia | britannica
+- Maroon clownfish are the largest clownfish.
+- Maroon clownfish have spines on their cheeks.
+- Maroon clownfish live in bubble-tip anemones.
+- Female maroon clownfish are bigger than males.
+
+@ Tomato Clownfish | 🐟 | oceans | Indonesia, Japan, Philippines | britannica
+- Tomato clownfish are red.
+- Tomato clownfish have one white stripe.
+- Tomato clownfish live in anemones.
+- Tomato clownfish are aggressive.
+
+@ Pink Skunk Clownfish | 🐟 | oceans | Indonesia, Philippines, Australia | britannica
+- Pink skunk clownfish have a white stripe down their backs.
+- Pink skunk clownfish are pink.
+- Pink skunk clownfish live in anemones.
+- Pink skunk clownfish are small.
+
+@ Fire Goby | 🐟 | oceans | Indonesia, Maldives, Hawaii, Australia | britannica
+- Fire gobies have long front fins.
+- Fire gobies dart into holes.
+- Fire gobies hover above sand.
+- Fire gobies are colorful.
+
+@ Spotted Mandarin | 🐟 | oceans | Indonesia, Philippines, Australia | britannica
+- Spotted mandarins have colorful patterns.
+- Spotted mandarins mate at dusk.
+- Spotted mandarins are covered in smelly mucus.
+- Spotted mandarins eat tiny crustaceans.
+
+@ Zebra Lionfish | 🐟 | oceans | Indonesia, Maldives, Red Sea, Australia | britannica
+- Zebra lionfish have venomous spines.
+- Zebra lionfish herd prey with fins.
+- Zebra lionfish hunt at night.
+- Zebra lionfish have red stripes.
+
+@ Tasselled Scorpionfish | 🐟 | oceans | Indonesia, Red Sea, Australia, Maldives | britannica
+- Tasselled scorpionfish have fringes on their chins.
+- Tasselled scorpionfish blend with rocks.
+- Tasselled scorpionfish have venomous spines.
+- Tasselled scorpionfish ambush prey.
+
+@ Leaf Scorpionfish | 🐟 | oceans | Indonesia, Hawaii, Red Sea, Australia | britannica
+- Leaf scorpionfish sway like leaves.
+- Leaf scorpionfish shed their skin.
+- Leaf scorpionfish come in many colors.
+- Leaf scorpionfish ambush prey.
+
+@ Devil Scorpionfish | 🐟 | oceans | Indonesia, Hawaii, Australia, Philippines | britannica
+- Devil scorpionfish flash colorful fins.
+- Devil scorpionfish look like rocks.
+- Devil scorpionfish have venomous spines.
+- Devil scorpionfish lie still.
+
+@ Sea Robins | 🐟 | oceans | United States, United Kingdom, Brazil, Japan | britannica
+- Sea robins walk on leg-like fins.
+- Sea robins croak.
+- Sea robins have big fins.
+- Sea robins dig in sand.
+
+@ Flying Gurnard | 🐟 | oceans | United States, Brazil, Spain, Senegal | britannica
+- Flying gurnards spread huge wing-like fins.
+- Flying gurnards can't actually fly.
+- Flying gurnards walk on fins.
+- Flying gurnards have bony heads.
+
+@ Red Mullet | 🐟 | oceans, europe | Spain, Italy, Greece, Turkey, France | britannica
+- Red mullet have whiskers.
+- Romans paid huge prices for red mullet.
+- Red mullet change color.
+- Red mullet dig in sand.
+
+@ Yellowfin Goatfish | 🐟 | oceans | Hawaii, Indonesia, Red Sea, Australia | britannica
+- Yellowfin goatfish have whiskers.
+- Yellowfin goatfish school.
+- Yellowfin goatfish change color.
+- Yellowfin goatfish dig in sand.
+
+@ Bigeye Trevally | 🐟 | oceans | Indonesia, Maldives, Mexico, Australia | britannica
+- Bigeye trevally form huge spiraling schools.
+- Bigeye trevally have big eyes.
+- Bigeye trevally hunt at night.
+- Bigeye trevally are silver.
+
+@ Longfin Batfish | 🐟 | oceans | Indonesia, Maldives, Red Sea, Australia | britannica
+- Young longfin batfish have very tall fins.
+- Longfin batfish approach divers.
+- Longfin batfish eat jellyfish.
+- Longfin batfish are flat.
+
+@ Red-lipped Batfish | 🐟 | oceans, south-america | Ecuador, Peru | natgeo, britannica
+- Red-lipped batfish have bright red lips.
+- Red-lipped batfish walk on fins.
+- Red-lipped batfish live around the Galápagos.
+- Red-lipped batfish have a lure on their heads.
+
+@ Spotted Handfish | 🐟 | oceans, oceania | Australia | ausmus, britannica
+- Spotted handfish walk on hand-like fins.
+- Spotted handfish live only in Tasmania.
+- Spotted handfish are critically endangered.
+- Spotted handfish lay eggs on sea squirts.
+
+@ Sargassum Fish | 🐟 | oceans | United States, Bahamas, Brazil, Japan | britannica
+- Sargassum fish live in floating seaweed.
+- Sargassum fish climb through seaweed with fins.
+- Sargassum fish swallow fish their own size.
+- Sargassum fish are frogfish.
+
+@ Striated Frogfish | 🐟 | oceans | United States, Indonesia, Australia, Brazil | britannica
+- Striated frogfish are covered in hair-like spines.
+- Striated frogfish have worm-like lures.
+- Striated frogfish swallow prey in milliseconds.
+- Striated frogfish walk on fins.
+
+@ Psychedelic Frogfish | 🐟 | oceans | Indonesia | natgeo, britannica
+- Psychedelic frogfish have swirling patterns.
+- Psychedelic frogfish bounce like balls.
+- Psychedelic frogfish were described in 2009.
+- Psychedelic frogfish live in Ambon.
+
+@ Sea Toads | 🐟 | oceans | United States, Japan, Australia | mbari, britannica
+- Sea toads walk on the seafloor.
+- Sea toads can hold their breath for about four minutes.
+- Sea toads have lures.
+- Sea toads are called coffinfish.
+
+@ Triplefins | 🐟 | oceans | New Zealand, Australia, Chile | britannica
+- Triplefins have three back fins.
+- New Zealand has many triplefin species.
+- Triplefins are small.
+- Triplefins rest on rocks.
+
+@ Lawnmower Blenny | 🐟 | oceans | Indonesia, Red Sea, Australia | britannica
+- Lawnmower blennies graze algae.
+- Lawnmower blennies have eyelash-like tentacles.
+- Lawnmower blennies perch on rocks.
+- Lawnmower blennies are popular in aquariums.
+
+@ Bicolor Blenny | 🐟 | oceans | Indonesia, Maldives, Philippines | britannica
+- Bicolor blennies are dark in front and orange behind.
+- Bicolor blennies live in holes.
+- Bicolor blennies are curious.
+- Bicolor blennies eat algae.
+
+@ Leaping Blennies | 🐟 | oceans | Fiji, Samoa, Philippines | britannica
+- Leaping blennies live on land.
+- Leaping blennies jump across rocks.
+- Leaping blennies breathe air.
+- Leaping blennies stay wet with spray.
+
+@ Giant Kelpfish | 🐟 | oceans | United States, Mexico | mbay, britannica
+- Giant kelpfish look like kelp.
+- Giant kelpfish change color.
+- Giant kelpfish sway with kelp.
+- Giant kelpfish are blennies.
+
+@ Ocean Pout | 🐟 | oceans | United States, Canada | noaa, britannica
+- Ocean pouts have antifreeze proteins.
+- Ocean pouts have eel-like bodies.
+- Ocean pouts guard eggs.
+- A gene switch from the ocean pout is used in a genetically engineered salmon.
+
+@ European Eelpout | 🐟 | oceans, europe | United Kingdom, Denmark, Sweden, Norway | britannica
+- European eelpouts give birth to live young.
+- European eelpouts have green bones.
+- European eelpouts live in shallow water.
+- European eelpouts are eel-like.
+
+@ Lingcod | 🐟 | oceans | United States, Canada | mbay, britannica
+- Lingcod aren't cod.
+- Some lingcod have blue-green flesh.
+- Male lingcod guard eggs.
+- Lingcod have big mouths.
+
+@ Cabezon | 🐟 | oceans | United States, Mexico | mbay, britannica
+- Cabezon eggs are toxic.
+- Cabezon have big heads.
+- Cabezon eat crabs.
+- Cabezon change color.
+
+@ California Grunion | 🐟 | oceans | United States, Mexico | britannica
+- California grunion spawn on beaches at night.
+- Grunion bury eggs in sand.
+- Grunion eggs hatch when waves return.
+- Grunion runs happen after high tides.
+
+@ Pacific Sanddab | 🐟 | oceans | United States, Mexico | mbay, britannica
+- Pacific sanddabs are flatfish.
+- Pacific sanddabs bury in sand.
+- Pacific sanddabs are popular food fish.
+- Pacific sanddabs have eyes on their left side.
+
+@ Turbot | 🐟 | oceans, europe | United Kingdom, Norway, France, Spain | britannica
+- Turbot have bumpy skin.
+- Turbot have both eyes on their left side.
+- Turbot are expensive food fish.
+- Turbot are farmed in Spain.
+
+@ Pacific Halibut | 🐟 | oceans | United States, Canada, Russia | noaa, britannica
+- Pacific halibut can weigh over 200 kilograms.
+- Pacific halibut have both eyes on their right side.
+- Pacific halibut can live over 50 years.
+- Pacific halibut are popular food fish.
+
+@ Tonguefishes | 🐟 | oceans | India, China, United States, Brazil | britannica
+- Tonguefishes are tongue-shaped.
+- Tonguefishes have eyes on one side.
+- Tonguefishes lie on the seafloor.
+- Tonguefishes have small mouths.
+
+@ Sharptail Mola | 🐟 | oceans | United States, Brazil, Japan | britannica
+- Sharptail molas have pointed tails.
+- Sharptail molas are related to ocean sunfish.
+- Sharptail molas are rare.
+- Sharptail molas eat jellyfish.
+
+@ Slender Sunfish | 🐟 | oceans | Australia, Japan, South Africa | britannica
+- Slender sunfish are smaller relatives of ocean sunfish.
+- Slender sunfish have slit-like mouths.
+- Slender sunfish are fast swimmers.
+- Slender sunfish are silver.

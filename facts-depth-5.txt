@@ -1,3 +1,4 @@
+🐧 King Penguin: King penguin chicks are covered in fluffy brown down and were once mistaken for a different species.
 🐧 Adélie Penguin: Adélie penguins are one of only two penguin species found only on the Antarctic continent and its coasts.
 🐧 Adélie Penguin: Adélie penguins can travel over 13,000 kilometers in a year following the sea ice.
 🐧 Gentoo Penguin: Gentoo penguins are the fastest swimming penguins, reaching about 36 km/h.
@@ -122,6 +123,7 @@
 🦗 Periodical Cicadas: Cicadas are among the loudest insects, reaching over 100 decibels.
 🦗 Water Striders: Water striders walk on water thanks to water-repellent hairs on their legs.
 🐜 Termites: Some termite mounds in Africa can be over 9 meters tall.
+🐜 Termites: Magnetic termites in Australia build flat mounds aligned north to south.
 🦟 Mosquitoes: Only female mosquitoes bite; they need blood to make eggs.
 🦟 Mosquitoes: Mosquitoes are drawn to the carbon dioxide we breathe out.
 🪰 Housefly: Houseflies taste with their feet.
@@ -131,6 +133,7 @@
 🦋 Glasswing Butterfly: Glasswing butterflies have see-through wings that make them hard for predators to spot.
 🐛 Silkworm: A single silkworm cocoon can be made of one silk thread up to about 900 meters long.
 🐛 Silkworm: Silk farming began in China around 5,000 years ago.
+🕷️ Jumping Spiders: One jumping spider species, Bagheera kiplingi, eats mostly plants.
 🕷️ Diving Bell Spider: The diving bell spider lives underwater in a bubble of air held in a silk web.
 🕷️ Darwin's Bark Spider: Darwin's bark spider spins the largest known orb webs, stretching up to about 25 meters across rivers.
 🕷️ Darwin's Bark Spider: Darwin's bark spider silk is one of the toughest biological materials known.
@@ -143,6 +146,7 @@
 🦂 Emperor Scorpion: The emperor scorpion is one of the largest scorpions, about 20 centimeters long.
 🐛 Giant African Millipede: Giant African millipedes can grow about 30 centimeters long.
 🐛 Giant African Millipede: An Australian millipede was found with 1,306 legs, the first known to truly have over a thousand.
+🐌 Snails: Garden snails have thousands of tiny teeth on a ribbon-like tongue called a radula.
 🐌 Snails: The Hawaiian Islands once had over 750 species of land snails.
 🦈 Greenland Shark: Greenland sharks may live 250 to 500 years, longer than any other known vertebrate.
 🦈 Greenland Shark: Greenland sharks swim extremely slowly, around 1 km/h.
@@ -229,6 +233,7 @@
 🦀 Christmas Island Red Crab: Every year, tens of millions of red crabs migrate from the forest to the sea on Christmas Island.
 🦀 Christmas Island Red Crab: Christmas Island builds bridges and tunnels to help red crabs cross roads during migration.
 🦀 Japanese Spider Crab: The Japanese spider crab has the longest legs of any arthropod, spanning about 3.7 meters.
+🦀 Atlantic Horseshoe Crab: Horseshoe crabs have blue blood used to test medicines for bacterial contamination.
 🦀 Atlantic Horseshoe Crab: Horseshoe crabs have been around for over 400 million years.
 🦀 Atlantic Horseshoe Crab: Horseshoe crabs have 10 eyes.
 🦀 Hermit Crabs: Hermit crabs live in empty shells and move to bigger ones as they grow.
@@ -259,6 +264,7 @@
 🐌 Leaf Sheep: The leaf sheep sea slug can steal chloroplasts from algae and use them for photosynthesis.
 🧽 Sponges: Sponges are some of the simplest animals and have no organs.
 🧽 Sponges: A glass sponge in the deep sea may be over 10,000 years old.
+🪱 Giant Tube Worm: Giant tube worms live by deep-sea hydrothermal vents and have no mouth or stomach.
 🪱 Giant Tube Worm: Bacteria inside giant tube worms turn chemicals from the vents into food.
 🪱 Giant Tube Worm: Giant tube worms can grow over 2 meters long.
 🪱 Bobbit Worm: Bobbit worms bury themselves in the seafloor and ambush fish with snapping jaws.
@@ -267,6 +273,7 @@
 🦏 White Rhinoceros: After the last male northern white rhino died in 2018, only two females were left, and scientists are using IVF with surrogate southern white rhinos to try to save the subspecies.
 🦓 Okapi: Okapis were not described by Western scientists until the early 1900s.
 🐒 Aye-aye: Aye-ayes are the world's largest nocturnal primate.
+🐒 Aye-aye: An aye-aye's teeth keep growing throughout its life, much like a rodent's.
 🦌 Springbok: Springboks can leap up to about 3.5 meters (11 feet) high.
 🐭 Naked Mole-rat: Naked mole-rats can live more than 30 years, far longer than other rodents their size.
 🐭 Naked Mole-rat: Naked mole-rats can survive about 18 minutes without oxygen.
@@ -287,6 +294,7 @@
 🐒 Proboscis Monkey: Proboscis monkeys live only on the island of Borneo.
 🐒 Proboscis Monkey: Proboscis monkeys are excellent swimmers and have partly webbed feet.
 🐒 Proboscis Monkey: Proboscis monkeys have big, pot-bellied stomachs that help digest tough leaves.
+🐒 Japanese Macaque: Japanese macaques are often called snow monkeys and live farther north than any other non-human primate.
 🐒 Slow Lorises: Slow lorises are the only venomous primates.
 🐒 Philippine Tarsier: Tarsiers can't move their eyes, so they rotate their heads about 180 degrees in each direction.
 🐒 Philippine Tarsier: Tarsiers are entirely carnivorous primates, eating insects and small animals.
@@ -296,6 +304,7 @@
 🦊 Raccoon Dog: Raccoon dogs are the only canines known to hibernate during cold winters.
 🐿️ Siberian Chipmunk: Siberian chipmunks hibernate through winter and wake up to snack on stored food.
 🐾 European Mole: Moles can dig up to about 20 meters of tunnel in a day.
+🐈 Eurasian Lynx: The Eurasian lynx is the largest lynx species.
 🐃 European Bison: European bison went extinct in the wild in the 1920s and were brought back from zoo animals.
 🐿️ Alpine Marmot: Alpine marmots hibernate for up to six months, huddling together to stay warm.
 🐐 Alpine Ibex: Alpine ibex were nearly wiped out in the 1800s but recovered from a small group in Italy.
@@ -304,12 +313,15 @@
 🦨 Striped Skunk: Skunks can spray their smelly defense up to about 3 meters with good aim.
 🦔 North American Porcupine: A porcupine can have around 30,000 quills.
 🦌 Pronghorn: Pronghorns are the fastest land animals in the Americas, reaching about 88 km/h (55 mph).
+🦌 Pronghorn: Scientists think pronghorn speed evolved to escape the extinct American cheetah.
+🐆 Mountain Lion: The mountain lion, also called the cougar, puma, or panther, holds a record for the most common names of any animal.
 🐆 Mountain Lion: Mountain lions can leap about 4.5 meters straight up.
 🐆 Mountain Lion: P-22, a famous mountain lion, lived in Los Angeles' Griffith Park for about a decade.
 🐈 Canada Lynx: Canada lynx populations rise and fall in a roughly 10-year cycle along with snowshoe hares.
 🦇 Little Brown Bat: Bats find food in the dark using echolocation, listening for echoes of their calls.
 🦇 Mexican Free-tailed Bat: Mexican free-tailed bats have been clocked flying at about 160 km/h, among the fastest flight speeds of any animal.
 🦇 Mexican Free-tailed Bat: The Congress Avenue Bridge in Austin, Texas, shelters up to about 1.5 million bats.
+🐇 American Pika: Pikas don't hibernate; instead they gather "haypiles" of plants to eat in winter.
 🐇 American Pika: Pikas are sensitive to heat and can be harmed by temperatures as mild as about 25°C.
 🐜 Giant Anteater: A giant anteater's tongue can be about 60 centimeters long and flick up to 150 times a minute.
 🐜 Giant Anteater: Giant anteaters can eat around 30,000 ants and termites a day.
@@ -327,6 +339,7 @@
 🐾 Cuscuses: Cuscuses are slow-moving marsupials with grasping tails, living in rainforest trees.
 🐋 Sperm Whale: Sperm whales can dive over 1,000 meters deep and hold their breath for over an hour.
 🐋 Beluga Whale: Unlike most whales, belugas can turn their heads because their neck vertebrae aren't fused.
+🐋 Beluga Whale: A beluga's bulgy forehead, called a melon, can change shape when it makes sounds.
 🐋 Gray Whale: Gray whales make one of the longest migrations of any mammal, up to about 20,000 kilometers round-trip.
 🐋 Bowhead Whale: Bowhead whales may live over 200 years, longer than any other mammal.
 🐋 Bowhead Whale: Bowhead whales can break through sea ice up to about 60 centimeters thick with their heads.
@@ -345,6 +358,7 @@
 🐢 Leatherback Sea Turtle: Leatherbacks are the largest turtles in the world, weighing up to about 900 kilograms.
 🐢 Leatherback Sea Turtle: Leatherbacks can dive over 1,000 meters deep.
 🐢 Loggerhead Sea Turtle: Loggerhead hatchlings use Earth's magnetic field to navigate across the ocean.
+🐢 Hawksbill Sea Turtle: Hawksbills have been found to glow under blue light, a phenomenon called biofluorescence.
 🐢 Aldabra Giant Tortoise: Jonathan, an Aldabra-type giant tortoise living on St. Helena, is believed to be the world's oldest known living land animal, hatched around 1832.
 🐢 Aldabra Giant Tortoise: Aldabra giant tortoises can weigh over 250 kilograms.
 🐢 Alligator Snapping Turtle: Alligator snapping turtles lure fish with a pink, worm-like flap on their tongues.
@@ -359,6 +373,7 @@
 🐊 American Crocodile: American crocodiles are lighter in color than alligators and have a narrower snout.
 🦎 Green Iguana: Iguanas can drop from trees 12 meters high and land unhurt.
 🦎 Green Iguana: Green iguanas can stay underwater for up to about 30 minutes.
+🦎 Marine Iguana: Marine iguanas sneeze out extra salt from glands near their noses.
 🦎 Nano-chameleon: Brookesia nana, discovered in Madagascar, may be the smallest reptile on Earth, about the size of a sunflower seed.
 🦎 Frilled Lizard: Frilled lizards open a big frill around their necks to look scary when threatened.
 🦎 Frilled Lizard: Frilled lizards can run on their back legs.
@@ -396,7 +411,9 @@
 🐸 Goliath Frog: The Goliath frog is the largest frog in the world, weighing up to about 3.3 kilograms.
 🐸 Goliath Frog: Goliath frogs build their own ponds by moving heavy rocks, a kind of nest building.
 🐸 Paedophryne Frog: Paedophryne amauensis from Papua New Guinea is the world's smallest known vertebrate, about 7.7 millimeters long.
+🐸 Wood Frog: Sugar in a wood frog's cells acts like antifreeze to protect them.
 🐸 Cane Toad: Cane toads were introduced to Australia in 1935 to control beetles and became a major invasive pest.
+🐸 Cane Toad: Cane toads have poison glands on their shoulders that can harm pets and native wildlife.
 🐸 Cane Toad: A female cane toad can lay over 30,000 eggs at a time.
 🐸 Darwin's Frog: Male Darwin's frogs raise tadpoles inside their vocal sacs.
 🐸 Darwin's Frog: Baby Darwin's frogs hop out of their father's mouth as tiny froglets.
@@ -830,6 +847,8 @@
 🐕 African Wild Dog: African wild dogs can run at about 70 kilometers per hour.
 🐕 African Wild Dog: African wild dogs need huge territories, sometimes over 1,000 square kilometers.
 🦓 Okapi: Okapis eat over 100 kinds of plants, including some that are poisonous to humans.
+🦓 Okapi: Okapis eat clay and burnt charcoal, which may help with minerals and neutralizing plant toxins.
+🦓 Okapi: Male okapis have short ossicones, like giraffes.
 🦓 Okapi: Okapis have scent glands on their feet that leave a sticky substance to mark territory.
 🐾 Aardvark: An aardvark's tongue can be about 30 centimeters long.
 🐾 Aardvark: Aardvarks can travel more than 10 kilometers a night searching for food.
@@ -843,6 +862,7 @@
 🦊 Fennec Fox: Fennec foxes weigh only about 1 kilogram.
 🦊 Fennec Fox: Fennec foxes eat insects, rodents, eggs, and plants.
 🦊 Fennec Fox: Fennec foxes can leap about 60 centimeters high.
+🐾 Pangolins: There are eight species of pangolin: four in Africa and four in Asia.
 🐾 Pangolins: A pangolin can eat around 70 million insects in a year.
 🐾 Pangolins: A pangolin's scales make up about 20 percent of its body weight.
 🐾 Pangolins: All eight pangolin species are protected from international trade.
@@ -868,6 +888,7 @@
 🦧 Sumatran Orangutan: The Tapanuli orangutan, the third orangutan species, has fewer than 800 individuals.
 🐒 Proboscis Monkey: A male proboscis monkey's nose can grow longer than 10 centimeters.
 🐒 Proboscis Monkey: Proboscis monkeys live in mangrove and river forests.
+🐒 Proboscis Monkey: Proboscis monkeys can leap from trees into rivers.
 🐒 Proboscis Monkey: Proboscis monkeys eat mostly young leaves and unripe fruit.
 🐒 Proboscis Monkey: Proboscis monkeys are endangered.
 🐒 Proboscis Monkey: Proboscis monkeys sleep in trees along riverbanks.
@@ -875,15 +896,19 @@
 🐒 Japanese Macaque: Japanese macaques live in troops of 20 to 100 animals.
 🐒 Japanese Macaque: Japanese macaques can live over 25 years.
 🐒 Japanese Macaque: Researchers in Japan have studied macaques on Koshima Island since the 1950s.
+🐒 Slow Lorises: There are nine recognized species of slow loris.
+🐒 Philippine Tarsier: Philippine tarsiers are among the smallest primates, about the size of a human fist.
 🐻 Sun Bear: Sun bears don't hibernate because food is available all year in the tropics.
 🐫 Bactrian Camel: Wild Bactrian camels are critically endangered, with fewer than about 1,000 left in China and Mongolia.
 🐫 Bactrian Camel: Wild Bactrian camels are a separate species from domesticated Bactrian camels.
 🐫 Bactrian Camel: Bactrian camels can survive temperatures from about -40°C in winter to 40°C in summer.
+🦏 Indian Rhinoceros: Indian rhinos are the second-largest rhino species.
 🦏 Indian Rhinoceros: Indian rhino numbers have grown from fewer than 200 in the early 1900s to over 4,000 today.
 🦏 Indian Rhinoceros: Indian rhinos have sharp lower incisors that they use for fighting.
 🦏 Sumatran Rhinoceros: Sumatran rhinos are critically endangered, with fewer than about 50 left.
 🐾 Malayan Tapir: Malayan tapirs are the largest of the four tapir species.
 🦇 Indian Flying Fox: Indian flying foxes are one of the largest bats in the world, with wingspans of up to about 1.5 meters.
+🦇 Indian Flying Fox: Indian flying foxes find food by sight and smell, not echolocation.
 🦌 Saiga Antelope: In 2015, a bacterial disease killed over 200,000 saigas in just a few weeks.
 🦌 Saiga Antelope: Kazakhstan's saiga population grew to well over a million by 2023.
 🦌 Saiga Antelope: Saigas can run at speeds of about 80 kilometers per hour.
@@ -898,12 +923,14 @@
 🦊 Raccoon Dog: Raccoon dogs eat almost anything, including fruit, frogs, and rodents.
 🦌 Lesser Mouse-deer: Lesser mouse-deer weigh only about 2 kilograms.
 🐿️ Eurasian Red Squirrel: Red squirrels weigh only about 300 grams.
+🐿️ Eurasian Red Squirrel: Red squirrels don't hibernate.
 🐈 Eurasian Lynx: Eurasian lynx can weigh up to about 30 kilograms.
 🐃 European Bison: European bison can weigh up to about 900 kilograms.
 🐃 European Bison: All living European bison come from only 12 animals.
 🐃 European Bison: There are now over 10,000 European bison in herds across Europe.
 🦫 Eurasian Beaver: Eurasian beavers were nearly wiped out by 1900, with only about 1,200 left.
 🦫 Eurasian Beaver: Eurasian beavers can stay underwater for up to about 15 minutes.
+🐿️ Alpine Marmot: Alpine marmots lose up to half their body weight during hibernation.
 🐐 Alpine Ibex: Alpine ibex live at elevations of up to about 3,300 meters.
 🐐 Alpine Ibex: Alpine ibex numbers have grown to about 50,000.
 🐾 Virginia Opossum: Baby opossums are born after only about 12 to 13 days of pregnancy.
@@ -912,6 +939,7 @@
 🦌 Pronghorn: Some pronghorns migrate about 240 kilometers between Grand Teton National Park and the Green River Basin in Wyoming.
 🐺 Coyote: Coyotes can run at about 65 kilometers per hour.
 🐺 Coyote: Coyotes in the eastern US often carry some wolf DNA.
+🐺 Coyote: Coyotes eat rodents, rabbits, fruit, insects, and carrion.
 🐆 Mountain Lion: Mountain lions can leap up to about 5 meters high.
 🐈 Bobcat: Bobcats can run at about 50 kilometers per hour.
 🐈 Canada Lynx: Canada lynx are listed as threatened in the lower 48 United States.
@@ -924,6 +952,7 @@
 🦇 Little Brown Bat: Little brown bats hibernate in caves and mines.
 🦇 Mexican Free-tailed Bat: Mexican free-tailed bats can fly up to about 3,000 meters high to catch insects.
 🐇 American Pika: American pikas are related to rabbits, not rodents.
+🐇 American Pika: Pikas don't hibernate.
 🐜 Giant Anteater: Giant anteaters have a body temperature of about 33°C, one of the lowest among mammals.
 🦙 Vicuña: Vicuñas live at elevations of about 3,500 to 5,000 meters in the Andes.
 🦙 Vicuña: Vicuñas were nearly hunted to extinction, with only around 6,000 left by the 1960s.
@@ -934,6 +963,7 @@
 🐒 Pygmy Marmoset: Pygmy marmosets can turn their heads 180 degrees.
 🐾 Kinkajou: Kinkajous have tongues about 13 centimeters long for licking nectar and honey.
 🐆 Ocelot: Only around 100 ocelots remain in the United States, all in southern Texas.
+🐆 Ocelot: Ocelots eat rodents, rabbits, birds, fish, and reptiles.
 🐺 Maned Wolf: Maned wolves aren't wolves or foxes; they're in a genus of their own.
 🐭 Long-tailed Chinchilla: Chinchillas can jump up to about 1.8 meters.
 🦌 White-tailed Deer: White-tailed deer can run at about 55 kilometers per hour.
@@ -951,8 +981,10 @@
 🦔 Short-beaked Echidna: Echidnas have spines made of keratin.
 🦔 Short-beaked Echidna: Echidnas can live for 45 years or more.
 🐿️ Sugar Glider: Sugar gliders glow pink under ultraviolet light.
+🐿️ Sugar Glider: Sugar gliders can enter torpor to save energy when it's cold.
 🐇 Greater Bilby: Bilbies dig spiral burrows up to about 2 meters deep.
 🐜 Numbat: Numbats have about 50 teeth.
+🦘 Tree Kangaroos: Most tree kangaroo species are endangered.
 🫏 Donkey: Donkeys can live 40 years or more.
 🐑 Sheep: Dolly the sheep, born in 1996, was the first mammal cloned from an adult cell.
 🦌 Pudús: Pudús are only about 35 to 45 centimeters tall at the shoulder.
@@ -989,13 +1021,16 @@
 🐗 Giant Forest Hog: The giant forest hog is the largest wild pig in the world, weighing up to about 275 kilograms.
 🐗 Giant Forest Hog: Giant forest hogs were not described by Western scientists until 1904.
 🐒 Red Ruffed Lemur: Red ruffed lemurs build nests for their babies, unusual for primates.
+🐒 Drill: Drills are among Africa's most endangered primates.
 🐒 Olive Baboon: Olive baboons live in troops of up to about 150 animals.
 🐒 Olive Baboon: Olive baboons are the most widespread baboon species.
 🦍 Cross River Gorilla: The Cross River gorilla is the rarest gorilla, with only about 250 to 300 left.
 🦇 Straw-colored Fruit Bat: About 10 million straw-colored fruit bats gather in Zambia's Kasanka National Park every year.
+🦇 Egyptian Fruit Bat: Egyptian fruit bats are among the few fruit bats that use echolocation.
 🦇 Egyptian Fruit Bat: Egyptian fruit bats make echolocation clicks with their tongues.
 🦇 Egyptian Fruit Bat: Egyptian fruit bats argue with each other in roosts, and researchers can tell what they are arguing about from their calls.
 🦇 Egyptian Fruit Bat: Egyptian fruit bats can navigate using mental maps over 20 kilometers.
+🐂 Gaur: The gaur is the largest wild cattle species in the world.
 🐂 Gaur: Gaur bulls can weigh over 1,000 kilograms.
 🐂 Banteng: A herd of feral bantengs lives in northern Australia, descended from animals brought in the 1800s.
 🐃 Wild Water Buffalo: Wild water buffaloes have the widest horns of any living bovid, spanning up to about 2 meters.
@@ -1018,8 +1053,10 @@
 🦌 Tibetan Antelope: Tibetan antelope numbers fell to around 70,000 in the 1990s but have since recovered to around 300,000.
 🦌 Tibetan Antelope: Tibetan antelopes live at elevations up to 5,500 meters.
 🦊 Tibetan Fox: Tibetan foxes live at elevations up to about 5,300 meters.
+🐈 Asian Golden Cat: Asian golden cats hunt rodents, birds, and small deer.
 🐈 Flat-headed Cat: Flat-headed cats weigh only about 1.5 to 2.5 kilograms.
 🦇 Sunda Colugo: Colugos can glide over 100 meters between trees.
+🦇 Sunda Colugo: Colugos are among the closest living relatives of primates.
 🐿️ Common Treeshrew: Treeshrews are close relatives of primates.
 🐿️ Indian Giant Squirrel: Indian giant squirrels can be up to about 1 meter long, including their tails.
 🐿️ Indian Giant Squirrel: Indian giant squirrels can leap about 6 meters between trees.
@@ -1032,6 +1069,7 @@
 🐒 Rhesus Macaque: A colony of rhesus macaques lives on Cayo Santiago island in Puerto Rico and has been studied since 1938.
 🐒 Celebes Crested Macaque: A Celebes crested macaque named Naruto took a famous "monkey selfie" with a photographer's camera in 2011.
 🐻 Gobi Bear: There are only about 50 Gobi bears left.
+🐀 Pyrenean Desman: Pyrenean desmans hunt insect larvae in fast mountain streams.
 🐈 European Wildcat: Wildcats bred in captivity have been released in the Scottish Highlands since 2023.
 🐁 Edible Dormouse: Edible dormice were introduced to England in 1902 by Walter Rothschild.
 🐁 Eurasian Harvest Mouse: Harvest mice weigh only about 6 grams.
@@ -1039,6 +1077,7 @@
 🐁 European Water Vole: Water voles in Britain have declined by over 90 percent, partly because of escaped American minks.
 🦇 Common Pipistrelle: Common pipistrelles weigh only about 5 grams.
 🦇 Common Pipistrelle: A single common pipistrelle can eat over 3,000 tiny insects in a night.
+🦇 Greater Horseshoe Bat: Horseshoe bats send echolocation calls out through their noses.
 🦇 Greater Horseshoe Bat: Greater horseshoe bats can live 30 years.
 🦊 Swift Fox: Swift foxes can run at around 60 kilometers per hour.
 🦊 Swift Fox: Swift foxes disappeared from Canada in the 1930s and were reintroduced from 1983.
@@ -1057,6 +1096,7 @@
 🐿️ Yellow-bellied Marmot: Yellow-bellied marmots have been studied in Colorado's Rocky Mountains for more than 60 years.
 🐇 Black-tailed Jackrabbit: Black-tailed jackrabbits can run at about 60 kilometers per hour.
 🐇 Black-tailed Jackrabbit: Black-tailed jackrabbits can leap about 6 meters in one bound.
+🐀 Coypu: Coypus are large, beaver-like rodents from South America.
 🐀 Muskrat: Muskrats can stay underwater for about 15 minutes.
 🦇 Big Brown Bat: Big brown bats can live about 20 years.
 🦇 Big Brown Bat: Big brown bats can survive cold winters by hibernating.
@@ -1075,6 +1115,7 @@
 🐾 Southern Tamandua: Southern tamanduas can eat around 9,000 ants a day.
 🦥 Hoffmann's Two-toed Sloth: Two-toed sloths have only five to seven neck vertebrae, while most mammals have seven.
 🐀 Degu: Degus are among the few rodents active during the day.
+🐀 Degu: Degus can see ultraviolet light.
 🐀 Pacarana: The pacarana is a large, slow-moving rodent that can weigh about 15 kilograms.
 🐀 Pacarana: Pacaranas are the only living member of their rodent family.
 🐒 Northern Muriqui: Northern muriquis are critically endangered, with fewer than 1,000 left.
@@ -1082,6 +1123,7 @@
 🐒 Cotton-top Tamarin: Cotton-top tamarins have more than 30 different calls.
 🦌 Huemul: Huemuls are endangered, with only about 1,500 left.
 🐁 Monito del Monte: The monito del monte is a tiny marsupial closely related to Australian marsupials.
+🐁 Monito del Monte: Monitos del monte hibernate and store fat in their tails.
 🐀 Water Opossum: The water opossum is the only living marsupial adapted to life in water.
 🦘 Eastern Grey Kangaroo: Eastern grey kangaroos are the second-largest marsupials after red kangaroos.
 🦘 Eastern Grey Kangaroo: Eastern grey kangaroos can reach about 64 kilometers per hour.
@@ -1107,6 +1149,7 @@
 🐺 Thylacine: The thylacine, or Tasmanian tiger, was a carnivorous marsupial with dog-like looks and striped back.
 🐺 Thylacine: The last known thylacine died at Hobart Zoo in 1936.
 🐺 Thylacine: Thylacines were declared extinct in the 1980s, though people still report sightings.
+🐺 Thylacine: The thylacine was the largest carnivorous marsupial in modern times.
 🐺 Thylacine: Scientists have sequenced the thylacine genome from museum specimens.
 🐋 Beluga Whale: A beluga named NOC was recorded mimicking human speech.
 🐋 Gray Whale: A gray whale was seen in the Mediterranean Sea in 2021, far from its usual range.
@@ -1223,7 +1266,9 @@
 🦜 Puerto Rican Amazon: Puerto Rican amazons fell to only 13 birds in 1975.
 🦜 Puerto Rican Amazon: Hurricane Maria in 2017 killed many wild Puerto Rican amazons.
 🐦 Great Blue Turaco: Turacos have unique copper-based pigments in their feathers, found in no other birds.
+🐦 Common Poorwill: Poorwills can stay in torpor for weeks in winter.
 🐦 Eastern Whip-poor-will: One whip-poor-will was recorded calling over 1,000 times without stopping.
+🐦 Edible-nest Swiftlet: Edible-nest swiftlets use echolocation clicks to find their way in dark caves.
 🐦 Costa's Hummingbird: Costa's hummingbirds live in deserts and can go into torpor on cold nights.
 🐦 Giant Hummingbird: Giant hummingbirds weigh about 20 grams, about eight times more than a ruby-throated hummingbird.
 🐦 Giant Hummingbird: Giant hummingbirds beat their wings slower than other hummingbirds, only about 15 times a second.
@@ -1231,6 +1276,7 @@
 🐦 Calliope Hummingbird: Calliope hummingbirds weigh about 2.5 grams.
 🐦 Calliope Hummingbird: Calliope hummingbirds migrate about 9,000 kilometers round trip.
 🐦 Belted Kingfisher: Belted kingfishers dig nesting tunnels up to about 2 meters into riverbanks.
+🐦 Toco Toucan: A toucan's bill is light because it's made of keratin over a spongy bone structure.
 🐦 Ivory-billed Woodpecker: Disputed sightings since 2004 have kept hope alive that ivory-billed woodpeckers still exist.
 🐧 Great Auk: The last known pair of great auks was killed on an island off Iceland in 1844.
 🐧 Great Auk: Great auks stood about 80 centimeters tall.
@@ -1269,6 +1315,7 @@
 🐦 Blackpoll Warbler: Blackpoll warblers can fly about 2,500 kilometers without stopping.
 🐦 Paradise Tanager: Paradise tanagers travel in mixed flocks with other species.
 🐦 Evening Grosbeak: Evening grosbeak numbers have dropped sharply since the 1980s.
+🐦 Red Crossbill: There are several "call types" of red crossbills that may be separate species.
 🐦 Hawfinch: A hawfinch's bill can exert a force of about 50 kilograms or more.
 🐦 Medium Ground Finch: During a 1977 drought, medium ground finches with bigger beaks survived better, showing evolution in action.
 🐦 Java Sparrow: Java sparrows can learn to tell apart different styles of music in experiments.
@@ -1287,6 +1334,7 @@
 🐦 Rifleman: The rifleman is New Zealand's smallest bird, weighing about 6 grams.
 🐦 Huia: The last confirmed sighting of a huia was in 1907.
 🐦 Huia: A single huia feather sold for a record price at auction in 2010.
+🐦 New Zealand Bellbird: Captain Cook's naturalist Joseph Banks described the bellbird's song as the most melodious wild music he had ever heard.
 🐍 Black-necked Spitting Cobra: Black-necked spitting cobras can spray venom accurately at a target's eyes from about 2–3 meters away.
 🐍 Black-necked Spitting Cobra: Spitting cobras squeeze muscles around their venom glands to force venom out of forward-facing holes in their fangs.
 🐍 Egyptian Cobra: Egyptian cobras can reach over 2 meters long.
@@ -1294,6 +1342,7 @@
 🐍 Coastal Taipan: An antivenom for the coastal taipan was developed in 1955 after a young snake catcher died collecting one.
 🐍 Coastal Taipan: Coastal taipans can reach about 2 meters long.
 🐍 Tiger Snake: Tiger snakes give birth to live young, sometimes over 60 at once.
+🐍 Russell's Viper: Russell's vipers cause more snakebite deaths in India than any other species.
 🐍 Saw-scaled Viper: Saw-scaled vipers are small, usually under 1 meter long.
 🐍 Puff Adder: Puff adders can give birth to over 80 young at once.
 🐍 Fer-de-lance: A female fer-de-lance can give birth to over 80 young.
@@ -1335,6 +1384,7 @@
 🐢 Mary River Turtle: Mary River turtles were sold as pets before scientists knew they were a separate species.
 🐢 Spotted Turtle: Spotted turtles are small, reaching about 12 centimeters.
 🐢 Olive Ridley Sea Turtle: Over 100,000 olive ridleys can nest at one beach during an arribada.
+🐢 European Pond Turtle: European pond turtles hibernate in mud.
 🐸 Golden Poison Frog: A single golden poison frog carries enough toxin to kill about 10 people.
 🐸 Golden Poison Frog: Golden poison frogs raised in captivity are not poisonous, because their toxins come from wild food.
 🐸 Strawberry Poison Frog: Strawberry poison frogs come in over 15 color forms in Panama's Bocas del Toro islands.
@@ -1349,7 +1399,9 @@
 🐸 Archey's Frog: Archey's frogs have barely changed in about 200 million years.
 🐸 Golden Mantella: Golden mantellas get toxins from the ants they eat.
 🐸 Indian Dancing Frogs: Fourteen new dancing frog species were described in 2014.
+🐸 Asian Common Toad: Asian common toads have poison glands behind their heads.
 🐸 Marsupial Frog: Female marsupial frogs carry eggs in pouches on their backs.
+🐸 Marsupial Frog: Marsupial frogs live in the Andes of Ecuador.
 🐸 Marsupial Frog: Marsupial frog eggs hatch as tadpoles that the mother releases into water.
 🐸 Marsupial Frog: Marsupial frogs have declined greatly in recent decades.
 🐸 Long-nosed Rain Frog: Long-nosed rain frogs are small, about 2 centimeters long.
@@ -1400,6 +1452,8 @@
 🐟 Pygmy Seahorse: Pygmy seahorses were discovered by accident in a sea fan collected for a museum.
 🐟 Longhorn Cowfish: Longhorn cowfish release toxin when stressed.
 🐟 Flashlight Fish: Flashlight fish have glowing organs under their eyes.
+🐟 Flashlight Fish: Flashlight fish get their light from bacteria.
+🐟 Pinecone Fish: Pinecone fish get their light from bacteria.
 🐟 Northern Clingfish: Northern clingfish can hold up to about 150 times their own weight.
 🐟 Fangtooth: Fangtooths live at depths up to about 5,000 meters.
 🐟 Lanternfishes: Lanternfishes are among the most numerous vertebrates on Earth.
@@ -1411,7 +1465,9 @@
 🐟 Koi: Koi can live over 50 years.
 🐟 Koi: A koi named Hanako reportedly lived about 226 years.
 🐟 Goliath Tigerfish: Goliath tigerfish can weigh over 50 kilograms.
+🐟 Somalian Cavefish: Somalian cavefish are pink because they have no pigment.
 🐟 Somalian Cavefish: Somalian cavefish have internal clocks that run on a cycle of about 47 hours.
+🐟 Devils Hole Pupfish: Devils Hole pupfish have one of the smallest ranges of any vertebrate.
 🐟 Devils Hole Pupfish: Devils Hole pupfish numbers fell to 35 in 2013.
 🐟 Devils Hole Pupfish: Devils Hole pupfish live in water at about 33°C.
 🐟 Polar Cod: Polar cod have antifreeze in their blood.
@@ -1426,8 +1482,10 @@
 🐙 Seven-arm Octopus: Seven-arm octopuses are one of the largest octopuses, reaching about 3.5 meters.
 🦑 Humboldt Squid: Humboldt squid hunt in groups of up to about 1,200.
 🦑 Humboldt Squid: Humboldt squid can reach about 1.5 meters long.
+🦑 Firefly Squid: Firefly squid have light organs on their arms.
 🦑 Firefly Squid: Firefly squid are small, about 7 centimeters long.
 🦑 Hawaiian Bobtail Squid: Hawaiian bobtail squid use glowing bacteria to hide their shadows from below.
+🦑 Hawaiian Bobtail Squid: Hawaiian bobtail squid release most of their bacteria each morning.
 🦑 Glass Squids: Some glass squids have light organs around their eyes.
 🦑 Bigfin Squids: Bigfin squids can reach about 8 meters long.
 🦐 Sexy Shrimp: Sexy shrimp are tiny, about 1.5 centimeters long.
@@ -1443,6 +1501,7 @@
 🦞 European Lobster: European lobsters can live over 50 years.
 🪱 Pompeii Worm: Pompeii worms live on hydrothermal vents.
 🪱 Pompeii Worm: Pompeii worms can survive temperatures up to about 80°C at their tails.
+🪱 Pompeii Worm: Pompeii worms have bacteria on their backs.
 🪱 Lugworm: Lugworm blood can carry about 40 times more oxygen than human blood.
 🪱 Acorn Worms: Acorn worms are distant relatives of vertebrates.
 🪼 Mauve Stinger: Mauve stingers wiped out a salmon farm in Northern Ireland in 2007.
@@ -1455,11 +1514,13 @@
 ⭐ Sunflower Sea Star: Sunflower sea stars can have up to 24 arms.
 ⭐ Sunflower Sea Star: Sunflower sea stars can move about 1 meter per minute.
 ⭐ Purple Sea Urchin: Purple sea urchins can live over 50 years.
+⭐ Sea Apple: Sea apples release toxins when stressed.
 🐌 Spanish Dancer: Spanish dancers can reach about 40 centimeters long.
 🐌 Sea Hares: Sea hares were used to study memory.
 🐌 Lettuce Sea Slug: Lettuce sea slugs keep chloroplasts from algae they eat.
 🐌 Eastern Emerald Elysia: Eastern emerald elysia steal chloroplasts from algae and can photosynthesize.
 🐌 Triton's Trumpet: Triton's trumpets can reach about 50 centimeters long.
+🐌 Scaly-foot Snail: Scaly-foot snails live on hydrothermal vents.
 🐚 Geoduck: Geoducks can live over 160 years.
 🐚 Ocean Quahog: An ocean quahog named Ming lived about 507 years.
 🐚 Noble Pen Shell: Noble pen shells can reach over 1 meter long.
@@ -1471,6 +1532,7 @@
 🪸 Bryozoans: Bryozoans have existed for about 480 million years.
 🪱 Arrow Worms: Arrow worms are common in plankton.
 🪱 Ribbon Worms: Ribbon worms can reach over 30 meters long.
+🪱 Ribbon Worms: Ribbon worms shoot out their proboscis to catch prey.
 🪼 Giant Siphonophore: Giant siphonophores can reach over 40 meters long.
 🦋 Peacock Butterfly: Peacock butterflies hibernate as adults in sheds and hollow trees.
 🦋 Small Tortoiseshell: Small tortoiseshells hibernate as adults.
@@ -1493,6 +1555,7 @@
 🪲 Cockchafer: In 1320, cockchafers were put on trial in Avignon, France.
 🪲 Blister Beetles: Blister beetle larvae ride on bees to reach nests.
 🪲 Click Beetles: Click beetles can jump about 20 times their body length.
+🪲 Click Beetles: Click beetle larvae are called wireworms.
 🪲 Rove Beetles: Some rove beetles release toxins that burn skin.
 🪲 Golden Tortoise Beetle: Golden tortoise beetle larvae cover themselves with their own droppings.
 🪲 Emerald Ash Borer: Emerald ash borer larvae tunnel under bark.
@@ -1507,6 +1570,7 @@
 🪲 Lac Insect: Lac was used to make early records.
 🪲 Silverfish: Silverfish have existed for about 400 million years.
 🦟 Fleas: Fleas can jump about 100 times their body length.
+🦟 Caddisflies: Caddisfly larvae build cases from sand and sticks.
 🦟 Caddisflies: Caddisfly larvae spin underwater silk.
 🦟 Green Lacewings: Green lacewing larvae eat aphids.
 🦟 Green Lacewings: Green lacewing larvae cover themselves with debris.
@@ -1514,7 +1578,9 @@
 🪰 Hoverflies: Hoverfly larvae eat aphids.
 🪰 Common Fruit Fly: Fruit flies were among the first animals sent to space in 1947.
 🪰 Common Fruit Fly: Fruit flies share about 60% of human disease genes.
+🪰 Tsetse Flies: Tsetse flies give birth to one larva at a time.
 🪰 Tsetse Flies: Tsetse mothers feed their larvae milk.
+🪰 Crane Flies: Crane fly larvae are called leatherjackets.
 🪰 Botflies: Botfly larvae grow under skin.
 🐝 Fig Wasps: Each fig species has its own wasp.
 🐝 Giant Ichneumon Wasps: Giant ichneumon wasps find larvae inside trees.
@@ -1561,6 +1627,7 @@
 🦛 Diprotodon: Diprotodon was the largest marsupial that ever lived, about the size of a hippo.
 🦛 Diprotodon: Diprotodons died out about 40,000 years ago.
 🦁 Marsupial Lion: The marsupial lion had one of the strongest bites of any mammal for its size.
+🦁 Marsupial Lion: Marsupial lions had blade-like teeth for slicing.
 🦁 Marsupial Lion: Marsupial lions were related to wombats and koalas.
 🦘 Giant Short-faced Kangaroo: Procoptodon was the largest kangaroo ever, standing about 2 meters tall.
 🦏 Elasmotherium: Elasmotherium survived until about 39,000 years ago.
@@ -1602,6 +1669,7 @@
 🐀 Etruscan Shrew: Etruscan shrew hearts beat up to about 1,500 times a minute.
 🦇 Fishing Bat: Fishing bats use echolocation to find ripples.
 🦇 Lesser Long-nosed Bat: Lesser long-nosed bats were removed from the endangered list in 2018.
+🦇 Townsend's Big-eared Bat: Townsend's big-eared bats hibernate in caves.
 🦇 New Zealand Long-tailed Bat: New Zealand long-tailed bats were named Bird of the Year in 2021.
 🐋 Ambulocetus: Ambulocetus lived about 49 million years ago.
 🐋 Basilosaurus: Basilosaurus could reach about 18 meters long.
@@ -1666,6 +1734,7 @@
 🐟 Tiktaalik: Tiktaalik was found on Ellesmere Island in 2004.
 🐟 Tiktaalik: Tiktaalik lived about 375 million years ago.
 🐟 Dunkleosteus: Dunkleosteus lived about 360 million years ago.
+🦈 Helicoprion: Helicoprion's tooth whorl puzzled scientists for over a century.
 🦈 Helicoprion: Helicoprion lived about 290 million years ago.
 🐟 Leedsichthys: Leedsichthys was one of the largest fish ever, possibly about 16 meters long.
 🐟 Leedsichthys: Leedsichthys filtered plankton.
@@ -1711,8 +1780,57 @@
 🦅 Swainson's Hawk: Swainson's hawks migrate about 20,000 kilometers round trip to Argentina.
 🐦 Goldcrest: Goldcrests are the smallest birds in Britain, weighing about 5–6 grams.
 🐦 Long-tailed Widowbird: Male long-tailed widowbirds have tails about 50 centimeters long.
+🐦 Long-tailed Widowbird: A famous experiment showed females prefer males with longer tails.
 🐦 Kauaʻi ʻŌʻō: The Kauaʻi ʻŌʻō was declared extinct in 2023.
 🐦 Kauaʻi ʻŌʻō: The last male Kauaʻi ʻŌʻō was recorded singing for a mate that never came.
 🐦 Kauaʻi ʻŌʻō: The Kauaʻi ʻŌʻō was last heard in 1987.
 🐦 Twelve-wired Bird-of-paradise: Male twelve-wired birds-of-paradise have 12 wire-like feathers.
 🦜 Major Mitchell's Cockatoo: Major Mitchell's cockatoos can live over 80 years.
+🐟 Smalltooth Sawfish: Smalltooth sawfish were the first marine fish listed as endangered in the United States, in 2003.
+🐟 Atlantic Sturgeon: Atlantic sturgeon can live about 60 years.
+🐟 Beluga Sturgeon: Beluga sturgeon are among the largest freshwater fish, with records over 1,500 kilograms.
+🐟 Beluga Sturgeon: Beluga sturgeon can live over 100 years.
+🐟 Lake Sturgeon: Lake sturgeon can live over 150 years.
+🐟 Lake Sturgeon: Lake sturgeon can weigh over 90 kilograms.
+🐟 Australian Lungfish: An Australian lungfish named Granddad lived over 90 years at Chicago's Shedd Aquarium.
+🐟 Australian Lungfish: Australian lungfish have barely changed in about 100 million years.
+🐟 Indonesian Coelacanth: The Indonesian coelacanth was found at a fish market in 1997.
+🐟 Laced Moray: Laced morays can reach about 3 meters long.
+🐟 Green Moray: Green morays can reach about 2.5 meters long.
+🐟 European Conger: European congers can reach about 3 meters long.
+🐟 Pacific Hagfish: A truck carrying hagfish spilled on an Oregon highway in 2017.
+🐟 Dorab Wolf-herring: Dorab wolf-herrings can reach about 1 meter long.
+🐟 Black Ghost Knifefish: Black ghost knifefish sense with weak electric fields.
+🐟 Electric Catfish: Electric catfish can produce up to about 350 volts.
+🐟 Glass Catfish: Glass catfish show their bones and organs.
+🐟 Redtail Catfish: Redtail catfish can reach about 1.8 meters long.
+🐟 Piraíba: Piraíba are among the largest catfish, reaching about 3.6 meters.
+🐟 Piraíba: Piraíba can weigh over 200 kilograms.
+🐟 Amazon Molly: Amazon mollies are clones of their mothers.
+🐟 Southern Platyfish: Southern platyfish helped scientists study cancer.
+🐟 Lake Malawi Cichlids: Lake Malawi has more fish species than any other lake.
+🐟 Lake Malawi Cichlids: Lake Malawi cichlids evolved quickly into hundreds of species.
+🐟 Giant Barb: Giant barbs are the largest carp, reaching about 3 meters.
+🐟 Golden Mahseer: Golden mahseers can reach about 2.7 meters long.
+🐟 Taimen: Taimen can reach about 2 meters long.
+🐟 Taimen: Taimen eat rodents and birds.
+🐟 Taimen: Taimen can live over 50 years.
+🐟 Huchen: Huchens can reach about 1.5 meters long.
+🐟 Lake Trout: Lake trout can live over 60 years.
+🐟 Muskellunge: Muskellunge are called "fish of 10,000 casts."
+🐟 Muskellunge: Muskellunge can reach about 1.8 meters long.
+🐟 Baikal Oilfish: Baikal oilfish are about 40% fat.
+🐟 Atlantic Menhaden: Atlantic menhaden filter plankton.
+🐟 Pacific Sardine: The Pacific sardine collapse in the 1950s closed Cannery Row.
+🐟 Greater Amberjack: Greater amberjacks can reach about 1.9 meters.
+🐟 Red Snapper: Red snapper can live over 50 years.
+🐟 Nassau Grouper: Nassau groupers can live about 30 years.
+🐟 Ballan Wrasse: Ballan wrasse can live about 29 years.
+🐟 Pennant Bannerfish: Pennant bannerfish eat plankton.
+🐟 Blue-green Chromis: Blue-green chromis eat plankton.
+🐟 Spotted Mandarin: Spotted mandarins eat tiny crustaceans.
+🐟 Psychedelic Frogfish: Psychedelic frogfish were described in 2009.
+🐟 Triplefins: New Zealand has many triplefin species.
+🐟 Ocean Pout: Ocean pouts have antifreeze proteins.
+🐟 Pacific Halibut: Pacific halibut can weigh over 200 kilograms.
+🐟 Pacific Halibut: Pacific halibut can live over 50 years.
