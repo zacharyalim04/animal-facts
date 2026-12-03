@@ -550,12 +550,7 @@ document.addEventListener("click", async (e) => {
   if (!t) return;
   if (t.dataset.photo) openPhoto(t.dataset.photo);
   else if (t.dataset.fav) toggleFav(t.dataset.fav, t);
-  else if (t.dataset.share) {
-    const f = fact(+t.dataset.share);
-    const text = `${f.animal.name}: ${f.t}`;
-    if (navigator.share) { try { await navigator.share({ title: "Wild Fact", text }); } catch {} }
-    else { await copy(text); toast("Copied to clipboard"); }
-  } else if (t.hasAttribute("data-random")) {
+  else if (t.dataset.share) shareFact(+t.dataset.share); else if (t.hasAttribute("data-random")) {
     const pool = t.dataset.kind ? randomPool(t.dataset.kind, t.dataset.random) : null;
     const slot = document.getElementById("random-slot");
     slot.innerHTML = factCard(randomIndex(pool));
@@ -573,6 +568,60 @@ document.addEventListener("click", async (e) => {
     toast(`${THEMES.find((x) => x.id === t.dataset.pickTheme).name} theme`);
   } else if (t.hasAttribute("data-reset")) { seen = new Set(); store.set("seen", []); toast("Reading count reset"); }
 });
+
+// ---------- sharing ----------
+// Shares the fact with the animal's photo attached when the device supports it.
+// Uses the sharper iNaturalist photo when online, else the saved thumbnail as a JPEG.
+const shareFiles = new Map();
+async function photoFile(a) {
+  if (!a.ph) return null;
+  if (shareFiles.has(a.id)) return shareFiles.get(a.id);
+  const name = a.name.replace(/[^\w-]+/g, "-").toLowerCase();
+  let blob = null;
+  if (navigator.onLine !== false) {
+    for (const ext of ["jpg", "jpeg", "png"]) {
+      try {
+        const r = await fetch(`https://inaturalist-open-data.s3.amazonaws.com/photos/${a.ph[2]}/medium.${ext}`, { signal: AbortSignal.timeout(2500) });
+        if (r.ok) { blob = await r.blob(); break; }
+      } catch { break; }
+    }
+  }
+  if (!blob) {
+    try {
+      const img = new Image();
+      img.src = `images/a/${a.id}.webp`;
+      await img.decode();
+      const c = document.createElement("canvas");
+      c.width = img.naturalWidth; c.height = img.naturalHeight;
+      c.getContext("2d").drawImage(img, 0, 0);
+      blob = await new Promise((res) => c.toBlob(res, "image/jpeg", 0.9));
+    } catch { blob = null; }
+  }
+  const type = blob?.type || "image/jpeg";
+  const file = blob ? new File([blob], `${name}.${type.includes("png") ? "png" : "jpg"}`, { type }) : null;
+  shareFiles.set(a.id, file);
+  return file;
+}
+
+// Start preparing the photo the moment a finger touches Share, so the share sheet opens fast.
+document.addEventListener("pointerdown", (e) => {
+  const b = e.target.closest("[data-share]");
+  if (b) photoFile(fact(+b.dataset.share).animal);
+}, { passive: true });
+
+async function shareFact(i) {
+  const f = fact(i);
+  const text = `${f.animal.name}: ${f.t}`;
+  if (!navigator.share) { await copy(text); toast("Copied to clipboard"); return; }
+  const file = await photoFile(f.animal);
+  const data = file && navigator.canShare?.({ files: [file] }) ? { title: "Wild Fact", text, files: [file] } : { title: "Wild Fact", text };
+  try {
+    await navigator.share(data);
+  } catch (e) {
+    // Some browsers only allow sharing straight after a tap; the photo is ready now, so a second tap works.
+    if (e.name === "NotAllowedError" && data.files) toast("Photo ready, tap Share again");
+  }
+}
 
 async function copy(text) {
   try { await navigator.clipboard.writeText(text); }
