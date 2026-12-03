@@ -1215,6 +1215,7 @@
 🦦 European Mink: European minks live along rivers and streams.
 🦇 Greater Horseshoe Bat: Greater horseshoe bats have horseshoe-shaped flaps of skin around their noses.
 🦊 Kit Fox: Kit foxes have huge ears that help them lose heat in the desert.
+🦊 Swift Fox: Swift foxes spend more time in their dens than most foxes, even in summer.
 🐾 Ringtail: The ringtail is the state mammal of Arizona.
 🐾 American Marten: American martens need old forests with fallen logs.
 🐗 Collared Peccary: Collared peccaries live in herds and rub against each other to share a group scent.
@@ -1364,7 +1365,9 @@
 🦆 Northern Shoveler: Male northern shovelers have green heads and chestnut sides.
 🪶 Sandhill Crane: Over half a million sandhill cranes gather on Nebraska's Platte River every spring.
 🪶 Limpkin: Limpkins walk with a limping gait, which gave them their name.
+🪶 African Jacana: African jacanas have chestnut bodies and blue foreheads.
 🪶 Western Grebe: Western grebes run across the water side by side in a courtship display called rushing.
+🪶 Northern Fulmar: Fulmar oil can mat the feathers of predatory birds.
 🪶 Black-browed Albatross: Most black-browed albatrosses breed on the Falkland Islands.
 🪶 Red-footed Booby: Red-footed boobies have bright red feet and blue bills.
 🪶 Ivory Gull: Ivory gull numbers in Canada have fallen sharply.
@@ -1535,10 +1538,12 @@
 🐸 Water-holding Frog: Water-holding frogs can survive underground for years during droughts.
 🐸 Turtle Frog: Turtle frogs dig forward with their front legs, unlike most burrowing frogs.
 🐸 Turtle Frog: Turtle frogs eat termites.
+🐸 Golden Mantella: Golden mantellas live in a small area of eastern Madagascar.
 🐸 Malabar Gliding Frog: Malabar gliding frogs make foam nests above water.
 🐸 Malabar Gliding Frog: Malabar gliding frogs live in the Western Ghats of India.
 🐸 Indian Dancing Frogs: Indian dancing frogs kick because their noisy streams make calls hard to hear.
 🐸 Indian Dancing Frogs: Indian dancing frogs live only in the Western Ghats.
+🐸 Asian Common Toad: Asian common toads breed in ponds and puddles.
 🐸 Hourglass Tree Frog: Hourglass tree frogs lay eggs on leaves above water.
 🐸 Gladiator Frog: Male gladiator frogs build mud pools for their eggs.
 🐸 Long-nosed Rain Frog: Long-nosed rain frogs are nicknamed "Pinocchio frogs" for the spike on their nose.
@@ -1569,6 +1574,7 @@
 🐸 False Tomato Frog: False tomato frogs live in Madagascar's rainforests.
 🦈 Frilled Shark: Frilled sharks have frilly gill slits.
 🦈 Thresher Shark: Thresher sharks slap their tails like whips to stun fish.
+🦈 Lemon Shark: Lemon sharks return to the place they were born to give birth.
 🦈 Whitetip Reef Shark: Whitetip reef sharks hunt in groups at night.
 🦈 Bonnethead: A female bonnethead in a zoo gave birth without a male.
 🦈 Scalloped Hammerhead: Scalloped hammerheads dive deep at night to hunt squid.
@@ -1698,6 +1704,7 @@
 🦋 Greater Wax Moth: Greater wax moth caterpillars can break down plastic.
 🦋 Greater Wax Moth: Greater wax moths are pests in beehives.
 🪲 Tiger Beetles: Tiger beetles have huge jaws.
+🪲 Rainbow Stag Beetle: Rainbow stag beetles shine in many colors.
 🪲 Whirligig Beetles: Whirligig beetles release bad smells.
 🪲 Click Beetles: Some click beetles glow.
 🪲 Emerald Ash Borer: Emerald ash borers are shiny green.
@@ -2224,3 +2231,29 @@
 🦡 Yellow Mongoose: Yellow mongooses share burrows with meerkats.
 🦡 Marsh Mongoose: Marsh mongooses live near water.
 🦡 Crab-eating Mongoose: Crab-eating mongooses have white neck stripes.
+🦌 Giant Eland: Giant elands have long spiral horns.
+🦌 Bushbuck: Bushbucks have white spots and stripes.
+🦌 Puku: Pukus have golden coats.
+🦌 Common Reedbuck: Common reedbucks hide in tall grass.
+🦌 Grey Rhebok: Grey rheboks live in small groups.
+🦌 Grant's Gazelle: Grant's gazelles are larger than Thomson's gazelles.
+🦌 Dorcas Gazelle: Dorcas gazelles are small.
+🦌 Mountain Gazelle: Mountain gazelles eat acacia.
+🦌 Four-horned Antelope: Four-horned antelopes are called chousinghas.
+🦌 Beisa Oryx: Beisa oryxes go without drinking.
+🐐 Walia Ibex: Walia ibexes live only in Ethiopia.
+🐐 Walia Ibex: Walia ibexes were near extinction.
+🐑 Urial: Male urials have neck ruffs.
+🐐 Goral: Gorals are goat-antelopes.
+🐐 Goral: Gorals have short horns.
+🐂 Kouprey: Koupreys have frayed horn tips.
+🦬 Wood Bison: Wood bison live in forests.
+🦌 Hog Deer: Hog deer are endangered.
+🦌 Eld's Deer: Eld's deer live in Manipur on floating marshes.
+🦌 Key Deer: Key deer are the smallest deer in North America.
+🦌 Red Brocket: Red brockets eat fruit.
+🦌 Red Brocket: Red brockets live alone.
+🐫 Wild Bactrian Camel: Wild Bactrian camels are critically endangered.
+🐗 Bushpig: Bushpigs dig for roots.
+🐗 Visayan Warty Pig: Visayan warty pigs have warts.
+🐗 Visayan Warty Pig: Visayan warty pigs grow manes.

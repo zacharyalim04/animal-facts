@@ -471,6 +471,7 @@
 🦎 Chinese Giant Salamander: Chinese giant salamanders can make sounds that resemble a crying baby.
 🦎 Hellbender: Hellbenders are North America's largest salamanders, growing up to about 70 centimeters.
 🦎 Olm: Olms are blind cave salamanders that can live over 100 years.
+🦎 Olm: In Slovenia, people once believed olms were baby dragons.
 🦎 Fire Salamander: Fire salamanders have bright yellow and black warning colors.
 🦎 Fire Salamander: The name fire salamander may come from salamanders crawling out of burning logs.
 🦎 Eastern Newt: Eastern newts go through a bright orange land stage called a red eft.
@@ -1100,6 +1101,8 @@
 🐇 Springhare: Springhares can leap about 2 meters in a single bound.
 🐀 Giant Pouched Rat: A landmine rat named Magawa received a gold medal for bravery in 2020 after finding over 100 mines and explosives.
 🐀 Giant Pouched Rat: Giant pouched rats can grow to about 90 centimeters long, including the tail.
+🐀 Four-toed Elephant Shrew: Elephant shrews, also called sengis, are more closely related to elephants than to true shrews.
+🐀 Golden-rumped Sengi: Golden-rumped sengis build nests of leaves on the forest floor.
 🐗 Giant Forest Hog: The giant forest hog is the largest wild pig in the world, weighing up to about 275 kilograms.
 🐗 Giant Forest Hog: Giant forest hogs were not described by Western scientists until 1904.
 🦌 Water Chevrotain: Male water chevrotains have small, tusk-like canine teeth instead of antlers.
@@ -1160,6 +1163,7 @@
 🐻 Gobi Bear: There are only about 50 Gobi bears left.
 🐀 Pyrenean Desman: Pyrenean desmans hunt insect larvae in fast mountain streams.
 🐈 European Wildcat: Wildcats bred in captivity have been released in the Scottish Highlands since 2023.
+🐏 Mouflon: Mouflons were introduced to many parts of Europe for hunting.
 🐁 Edible Dormouse: Edible dormice hibernate for up to about seven months a year.
 🐁 Edible Dormouse: Edible dormice were introduced to England in 1902 by Walter Rothschild.
 🐁 Eurasian Harvest Mouse: Harvest mice weigh only about 6 grams.
@@ -1296,6 +1300,7 @@
 🐬 Hector's Dolphin: Māui dolphins, a subspecies of Hector's dolphin, number only about 50.
 🐬 Ganges River Dolphin: Ganges river dolphins are almost blind and find their way by echolocation.
 🐬 Atlantic Spotted Dolphin: Atlantic spotted dolphins in the Bahamas have been studied for decades by researchers who swim with them.
+🐬 Atlantic Spotted Dolphin: Atlantic spotted dolphins hunt fish buried in sand.
 🐬 Dall's Porpoise: Dall's porpoises are among the fastest small cetaceans, reaching about 55 kilometers per hour.
 🦭 Steller's Sea Cow: Steller's sea cows were huge relatives of manatees that grew up to about 8 meters long.
 🦭 Steller's Sea Cow: Steller's sea cows were hunted to extinction within 27 years of being discovered in 1741.
@@ -1371,6 +1376,7 @@
 🐦 Himalayan Monal: Himalayan monals live at elevations of about 2,100 to 4,500 meters.
 🐓 Red Junglefowl: Chickens were first domesticated from red junglefowl in Southeast Asia, perhaps around 3,500 years ago.
 🐦 Helmeted Guineafowl: Helmeted guineafowl have a bony casque on top of their heads.
+🐦 Helmeted Guineafowl: Helmeted guineafowl eat ticks and are kept on farms to control them.
 🐦 Malleefowl: Malleefowl mounds can be about 4.5 meters wide.
 🐦 Northern Bobwhite: Northern bobwhite numbers have dropped sharply since the 1960s.
 🦚 Congo Peafowl: The Congo peafowl was identified in 1936 from two feathers found in a museum and a stuffed specimen.
@@ -1413,6 +1419,7 @@
 🐦 Elephant Bird: Elephant birds may have weighed over 700 kilograms, among the heaviest birds ever.
 🐦 Elephant Bird: Elephant bird eggs were about 150 times bigger than a chicken egg.
 🐦 Elephant Bird: Elephant birds went extinct about 1,000 years ago.
+🐦 Elephant Bird: Elephant birds' closest living relatives are kiwis.
 🐦 Moa: The largest moa stood about 3.6 meters tall with their necks stretched up.
 🐦 Moa: Moa were hunted to extinction within about 200 years of people arriving in New Zealand.
 🐦 Somali Ostrich: The Somali ostrich was recognized as a separate species from the common ostrich in 2014.
@@ -1462,6 +1469,7 @@
 🐦 Brown-headed Cowbird: A female brown-headed cowbird can lay over 40 eggs in a season.
 🐦 Brown-headed Cowbird: Cowbird eggs have been found in the nests of over 220 species.
 🐦 Montezuma Oropendola: Montezuma oropendolas weave hanging nests up to about 1.8 meters long.
+🐦 Eastern Meadowlark: Eastern meadowlarks sing from fence posts.
 🐦 White-crowned Sparrow: White-crowned sparrows in San Francisco changed their songs during the quiet of the 2020 lockdown.
 🐦 Eurasian Skylark: Skylarks can sing over 300 different syllables.
 🐦 Cliff Swallow: Cliff swallows build gourd-shaped nests out of about 1,000 mud pellets each.
@@ -1541,6 +1549,7 @@
 🐸 Golden Poison Frog: Golden poison frogs raised in captivity are not poisonous, because their toxins come from wild food.
 🐸 Strawberry Poison Frog: Strawberry poison frogs come in over 15 color forms in Panama's Bocas del Toro islands.
 🐸 Panamanian Golden Frog: Panamanian golden frogs survive in captive breeding programs.
+🐸 Harlequin Toad: Harlequin toads were badly hit by chytrid fungus.
 🐸 Harlequin Toad: Some harlequin toad populations in Costa Rica were rediscovered after being thought extinct.
 🐸 Lake Titicaca Water Frog: In 2015, over 10,000 Lake Titicaca water frogs died in a pollution event.
 🐸 White's Tree Frog: Scientists have studied chemicals in White's tree frog skin that kill bacteria.
@@ -1568,8 +1577,10 @@
 🐸 American Toad: American toads have warts and poison glands.
 🐸 American Toad: American toads hibernate underground in winter.
 🐸 Couch's Spadefoot: Couch's spadefoot tadpoles can turn into toads in as little as 8 days.
+🐸 Pacific Tree Frog: Pacific tree frogs make the "ribbit" sound used in many movies.
 🐸 Pacific Tree Frog: The Pacific tree frog is the state amphibian of Washington.
 🐸 California Red-legged Frog: The California red-legged frog is believed to be the frog in Mark Twain's "The Celebrated Jumping Frog of Calaveras County."
+🐸 Coastal Tailed Frog: Male tailed frogs have a "tail" used for mating.
 🐸 Marsh Frog: Marsh frogs make laughing calls.
 🐸 Marsh Frog: Marsh frogs were introduced to Britain in 1935.
 🐸 Pool Frog: Pool frogs went extinct in Britain in the 1990s.
@@ -1608,6 +1619,7 @@
 🐟 Atlantic Tarpon: Atlantic tarpon can live over 50 years.
 🐟 Atlantic Halibut: Atlantic halibut are the largest flatfish, reaching over 2.5 meters.
 🐟 Atlantic Halibut: Atlantic halibut can live over 50 years.
+🐟 European Plaice: European plaice bury themselves in sand.
 🐟 European Sardine: European sardines are named after Sardinia.
 🐟 Pacific Bluefin Tuna: A Pacific bluefin tuna sold for about $3.1 million in Tokyo in 2019.
 🐟 Pacific Bluefin Tuna: Pacific bluefin tuna can weigh over 450 kilograms.
@@ -1677,6 +1689,7 @@
 🦀 Red King Crab: Red king crabs can span about 1.8 meters across their legs.
 🦀 Red King Crab: Red king crabs were introduced to Norway by Soviet scientists.
 🦀 Ghost Crabs: Ghost crabs can run at about 4 meters per second.
+🦀 Boxer Crab: Boxer crabs wave their anemones to defend themselves.
 🦀 European Green Crab: European green crabs are one of the world's worst invasive species.
 🦞 European Lobster: European lobsters can live over 50 years.
 🦞 Reef Lobsters: Reef lobsters are small and colorful.
@@ -1700,6 +1713,7 @@
 ⭐ Purple Sea Urchin: Purple sea urchins can live over 50 years.
 ⭐ Sea Apple: Sea apples release toxins when stressed.
 🐌 Spanish Dancer: Spanish dancers can reach about 40 centimeters long.
+🐌 Sea Hares: Sea hares release purple ink.
 🐌 Sea Hares: Sea hares were used to study memory.
 🐌 Lettuce Sea Slug: Lettuce sea slugs have frilly green bodies.
 🐌 Lettuce Sea Slug: Lettuce sea slugs keep chloroplasts from algae they eat.
@@ -1728,6 +1742,7 @@
 🦋 Goliath Birdwing: Female Goliath birdwings can have wingspans of about 28 centimeters.
 🦋 Apollo Butterfly: Apollo butterflies are threatened by climate change.
 🦋 Comet Moth: Comet moths have tails up to about 15 centimeters long.
+🦋 Io Moth: Io moths flash their eyespots to scare predators.
 🦋 Polyphemus Moth: Polyphemus moths have large eyespots on their hind wings.
 🦋 Polyphemus Moth: Polyphemus moth caterpillars can eat about 86,000 times their birth weight in under two months.
 🦋 Polyphemus Moth: Polyphemus moths are named after a one-eyed Cyclops.
@@ -1797,6 +1812,7 @@
 🐛 Illacme Millipede: Illacme plenipes millipedes can have up to 750 legs.
 🐛 Illacme Millipede: Illacme millipedes were rediscovered in 2005.
 🐛 Common Rough Woodlouse: Common rough woodlice are crustaceans.
+🐛 Common Rough Woodlouse: Common rough woodlice breathe through gills.
 🐌 Pacific Banana Slug: Pacific banana slugs can reach about 25 centimeters.
 🐌 Giant African Land Snail: Giant African land snails can reach about 20 centimeters.
 🐌 Giant African Land Snail: Giant African land snails eat over 500 plants.
@@ -1874,6 +1890,7 @@
 🐀 Round-eared Sengi: Round-eared sengis run fast.
 🐀 Etruscan Shrew: Etruscan shrews are among the smallest mammals by weight, at about 1.8 grams.
 🐀 Etruscan Shrew: Etruscan shrew hearts beat up to about 1,500 times a minute.
+🐀 Eurasian Water Shrew: Eurasian water shrews dive for food.
 🦇 Fishing Bat: Fishing bats use echolocation to find ripples.
 🦇 Lesser Long-nosed Bat: Lesser long-nosed bats were removed from the endangered list in 2018.
 🦇 Mexican Long-tongued Bat: Mexican long-tongued bats have long snouts.
@@ -1887,6 +1904,7 @@
 🦭 Caribbean Monk Seal: Caribbean monk seals were declared extinct in 2008.
 🦭 Caribbean Monk Seal: Christopher Columbus's crew killed Caribbean monk seals in 1494.
 🦭 Caribbean Monk Seal: The last Caribbean monk seal was seen in 1952.
+🦭 Caribbean Monk Seal: Caribbean monk seals were hunted for oil.
 🦕 Stegosaurus: A Stegosaurus skeleton named Apex sold for about $44.6 million in 2024.
 🦕 Brachiosaurus: Brachiosaurus was found in Colorado in 1900.
 🦕 Apatosaurus: Apatosaurus could reach about 22 meters long.
@@ -2003,6 +2021,7 @@
 🐦 Kauaʻi ʻŌʻō: The Kauaʻi ʻŌʻō was declared extinct in 2023.
 🐦 Kauaʻi ʻŌʻō: The last male Kauaʻi ʻŌʻō was recorded singing for a mate that never came.
 🐦 Kauaʻi ʻŌʻō: The Kauaʻi ʻŌʻō was last heard in 1987.
+🐦 Hooded Crow: Hooded crows are clever.
 🐦 Twelve-wired Bird-of-paradise: Male twelve-wired birds-of-paradise have 12 wire-like feathers.
 🐦 Scarlet Robin: Scarlet robins pounce on insects.
 🦜 Major Mitchell's Cockatoo: Major Mitchell's cockatoos can live over 80 years.
@@ -2065,6 +2084,7 @@
 🐟 Red-lipped Batfish: Red-lipped batfish have bright red lips.
 🐟 Psychedelic Frogfish: Psychedelic frogfish were described in 2009.
 🐟 Triplefins: New Zealand has many triplefin species.
+🐟 Triplefins: Triplefins are small.
 🐟 Ocean Pout: Ocean pouts have antifreeze proteins.
 🐟 Ocean Pout: Ocean pouts guard eggs.
 🐟 Pacific Halibut: Pacific halibut can weigh over 200 kilograms.
@@ -2133,6 +2153,7 @@
 🦋 Mocker Swallowtail: Mocker swallowtails are a classic example of mimicry.
 🐍 West African Gaboon Viper: West African Gaboon vipers have some of the longest fangs of any snake, up to about 5 centimeters.
 🐍 West African Gaboon Viper: West African Gaboon vipers were once treated as a subspecies of the Gaboon viper.
+🐍 Habu: Habu live on Okinawa and the Amami Islands.
 🐍 Habu: Habu can reach about 2.4 meters long.
 🐍 Hundred-pacer: Hundred-pacers were named from a legend that a bite victim could walk only 100 paces.
 🐍 Pygmy Rattlesnake: Pygmy rattlesnakes are under about 60 centimeters long.
@@ -2144,6 +2165,7 @@
 🐍 Ringneck Snake: Ringneck snakes eat salamanders.
 🐍 Smooth Green Snake: Smooth green snakes eat insects.
 🐍 Dice Snake: Dice snakes live near water.
+🐍 Beaked Sea Snake: Beaked sea snakes cause most sea snake bites.
 🦎 Short-tailed Monitor: Short-tailed monitors are about 20 centimeters long.
 🦎 Mertens' Water Monitor: Mertens' water monitors eat fish and crabs.
 🦎 Italian Wall Lizard: Italian wall lizards evolved new gut valves in 36 years on an island.
@@ -2190,6 +2212,7 @@
 🦑 Strawberry Squid: Strawberry squid are covered in light organs.
 🐚 Giant Pacific Chiton: Giant Pacific chitons can live 40 years.
 🪼 Venus's Girdle: Venus's girdles can be over 1 meter long.
+🪱 Flatworm: Marine flatworms are colorful.
 🧽 Carnivorous Harp Sponge: Carnivorous harp sponges catch crustaceans with hooks.
 🧽 Carnivorous Harp Sponge: Carnivorous harp sponges were discovered in 2012.
 🪸 Mushroom Coral: Mushroom corals are single polyps.
@@ -2212,6 +2235,8 @@
 🐦 European Shag: European shags dive to 40 meters.
 🐦 Goliath Heron: Goliath herons stand about 1.5 meters tall.
 🐦 Little Bittern: Little bitterns freeze when threatened.
+🐦 Hadada Ibis: Hadada ibises are named for their loud calls.
+🦆 Common Shelduck: Common shelducks nest in rabbit burrows.
 🦆 Common Shelduck: Common shelducks molt in the Wadden Sea.
 🦆 Eurasian Wigeon: Eurasian wigeons whistle.
 🐈 Pampas Cat: Pampas cats vary in color.
@@ -2223,3 +2248,11 @@
 🦝 Olinguito: The olinguito was announced as a new species in 2013.
 🦡 Ferret-badger: Ferret-badgers have masks.
 🦡 Masked Palm Civet: Masked palm civets have white masks.
+🦌 Bontebok: Bonteboks once dropped to about 17 animals.
+🦌 Hirola: Hirolas have glands that look like extra eyes.
+🦌 Hirola: Fewer than about 500 hirolas remain.
+🦌 Giant Eland: Giant elands can jump high despite their size.
+🦌 Goitered Gazelle: Goitered gazelles migrate.
+🐂 Kouprey: Koupreys were described in 1937.
+🐫 Wild Bactrian Camel: Wild Bactrian camels are a separate species from domestic camels.
+🐗 Chacoan Peccary: Chacoan peccaries were known only from fossils until 1975.

@@ -1,0 +1,42 @@
+# New mammals (batch x26): Name | Scientific name | rank | meaning
+Bontebok | Damaliscus pygargus | | Greek damalis "heifer"; "white-rumped".
+Hirola | Beatragus hunteri | | Honors H. C. V. Hunter.
+Black Wildebeest | Connochaetes gnou | | Greek konnos "beard" + chaite "mane".
+Giant Eland | Taurotragus derbianus | | Honors Lord Derby.
+Mountain Nyala | Tragelaphus buxtoni | | Honors Buxton.
+Bushbuck | Tragelaphus scriptus | | Latin "written".
+Lechwe | Kobus leche | | Local name.
+Puku | Kobus vardonii | | Honors Vardon.
+Common Reedbuck | Redunca arundinum | | Latin "hooked"; "of reeds".
+Grey Rhebok | Pelea capreolus | | Latin "little goat".
+Oribi | Ourebia ourebi | | Local name.
+Blue Duiker | Philantomba monticola | | Latin "mountain-dweller".
+Yellow-backed Duiker | Cephalophus silvicultor | | Greek "head-bearing"; Latin "forest-dweller".
+Dibatag | Ammodorcas clarkei | | Greek ammos "sand" + dorkas "gazelle".
+Grant's Gazelle | Nanger granti | | Honors Grant.
+Dorcas Gazelle | Gazella dorcas | | Greek dorkas "gazelle".
+Mountain Gazelle | Gazella gazella | | Arabic ghazal.
+Goitered Gazelle | Gazella subgutturosa | | Latin "under-throat swollen".
+Four-horned Antelope | Tetracerus quadricornis | | Greek tetra "four" + keras.
+Beisa Oryx | Oryx beisa | | Amharic beisa.
+Nubian Ibex | Capra nubiana | | "of Nubia".
+Siberian Ibex | Capra sibirica | | "Siberian".
+Walia Ibex | Capra walie | | Amharic walia.
+Urial | Ovis vignei | | Honors Vigne.
+Goral | Naemorhedus | genus | Latin nemus "grove" + haedus "kid".
+Kouprey | Bos sauveli | | Khmer "forest ox"; honors Sauvel.
+Wood Bison | Bison bison athabascae | | "of Athabasca".
+Hog Deer | Axis porcinus | | Latin "pig-like".
+Eld's Deer | Panolia eldii | | Honors Eld.
+Tufted Deer | Elaphodus cephalophus | | Greek elaphos + odous; "head-bearing".
+Key Deer | Odocoileus virginianus clavium | | Latin "of the keys".
+Pampas Deer | Ozotoceros bezoarticus | | Greek ozos "branch" + keras.
+Red Brocket | Mazama americana | | Nahuatl mazatl "deer".
+Taruca | Hippocamelus antisensis | | Quechua name; "of the Andes".
+Javan Mouse-deer | Tragulus javanicus | | Latin "little goat"; "of Java".
+Wild Bactrian Camel | Camelus ferus | | Latin "wild".
+Chacoan Peccary | Catagonus wagneri | | Greek kata "down" + gonia "angle"; honors Wagner.
+Bushpig | Potamochoerus larvatus | | Latin "masked".
+Pygmy Hog | Porcula salvania | | Latin "little pig"; "of the sal forest".
+Visayan Warty Pig | Sus cebifrons | | Latin "Cebu-fronted".
+Onager | Equus hemionus onager | | Greek "wild ass".

@@ -172,7 +172,6 @@
 🐾 Aardvark: Aardvarks eat a type of wild cucumber called the aardvark cucumber, and help spread its seeds.
 🐗 Warthog: Warthogs often use old aardvark burrows instead of digging their own.
 🐗 Warthog: Warthogs wallow in mud to keep cool and protect against insects.
-🐒 Aye-aye: Aye-ayes build nests of leaves and twigs high in trees.
 🐒 Aye-aye: An aye-aye's middle finger has a ball-and-socket joint that can rotate.
 🐾 Fossa: Fossas are found only in Madagascar.
 🐾 Fossa: A fossa's tail is almost as long as its body.
@@ -380,7 +379,6 @@
 🦦 European Polecat: Domestic ferrets descend from the European polecat.
 🐈 European Wildcat: European wildcats are very difficult to tame.
 🦌 Roe Deer: Roe deer are among the most common deer in Europe.
-🐏 Mouflon: Male mouflons have thick, curling horns.
 🦇 Brown Long-eared Bat: Brown long-eared bats have ears almost as long as their bodies.
 🦇 Brown Long-eared Bat: Brown long-eared bats can pick insects off leaves, a technique called gleaning.
 🐕 Golden Jackal: Golden jackals usually mate for life.
@@ -396,6 +394,7 @@
 🐗 Collared Peccary: Collared peccaries have poor eyesight but good hearing.
 🐗 White-lipped Peccary: White-lipped peccary herds clack their teeth loudly when threatened.
 🐿️ Thirteen-lined Ground Squirrel: Thirteen-lined ground squirrels eat more insects than most squirrels.
+🐿️ Southern Flying Squirrel: Southern flying squirrels are nocturnal and have big eyes.
 🐿️ Fox Squirrel: Fox squirrels spend more time on the ground than gray squirrels.
 🐿️ Yellow-bellied Marmot: Yellow-bellied marmots whistle to warn each other of danger.
 🐇 Black-tailed Jackrabbit: Jackrabbit babies are born furry with their eyes open.
@@ -430,7 +429,6 @@
 🐀 Water Opossum: Female water opossums have a watertight pouch that seals shut when they swim.
 🐀 Water Opossum: Male water opossums also have a pouch, which protects their genitals while swimming.
 🦘 Eastern Grey Kangaroo: Eastern grey kangaroos live in large groups called mobs.
-🦘 Common Wallaroo: Wallaroos are in between wallabies and kangaroos in size.
 🦘 Musky Rat-kangaroo: Musky rat-kangaroos hop on all four legs instead of just the back two.
 🦘 Long-nosed Potoroo: A single potoroo can dig thousands of small holes a year, helping turn over the soil.
 🐁 Honey Possum: Honey possums have brush-tipped tongues for collecting nectar.
@@ -471,7 +469,6 @@
 🐋 Pilot Whales: Pilot whales live in tight family groups and sometimes strand together in large numbers.
 🐬 Risso's Dolphin: Risso's dolphins get paler and more scarred with age, sometimes looking almost white.
 🐬 Short-beaked Common Dolphin: Common dolphins have an hourglass pattern of yellow and gray on their sides.
-🐬 Short-beaked Common Dolphin: Common dolphins often ride the bow waves of ships.
 🐬 Dusky Dolphin: Dusky dolphins have no prominent beak.
 🐬 Hector's Dolphin: Hector's dolphins have rounded dorsal fins shaped like Mickey Mouse's ear.
 🐬 Irrawaddy Dolphin: Irrawaddy dolphins live in coastal waters and in rivers such as the Mekong and Irrawaddy.
@@ -509,7 +506,6 @@
 🦅 Northern Goshawk: Northern goshawks can chase prey on foot.
 🦅 Cooper's Hawk: Many adult Cooper's hawks have healed chest bone fractures from crashing during chases.
 🦅 Cooper's Hawk: Cooper's hawks sometimes drown their prey.
-🦅 Common Buzzard: Common buzzards soar in circles on rising warm air.
 🦅 Black Kite: Black kites often snatch food from people's hands.
 🦅 Swallow-tailed Kite: Swallow-tailed kites migrate from the southeastern United States to South America.
 🦅 Crested Caracara: Crested caracaras are falcons that often walk on the ground.
@@ -604,7 +600,6 @@
 🪶 Red-necked Phalarope: Male red-necked phalaropes incubate the eggs and raise the chicks.
 🪶 Eurasian Curlew: The Eurasian curlew is the largest wading bird in Europe.
 🪶 Wrybill: The wrybill is the only bird in the world with a bill that bends sideways.
-🪶 Wrybill: Wrybill bills always bend to the right.
 🪶 Northern Lapwing: Northern lapwings have a wispy crest on their heads.
 🪶 Northern Lapwing: Northern lapwings are also called peewits after their call.
 🪶 Crab-plover: Crab-plovers are black and white with long gray legs.
@@ -765,7 +760,6 @@
 🐦 Common Myna: Common mynas were introduced to Australia and Hawaii to control insects.
 🐦 Common Hill Myna: Common hill mynas are trapped heavily for the pet trade.
 🐦 Red-billed Oxpecker: Red-billed oxpeckers also drink blood from their hosts' wounds.
-🐦 Indian Paradise Flycatcher: Male Indian paradise flycatchers can be white or rufous.
 🐦 Indian Paradise Flycatcher: Indian paradise flycatchers catch insects in midair.
 🐦 Common Tailorbird: Tailorbirds poke holes in leaves with their sharp bills and thread fibers through.
 🐦 Common Tailorbird: The tailorbird inspired Darzee, the tailorbird in Rudyard Kipling's "Rikki-Tikki-Tavi."
@@ -852,7 +846,6 @@
 🦎 Mediterranean House Gecko: Mediterranean house geckos make chirping sounds.
 🦎 Burton's Legless Lizard: Burton's legless lizards eat other lizards.
 🦎 Eastern Glass Lizard: Glass lizards have eyelids and ear openings, unlike snakes.
-🦎 Mexican Mole Lizard: Mexican mole lizards burrow underground.
 🦎 Caiman Lizard: Caiman lizards swim using their flattened tails.
 🦎 Caiman Lizard: Caiman lizards have bright green bodies and orange heads.
 🦎 Caiman Lizard: Caiman lizards live in flooded Amazon forests.
@@ -1076,6 +1069,7 @@
 🐟 Common Bream: Common bream feed on the bottom.
 🐟 Common Bream: Common bream are popular with anglers.
 🐟 Tench: Tench have small red eyes.
+🐟 Tench: Tench can survive in low-oxygen water.
 🐟 Koi: Some koi sell for over a million dollars.
 🐟 Pacu: Pacus have human-like teeth.
 🐟 Asian Arowana: Asian arowanas are believed to bring luck.
@@ -1142,7 +1136,6 @@
 🪼 Upside-down Jellyfish: Upside-down jellyfish sleep.
 🪼 Irukandji Jellyfish: Irukandji jellyfish are box jellyfish.
 🪼 Mauve Stinger: Mauve stingers have purple bells.
-🪼 Cannonball Jellyfish: Cannonball jellyfish are round.
 🪸 Staghorn Coral: Staghorn coral is grown in nurseries and replanted.
 🪸 Grooved Brain Coral: Grooved brain coral looks like a brain.
 🪸 Sea Pens: Sea pens look like old quill pens.
@@ -1766,6 +1759,7 @@
 🦋 Hickory Tussock Moth: Hickory tussock caterpillars eat hickory.
 🐛 Saddleback Caterpillar: Saddleback caterpillar stings are painful.
 🦋 Silver-spotted Skipper: Silver-spotted skippers have silver patches.
+🦋 Silver-spotted Skipper: Silver-spotted skipper caterpillars fling their droppings away.
 🦋 Hercules Moth: Hercules moths have the largest wing area of any moth.
 🦋 Hercules Moth: Adult Hercules moths can't eat.
 🦋 Snout Moths: Snout moths have snout-like mouthparts.
@@ -1995,6 +1989,7 @@
 🐹 Rock Cavy: Rock cavies are related to guinea pigs.
 🐹 Rock Cavy: Rock cavies climb trees.
 🐹 Rock Cavy: Rock cavies live in rocky areas.
+🦔 Crested Porcupine: Crested porcupines rattle hollow tail quills to warn predators.
 🦔 Brush-tailed Porcupine: Brush-tailed porcupines have tufts of quills on their tails.
 🦔 Brush-tailed Porcupine: Brush-tailed porcupines rattle their tails.
 🐀 Blind Mole-rat: Blind mole-rats have eyes covered by skin.
@@ -2112,7 +2107,6 @@
 🐦 European Greenfinch: European greenfinches have yellow wing flashes.
 🐦 Eurasian Siskin: Eurasian siskins visit feeders.
 🐦 Common Linnet: Male linnets have red chests.
-🐦 Common Redpoll: Common redpolls have red caps.
 🐦 Pine Grosbeak: Pine grosbeaks are large finches.
 🐦 Pine Grosbeak: Pine grosbeaks are tame.
 🐦 House Finch: Male house finches get red from food.
@@ -2223,3 +2217,43 @@
 🦡 Marsh Mongoose: Marsh mongooses have shaggy fur.
 🦡 White-tailed Mongoose: White-tailed mongooses are the largest mongooses.
 🦡 Crab-eating Mongoose: Crab-eating mongooses eat crabs.
+🦌 Bontebok: Bonteboks live in fynbos.
+🦌 Hirola: Hirolas have white spectacles.
+🦌 Giant Eland: Giant elands are the largest antelopes.
+🦌 Mountain Nyala: Mountain nyalas live only in Ethiopia.
+🦌 Bushbuck: Bushbucks bark when alarmed.
+🦌 Bushbuck: Bushbucks live in thickets.
+🦌 Common Reedbuck: Common reedbucks have forward-curving horns.
+🦌 Common Reedbuck: Common reedbucks live in pairs.
+🦌 Grey Rhebok: Grey rheboks have woolly coats.
+🦌 Grey Rhebok: Grey rheboks have straight horns.
+🦌 Oribi: Oribis whistle.
+🦌 Blue Duiker: Blue duikers eat fallen fruit.
+🦌 Yellow-backed Duiker: Yellow-backed duikers live in rainforests.
+🦌 Dibatag: Dibatags eat leaves.
+🦌 Dorcas Gazelle: Dorcas gazelles feed at night in summer.
+🦌 Goitered Gazelle: Goitered gazelles live in deserts.
+🦌 Four-horned Antelope: Four-horned antelopes are small.
+🐐 Nubian Ibex: Nubian ibexes have curved horns.
+🐐 Nubian Ibex: Nubian ibexes live at Ein Gedi.
+🐐 Nubian Ibex: Nubian ibexes are vulnerable.
+🐑 Urial: Urials are wild sheep.
+🐑 Urial: Urials live in mountains.
+🐂 Kouprey: Koupreys are wild cattle.
+🦬 Wood Bison: Wood bison are taller than plains bison.
+🦌 Hog Deer: Hog deer live in grasslands.
+🦌 Hog Deer: Hog deer were introduced to Australia.
+🦌 Eld's Deer: Eld's deer have bow-shaped antlers.
+🦌 Eld's Deer: Eld's deer are endangered.
+🦌 Eld's Deer: Eld's deer are called sangai in India.
+🦌 Tufted Deer: Tufted deer bark.
+🦌 Key Deer: Key deer swim between islands.
+🦌 Pampas Deer: Pampas deer are small.
+🦌 Taruca: Tarucas live high in the Andes.
+🦌 Taruca: Tarucas live in groups.
+🦌 Javan Mouse-deer: Javan mouse-deer are hoofed mammals.
+🐗 Pygmy Hog: Pygmy hogs build grass nests.
+🐗 Pygmy Hog: Pygmy hogs are endangered.
+🫏 Onager: Onagers are fast.
+🫏 Onager: Onagers live in deserts.
+🫏 Onager: Onagers are endangered.

@@ -11126,3 +11126,167 @@
 🦡 Crab-eating Mongoose: Crab-eating mongooses swim.
 🦡 Crab-eating Mongoose: Crab-eating mongooses have white neck stripes.
 🦡 Crab-eating Mongoose: Crab-eating mongooses spray scent.
+🦌 Bontebok: Bonteboks were saved from extinction by a few farmers.
+🦌 Bontebok: Bonteboks have white faces.
+🦌 Bontebok: Bonteboks once dropped to about 17 animals.
+🦌 Bontebok: Bonteboks live in fynbos.
+🦌 Hirola: Hirolas are the world's most endangered antelopes.
+🦌 Hirola: Hirolas have glands that look like extra eyes.
+🦌 Hirola: Hirolas have white spectacles.
+🦌 Hirola: Fewer than about 500 hirolas remain.
+🦌 Black Wildebeest: Black wildebeest have white tails.
+🦌 Black Wildebeest: Black wildebeest have forward-curving horns.
+🦌 Black Wildebeest: Black wildebeest nearly went extinct.
+🦌 Black Wildebeest: Black wildebeest are on South Africa's coat of arms.
+🦌 Giant Eland: Giant elands are the largest antelopes.
+🦌 Giant Eland: Giant elands have long spiral horns.
+🦌 Giant Eland: Giant elands can jump high despite their size.
+🦌 Giant Eland: Giant elands live in woodlands.
+🦌 Mountain Nyala: Mountain nyalas live only in Ethiopia.
+🦌 Mountain Nyala: Mountain nyalas live in the Bale Mountains.
+🦌 Mountain Nyala: Mountain nyalas are endangered.
+🦌 Mountain Nyala: Mountain nyalas have twisted horns.
+🦌 Bushbuck: Bushbucks have white spots and stripes.
+🦌 Bushbuck: Bushbucks bark when alarmed.
+🦌 Bushbuck: Bushbucks live alone.
+🦌 Bushbuck: Bushbucks live in thickets.
+🦌 Lechwe: Lechwes run through water.
+🦌 Lechwe: Lechwes have long back legs.
+🦌 Lechwe: Lechwes live in the Okavango Delta.
+🦌 Lechwe: Lechwes have water-repellent legs.
+🦌 Puku: Pukus whistle.
+🦌 Puku: Pukus live near floodplains.
+🦌 Puku: Pukus have golden coats.
+🦌 Puku: Pukus graze in herds.
+🦌 Common Reedbuck: Common reedbucks whistle when alarmed.
+🦌 Common Reedbuck: Common reedbucks hide in tall grass.
+🦌 Common Reedbuck: Common reedbucks have forward-curving horns.
+🦌 Common Reedbuck: Common reedbucks live in pairs.
+🦌 Grey Rhebok: Grey rheboks have woolly coats.
+🦌 Grey Rhebok: Grey rheboks live in mountains.
+🦌 Grey Rhebok: Grey rheboks have straight horns.
+🦌 Grey Rhebok: Grey rheboks live in small groups.
+🦌 Oribi: Oribis have black spots below their ears.
+🦌 Oribi: Oribis whistle.
+🦌 Oribi: Oribis are small.
+🦌 Oribi: Oribis bounce when running.
+🦌 Blue Duiker: Blue duikers are among the smallest antelopes.
+🦌 Blue Duiker: Blue duikers flash their tails.
+🦌 Blue Duiker: Blue duikers eat fallen fruit.
+🦌 Blue Duiker: Blue duikers live in pairs.
+🦌 Yellow-backed Duiker: Yellow-backed duikers are the largest duikers.
+🦌 Yellow-backed Duiker: Yellow-backed duikers have yellow patches on their backs.
+🦌 Yellow-backed Duiker: Yellow-backed duikers live in rainforests.
+🦌 Yellow-backed Duiker: Yellow-backed duikers raise the patch when alarmed.
+🦌 Dibatag: Dibatags hold their tails up when running.
+🦌 Dibatag: Dibatags have long necks.
+🦌 Dibatag: Dibatags eat leaves.
+🦌 Dibatag: Dibatags are vulnerable.
+🦌 Grant's Gazelle: Grant's gazelles can go without drinking.
+🦌 Grant's Gazelle: Grant's gazelles have long horns.
+🦌 Grant's Gazelle: Grant's gazelles are larger than Thomson's gazelles.
+🦌 Grant's Gazelle: Grant's gazelles live on savannas.
+🦌 Dorcas Gazelle: Dorcas gazelles live in the Sahara.
+🦌 Dorcas Gazelle: Dorcas gazelles never need to drink.
+🦌 Dorcas Gazelle: Dorcas gazelles are small.
+🦌 Dorcas Gazelle: Dorcas gazelles feed at night in summer.
+🦌 Mountain Gazelle: Mountain gazelles are Israel's national animal.
+🦌 Mountain Gazelle: Mountain gazelles live in hills.
+🦌 Mountain Gazelle: Mountain gazelles are endangered.
+🦌 Mountain Gazelle: Mountain gazelles eat acacia.
+🦌 Goitered Gazelle: Male goitered gazelles have swollen throats.
+🦌 Goitered Gazelle: Goitered gazelles live in deserts.
+🦌 Goitered Gazelle: Goitered gazelles migrate.
+🦌 Goitered Gazelle: Goitered gazelles are vulnerable.
+🦌 Four-horned Antelope: Four-horned antelopes are the only antelopes with four horns.
+🦌 Four-horned Antelope: Four-horned antelopes are called chousinghas.
+🦌 Four-horned Antelope: Four-horned antelopes are small.
+🦌 Four-horned Antelope: Four-horned antelopes live near water.
+🦌 Beisa Oryx: Beisa oryxes have black stripes on their faces.
+🦌 Beisa Oryx: Beisa oryxes have long straight horns.
+🦌 Beisa Oryx: Beisa oryxes go without drinking.
+🦌 Beisa Oryx: Beisa oryxes live in deserts.
+🐐 Nubian Ibex: Nubian ibexes have curved horns.
+🐐 Nubian Ibex: Nubian ibexes climb cliffs.
+🐐 Nubian Ibex: Nubian ibexes live at Ein Gedi.
+🐐 Nubian Ibex: Nubian ibexes are vulnerable.
+🐐 Siberian Ibex: Siberian ibexes are the largest ibexes.
+🐐 Siberian Ibex: Siberian ibexes have huge horns.
+🐐 Siberian Ibex: Siberian ibexes live in mountains.
+🐐 Siberian Ibex: Siberian ibexes are hunted by snow leopards.
+🐐 Walia Ibex: Walia ibexes live only in Ethiopia.
+🐐 Walia Ibex: Walia ibexes live in the Simien Mountains.
+🐐 Walia Ibex: Walia ibexes were near extinction.
+🐐 Walia Ibex: Walia ibexes have curved horns.
+🐑 Urial: Urials have big curled horns.
+🐑 Urial: Male urials have neck ruffs.
+🐑 Urial: Urials are wild sheep.
+🐑 Urial: Urials live in mountains.
+🐐 Goral: Gorals are goat-antelopes.
+🐐 Goral: Gorals climb cliffs.
+🐐 Goral: Gorals have short horns.
+🐐 Goral: Gorals live in mountains.
+🐂 Kouprey: Koupreys may be extinct.
+🐂 Kouprey: Koupreys were described in 1937.
+🐂 Kouprey: Koupreys are wild cattle.
+🐂 Kouprey: Koupreys have frayed horn tips.
+🦬 Wood Bison: Wood bison are North America's largest land animals.
+🦬 Wood Bison: Wood bison were reintroduced to Alaska.
+🦬 Wood Bison: Wood bison are taller than plains bison.
+🦬 Wood Bison: Wood bison live in forests.
+🦌 Hog Deer: Hog deer run like pigs.
+🦌 Hog Deer: Hog deer live in grasslands.
+🦌 Hog Deer: Hog deer are endangered.
+🦌 Hog Deer: Hog deer were introduced to Australia.
+🦌 Eld's Deer: Eld's deer have bow-shaped antlers.
+🦌 Eld's Deer: Eld's deer live in Manipur on floating marshes.
+🦌 Eld's Deer: Eld's deer are endangered.
+🦌 Eld's Deer: Eld's deer are called sangai in India.
+🦌 Tufted Deer: Tufted deer have tufts of hair on their heads.
+🦌 Tufted Deer: Tufted deer have fangs.
+🦌 Tufted Deer: Tufted deer bark.
+🦌 Tufted Deer: Tufted deer live in mountains.
+🦌 Key Deer: Key deer are the smallest deer in North America.
+🦌 Key Deer: Key deer live in the Florida Keys.
+🦌 Key Deer: Key deer swim between islands.
+🦌 Key Deer: Key deer are endangered.
+🦌 Pampas Deer: Pampas deer smell strongly.
+🦌 Pampas Deer: Pampas deer live in grasslands.
+🦌 Pampas Deer: Pampas deer are threatened.
+🦌 Pampas Deer: Pampas deer are small.
+🦌 Red Brocket: Red brockets have short spike antlers.
+🦌 Red Brocket: Red brockets live in forests.
+🦌 Red Brocket: Red brockets eat fruit.
+🦌 Red Brocket: Red brockets live alone.
+🦌 Taruca: Tarucas live high in the Andes.
+🦌 Taruca: Tarucas are endangered.
+🦌 Taruca: Tarucas have forked antlers.
+🦌 Taruca: Tarucas live in groups.
+🦌 Javan Mouse-deer: Javan mouse-deer are tiny.
+🦌 Javan Mouse-deer: Javan mouse-deer have fangs.
+🦌 Javan Mouse-deer: Javan mouse-deer live on Java.
+🦌 Javan Mouse-deer: Javan mouse-deer are hoofed mammals.
+🐫 Wild Bactrian Camel: Wild Bactrian camels drink salty water.
+🐫 Wild Bactrian Camel: Wild Bactrian camels are critically endangered.
+🐫 Wild Bactrian Camel: Wild Bactrian camels live in the Gobi Desert.
+🐫 Wild Bactrian Camel: Wild Bactrian camels are a separate species from domestic camels.
+🐗 Chacoan Peccary: Chacoan peccaries were known only from fossils until 1975.
+🐗 Chacoan Peccary: Chacoan peccaries eat cactus.
+🐗 Chacoan Peccary: Chacoan peccaries roll cactus to remove spines.
+🐗 Chacoan Peccary: Chacoan peccaries are endangered.
+🐗 Bushpig: Bushpigs raid crops.
+🐗 Bushpig: Bushpigs have tufted ears.
+🐗 Bushpig: Bushpigs live in groups.
+🐗 Bushpig: Bushpigs dig for roots.
+🐗 Pygmy Hog: Pygmy hogs are the smallest wild pigs.
+🐗 Pygmy Hog: Pygmy hogs build grass nests.
+🐗 Pygmy Hog: Pygmy hogs are endangered.
+🐗 Pygmy Hog: Pygmy hogs live in Assam.
+🐗 Visayan Warty Pig: Visayan warty pigs have warts.
+🐗 Visayan Warty Pig: Visayan warty pigs grow manes.
+🐗 Visayan Warty Pig: Visayan warty pigs are critically endangered.
+🐗 Visayan Warty Pig: Visayan warty pigs live on two islands.
+🫏 Onager: Onagers are wild asses.
+🫏 Onager: Onagers are fast.
+🫏 Onager: Onagers live in deserts.
+🫏 Onager: Onagers are endangered.

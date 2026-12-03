@@ -392,7 +392,6 @@
 🦊 Gray Fox: Gray foxes are one of the only canids that can climb trees.
 🦊 Gray Fox: Gray foxes sometimes rest in trees or even raise pups in hollow trunks.
 🦊 Gray Fox: Gray foxes are one of the oldest living canid lineages, dating back millions of years.
-🦊 Swift Fox: Swift foxes spend more time in their dens than most foxes, even in summer.
 🦊 Island Fox: Island foxes are about the size of a house cat.
 🐾 Ringtail: Ringtails are related to raccoons, not cats.
 🦦 American Mink: American minks have oily, waterproof fur.
@@ -402,7 +401,6 @@
 🦌 Mule Deer: Mule deer bounce on all four legs at once, a gait called stotting.
 🦌 Mule Deer: Mule deer antlers fork as they grow, unlike white-tailed deer antlers.
 🐏 Dall Sheep: Dall sheep live in the mountains of Alaska and northwestern Canada.
-🐿️ Southern Flying Squirrel: Southern flying squirrels are nocturnal and have big eyes.
 🐇 Eastern Cottontail: Eastern cottontails can have several litters a year.
 🐇 Black-tailed Jackrabbit: Jackrabbits are hares, not rabbits.
 🐀 Muskrat: Muskrats have flat, scaly tails that they use like rudders.
@@ -580,11 +578,9 @@
 🪶 Limpkin: Limpkins eat mainly apple snails.
 🪶 Comb-crested Jacana: Comb-crested jacanas are nicknamed "lotus birds" or "Jesus birds."
 🪶 African Jacana: Female African jacanas mate with several males, which do all the parenting.
-🪶 African Jacana: African jacanas have chestnut bodies and blue foreheads.
 🪶 African Jacana: African jacana chicks can swim and dive soon after hatching.
 🪶 Western Grebe: Western grebes carry their chicks on their backs.
 🪶 Northern Fulmar: Northern fulmars spit a foul-smelling oil at intruders near their nests.
-🪶 Northern Fulmar: Fulmar oil can mat the feathers of predatory birds.
 🪶 Northern Fulmar: Northern fulmars have tube-shaped nostrils on their bills.
 🪶 Manx Shearwater: Most of the world's Manx shearwaters breed on islands off Britain and Ireland.
 🪶 Sooty Shearwater: Sooty shearwaters gather in huge flocks off California in summer.
@@ -926,10 +922,8 @@
 🐸 Gastric-brooding Frog: Gastric-brooding frog mothers swallowed their eggs and raised the young in their stomachs.
 🐸 Gastric-brooding Frog: Baby gastric-brooding frogs crawled out of their mother's mouth.
 🐸 Malagasy Rainbow Frog: Malagasy rainbow frogs inflate their bodies when threatened.
-🐸 Golden Mantella: Golden mantellas live in a small area of eastern Madagascar.
 🐸 Malabar Gliding Frog: Malabar gliding frogs glide between trees using their webbed feet.
 🐸 Indian Bullfrog: Indian bullfrogs are invasive in Madagascar.
-🐸 Asian Common Toad: Asian common toads breed in ponds and puddles.
 🐸 Asian Horned Frog: Asian horned frogs have pointed "horns" above their eyes.
 🐸 Chinese Edible Frog: Chinese edible frogs live in rice paddies.
 🐸 Gladiator Frog: Male gladiator frogs have sharp spines on their thumbs for fighting.
@@ -985,7 +979,6 @@
 🐸 False Tomato Frog: False tomato frogs puff up when threatened.
 🐸 False Tomato Frog: False tomato frogs release sticky secretions.
 🦈 Thresher Shark: Thresher sharks can leap completely out of the water.
-🦈 Lemon Shark: Lemon sharks return to the place they were born to give birth.
 🦈 Lemon Shark: Young lemon sharks live in mangroves for protection.
 🦈 Blacktip Reef Shark: Blacktip reef sharks swim in very shallow water, sometimes with fins sticking out.
 🦈 Whitetip Reef Shark: Whitetip reef sharks can breathe while resting on the seafloor.
@@ -1103,7 +1096,6 @@
 🐟 Brown Trout: Brown trout are popular with fly fishermen.
 🐟 Grayling: Graylings live in clean, fast rivers.
 🐟 Tench: Tench live in still ponds.
-🐟 Tench: Tench can survive in low-oxygen water.
 🐟 Koi: Koi were bred from carp in Japan.
 🐟 Pacu: Pacus are related to piranhas.
 🐟 Pacu: Pacus help spread tree seeds.
@@ -1254,7 +1246,6 @@
 🐞 Harlequin Ladybird: Harlequin ladybirds eat native ladybirds.
 🪲 Cockchafer: Cockchafer grubs live underground for three to four years.
 🪲 Cockchafer: Cockchafers are also called May bugs.
-🪲 Rainbow Stag Beetle: Rainbow stag beetles shine in many colors.
 🪲 Giraffe Weevil: Female giraffe weevils roll leaves into tubes for eggs.
 🪲 Blister Beetles: Blister beetles release cantharidin that causes skin blisters.
 🪲 Blister Beetles: "Spanish fly" is a blister beetle.
@@ -1749,7 +1740,6 @@
 🦋 White-lined Sphinx: White-lined sphinx moths hover like hummingbirds.
 🦋 Hickory Tussock Moth: Hickory tussock moths are tan.
 🐛 Saddleback Caterpillar: Saddleback caterpillars have a green saddle mark.
-🦋 Silver-spotted Skipper: Silver-spotted skipper caterpillars fling their droppings away.
 🦋 Silver-spotted Skipper: Silver-spotted skippers fly fast.
 🦋 Silver-spotted Skipper: Silver-spotted skippers are common.
 🦋 Hercules Moth: Hercules moths have long tails.
@@ -1982,7 +1972,6 @@
 🐀 Chinchilla Rat: Chinchilla rats live in colonies.
 🐇 Mountain Viscacha: Mountain viscachas look like rabbits with long tails.
 🐇 Mountain Viscacha: Mountain viscachas are related to chinchillas.
-🦔 Crested Porcupine: Crested porcupines rattle hollow tail quills to warn predators.
 🐀 Damaraland Mole-rat: Damaraland mole-rats eat tubers.
 🐀 Blind Mole-rat: Blind mole-rats dig with their teeth.
 🐭 Gundi: Gundis live in rocky deserts.
@@ -2224,3 +2213,46 @@
 🦡 Marsh Mongoose: Marsh mongooses smash crabs on rocks.
 🦡 Marsh Mongoose: Marsh mongooses swim.
 🦡 White-tailed Mongoose: White-tailed mongooses have white tails.
+🦌 Bontebok: Bonteboks have white faces.
+🦌 Black Wildebeest: Black wildebeest have forward-curving horns.
+🦌 Black Wildebeest: Black wildebeest nearly went extinct.
+🦌 Mountain Nyala: Mountain nyalas live in the Bale Mountains.
+🦌 Mountain Nyala: Mountain nyalas have twisted horns.
+🦌 Bushbuck: Bushbucks live alone.
+🦌 Lechwe: Lechwes run through water.
+🦌 Lechwe: Lechwes have long back legs.
+🦌 Lechwe: Lechwes have water-repellent legs.
+🦌 Puku: Pukus whistle.
+🦌 Puku: Pukus live near floodplains.
+🦌 Puku: Pukus graze in herds.
+🦌 Oribi: Oribis bounce when running.
+🦌 Blue Duiker: Blue duikers flash their tails.
+🦌 Blue Duiker: Blue duikers live in pairs.
+🦌 Yellow-backed Duiker: Yellow-backed duikers have yellow patches on their backs.
+🦌 Dibatag: Dibatags are vulnerable.
+🦌 Grant's Gazelle: Grant's gazelles can go without drinking.
+🦌 Grant's Gazelle: Grant's gazelles have long horns.
+🦌 Grant's Gazelle: Grant's gazelles live on savannas.
+🦌 Mountain Gazelle: Mountain gazelles live in hills.
+🦌 Mountain Gazelle: Mountain gazelles are endangered.
+🦌 Goitered Gazelle: Male goitered gazelles have swollen throats.
+🦌 Goitered Gazelle: Goitered gazelles are vulnerable.
+🐐 Siberian Ibex: Siberian ibexes are the largest ibexes.
+🐐 Siberian Ibex: Siberian ibexes have huge horns.
+🐐 Siberian Ibex: Siberian ibexes live in mountains.
+🐑 Urial: Urials have big curled horns.
+🐐 Goral: Gorals climb cliffs.
+🦬 Wood Bison: Wood bison are North America's largest land animals.
+🦬 Wood Bison: Wood bison were reintroduced to Alaska.
+🦌 Tufted Deer: Tufted deer have tufts of hair on their heads.
+🦌 Key Deer: Key deer are endangered.
+🦌 Pampas Deer: Pampas deer live in grasslands.
+🦌 Pampas Deer: Pampas deer are threatened.
+🦌 Red Brocket: Red brockets live in forests.
+🦌 Javan Mouse-deer: Javan mouse-deer have fangs.
+🦌 Javan Mouse-deer: Javan mouse-deer live on Java.
+🐫 Wild Bactrian Camel: Wild Bactrian camels live in the Gobi Desert.
+🐗 Pygmy Hog: Pygmy hogs are the smallest wild pigs.
+🐗 Pygmy Hog: Pygmy hogs live in Assam.
+🐗 Visayan Warty Pig: Visayan warty pigs are critically endangered.
+🫏 Onager: Onagers are wild asses.
