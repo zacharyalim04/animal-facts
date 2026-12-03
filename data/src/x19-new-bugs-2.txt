@@ -1,0 +1,857 @@
+# category: bugs
+# Batch x19: more butterflies, moths, beetles, bugs, crickets, mantises, wasps, bees and ants
+
+@ Eastern Tiger Swallowtail | 🦋 | north-america | United States, Canada | nwf, britannica
+- Eastern tiger swallowtails are yellow with black tiger stripes.
+- Some female eastern tiger swallowtails are almost completely black, mimicking toxic pipevine swallowtails.
+- Young eastern tiger swallowtail caterpillars look like bird droppings.
+- The eastern tiger swallowtail is the state butterfly of Virginia and several other states.
+
+@ Black Swallowtail | 🦋 | north-america | United States, Canada, Mexico | nwf, britannica
+- Black swallowtail caterpillars eat parsley, dill, and carrots.
+- Black swallowtail caterpillars push out smelly orange "horns" when disturbed.
+- Black swallowtails mimic the toxic pipevine swallowtail.
+- The black swallowtail is the state butterfly of Oklahoma.
+
+@ Pipevine Swallowtail | 🦋 | north-america | United States, Mexico | nwf, britannica
+- Pipevine swallowtail caterpillars eat toxic pipevine plants and become poisonous.
+- Pipevine swallowtails have shimmering blue hind wings.
+- Several other butterflies mimic the pipevine swallowtail.
+- Pipevine swallowtail caterpillars are dark red with spikes.
+
+@ Giant Swallowtail | 🦋 | north-america, south-america | United States, Mexico, Canada, Colombia | nwf, britannica
+- Giant swallowtails are the largest butterflies in North America.
+- Giant swallowtail caterpillars look like bird droppings.
+- Giant swallowtail caterpillars eat citrus leaves and are called "orange dogs."
+- Giant swallowtails have yellow bands on black wings.
+
+@ Old World Swallowtail | 🦋 | europe, asia, africa | United Kingdom, Germany, France, Japan, Morocco | nhm, britannica
+- In Britain, Old World swallowtails live only in the Norfolk Broads.
+- Old World swallowtails are Britain's largest native butterfly.
+- Old World swallowtail caterpillars eat milk-parsley.
+- Old World swallowtails have tails on their hind wings.
+
+@ Cairns Birdwing | 🦋 | oceania | Australia | ausmus, britannica
+- Cairns birdwings are Australia's largest butterflies.
+- Male Cairns birdwings are green, black, and yellow.
+- Female Cairns birdwings are larger than males.
+- Cairns birdwing caterpillars eat pipevines.
+
+@ Rajah Brooke's Birdwing | 🦋 | asia | Malaysia, Indonesia, Brunei, Thailand | nhm, britannica
+- Rajah Brooke's birdwings have bright green bands on black wings.
+- Rajah Brooke's birdwing is Malaysia's national butterfly.
+- Male Rajah Brooke's birdwings gather at hot springs to drink minerals.
+- Rajah Brooke's birdwings were named by naturalist Alfred Russel Wallace.
+
+@ Viceroy | 🦋 | north-america | United States, Canada, Mexico | nwf, britannica
+- Viceroys look very similar to monarch butterflies.
+- Viceroys have a black line across their hind wings that monarchs lack.
+- Viceroys are also distasteful to birds.
+- The viceroy is the state butterfly of Kentucky.
+
+@ Queen Butterfly | 🦋 | north-america, south-america | United States, Mexico, Brazil, Cuba, Argentina | nwf, britannica
+- Queen butterflies are close relatives of monarchs.
+- Queen butterflies are poisonous from milkweed.
+- Male queen butterflies collect chemicals from plants to make perfume.
+- Queen butterflies are brown with white spots.
+
+@ African Monarch | 🦋 | africa, asia, oceania, europe | Kenya, South Africa, India, Australia, Spain | nhm, britannica
+- African monarchs are among the most widespread butterflies in the world.
+- African monarchs are poisonous from milkweed.
+- Many butterflies mimic the African monarch.
+- African monarchs may be the butterfly in ancient Egyptian art.
+
+@ Common Buckeye | 🦋 | north-america | United States, Mexico, Canada, Cuba | nwf, britannica
+- Common buckeyes have big eyespots on their wings.
+- Common buckeyes fly south in autumn.
+- Common buckeyes like open, sunny areas.
+- Common buckeye caterpillars eat plantains.
+
+@ American Lady | 🦋 | north-america | United States, Canada, Mexico | nwf, britannica
+- American ladies have two big eyespots on their hind wings.
+- American lady caterpillars build silk nests.
+- American ladies are related to painted ladies.
+- American ladies live from Canada to Colombia.
+
+@ Great Spangled Fritillary | 🦋 | north-america | United States, Canada | nwf, britannica
+- Great spangled fritillaries have silver spots on their wing undersides.
+- Great spangled fritillary caterpillars eat violets.
+- Great spangled fritillary caterpillars hatch in autumn and sleep through winter.
+- Great spangled fritillaries visit milkweed.
+
+@ Question Mark Butterfly | 🦋 | north-america | United States, Canada, Mexico | nwf, britannica
+- Question mark butterflies have a silver question mark on their wing undersides.
+- Question mark butterflies look like dead leaves.
+- Question mark butterflies drink tree sap and rotting fruit.
+- Question mark butterflies hibernate as adults.
+
+@ Comma Butterfly | 🦋 | europe, asia, africa | United Kingdom, Germany, France, Russia, Morocco | nhm, britannica
+- Comma butterflies have a white comma mark on their wing undersides.
+- Comma butterflies have ragged wing edges.
+- Comma butterflies look like dead leaves.
+- Comma numbers recovered in Britain after declining.
+
+@ Purple Emperor | 🦋 | europe, asia | United Kingdom, Germany, France, Poland, Russia | nhm, britannica
+- Male purple emperors shimmer purple in sunlight.
+- Purple emperors drink from animal droppings and carrion.
+- Purple emperors live high in oak treetops.
+- Purple emperors were once lured down with rotting meat by collectors.
+
+@ White Admiral | 🦋 | europe, asia | United Kingdom, Germany, France, Russia, Japan | nhm, britannica
+- White admirals glide gracefully through woodland.
+- White admiral caterpillars eat honeysuckle.
+- White admirals have white bands on black wings.
+- White admirals live in shady woods.
+
+@ Marbled White | 🦋 | europe, asia | United Kingdom, France, Germany, Spain, Turkey | nhm, britannica
+- Marbled whites are black and white like a chessboard.
+- Marbled whites are actually brown butterflies.
+- Marbled whites drop eggs while flying.
+- Marbled whites like purple flowers.
+
+@ Meadow Brown | 🦋 | europe, asia, africa | United Kingdom, France, Germany, Spain, Morocco | nhm, britannica
+- Meadow browns are among the most common butterflies in Britain.
+- Meadow browns fly even in cloudy weather.
+- Meadow browns have eyespots on their front wings.
+- Meadow brown caterpillars eat grasses.
+
+@ Ringlet | 🦋 | europe, asia | United Kingdom, France, Germany, Russia, Japan | nhm, britannica
+- Ringlets have rings on their wing undersides.
+- Ringlets fly in rain.
+- Ringlets are dark brown.
+- Ringlet caterpillars eat grasses.
+
+@ Orange-tip | 🦋 | europe, asia | United Kingdom, France, Germany, Russia, Japan | nhm, britannica
+- Male orange-tips have bright orange wing tips.
+- Female orange-tips lack the orange.
+- Orange-tips have green mottled wing undersides.
+- Orange-tips are a sign of spring in Britain.
+
+@ Holly Blue | 🦋 | europe, asia, africa, north-america | United Kingdom, France, Germany, Japan, Morocco | nhm, britannica
+- Holly blues lay eggs on holly in spring and ivy in summer.
+- Holly blue numbers rise and fall with a parasitic wasp.
+- Holly blues have pale blue wing undersides.
+- Holly blues fly high around bushes.
+
+@ Clouded Yellow | 🦋 | europe, africa, asia | United Kingdom, Spain, France, Morocco, Turkey | nhm, britannica
+- Clouded yellows migrate to Britain from southern Europe.
+- Some years see huge clouded yellow arrivals in Britain.
+- Clouded yellows never open their wings at rest.
+- Clouded yellows are bright yellow-orange.
+
+@ Silver-washed Fritillary | 🦋 | europe, asia | United Kingdom, France, Germany, Russia, Japan | nhm, britannica
+- Silver-washed fritillaries have silver streaks under their wings.
+- Silver-washed fritillary males perform spiral courtship flights.
+- Silver-washed fritillaries live in woodlands.
+- Silver-washed fritillary caterpillars eat violets.
+
+@ Atlas Blue | 🦋 | africa | Morocco, Algeria | britannica
+- Atlas blues live in the Atlas Mountains.
+- Atlas blues are small blue butterflies.
+- Atlas blues fly in summer.
+- Atlas blues live in mountain meadows.
+
+@ Blue Pansy | 🦋 | africa, asia, oceania | India, South Africa, Australia, Thailand | britannica
+- Male blue pansies have bright blue hind wings.
+- Blue pansies have eyespots.
+- Blue pansies live in open grasslands.
+- Blue pansies are fast fliers.
+
+@ Sara Longwing | 🦋 | north-america, south-america | Mexico, Costa Rica, Brazil, Peru, Colombia | britannica
+- Sara longwings have iridescent blue bands.
+- Sara longwings lay eggs in clusters.
+- Sara longwings eat pollen.
+- Sara longwings roost in groups.
+
+@ Clearwing Moths | 🦋 | europe, north-america, asia | United Kingdom, United States, Germany, Japan | nhm, britannica
+- Clearwing moths have see-through wings.
+- Clearwing moths mimic wasps.
+- Clearwing moth caterpillars bore into wood.
+- Clearwing moths fly during the day.
+
+@ Elephant Hawk-moth | 🦋 | europe, asia | United Kingdom, Germany, France, Russia, Japan | nhm, britannica
+- Elephant hawk-moths are bright pink and olive.
+- Elephant hawk-moth caterpillars look like elephant trunks.
+- Elephant hawk-moth caterpillars have fake eyes.
+- Elephant hawk-moths can see color at night.
+
+@ Oleander Hawk-moth | 🦋 | africa, asia, europe | Egypt, India, South Africa, Spain, Turkey | britannica
+- Oleander hawk-moths are camouflage green.
+- Oleander hawk-moth caterpillars eat toxic oleander.
+- Oleander hawk-moths migrate north into Europe.
+- Oleander hawk-moths are large.
+
+@ Tomato Hornworm Moth | 🦋 | north-america, south-america | United States, Mexico, Canada | britannica
+- Tomato hornworm caterpillars eat tomato plants.
+- Tomato hornworm caterpillars have a horn on their tail.
+- Tomato hornworm moths are called five-spotted hawkmoths.
+- Tomato hornworms are often killed by parasitic wasps.
+
+@ Tobacco Hornworm | 🦋 | north-america, south-america | United States, Mexico, Brazil | britannica
+- Tobacco hornworm caterpillars breathe out nicotine from their food to repel spiders.
+- Tobacco hornworms are used in science labs.
+- Tobacco hornworm moths pollinate flowers at night.
+- Tobacco hornworms have red horns.
+
+@ White-lined Sphinx | 🦋 | north-america | United States, Mexico, Canada | nps, britannica
+- White-lined sphinx moths hover like hummingbirds.
+- White-lined sphinx moths fly day and night.
+- White-lined sphinx caterpillars sometimes swarm in deserts.
+- White-lined sphinx moths have pink hind wings.
+
+@ Isabella Tiger Moth | 🦋 | north-america | United States, Canada | nwf, britannica
+- Isabella tiger moth caterpillars are woolly bears.
+- Folklore says woolly bear stripes predict winter.
+
+@ Hickory Tussock Moth | 🦋 | north-america | United States, Canada | britannica
+- Hickory tussock caterpillars have stinging hairs.
+- Hickory tussock caterpillars are white and black.
+- Hickory tussock caterpillars eat hickory.
+- Hickory tussock moths are tan.
+
+@ Saddleback Caterpillar | 🐛 | north-america | United States, Mexico | britannica
+- Saddleback caterpillars have a green saddle mark.
+- Saddleback caterpillars have stinging spines.
+- Saddleback caterpillar stings are painful.
+- Saddleback caterpillars become brown moths.
+
+@ Silver-spotted Skipper | 🦋 | north-america | United States, Canada, Mexico | nwf, britannica
+- Silver-spotted skippers have silver patches.
+- Silver-spotted skipper caterpillars fling their droppings away.
+- Silver-spotted skippers fly fast.
+- Silver-spotted skippers are common.
+
+@ Hercules Moth | 🦋 | oceania | Australia, Papua New Guinea | ausmus, britannica
+- Hercules moths have the largest wing area of any moth.
+- Female Hercules moths have wingspans of about 27 centimeters.
+- Adult Hercules moths can't eat.
+- Hercules moths have long tails.
+
+@ Madagascan Sunset Moth | 🦋 | africa | Madagascar | nhm, britannica
+- Madagascan sunset moths have rainbow-colored wings.
+- Madagascan sunset moth colors come from light, not pigment.
+- Madagascan sunset moths fly during the day.
+- Madagascan sunset moths were once thought to be butterflies.
+
+@ Underwing Moths | 🦋 | north-america, europe, asia | United States, United Kingdom, Japan | britannica
+- Underwing moths flash bright hind wings.
+- Underwing moths have bark-like front wings.
+- Underwing moths drink tree sap.
+- Underwing moths rest on tree trunks.
+
+@ Owlet Moths | 🦋 | north-america, south-america, asia | United States, Brazil, India | britannica
+- Owlet moths include the black witch moth.
+- Owlet moths include some tear-drinking moths.
+- Owlet moths are a huge family.
+- Owlet moths hear bats.
+
+@ Snout Moths | 🦋 | north-america, europe, asia | United States, United Kingdom, India | britannica
+- Snout moths have snout-like mouthparts.
+- Snout moths include the Indian meal moth.
+- Snout moth caterpillars eat stored food.
+- Snout moths are small.
+
+@ Bagworm Moths | 🦋 | north-america, asia, africa | United States, India, Kenya | britannica
+- Bagworm caterpillars build bags from silk and plants.
+- Female bagworms never leave their bags.
+- Female bagworms have no wings.
+- Bagworms hang from branches.
+
+@ Leaf Miner Moths | 🦋 | europe, north-america | United Kingdom, Germany, United States | britannica
+- Leaf miner caterpillars tunnel inside leaves.
+- Leaf miners leave winding trails.
+- Horse chestnut leaf miners spread across Europe.
+- Leaf miners are tiny.
+
+@ Atlas Beetle | 🪲 | asia | Malaysia, Indonesia, Thailand, Philippines | britannica
+- Male atlas beetles have three horns.
+- Atlas beetles are among the largest beetles.
+- Male atlas beetles wrestle.
+- Atlas beetles are kept as pets in Asia.
+
+@ Elephant Beetle | 🪲 | north-america, south-america | Mexico, Costa Rica, Venezuela, Colombia | britannica
+- Elephant beetles have trunk-like horns.
+- Elephant beetles are covered in fine hairs.
+- Elephant beetles can reach about 12 centimeters.
+- Elephant beetles eat fruit.
+
+@ Actaeon Beetle | 🪲 | south-america | Brazil, Peru, Colombia, Venezuela | britannica
+- Actaeon beetles are among the heaviest beetles.
+- Actaeon beetle larvae can weigh over 200 grams.
+- Actaeon beetles are black.
+- Actaeon beetles have horns.
+
+@ Longhorn Beetles | 🪲 | north-america, europe, asia, south-america | United States, United Kingdom, Japan, Brazil | britannica
+- Longhorn beetles have very long antennae.
+- Longhorn beetle larvae bore into wood.
+- Longhorn beetles squeak.
+- There are over 35,000 longhorn beetle species.
+
+@ Giant Fijian Longhorn Beetle | 🪲 | oceania | Fiji | britannica
+- Giant Fijian longhorn beetles are among the largest beetles.
+- Giant Fijian longhorn beetles can reach about 15 centimeters.
+- Giant Fijian longhorn beetles live only in Fiji.
+- Giant Fijian longhorn beetles are rarely seen.
+
+@ Harlequin Beetle | 🪲 | north-america, south-america | Mexico, Brazil, Costa Rica, Peru | britannica
+- Harlequin beetles have very long front legs.
+- Harlequin beetles carry pseudoscorpions under their wings.
+- Harlequin beetles have colorful patterns.
+- Harlequin beetle larvae bore into fig trees.
+
+@ Asian Longhorned Beetle | 🪲 | asia, north-america, europe | China, Korea, United States, Germany | usfws, britannica
+- Asian longhorned beetles kill maple trees.
+- Asian longhorned beetles arrived in wooden packing material.
+- Asian longhorned beetles have white spots.
+- Thousands of trees were cut down to stop them.
+
+@ Coconut Rhinoceros Beetle | 🪲 | asia, oceania | Indonesia, Philippines, Fiji, United States | britannica
+- Coconut rhinoceros beetles bore into palm trees.
+- Coconut rhinoceros beetles invaded Hawaii.
+- Coconut rhinoceros beetles have a single horn.
+- Coconut rhinoceros beetles kill coconut palms.
+
+@ Eastern Hercules Beetle | 🪲 | north-america | United States | britannica
+- Eastern Hercules beetles are among the largest beetles in the United States.
+- Eastern Hercules beetles change color with humidity.
+- Male Eastern Hercules beetles have horns.
+- Eastern Hercules beetles eat fruit.
+
+@ Green June Beetle | 🪲 | north-america | United States | britannica
+- Green June beetles are shiny green.
+- Green June beetle larvae crawl on their backs.
+- Green June beetles buzz loudly.
+- Green June beetles eat fruit.
+
+@ Figeater Beetle | 🪲 | north-america | United States, Mexico | britannica
+- Figeater beetles eat ripe fruit.
+- Figeater beetles are shiny green.
+- Figeater beetles buzz like bumblebees.
+- Figeater larvae crawl on their backs.
+
+@ Flower Chafers | 🪲 | africa, asia, europe | Kenya, India, United Kingdom | britannica
+- Flower chafers eat pollen and nectar.
+- Flower chafers fly with their wing covers closed.
+- Flower chafers are colorful.
+- Flower chafers include Goliath beetles.
+
+@ Rose Chafer | 🪲 | europe, asia | United Kingdom, France, Germany, Russia | nhm, britannica
+- Rose chafers are metallic green.
+- Rose chafers eat flowers.
+- Rose chafer larvae live in compost.
+- Rose chafers fly in sunny weather.
+
+@ Weevils | 🪲 | north-america, europe, asia, south-america | United States, United Kingdom, Japan, Brazil | britannica
+- Weevils are among the largest animal families.
+- Weevils have long snouts.
+- Weevils include pests of grain.
+- Weevils can be colorful.
+
+@ Boll Weevil | 🪲 | north-america | United States, Mexico | britannica
+- Boll weevils devastated cotton farms in the American South.
+- A monument to the boll weevil stands in Enterprise, Alabama.
+- Boll weevils lay eggs in cotton buds.
+- Boll weevils arrived from Mexico around 1892.
+
+@ Rice Weevil | 🪲 | asia, africa, north-america | India, China, United States, Kenya | britannica
+- Rice weevils lay eggs inside grains.
+- Rice weevils are pests of stored food.
+- Rice weevils can fly.
+- Rice weevils are tiny.
+
+@ Diabolical Ironclad Beetle | 🪲 | north-america | United States, Mexico | smag, britannica
+- Diabolical ironclad beetles can survive being run over by a car.
+- Diabolical ironclad beetles have super-tough shells.
+- Diabolical ironclad beetle shells inspired airplane joints.
+- Diabolical ironclad beetles can't fly.
+
+@ Lesser Stag Beetle | 🪲 | europe | United Kingdom, France, Germany | nhm, britannica
+- Lesser stag beetles have small jaws.
+- Lesser stag beetle larvae eat rotting wood.
+- Lesser stag beetles are black.
+- Lesser stag beetles live in woodlands.
+
+@ Oil Beetles | 🪲 | europe, north-america | United Kingdom, United States, Spain | nhm, britannica
+- Oil beetles release toxic oil.
+- Oil beetle larvae ride bees to their nests.
+- Oil beetles can't fly.
+- Oil beetles are shiny blue-black.
+
+@ Soldier Beetles | 🪲 | europe, north-america | United Kingdom, United States | nhm, britannica
+- Soldier beetles are red like old soldier uniforms.
+- Soldier beetles are called bloodsuckers but are harmless.
+- Soldier beetles eat aphids.
+- Soldier beetles visit flowers.
+
+@ Bess Beetles | 🪲 | north-america, south-america | United States, Brazil, Mexico | britannica
+- Bess beetles squeak to communicate.
+- Bess beetles live in family groups.
+- Bess beetles eat rotting wood.
+- Bess beetles have horns.
+
+@ Hide Beetles | 🪲 | north-america, europe | United States, United Kingdom | britannica
+- Museums use hide beetles to clean skeletons.
+- Hide beetles eat dried flesh.
+- Hide beetle larvae are hairy.
+- Hide beetles can damage museum specimens.
+
+@ Mealworm Beetle | 🪲 | europe, north-america, asia | United Kingdom, United States, China | britannica
+- Mealworms are the larvae of mealworm beetles.
+- Mealworms can eat polystyrene.
+- Mealworms are fed to pets.
+- Mealworms are eaten by people.
+
+@ Common Furniture Beetle | 🪲 | europe, north-america, oceania | United Kingdom, United States, Australia | britannica
+- Common furniture beetle larvae are called woodworm.
+- Furniture beetles leave tiny holes.
+- Furniture beetle larvae live in wood for years.
+- Furniture beetles are small.
+
+@ Deathwatch Beetle | 🪲 | europe | United Kingdom, France, Germany | nhm, britannica
+- Deathwatch beetles tap their heads on wood.
+- Deathwatch tapping was thought to predict death.
+- Deathwatch beetles damage old buildings.
+- Deathwatch beetles tapped inside Westminster Hall.
+
+@ Common Glow-worm | 🪲 | europe, asia | United Kingdom, France, Germany, Russia | nhm, britannica
+- Female common glow-worms glow to attract males.
+- Female common glow-worms have no wings.
+- Common glow-worms are beetles.
+- Common glow-worm larvae eat snails.
+
+@ Railroad Worms | 🪲 | south-america, north-america | Brazil, Mexico | britannica
+- Railroad worms glow green along their sides and red on their heads.
+- Railroad worms look like trains at night.
+- Railroad worms are beetle larvae.
+- Railroad worms eat millipedes.
+
+@ Ground Beetles | 🪲 | north-america, europe, asia | United States, United Kingdom, Japan | britannica
+- Ground beetles hunt at night.
+- Ground beetles eat slugs.
+- Ground beetles help farmers.
+- Ground beetles run fast.
+
+@ Darkling Beetles | 🪲 | africa, north-america | Namibia, United States | britannica
+- Darkling beetles live in deserts.
+- Darkling beetles do headstands.
+- Darkling beetles release stinky chemicals.
+- Darkling beetles include mealworm beetles.
+
+@ Water Scavenger Beetles | 🪲 | north-america, europe | United States, United Kingdom | britannica
+- Water scavenger beetles carry air bubbles.
+- Water scavenger beetles eat plants.
+- Water scavenger beetles swim.
+- Water scavenger beetles are black.
+
+@ Pleasing Fungus Beetles | 🪲 | north-america, asia | United States, Japan | britannica
+- Pleasing fungus beetles eat mushrooms.
+- Pleasing fungus beetles are colorful.
+- Pleasing fungus beetles are shiny.
+- Pleasing fungus beetles live on logs.
+
+@ Bark Beetles | 🪲 | north-america, europe | United States, Germany, Canada | britannica
+- Bark beetles carve patterns under bark.
+- Bark beetles carry fungi.
+- Bark beetles kill trees.
+- Bark beetles release chemicals to call others.
+
+@ Clown Beetles | 🪲 | north-america, europe | United States, United Kingdom | britannica
+- Clown beetles eat fly larvae.
+- Clown beetles are shiny.
+- Clown beetles play dead.
+- Clown beetles live in dung.
+
+@ Checkered Beetles | 🪲 | north-america, europe | United States, United Kingdom | britannica
+- Checkered beetles eat bark beetles.
+- Checkered beetles are colorful.
+- Checkered beetles are hairy.
+- Checkered beetles visit flowers.
+
+@ Wheel Bug | 🪲 | north-america | United States, Mexico | britannica
+- Wheel bugs have a gear-like crest.
+- Wheel bugs stab prey.
+- Wheel bug bites are painful.
+- Wheel bugs eat caterpillars.
+
+@ Kissing Bugs | 🪲 | north-america, south-america | Mexico, Brazil, Argentina, United States | britannica
+- Kissing bugs bite near people's mouths.
+- Kissing bugs spread Chagas disease.
+- Kissing bugs feed on blood.
+- Kissing bugs hide in cracks.
+
+@ Water Scorpions | 🪲 | north-america, europe | United States, United Kingdom | britannica
+- Water scorpions breathe through tail snorkels.
+- Water scorpions grab prey with front legs.
+- Water scorpions aren't scorpions.
+- Water scorpions live in ponds.
+
+@ Sea Skaters | 🪲 | oceans | Hawaii, Mexico, Australia | britannica
+- Sea skaters are the only insects that live on the open ocean.
+- Sea skaters lay eggs on floating objects.
+- Sea skaters walk on water.
+- Sea skaters are tiny.
+
+@ Double Drummer Cicada | 🦗 | oceania | Australia | ausmus, britannica
+- Double drummer cicadas are among the loudest insects.
+- Double drummer cicadas can reach about 120 decibels.
+- Double drummer cicadas have drum-like sacs.
+- Double drummer cicadas live in Australia.
+
+@ Green Grocer Cicada | 🦗 | oceania | Australia | ausmus, britannica
+- Green grocer cicadas are bright green.
+- Green grocer cicadas are among the loudest insects.
+- Green grocer cicadas come in color forms called yellow Monday and blue moon.
+- Green grocer cicadas live underground for years.
+
+@ Annual Cicadas | 🦗 | north-america | United States, Canada | britannica
+- Annual cicadas appear every summer.
+- Annual cicadas are called dog-day cicadas.
+- Annual cicadas are green and black.
+- Annual cicadas buzz loudly.
+
+@ Leafhoppers | 🦗 | north-america, asia, europe | United States, Japan, United Kingdom | britannica
+- Leafhoppers flick tiny balls of brochosomes over their bodies.
+- Leafhoppers feed on sap.
+- Leafhoppers jump.
+- Leafhoppers spread plant diseases.
+
+@ Planthoppers | 🦗 | north-america, asia | United States, China, India | britannica
+- Planthopper nymphs have gears on their legs.
+- Planthoppers jump very fast.
+- Planthopper nymphs have waxy tails.
+- Planthoppers feed on sap.
+
+@ Mealybugs | 🪲 | north-america, asia | United States, India | britannica
+- Mealybugs are covered in white wax.
+- Mealybugs feed on sap.
+- Mealybugs are pests.
+- Mealybugs are eaten by ladybirds.
+
+@ Whiteflies | 🦟 | north-america, asia | United States, India | britannica
+- Whiteflies are tiny white insects.
+- Whiteflies feed on leaves.
+- Whiteflies spread plant viruses.
+- Whiteflies live on leaf undersides.
+
+@ Psyllids | 🦟 | north-america, oceania | United States, Australia | britannica
+- Psyllids are jumping plant lice.
+- Some psyllid nymphs make sugary covers called lerps.
+- Aboriginal Australians ate lerps.
+- Psyllids spread citrus disease.
+
+@ European Field Cricket | 🦗 | europe | United Kingdom, France, Germany | nhm, britannica
+- European field crickets were nearly extinct in Britain.
+- European field crickets sing from burrows.
+- European field crickets are black.
+- European field crickets have been reintroduced.
+
+@ House Cricket | 🦗 | europe, asia, north-america | United Kingdom, United States, China | britannica
+- House crickets are kept as pet food.
+- House crickets chirp at night.
+- House crickets are farmed for human food.
+- House crickets were kept for good luck in China.
+
+@ Snowy Tree Cricket | 🦗 | north-america | United States, Canada | britannica
+- Snowy tree crickets chirp faster when warm.
+- Count snowy tree cricket chirps in 13 seconds and add 40 to get Fahrenheit.
+- Snowy tree crickets are pale green.
+- Snowy tree crickets sing in unison.
+
+@ Cave Crickets | 🦗 | north-america, oceania | United States, New Zealand | britannica
+- Cave crickets have very long legs.
+- Cave crickets can't chirp.
+- Cave crickets live in caves.
+- Cave crickets jump at threats.
+
+@ Tree Wētā | 🦗 | oceania | New Zealand | britannica
+- Tree wētā live in tree holes.
+- Male tree wētā have huge heads.
+- Tree wētā hiss.
+- Tree wētā eat leaves.
+
+@ Great Green Bush-cricket | 🦗 | europe, asia | United Kingdom, France, Germany, Russia | nhm, britannica
+- Great green bush-crickets are bright green.
+- Great green bush-crickets can bite.
+- Great green bush-crickets sing loudly.
+- Great green bush-crickets are large.
+
+@ Oblong-winged Katydid | 🦗 | north-america | United States, Canada | britannica
+- Some oblong-winged katydids are pink.
+- Pink katydids are caused by a rare gene.
+- Oblong-winged katydids are usually green.
+- Oblong-winged katydids look like leaves.
+
+@ Peacock Katydid | 🦗 | south-america | Peru, Ecuador, Colombia | britannica
+- Peacock katydids flash eyespots.
+- Peacock katydids look like dead leaves.
+- Peacock katydids hiss.
+- Peacock katydids live in rainforests.
+
+@ True Katydids | 🦗 | north-america, south-america | United States, Brazil | britannica
+- True katydids look like leaves.
+- True katydids sing "katy-did."
+- True katydids live high in trees.
+- True katydids are green.
+
+@ Migratory Locust | 🦗 | africa, asia, europe | Madagascar, China, Russia, Spain | britannica
+- Migratory locusts form swarms.
+- Migratory locusts change color in swarms.
+- Migratory locusts eat crops.
+- Migratory locusts are widespread.
+
+@ Rocky Mountain Locust | 🦗 | north-america | United States, Canada | britannica
+- A Rocky Mountain locust swarm in 1875 may have covered about 510,000 square kilometers.
+- Rocky Mountain locusts went extinct around 1902.
+- Rocky Mountain locusts are preserved in glaciers.
+
+@ Pygmy Grasshoppers | 🦗 | north-america, europe | United States, United Kingdom | britannica
+- Pygmy grasshoppers swim.
+- Pygmy grasshoppers eat algae.
+- Pygmy grasshoppers are small.
+- Pygmy grasshoppers live near water.
+
+@ Monkey Grasshoppers | 🦗 | asia, south-america | Thailand, Malaysia, Brazil | britannica
+- Monkey grasshoppers sit with legs spread.
+- Monkey grasshoppers are colorful.
+- Monkey grasshoppers have short antennae.
+- Monkey grasshoppers live in rainforests.
+
+@ Giant Prickly Stick Insect | 🦗 | oceania | Australia | ausmus, britannica
+- Giant prickly stick insects curl their tails like scorpions.
+- Giant prickly stick insect eggs are carried by ants.
+- Giant prickly stick insects are spiny.
+- Females can lay eggs without males.
+
+@ Lord Howe Island Stick Insect | 🦗 | oceania | Australia | ausmus, smag
+- Lord Howe Island stick insects were thought extinct for about 80 years.
+- Lord Howe Island stick insects were found on Ball's Pyramid in 2001.
+- Lord Howe Island stick insects are nicknamed "tree lobsters."
+- Lord Howe Island stick insect pairs sleep together.
+
+@ Chan's Megastick | 🦗 | asia | Malaysia | nhm, britannica
+- Chan's megastick is one of the longest insects, about 57 centimeters.
+- Chan's megastick lives in Borneo.
+- Chan's megastick was described in 2008.
+- Chan's megastick is a stick insect.
+
+@ Jungle Nymph | 🦗 | asia | Malaysia | britannica
+- Jungle nymphs are among the heaviest insects.
+- Female jungle nymphs are bright green.
+- Jungle nymphs hiss.
+- Jungle nymphs kick with spiny legs.
+
+@ Conehead Mantis | 🦗 | europe, africa, asia | Spain, Italy, Morocco, Turkey | britannica
+- Conehead mantises have tall head cones.
+- Male conehead mantises have feathery antennae.
+- Conehead mantises sway.
+- Conehead mantises live in dry areas.
+
+@ Spiny Flower Mantis | 🦗 | africa | South Africa, Kenya, Tanzania | britannica
+- Spiny flower mantises have spiral eyespots.
+- Spiny flower mantises look like flowers.
+- Spiny flower mantises catch flies.
+- Spiny flower mantises are small.
+
+@ Giant Asian Mantis | 🦗 | asia | India, Thailand, Malaysia | britannica
+- Giant Asian mantises are large.
+- Giant Asian mantises catch lizards.
+- Giant Asian mantises are green.
+- Giant Asian mantises are kept as pets.
+
+@ Carolina Mantis | 🦗 | north-america | United States, Mexico | britannica
+- Carolina mantises are South Carolina's state insect.
+- Carolina mantises are gray or green.
+- Carolina mantises are native.
+- Carolina mantises lay egg cases.
+
+@ Madagascar Hissing Cockroach | 🪳 | africa | Madagascar | sdzoo, britannica
+- Madagascar hissing cockroaches hiss by pushing air through breathing holes.
+- Madagascar hissing cockroaches can't fly.
+- Madagascar hissing cockroaches are popular pets.
+- Male Madagascar hissing cockroaches have horns.
+
+@ American Cockroach | 🪳 | north-america, africa | United States, Mexico | britannica
+- American cockroaches can run about 50 body lengths a second.
+- American cockroaches came from Africa.
+- American cockroaches can fly.
+- American cockroaches live in sewers.
+
+@ German Cockroach | 🪳 | europe, asia, north-america | Germany, United States, China | britannica
+- German cockroaches came from Southeast Asia.
+- German cockroaches are pests worldwide.
+- German cockroaches resist pesticides.
+- German cockroaches are small.
+
+@ Giant Burrowing Cockroach | 🪳 | oceania | Australia | ausmus, britannica
+- Giant burrowing cockroaches are the heaviest cockroaches.
+- Giant burrowing cockroaches dig deep burrows.
+- Giant burrowing cockroaches eat leaves.
+- Giant burrowing cockroaches are kept as pets.
+
+@ Dampwood Termites | 🪲 | north-america | United States, Canada | britannica
+- Dampwood termites live in wet wood.
+- Dampwood termites are large termites.
+- Dampwood termites don't need soil.
+- Dampwood termites swarm at dusk.
+
+@ Cathedral Termites | 🪲 | oceania | Australia | ausmus, britannica
+- Cathedral termite mounds can be over 5 meters tall.
+- Cathedral termites live in northern Australia.
+- Cathedral termite mounds are made of soil and saliva.
+- Cathedral termites eat grass.
+
+@ Magnetic Termites | 🪲 | oceania | Australia | ausmus, britannica
+- Magnetic termites build thin mounds that point north-south.
+- Magnetic termite mounds stay cool.
+- Magnetic termites live in Litchfield National Park.
+- Magnetic termite mounds look like tombstones.
+
+@ Fungus-growing Termites | 🪲 | africa | Kenya, Tanzania, South Africa | britannica
+- Fungus-growing termites farm fungus.
+- Fungus-growing termite mounds have air conditioning.
+- Fungus-growing termite queens lay thousands of eggs a day.
+- Fungus-growing termites inspired building designs.
+
+@ Common Wasp | 🐝 | europe, asia, oceania | United Kingdom, Germany, New Zealand | nhm, britannica
+- Common wasps build paper nests.
+- Common wasps are invasive in New Zealand.
+- Common wasps eat sugar in late summer.
+- Common wasps help control pests.
+
+@ Black-and-yellow Mud Dauber | 🐝 | north-america | United States, Mexico | britannica
+- Mud daubers build nests from mud.
+- Mud daubers fill nests with spiders.
+- Mud daubers rarely sting.
+- Mud daubers have thin waists.
+
+@ Eastern Cicada Killer | 🐝 | north-america | United States | britannica
+- Eastern cicada killers hunt cicadas.
+- Eastern cicada killers are large wasps.
+- Eastern cicada killers dig burrows.
+- Eastern cicada killers rarely sting.
+
+@ Bald-faced Hornet | 🐝 | north-america | United States, Canada | britannica
+- Bald-faced hornets are actually yellowjackets.
+- Bald-faced hornets build large paper nests.
+- Bald-faced hornets are black and white.
+- Bald-faced hornets defend nests aggressively.
+
+@ European Beewolf | 🐝 | europe, africa | United Kingdom, Germany, Morocco | nhm, britannica
+- European beewolves hunt honeybees.
+- European beewolves keep antibiotic bacteria.
+- European beewolves dig burrows.
+- European beewolves are solitary.
+
+@ Sawflies | 🐝 | north-america, europe | United States, United Kingdom | britannica
+- Sawflies are wasps without narrow waists.
+- Sawfly larvae look like caterpillars.
+- Sawflies saw into plants to lay eggs.
+- Sawflies don't sting.
+
+@ Gall Wasps | 🐝 | north-america, europe | United States, United Kingdom | britannica
+- Gall wasps cause plants to grow galls.
+- Oak galls were used to make ink.
+- Gall wasp larvae live inside galls.
+- Gall wasps are tiny.
+
+@ Fairyflies | 🐝 | north-america, europe, asia | United States, United Kingdom, Costa Rica | britannica
+- Fairyflies are among the smallest insects.
+- Some fairyflies are smaller than single-celled amoebas.
+- Fairyflies have feathery wings.
+- Fairyflies lay eggs in other insects' eggs.
+
+@ Squash Bees | 🐝 | north-america | United States, Mexico | britannica
+- Squash bees pollinate squash and pumpkins.
+- Squash bees fly at dawn.
+- Male squash bees sleep in flowers.
+- Squash bees spread with farming.
+
+@ Leafcutter Bees | 🐝 | north-america, europe, asia | United States, United Kingdom, Japan | britannica
+- Leafcutter bees cut circles from leaves.
+- Leafcutter bees line nests with leaves.
+- Leafcutter bees pollinate alfalfa.
+- Leafcutter bees carry pollen on their bellies.
+
+@ Nomad Bees | 🐝 | north-america, europe | United States, United Kingdom | britannica
+- Nomad bees lay eggs in other bees' nests.
+- Nomad bees look like wasps.
+- Nomad bees don't collect pollen.
+- Nomad bees are colorful.
+
+@ Giant Honey Bee | 🐝 | asia | India, Thailand, Indonesia, Nepal | britannica
+- Giant honey bees build single combs in the open.
+- Giant honey bees make shimmering waves to scare hornets.
+- Giant honey bees are aggressive.
+- Giant honey bee honey is collected by honey hunters.
+
+@ Eastern Honey Bee | 🐝 | asia | China, India, Japan, Thailand | britannica
+- Eastern honey bees cook hornets by surrounding them.
+- Eastern honey bees resist varroa mites.
+- Eastern honey bees are smaller than western honey bees.
+- Eastern honey bees are kept in Asia.
+
+@ Africanized Honey Bee | 🐝 | south-america, north-america | Brazil, Mexico, United States | britannica
+- Africanized honey bees escaped from a Brazilian lab in 1957.
+- Africanized honey bees are called killer bees.
+- Africanized honey bees chase threats far.
+- Africanized honey bees spread across the Americas.
+
+@ Red Wood Ant | 🐜 | europe | United Kingdom, Germany, Finland | nhm, britannica
+- Red wood ants build large mounds of pine needles.
+- Red wood ants spray formic acid.
+- Red wood ants farm aphids.
+- Red wood ant colonies can have many queens.
+
+@ Amazon Ants | 🐜 | north-america, europe | United States, Germany | britannica
+- Amazon ants raid other ant nests for pupae.
+- Amazon ants can't feed themselves.
+- Amazon ants rely on captured workers.
+- Amazon ants have sickle-shaped jaws.
+
+@ Dracula Ants | 🐜 | africa | Madagascar | natgeo, britannica
+- Dracula ants have the fastest known animal movement, snapping jaws at about 320 km/h.
+- Dracula ants drink the blood of their larvae.
+- Dracula ants live underground.
+- Dracula ants live in Madagascar.
+
+@ Giant Amazonian Ants | 🐜 | south-america | Brazil, Peru, Bolivia | britannica
+- Giant Amazonian ants are among the largest ants.
+- Giant Amazonian ants have no queens.
+- Giant Amazonian ants sting painfully.
+- Giant Amazonian ants are about 3 centimeters long.
+
+@ Yellow Crazy Ant | 🐜 | oceania, asia, africa | Australia, Christmas Island, Seychelles | ausmus, britannica
+- Yellow crazy ants killed millions of red crabs on Christmas Island.
+- Yellow crazy ants move erratically.
+- Yellow crazy ants spray acid.
+- Yellow crazy ants form supercolonies.
+
+@ Harvester Ants | 🐜 | north-america | United States, Mexico | britannica
+- Harvester ants collect seeds.
+- Harvester ants have the most toxic insect venom known.
+- Harvester ants clear areas around nests.
+- Harvester ants have beards of hairs.
+
+@ Green-head Ant | 🐜 | oceania | Australia | ausmus, britannica
+- Green-head ants are shiny green.
+- Green-head ants sting.
+- Green-head ants are common in Australia.
+- Green-head ants eat insects.
+
+@ Bulldog Ants | 🐜 | oceania | Australia | ausmus, britannica
+- Bulldog ants have big eyes.
+- Bulldog ants sting and bite.
+- Bulldog ants are among the most dangerous ants.
+- Bulldog ants live in Australia.
+
+@ Black Garden Ant | 🐜 | europe, asia | United Kingdom, Germany, Russia | nhm, britannica
+- Black garden ant queens can live 29 years.
+- Black garden ants swarm on "flying ant day."
+- Black garden ants farm aphids.
+- Black garden ants are common in gardens.
+
+@ Mocker Swallowtail | 🦋 | africa | Kenya, South Africa, Uganda, Ethiopia | nhm, britannica
+- Female mocker swallowtails mimic several toxic butterflies.
+- Male mocker swallowtails are yellow.
+- Mocker swallowtails have many female forms.
+- Mocker swallowtails are a classic example of mimicry.

@@ -9178,3 +9178,572 @@
 🐟 Slender Sunfish: Slender sunfish have slit-like mouths.
 🐟 Slender Sunfish: Slender sunfish are fast swimmers.
 🐟 Slender Sunfish: Slender sunfish are silver.
+🦋 Eastern Tiger Swallowtail: Eastern tiger swallowtails are yellow with black tiger stripes.
+🦋 Eastern Tiger Swallowtail: Some female eastern tiger swallowtails are almost completely black, mimicking toxic pipevine swallowtails.
+🦋 Eastern Tiger Swallowtail: Young eastern tiger swallowtail caterpillars look like bird droppings.
+🦋 Eastern Tiger Swallowtail: The eastern tiger swallowtail is the state butterfly of Virginia and several other states.
+🦋 Black Swallowtail: Black swallowtail caterpillars eat parsley, dill, and carrots.
+🦋 Black Swallowtail: Black swallowtail caterpillars push out smelly orange "horns" when disturbed.
+🦋 Black Swallowtail: Black swallowtails mimic the toxic pipevine swallowtail.
+🦋 Black Swallowtail: The black swallowtail is the state butterfly of Oklahoma.
+🦋 Pipevine Swallowtail: Pipevine swallowtail caterpillars eat toxic pipevine plants and become poisonous.
+🦋 Pipevine Swallowtail: Pipevine swallowtails have shimmering blue hind wings.
+🦋 Pipevine Swallowtail: Several other butterflies mimic the pipevine swallowtail.
+🦋 Pipevine Swallowtail: Pipevine swallowtail caterpillars are dark red with spikes.
+🦋 Giant Swallowtail: Giant swallowtails are the largest butterflies in North America.
+🦋 Giant Swallowtail: Giant swallowtail caterpillars look like bird droppings.
+🦋 Giant Swallowtail: Giant swallowtail caterpillars eat citrus leaves and are called "orange dogs."
+🦋 Giant Swallowtail: Giant swallowtails have yellow bands on black wings.
+🦋 Old World Swallowtail: In Britain, Old World swallowtails live only in the Norfolk Broads.
+🦋 Old World Swallowtail: Old World swallowtails are Britain's largest native butterfly.
+🦋 Old World Swallowtail: Old World swallowtail caterpillars eat milk-parsley.
+🦋 Old World Swallowtail: Old World swallowtails have tails on their hind wings.
+🦋 Cairns Birdwing: Cairns birdwings are Australia's largest butterflies.
+🦋 Cairns Birdwing: Male Cairns birdwings are green, black, and yellow.
+🦋 Cairns Birdwing: Female Cairns birdwings are larger than males.
+🦋 Cairns Birdwing: Cairns birdwing caterpillars eat pipevines.
+🦋 Rajah Brooke's Birdwing: Rajah Brooke's birdwings have bright green bands on black wings.
+🦋 Rajah Brooke's Birdwing: Rajah Brooke's birdwing is Malaysia's national butterfly.
+🦋 Rajah Brooke's Birdwing: Male Rajah Brooke's birdwings gather at hot springs to drink minerals.
+🦋 Rajah Brooke's Birdwing: Rajah Brooke's birdwings were named by naturalist Alfred Russel Wallace.
+🦋 Viceroy: Viceroys look very similar to monarch butterflies.
+🦋 Viceroy: Viceroys have a black line across their hind wings that monarchs lack.
+🦋 Viceroy: Viceroys are also distasteful to birds.
+🦋 Viceroy: The viceroy is the state butterfly of Kentucky.
+🦋 Queen Butterfly: Queen butterflies are close relatives of monarchs.
+🦋 Queen Butterfly: Queen butterflies are poisonous from milkweed.
+🦋 Queen Butterfly: Male queen butterflies collect chemicals from plants to make perfume.
+🦋 Queen Butterfly: Queen butterflies are brown with white spots.
+🦋 African Monarch: African monarchs are among the most widespread butterflies in the world.
+🦋 African Monarch: African monarchs are poisonous from milkweed.
+🦋 African Monarch: Many butterflies mimic the African monarch.
+🦋 African Monarch: African monarchs may be the butterfly in ancient Egyptian art.
+🦋 Common Buckeye: Common buckeyes have big eyespots on their wings.
+🦋 Common Buckeye: Common buckeyes fly south in autumn.
+🦋 Common Buckeye: Common buckeyes like open, sunny areas.
+🦋 Common Buckeye: Common buckeye caterpillars eat plantains.
+🦋 American Lady: American ladies have two big eyespots on their hind wings.
+🦋 American Lady: American lady caterpillars build silk nests.
+🦋 American Lady: American ladies are related to painted ladies.
+🦋 American Lady: American ladies live from Canada to Colombia.
+🦋 Great Spangled Fritillary: Great spangled fritillaries have silver spots on their wing undersides.
+🦋 Great Spangled Fritillary: Great spangled fritillary caterpillars eat violets.
+🦋 Great Spangled Fritillary: Great spangled fritillary caterpillars hatch in autumn and sleep through winter.
+🦋 Great Spangled Fritillary: Great spangled fritillaries visit milkweed.
+🦋 Question Mark Butterfly: Question mark butterflies have a silver question mark on their wing undersides.
+🦋 Question Mark Butterfly: Question mark butterflies look like dead leaves.
+🦋 Question Mark Butterfly: Question mark butterflies drink tree sap and rotting fruit.
+🦋 Question Mark Butterfly: Question mark butterflies hibernate as adults.
+🦋 Comma Butterfly: Comma butterflies have a white comma mark on their wing undersides.
+🦋 Comma Butterfly: Comma butterflies have ragged wing edges.
+🦋 Comma Butterfly: Comma butterflies look like dead leaves.
+🦋 Comma Butterfly: Comma numbers recovered in Britain after declining.
+🦋 Purple Emperor: Male purple emperors shimmer purple in sunlight.
+🦋 Purple Emperor: Purple emperors drink from animal droppings and carrion.
+🦋 Purple Emperor: Purple emperors live high in oak treetops.
+🦋 Purple Emperor: Purple emperors were once lured down with rotting meat by collectors.
+🦋 White Admiral: White admirals glide gracefully through woodland.
+🦋 White Admiral: White admiral caterpillars eat honeysuckle.
+🦋 White Admiral: White admirals have white bands on black wings.
+🦋 White Admiral: White admirals live in shady woods.
+🦋 Marbled White: Marbled whites are black and white like a chessboard.
+🦋 Marbled White: Marbled whites are actually brown butterflies.
+🦋 Marbled White: Marbled whites drop eggs while flying.
+🦋 Marbled White: Marbled whites like purple flowers.
+🦋 Meadow Brown: Meadow browns are among the most common butterflies in Britain.
+🦋 Meadow Brown: Meadow browns fly even in cloudy weather.
+🦋 Meadow Brown: Meadow browns have eyespots on their front wings.
+🦋 Meadow Brown: Meadow brown caterpillars eat grasses.
+🦋 Ringlet: Ringlets have rings on their wing undersides.
+🦋 Ringlet: Ringlets fly in rain.
+🦋 Ringlet: Ringlets are dark brown.
+🦋 Ringlet: Ringlet caterpillars eat grasses.
+🦋 Orange-tip: Male orange-tips have bright orange wing tips.
+🦋 Orange-tip: Female orange-tips lack the orange.
+🦋 Orange-tip: Orange-tips have green mottled wing undersides.
+🦋 Orange-tip: Orange-tips are a sign of spring in Britain.
+🦋 Holly Blue: Holly blues lay eggs on holly in spring and ivy in summer.
+🦋 Holly Blue: Holly blue numbers rise and fall with a parasitic wasp.
+🦋 Holly Blue: Holly blues have pale blue wing undersides.
+🦋 Holly Blue: Holly blues fly high around bushes.
+🦋 Clouded Yellow: Clouded yellows migrate to Britain from southern Europe.
+🦋 Clouded Yellow: Some years see huge clouded yellow arrivals in Britain.
+🦋 Clouded Yellow: Clouded yellows never open their wings at rest.
+🦋 Clouded Yellow: Clouded yellows are bright yellow-orange.
+🦋 Silver-washed Fritillary: Silver-washed fritillaries have silver streaks under their wings.
+🦋 Silver-washed Fritillary: Silver-washed fritillary males perform spiral courtship flights.
+🦋 Silver-washed Fritillary: Silver-washed fritillaries live in woodlands.
+🦋 Silver-washed Fritillary: Silver-washed fritillary caterpillars eat violets.
+🦋 Atlas Blue: Atlas blues live in the Atlas Mountains.
+🦋 Atlas Blue: Atlas blues are small blue butterflies.
+🦋 Atlas Blue: Atlas blues fly in summer.
+🦋 Atlas Blue: Atlas blues live in mountain meadows.
+🦋 Blue Pansy: Male blue pansies have bright blue hind wings.
+🦋 Blue Pansy: Blue pansies have eyespots.
+🦋 Blue Pansy: Blue pansies live in open grasslands.
+🦋 Blue Pansy: Blue pansies are fast fliers.
+🦋 Sara Longwing: Sara longwings have iridescent blue bands.
+🦋 Sara Longwing: Sara longwings lay eggs in clusters.
+🦋 Sara Longwing: Sara longwings eat pollen.
+🦋 Sara Longwing: Sara longwings roost in groups.
+🦋 Clearwing Moths: Clearwing moths have see-through wings.
+🦋 Clearwing Moths: Clearwing moths mimic wasps.
+🦋 Clearwing Moths: Clearwing moth caterpillars bore into wood.
+🦋 Clearwing Moths: Clearwing moths fly during the day.
+🦋 Elephant Hawk-moth: Elephant hawk-moths are bright pink and olive.
+🦋 Elephant Hawk-moth: Elephant hawk-moth caterpillars look like elephant trunks.
+🦋 Elephant Hawk-moth: Elephant hawk-moth caterpillars have fake eyes.
+🦋 Elephant Hawk-moth: Elephant hawk-moths can see color at night.
+🦋 Oleander Hawk-moth: Oleander hawk-moths are camouflage green.
+🦋 Oleander Hawk-moth: Oleander hawk-moth caterpillars eat toxic oleander.
+🦋 Oleander Hawk-moth: Oleander hawk-moths migrate north into Europe.
+🦋 Oleander Hawk-moth: Oleander hawk-moths are large.
+🦋 Tomato Hornworm Moth: Tomato hornworm caterpillars eat tomato plants.
+🦋 Tomato Hornworm Moth: Tomato hornworm caterpillars have a horn on their tail.
+🦋 Tomato Hornworm Moth: Tomato hornworm moths are called five-spotted hawkmoths.
+🦋 Tomato Hornworm Moth: Tomato hornworms are often killed by parasitic wasps.
+🦋 Tobacco Hornworm: Tobacco hornworm caterpillars breathe out nicotine from their food to repel spiders.
+🦋 Tobacco Hornworm: Tobacco hornworms are used in science labs.
+🦋 Tobacco Hornworm: Tobacco hornworm moths pollinate flowers at night.
+🦋 Tobacco Hornworm: Tobacco hornworms have red horns.
+🦋 White-lined Sphinx: White-lined sphinx moths hover like hummingbirds.
+🦋 White-lined Sphinx: White-lined sphinx moths fly day and night.
+🦋 White-lined Sphinx: White-lined sphinx caterpillars sometimes swarm in deserts.
+🦋 White-lined Sphinx: White-lined sphinx moths have pink hind wings.
+🦋 Isabella Tiger Moth: Isabella tiger moth caterpillars are woolly bears.
+🦋 Isabella Tiger Moth: Folklore says woolly bear stripes predict winter.
+🦋 Hickory Tussock Moth: Hickory tussock caterpillars have stinging hairs.
+🦋 Hickory Tussock Moth: Hickory tussock caterpillars are white and black.
+🦋 Hickory Tussock Moth: Hickory tussock caterpillars eat hickory.
+🦋 Hickory Tussock Moth: Hickory tussock moths are tan.
+🐛 Saddleback Caterpillar: Saddleback caterpillars have a green saddle mark.
+🐛 Saddleback Caterpillar: Saddleback caterpillars have stinging spines.
+🐛 Saddleback Caterpillar: Saddleback caterpillar stings are painful.
+🐛 Saddleback Caterpillar: Saddleback caterpillars become brown moths.
+🦋 Silver-spotted Skipper: Silver-spotted skippers have silver patches.
+🦋 Silver-spotted Skipper: Silver-spotted skipper caterpillars fling their droppings away.
+🦋 Silver-spotted Skipper: Silver-spotted skippers fly fast.
+🦋 Silver-spotted Skipper: Silver-spotted skippers are common.
+🦋 Hercules Moth: Hercules moths have the largest wing area of any moth.
+🦋 Hercules Moth: Female Hercules moths have wingspans of about 27 centimeters.
+🦋 Hercules Moth: Adult Hercules moths can't eat.
+🦋 Hercules Moth: Hercules moths have long tails.
+🦋 Madagascan Sunset Moth: Madagascan sunset moths have rainbow-colored wings.
+🦋 Madagascan Sunset Moth: Madagascan sunset moth colors come from light, not pigment.
+🦋 Madagascan Sunset Moth: Madagascan sunset moths fly during the day.
+🦋 Madagascan Sunset Moth: Madagascan sunset moths were once thought to be butterflies.
+🦋 Underwing Moths: Underwing moths flash bright hind wings.
+🦋 Underwing Moths: Underwing moths have bark-like front wings.
+🦋 Underwing Moths: Underwing moths drink tree sap.
+🦋 Underwing Moths: Underwing moths rest on tree trunks.
+🦋 Owlet Moths: Owlet moths include the black witch moth.
+🦋 Owlet Moths: Owlet moths include some tear-drinking moths.
+🦋 Owlet Moths: Owlet moths are a huge family.
+🦋 Owlet Moths: Owlet moths hear bats.
+🦋 Snout Moths: Snout moths have snout-like mouthparts.
+🦋 Snout Moths: Snout moths include the Indian meal moth.
+🦋 Snout Moths: Snout moth caterpillars eat stored food.
+🦋 Snout Moths: Snout moths are small.
+🦋 Bagworm Moths: Bagworm caterpillars build bags from silk and plants.
+🦋 Bagworm Moths: Female bagworms never leave their bags.
+🦋 Bagworm Moths: Female bagworms have no wings.
+🦋 Bagworm Moths: Bagworms hang from branches.
+🦋 Leaf Miner Moths: Leaf miner caterpillars tunnel inside leaves.
+🦋 Leaf Miner Moths: Leaf miners leave winding trails.
+🦋 Leaf Miner Moths: Horse chestnut leaf miners spread across Europe.
+🦋 Leaf Miner Moths: Leaf miners are tiny.
+🪲 Atlas Beetle: Male atlas beetles have three horns.
+🪲 Atlas Beetle: Atlas beetles are among the largest beetles.
+🪲 Atlas Beetle: Male atlas beetles wrestle.
+🪲 Atlas Beetle: Atlas beetles are kept as pets in Asia.
+🪲 Elephant Beetle: Elephant beetles have trunk-like horns.
+🪲 Elephant Beetle: Elephant beetles are covered in fine hairs.
+🪲 Elephant Beetle: Elephant beetles can reach about 12 centimeters.
+🪲 Elephant Beetle: Elephant beetles eat fruit.
+🪲 Actaeon Beetle: Actaeon beetles are among the heaviest beetles.
+🪲 Actaeon Beetle: Actaeon beetle larvae can weigh over 200 grams.
+🪲 Actaeon Beetle: Actaeon beetles are black.
+🪲 Actaeon Beetle: Actaeon beetles have horns.
+🪲 Longhorn Beetles: Longhorn beetles have very long antennae.
+🪲 Longhorn Beetles: Longhorn beetle larvae bore into wood.
+🪲 Longhorn Beetles: Longhorn beetles squeak.
+🪲 Longhorn Beetles: There are over 35,000 longhorn beetle species.
+🪲 Giant Fijian Longhorn Beetle: Giant Fijian longhorn beetles are among the largest beetles.
+🪲 Giant Fijian Longhorn Beetle: Giant Fijian longhorn beetles can reach about 15 centimeters.
+🪲 Giant Fijian Longhorn Beetle: Giant Fijian longhorn beetles live only in Fiji.
+🪲 Giant Fijian Longhorn Beetle: Giant Fijian longhorn beetles are rarely seen.
+🪲 Harlequin Beetle: Harlequin beetles have very long front legs.
+🪲 Harlequin Beetle: Harlequin beetles carry pseudoscorpions under their wings.
+🪲 Harlequin Beetle: Harlequin beetles have colorful patterns.
+🪲 Harlequin Beetle: Harlequin beetle larvae bore into fig trees.
+🪲 Asian Longhorned Beetle: Asian longhorned beetles kill maple trees.
+🪲 Asian Longhorned Beetle: Asian longhorned beetles arrived in wooden packing material.
+🪲 Asian Longhorned Beetle: Asian longhorned beetles have white spots.
+🪲 Asian Longhorned Beetle: Thousands of trees were cut down to stop them.
+🪲 Coconut Rhinoceros Beetle: Coconut rhinoceros beetles bore into palm trees.
+🪲 Coconut Rhinoceros Beetle: Coconut rhinoceros beetles invaded Hawaii.
+🪲 Coconut Rhinoceros Beetle: Coconut rhinoceros beetles have a single horn.
+🪲 Coconut Rhinoceros Beetle: Coconut rhinoceros beetles kill coconut palms.
+🪲 Eastern Hercules Beetle: Eastern Hercules beetles are among the largest beetles in the United States.
+🪲 Eastern Hercules Beetle: Eastern Hercules beetles change color with humidity.
+🪲 Eastern Hercules Beetle: Male Eastern Hercules beetles have horns.
+🪲 Eastern Hercules Beetle: Eastern Hercules beetles eat fruit.
+🪲 Green June Beetle: Green June beetles are shiny green.
+🪲 Green June Beetle: Green June beetle larvae crawl on their backs.
+🪲 Green June Beetle: Green June beetles buzz loudly.
+🪲 Green June Beetle: Green June beetles eat fruit.
+🪲 Figeater Beetle: Figeater beetles eat ripe fruit.
+🪲 Figeater Beetle: Figeater beetles are shiny green.
+🪲 Figeater Beetle: Figeater beetles buzz like bumblebees.
+🪲 Figeater Beetle: Figeater larvae crawl on their backs.
+🪲 Flower Chafers: Flower chafers eat pollen and nectar.
+🪲 Flower Chafers: Flower chafers fly with their wing covers closed.
+🪲 Flower Chafers: Flower chafers are colorful.
+🪲 Flower Chafers: Flower chafers include Goliath beetles.
+🪲 Rose Chafer: Rose chafers are metallic green.
+🪲 Rose Chafer: Rose chafers eat flowers.
+🪲 Rose Chafer: Rose chafer larvae live in compost.
+🪲 Rose Chafer: Rose chafers fly in sunny weather.
+🪲 Weevils: Weevils are among the largest animal families.
+🪲 Weevils: Weevils have long snouts.
+🪲 Weevils: Weevils include pests of grain.
+🪲 Weevils: Weevils can be colorful.
+🪲 Boll Weevil: Boll weevils devastated cotton farms in the American South.
+🪲 Boll Weevil: A monument to the boll weevil stands in Enterprise, Alabama.
+🪲 Boll Weevil: Boll weevils lay eggs in cotton buds.
+🪲 Boll Weevil: Boll weevils arrived from Mexico around 1892.
+🪲 Rice Weevil: Rice weevils lay eggs inside grains.
+🪲 Rice Weevil: Rice weevils are pests of stored food.
+🪲 Rice Weevil: Rice weevils can fly.
+🪲 Rice Weevil: Rice weevils are tiny.
+🪲 Diabolical Ironclad Beetle: Diabolical ironclad beetles can survive being run over by a car.
+🪲 Diabolical Ironclad Beetle: Diabolical ironclad beetles have super-tough shells.
+🪲 Diabolical Ironclad Beetle: Diabolical ironclad beetle shells inspired airplane joints.
+🪲 Diabolical Ironclad Beetle: Diabolical ironclad beetles can't fly.
+🪲 Lesser Stag Beetle: Lesser stag beetles have small jaws.
+🪲 Lesser Stag Beetle: Lesser stag beetle larvae eat rotting wood.
+🪲 Lesser Stag Beetle: Lesser stag beetles are black.
+🪲 Lesser Stag Beetle: Lesser stag beetles live in woodlands.
+🪲 Oil Beetles: Oil beetles release toxic oil.
+🪲 Oil Beetles: Oil beetle larvae ride bees to their nests.
+🪲 Oil Beetles: Oil beetles can't fly.
+🪲 Oil Beetles: Oil beetles are shiny blue-black.
+🪲 Soldier Beetles: Soldier beetles are red like old soldier uniforms.
+🪲 Soldier Beetles: Soldier beetles are called bloodsuckers but are harmless.
+🪲 Soldier Beetles: Soldier beetles eat aphids.
+🪲 Soldier Beetles: Soldier beetles visit flowers.
+🪲 Bess Beetles: Bess beetles squeak to communicate.
+🪲 Bess Beetles: Bess beetles live in family groups.
+🪲 Bess Beetles: Bess beetles eat rotting wood.
+🪲 Bess Beetles: Bess beetles have horns.
+🪲 Hide Beetles: Museums use hide beetles to clean skeletons.
+🪲 Hide Beetles: Hide beetles eat dried flesh.
+🪲 Hide Beetles: Hide beetle larvae are hairy.
+🪲 Hide Beetles: Hide beetles can damage museum specimens.
+🪲 Mealworm Beetle: Mealworms are the larvae of mealworm beetles.
+🪲 Mealworm Beetle: Mealworms can eat polystyrene.
+🪲 Mealworm Beetle: Mealworms are fed to pets.
+🪲 Mealworm Beetle: Mealworms are eaten by people.
+🪲 Common Furniture Beetle: Common furniture beetle larvae are called woodworm.
+🪲 Common Furniture Beetle: Furniture beetles leave tiny holes.
+🪲 Common Furniture Beetle: Furniture beetle larvae live in wood for years.
+🪲 Common Furniture Beetle: Furniture beetles are small.
+🪲 Deathwatch Beetle: Deathwatch beetles tap their heads on wood.
+🪲 Deathwatch Beetle: Deathwatch tapping was thought to predict death.
+🪲 Deathwatch Beetle: Deathwatch beetles damage old buildings.
+🪲 Deathwatch Beetle: Deathwatch beetles tapped inside Westminster Hall.
+🪲 Common Glow-worm: Female common glow-worms glow to attract males.
+🪲 Common Glow-worm: Female common glow-worms have no wings.
+🪲 Common Glow-worm: Common glow-worms are beetles.
+🪲 Common Glow-worm: Common glow-worm larvae eat snails.
+🪲 Railroad Worms: Railroad worms glow green along their sides and red on their heads.
+🪲 Railroad Worms: Railroad worms look like trains at night.
+🪲 Railroad Worms: Railroad worms are beetle larvae.
+🪲 Railroad Worms: Railroad worms eat millipedes.
+🪲 Ground Beetles: Ground beetles hunt at night.
+🪲 Ground Beetles: Ground beetles eat slugs.
+🪲 Ground Beetles: Ground beetles help farmers.
+🪲 Ground Beetles: Ground beetles run fast.
+🪲 Darkling Beetles: Darkling beetles live in deserts.
+🪲 Darkling Beetles: Darkling beetles do headstands.
+🪲 Darkling Beetles: Darkling beetles release stinky chemicals.
+🪲 Darkling Beetles: Darkling beetles include mealworm beetles.
+🪲 Water Scavenger Beetles: Water scavenger beetles carry air bubbles.
+🪲 Water Scavenger Beetles: Water scavenger beetles eat plants.
+🪲 Water Scavenger Beetles: Water scavenger beetles swim.
+🪲 Water Scavenger Beetles: Water scavenger beetles are black.
+🪲 Pleasing Fungus Beetles: Pleasing fungus beetles eat mushrooms.
+🪲 Pleasing Fungus Beetles: Pleasing fungus beetles are colorful.
+🪲 Pleasing Fungus Beetles: Pleasing fungus beetles are shiny.
+🪲 Pleasing Fungus Beetles: Pleasing fungus beetles live on logs.
+🪲 Bark Beetles: Bark beetles carve patterns under bark.
+🪲 Bark Beetles: Bark beetles carry fungi.
+🪲 Bark Beetles: Bark beetles kill trees.
+🪲 Bark Beetles: Bark beetles release chemicals to call others.
+🪲 Clown Beetles: Clown beetles eat fly larvae.
+🪲 Clown Beetles: Clown beetles are shiny.
+🪲 Clown Beetles: Clown beetles play dead.
+🪲 Clown Beetles: Clown beetles live in dung.
+🪲 Checkered Beetles: Checkered beetles eat bark beetles.
+🪲 Checkered Beetles: Checkered beetles are colorful.
+🪲 Checkered Beetles: Checkered beetles are hairy.
+🪲 Checkered Beetles: Checkered beetles visit flowers.
+🪲 Wheel Bug: Wheel bugs have a gear-like crest.
+🪲 Wheel Bug: Wheel bugs stab prey.
+🪲 Wheel Bug: Wheel bug bites are painful.
+🪲 Wheel Bug: Wheel bugs eat caterpillars.
+🪲 Kissing Bugs: Kissing bugs bite near people's mouths.
+🪲 Kissing Bugs: Kissing bugs spread Chagas disease.
+🪲 Kissing Bugs: Kissing bugs feed on blood.
+🪲 Kissing Bugs: Kissing bugs hide in cracks.
+🪲 Water Scorpions: Water scorpions breathe through tail snorkels.
+🪲 Water Scorpions: Water scorpions grab prey with front legs.
+🪲 Water Scorpions: Water scorpions aren't scorpions.
+🪲 Water Scorpions: Water scorpions live in ponds.
+🪲 Sea Skaters: Sea skaters are the only insects that live on the open ocean.
+🪲 Sea Skaters: Sea skaters lay eggs on floating objects.
+🪲 Sea Skaters: Sea skaters walk on water.
+🪲 Sea Skaters: Sea skaters are tiny.
+🦗 Double Drummer Cicada: Double drummer cicadas are among the loudest insects.
+🦗 Double Drummer Cicada: Double drummer cicadas can reach about 120 decibels.
+🦗 Double Drummer Cicada: Double drummer cicadas have drum-like sacs.
+🦗 Double Drummer Cicada: Double drummer cicadas live in Australia.
+🦗 Green Grocer Cicada: Green grocer cicadas are bright green.
+🦗 Green Grocer Cicada: Green grocer cicadas are among the loudest insects.
+🦗 Green Grocer Cicada: Green grocer cicadas come in color forms called yellow Monday and blue moon.
+🦗 Green Grocer Cicada: Green grocer cicadas live underground for years.
+🦗 Annual Cicadas: Annual cicadas appear every summer.
+🦗 Annual Cicadas: Annual cicadas are called dog-day cicadas.
+🦗 Annual Cicadas: Annual cicadas are green and black.
+🦗 Annual Cicadas: Annual cicadas buzz loudly.
+🦗 Leafhoppers: Leafhoppers flick tiny balls of brochosomes over their bodies.
+🦗 Leafhoppers: Leafhoppers feed on sap.
+🦗 Leafhoppers: Leafhoppers jump.
+🦗 Leafhoppers: Leafhoppers spread plant diseases.
+🦗 Planthoppers: Planthopper nymphs have gears on their legs.
+🦗 Planthoppers: Planthoppers jump very fast.
+🦗 Planthoppers: Planthopper nymphs have waxy tails.
+🦗 Planthoppers: Planthoppers feed on sap.
+🪲 Mealybugs: Mealybugs are covered in white wax.
+🪲 Mealybugs: Mealybugs feed on sap.
+🪲 Mealybugs: Mealybugs are pests.
+🪲 Mealybugs: Mealybugs are eaten by ladybirds.
+🦟 Whiteflies: Whiteflies are tiny white insects.
+🦟 Whiteflies: Whiteflies feed on leaves.
+🦟 Whiteflies: Whiteflies spread plant viruses.
+🦟 Whiteflies: Whiteflies live on leaf undersides.
+🦟 Psyllids: Psyllids are jumping plant lice.
+🦟 Psyllids: Some psyllid nymphs make sugary covers called lerps.
+🦟 Psyllids: Aboriginal Australians ate lerps.
+🦟 Psyllids: Psyllids spread citrus disease.
+🦗 European Field Cricket: European field crickets were nearly extinct in Britain.
+🦗 European Field Cricket: European field crickets sing from burrows.
+🦗 European Field Cricket: European field crickets are black.
+🦗 European Field Cricket: European field crickets have been reintroduced.
+🦗 House Cricket: House crickets are kept as pet food.
+🦗 House Cricket: House crickets chirp at night.
+🦗 House Cricket: House crickets are farmed for human food.
+🦗 House Cricket: House crickets were kept for good luck in China.
+🦗 Snowy Tree Cricket: Snowy tree crickets chirp faster when warm.
+🦗 Snowy Tree Cricket: Count snowy tree cricket chirps in 13 seconds and add 40 to get Fahrenheit.
+🦗 Snowy Tree Cricket: Snowy tree crickets are pale green.
+🦗 Snowy Tree Cricket: Snowy tree crickets sing in unison.
+🦗 Cave Crickets: Cave crickets have very long legs.
+🦗 Cave Crickets: Cave crickets can't chirp.
+🦗 Cave Crickets: Cave crickets live in caves.
+🦗 Cave Crickets: Cave crickets jump at threats.
+🦗 Tree Wētā: Tree wētā live in tree holes.
+🦗 Tree Wētā: Male tree wētā have huge heads.
+🦗 Tree Wētā: Tree wētā hiss.
+🦗 Tree Wētā: Tree wētā eat leaves.
+🦗 Great Green Bush-cricket: Great green bush-crickets are bright green.
+🦗 Great Green Bush-cricket: Great green bush-crickets can bite.
+🦗 Great Green Bush-cricket: Great green bush-crickets sing loudly.
+🦗 Great Green Bush-cricket: Great green bush-crickets are large.
+🦗 Oblong-winged Katydid: Some oblong-winged katydids are pink.
+🦗 Oblong-winged Katydid: Pink katydids are caused by a rare gene.
+🦗 Oblong-winged Katydid: Oblong-winged katydids are usually green.
+🦗 Oblong-winged Katydid: Oblong-winged katydids look like leaves.
+🦗 Peacock Katydid: Peacock katydids flash eyespots.
+🦗 Peacock Katydid: Peacock katydids look like dead leaves.
+🦗 Peacock Katydid: Peacock katydids hiss.
+🦗 Peacock Katydid: Peacock katydids live in rainforests.
+🦗 True Katydids: True katydids look like leaves.
+🦗 True Katydids: True katydids sing "katy-did."
+🦗 True Katydids: True katydids live high in trees.
+🦗 True Katydids: True katydids are green.
+🦗 Migratory Locust: Migratory locusts form swarms.
+🦗 Migratory Locust: Migratory locusts change color in swarms.
+🦗 Migratory Locust: Migratory locusts eat crops.
+🦗 Migratory Locust: Migratory locusts are widespread.
+🦗 Rocky Mountain Locust: A Rocky Mountain locust swarm in 1875 may have covered about 510,000 square kilometers.
+🦗 Rocky Mountain Locust: Rocky Mountain locusts went extinct around 1902.
+🦗 Rocky Mountain Locust: Rocky Mountain locusts are preserved in glaciers.
+🦗 Pygmy Grasshoppers: Pygmy grasshoppers swim.
+🦗 Pygmy Grasshoppers: Pygmy grasshoppers eat algae.
+🦗 Pygmy Grasshoppers: Pygmy grasshoppers are small.
+🦗 Pygmy Grasshoppers: Pygmy grasshoppers live near water.
+🦗 Monkey Grasshoppers: Monkey grasshoppers sit with legs spread.
+🦗 Monkey Grasshoppers: Monkey grasshoppers are colorful.
+🦗 Monkey Grasshoppers: Monkey grasshoppers have short antennae.
+🦗 Monkey Grasshoppers: Monkey grasshoppers live in rainforests.
+🦗 Giant Prickly Stick Insect: Giant prickly stick insects curl their tails like scorpions.
+🦗 Giant Prickly Stick Insect: Giant prickly stick insect eggs are carried by ants.
+🦗 Giant Prickly Stick Insect: Giant prickly stick insects are spiny.
+🦗 Giant Prickly Stick Insect: Females can lay eggs without males.
+🦗 Lord Howe Island Stick Insect: Lord Howe Island stick insects were thought extinct for about 80 years.
+🦗 Lord Howe Island Stick Insect: Lord Howe Island stick insects were found on Ball's Pyramid in 2001.
+🦗 Lord Howe Island Stick Insect: Lord Howe Island stick insects are nicknamed "tree lobsters."
+🦗 Lord Howe Island Stick Insect: Lord Howe Island stick insect pairs sleep together.
+🦗 Chan's Megastick: Chan's megastick is one of the longest insects, about 57 centimeters.
+🦗 Chan's Megastick: Chan's megastick lives in Borneo.
+🦗 Chan's Megastick: Chan's megastick was described in 2008.
+🦗 Chan's Megastick: Chan's megastick is a stick insect.
+🦗 Jungle Nymph: Jungle nymphs are among the heaviest insects.
+🦗 Jungle Nymph: Female jungle nymphs are bright green.
+🦗 Jungle Nymph: Jungle nymphs hiss.
+🦗 Jungle Nymph: Jungle nymphs kick with spiny legs.
+🦗 Conehead Mantis: Conehead mantises have tall head cones.
+🦗 Conehead Mantis: Male conehead mantises have feathery antennae.
+🦗 Conehead Mantis: Conehead mantises sway.
+🦗 Conehead Mantis: Conehead mantises live in dry areas.
+🦗 Spiny Flower Mantis: Spiny flower mantises have spiral eyespots.
+🦗 Spiny Flower Mantis: Spiny flower mantises look like flowers.
+🦗 Spiny Flower Mantis: Spiny flower mantises catch flies.
+🦗 Spiny Flower Mantis: Spiny flower mantises are small.
+🦗 Giant Asian Mantis: Giant Asian mantises are large.
+🦗 Giant Asian Mantis: Giant Asian mantises catch lizards.
+🦗 Giant Asian Mantis: Giant Asian mantises are green.
+🦗 Giant Asian Mantis: Giant Asian mantises are kept as pets.
+🦗 Carolina Mantis: Carolina mantises are South Carolina's state insect.
+🦗 Carolina Mantis: Carolina mantises are gray or green.
+🦗 Carolina Mantis: Carolina mantises are native.
+🦗 Carolina Mantis: Carolina mantises lay egg cases.
+🪳 Madagascar Hissing Cockroach: Madagascar hissing cockroaches hiss by pushing air through breathing holes.
+🪳 Madagascar Hissing Cockroach: Madagascar hissing cockroaches can't fly.
+🪳 Madagascar Hissing Cockroach: Madagascar hissing cockroaches are popular pets.
+🪳 Madagascar Hissing Cockroach: Male Madagascar hissing cockroaches have horns.
+🪳 American Cockroach: American cockroaches can run about 50 body lengths a second.
+🪳 American Cockroach: American cockroaches came from Africa.
+🪳 American Cockroach: American cockroaches can fly.
+🪳 American Cockroach: American cockroaches live in sewers.
+🪳 German Cockroach: German cockroaches came from Southeast Asia.
+🪳 German Cockroach: German cockroaches are pests worldwide.
+🪳 German Cockroach: German cockroaches resist pesticides.
+🪳 German Cockroach: German cockroaches are small.
+🪳 Giant Burrowing Cockroach: Giant burrowing cockroaches are the heaviest cockroaches.
+🪳 Giant Burrowing Cockroach: Giant burrowing cockroaches dig deep burrows.
+🪳 Giant Burrowing Cockroach: Giant burrowing cockroaches eat leaves.
+🪳 Giant Burrowing Cockroach: Giant burrowing cockroaches are kept as pets.
+🪲 Dampwood Termites: Dampwood termites live in wet wood.
+🪲 Dampwood Termites: Dampwood termites are large termites.
+🪲 Dampwood Termites: Dampwood termites don't need soil.
+🪲 Dampwood Termites: Dampwood termites swarm at dusk.
+🪲 Cathedral Termites: Cathedral termite mounds can be over 5 meters tall.
+🪲 Cathedral Termites: Cathedral termites live in northern Australia.
+🪲 Cathedral Termites: Cathedral termite mounds are made of soil and saliva.
+🪲 Cathedral Termites: Cathedral termites eat grass.
+🪲 Magnetic Termites: Magnetic termites build thin mounds that point north-south.
+🪲 Magnetic Termites: Magnetic termite mounds stay cool.
+🪲 Magnetic Termites: Magnetic termites live in Litchfield National Park.
+🪲 Magnetic Termites: Magnetic termite mounds look like tombstones.
+🪲 Fungus-growing Termites: Fungus-growing termites farm fungus.
+🪲 Fungus-growing Termites: Fungus-growing termite mounds have air conditioning.
+🪲 Fungus-growing Termites: Fungus-growing termite queens lay thousands of eggs a day.
+🪲 Fungus-growing Termites: Fungus-growing termites inspired building designs.
+🐝 Common Wasp: Common wasps build paper nests.
+🐝 Common Wasp: Common wasps are invasive in New Zealand.
+🐝 Common Wasp: Common wasps eat sugar in late summer.
+🐝 Common Wasp: Common wasps help control pests.
+🐝 Black-and-yellow Mud Dauber: Mud daubers build nests from mud.
+🐝 Black-and-yellow Mud Dauber: Mud daubers fill nests with spiders.
+🐝 Black-and-yellow Mud Dauber: Mud daubers rarely sting.
+🐝 Black-and-yellow Mud Dauber: Mud daubers have thin waists.
+🐝 Eastern Cicada Killer: Eastern cicada killers hunt cicadas.
+🐝 Eastern Cicada Killer: Eastern cicada killers are large wasps.
+🐝 Eastern Cicada Killer: Eastern cicada killers dig burrows.
+🐝 Eastern Cicada Killer: Eastern cicada killers rarely sting.
+🐝 Bald-faced Hornet: Bald-faced hornets are actually yellowjackets.
+🐝 Bald-faced Hornet: Bald-faced hornets build large paper nests.
+🐝 Bald-faced Hornet: Bald-faced hornets are black and white.
+🐝 Bald-faced Hornet: Bald-faced hornets defend nests aggressively.
+🐝 European Beewolf: European beewolves hunt honeybees.
+🐝 European Beewolf: European beewolves keep antibiotic bacteria.
+🐝 European Beewolf: European beewolves dig burrows.
+🐝 European Beewolf: European beewolves are solitary.
+🐝 Sawflies: Sawflies are wasps without narrow waists.
+🐝 Sawflies: Sawfly larvae look like caterpillars.
+🐝 Sawflies: Sawflies saw into plants to lay eggs.
+🐝 Sawflies: Sawflies don't sting.
+🐝 Gall Wasps: Gall wasps cause plants to grow galls.
+🐝 Gall Wasps: Oak galls were used to make ink.
+🐝 Gall Wasps: Gall wasp larvae live inside galls.
+🐝 Gall Wasps: Gall wasps are tiny.
+🐝 Fairyflies: Fairyflies are among the smallest insects.
+🐝 Fairyflies: Some fairyflies are smaller than single-celled amoebas.
+🐝 Fairyflies: Fairyflies have feathery wings.
+🐝 Fairyflies: Fairyflies lay eggs in other insects' eggs.
+🐝 Squash Bees: Squash bees pollinate squash and pumpkins.
+🐝 Squash Bees: Squash bees fly at dawn.
+🐝 Squash Bees: Male squash bees sleep in flowers.
+🐝 Squash Bees: Squash bees spread with farming.
+🐝 Leafcutter Bees: Leafcutter bees cut circles from leaves.
+🐝 Leafcutter Bees: Leafcutter bees line nests with leaves.
+🐝 Leafcutter Bees: Leafcutter bees pollinate alfalfa.
+🐝 Leafcutter Bees: Leafcutter bees carry pollen on their bellies.
+🐝 Nomad Bees: Nomad bees lay eggs in other bees' nests.
+🐝 Nomad Bees: Nomad bees look like wasps.
+🐝 Nomad Bees: Nomad bees don't collect pollen.
+🐝 Nomad Bees: Nomad bees are colorful.
+🐝 Giant Honey Bee: Giant honey bees build single combs in the open.
+🐝 Giant Honey Bee: Giant honey bees make shimmering waves to scare hornets.
+🐝 Giant Honey Bee: Giant honey bees are aggressive.
+🐝 Giant Honey Bee: Giant honey bee honey is collected by honey hunters.
+🐝 Eastern Honey Bee: Eastern honey bees cook hornets by surrounding them.
+🐝 Eastern Honey Bee: Eastern honey bees resist varroa mites.
+🐝 Eastern Honey Bee: Eastern honey bees are smaller than western honey bees.
+🐝 Eastern Honey Bee: Eastern honey bees are kept in Asia.
+🐝 Africanized Honey Bee: Africanized honey bees escaped from a Brazilian lab in 1957.
+🐝 Africanized Honey Bee: Africanized honey bees are called killer bees.
+🐝 Africanized Honey Bee: Africanized honey bees chase threats far.
+🐝 Africanized Honey Bee: Africanized honey bees spread across the Americas.
+🐜 Red Wood Ant: Red wood ants build large mounds of pine needles.
+🐜 Red Wood Ant: Red wood ants spray formic acid.
+🐜 Red Wood Ant: Red wood ants farm aphids.
+🐜 Red Wood Ant: Red wood ant colonies can have many queens.
+🐜 Amazon Ants: Amazon ants raid other ant nests for pupae.
+🐜 Amazon Ants: Amazon ants can't feed themselves.
+🐜 Amazon Ants: Amazon ants rely on captured workers.
+🐜 Amazon Ants: Amazon ants have sickle-shaped jaws.
+🐜 Dracula Ants: Dracula ants have the fastest known animal movement, snapping jaws at about 320 km/h.
+🐜 Dracula Ants: Dracula ants drink the blood of their larvae.
+🐜 Dracula Ants: Dracula ants live underground.
+🐜 Dracula Ants: Dracula ants live in Madagascar.
+🐜 Giant Amazonian Ants: Giant Amazonian ants are among the largest ants.
+🐜 Giant Amazonian Ants: Giant Amazonian ants have no queens.
+🐜 Giant Amazonian Ants: Giant Amazonian ants sting painfully.
+🐜 Giant Amazonian Ants: Giant Amazonian ants are about 3 centimeters long.
+🐜 Yellow Crazy Ant: Yellow crazy ants killed millions of red crabs on Christmas Island.
+🐜 Yellow Crazy Ant: Yellow crazy ants move erratically.
+🐜 Yellow Crazy Ant: Yellow crazy ants spray acid.
+🐜 Yellow Crazy Ant: Yellow crazy ants form supercolonies.
+🐜 Harvester Ants: Harvester ants collect seeds.
+🐜 Harvester Ants: Harvester ants have the most toxic insect venom known.
+🐜 Harvester Ants: Harvester ants clear areas around nests.
+🐜 Harvester Ants: Harvester ants have beards of hairs.
+🐜 Green-head Ant: Green-head ants are shiny green.
+🐜 Green-head Ant: Green-head ants sting.
+🐜 Green-head Ant: Green-head ants are common in Australia.
+🐜 Green-head Ant: Green-head ants eat insects.
+🐜 Bulldog Ants: Bulldog ants have big eyes.
+🐜 Bulldog Ants: Bulldog ants sting and bite.
+🐜 Bulldog Ants: Bulldog ants are among the most dangerous ants.
+🐜 Bulldog Ants: Bulldog ants live in Australia.
+🐜 Black Garden Ant: Black garden ant queens can live 29 years.
+🐜 Black Garden Ant: Black garden ants swarm on "flying ant day."
+🐜 Black Garden Ant: Black garden ants farm aphids.
+🐜 Black Garden Ant: Black garden ants are common in gardens.
+🦋 Mocker Swallowtail: Female mocker swallowtails mimic several toxic butterflies.
+🦋 Mocker Swallowtail: Male mocker swallowtails are yellow.
+🦋 Mocker Swallowtail: Mocker swallowtails have many female forms.
+🦋 Mocker Swallowtail: Mocker swallowtails are a classic example of mimicry.
