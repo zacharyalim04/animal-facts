@@ -261,6 +261,7 @@
 🐒 Ring-tailed Lemur: A ring-tailed lemur's tail has about 13 black and white rings and is longer than its body.
 🐾 Fossa: The fossa is Madagascar's largest native predator.
 🦊 Fennec Fox: Fennec foxes have furry feet that protect them from hot sand.
+🐾 Pangolins: Pangolins are the only mammals covered in scales.
 🐾 Pangolins: Pangolins are believed to be among the most heavily trafficked mammals in the world.
 🐈 Serval: Servals have the longest legs relative to body size of any cat.
 🐒 Gelada: Geladas have a bright red patch of bare skin on their chests, sometimes called the "bleeding heart."
@@ -1010,6 +1011,7 @@
 🦌 Reindeer: Reindeer have hollow hairs that trap air for insulation.
 🦌 Reindeer: Male reindeer shed their antlers in early winter, while females keep theirs until spring.
 🦌 Reindeer: Reindeer calves can run within about 90 minutes of being born.
+🐒 Barbary Macaque: Gibraltar's macaques are thought to have been brought there by people.
 🐒 Barbary Macaque: Male Barbary macaques carry infants to make peace with other males.
 🐾 Pine Marten: Pine martens have a creamy yellow patch, called a bib, on their throats.
 🦦 Eurasian Otter: Eurasian otter numbers have recovered in Britain since harmful pesticides were banned.
@@ -1369,6 +1371,7 @@
 🪶 Crested Auklet: Crested auklets smell like tangerines.
 🪶 Marbled Murrelet: Marbled murrelets are seabirds that nest high in old-growth forest trees.
 🪶 Sanderling: Sanderlings run back and forth with the waves on sandy beaches.
+🪶 Ruddy Turnstone: Ruddy turnstones flip over stones and seaweed to find food.
 🪶 Ruddy Turnstone: Ruddy turnstones breed in the Arctic and winter on coasts around the world.
 🪶 Black-winged Stilt: Black-winged stilts feed in shallow water.
 🪶 Eurasian Oystercatcher: Some oystercatchers hammer shells open, while others stab and cut the muscle.
@@ -1378,6 +1381,7 @@
 🪶 Common Snipe: Common snipes make a "drumming" sound with their outer tail feathers during display dives.
 🐦 Greater Sage-Grouse: Greater sage-grouse eat almost nothing but sagebrush leaves in winter.
 🐦 Greater Prairie-Chicken: Greater prairie-chickens raise long neck feathers like horns during displays.
+🐦 Common Pheasant: Tens of millions of pheasants are released each year in the United Kingdom.
 🐦 Golden Pheasant: Male golden pheasants have golden crests, red bodies, and orange capes.
 🐦 Golden Pheasant: Golden pheasants spread their striped capes over their faces when displaying.
 🐦 Golden Pheasant: Golden pheasants are native to mountain forests of western China.
@@ -1390,6 +1394,7 @@
 🕊️ Victoria Crowned Pigeon: Victoria crowned pigeons live on the forest floor of New Guinea.
 🕊️ Nicobar Pigeon: Nicobar pigeons are the closest living relatives of the extinct dodo.
 🕊️ Nicobar Pigeon: Nicobar pigeons have a hackle of long neck feathers.
+🕊️ Passenger Pigeon: Passenger pigeon flocks could take days to pass overhead.
 🕊️ Pink Pigeon: Pink pigeons have a pale pink head and body.
 🦜 Monk Parakeet: Monk parakeet nests can be huge, with separate rooms for several pairs.
 🦜 Rose-ringed Parakeet: Rose-ringed parakeets are the most widely introduced parrot in the world.
@@ -1618,6 +1623,7 @@
 🐟 Mummichog: Mummichogs can survive out of water for hours.
 🐟 Burbot: Burbot have a single whisker on their chins.
 🐙 Glass Octopus: Glass octopuses are almost completely see-through.
+🐙 Argonaut: Female argonauts make paper-thin shells to hold their eggs.
 🐙 Seven-arm Octopus: Seven-arm octopuses have jelly-like bodies.
 🦑 Bigfin Reef Squid: Bigfin reef squid grow fast.
 🦑 Bigfin Squids: Bigfin squids live in deep water.
@@ -1633,6 +1639,7 @@
 🦐 Sexy Shrimp: Sexy shrimp wave their tails up and down.
 🦐 Tongue-eating Louse: The fish uses the louse as its tongue.
 🦀 Atlantic Blue Crab: Female blue crabs have red claw tips.
+🦀 Dungeness Crab: Dungeness crabs are named after a town in Washington.
 🦀 Dungeness Crab: Dungeness crabs bury in sand.
 🦀 Snow Crab: Billions of snow crabs disappeared from the Bering Sea after a marine heat wave.
 🦀 Ghost Crabs: Ghost crabs have eyes on tall stalks.
@@ -1695,6 +1702,7 @@
 🦗 Wandering Glider: Wandering gliders are also called globe skimmers.
 🦗 Emperor Dragonfly: Emperor dragonflies are among the largest dragonflies in Europe.
 🦗 Chinese Mantis: Chinese mantises lay eggs in foam cases.
+🦗 Peanut-headed Lanternfly: Peanut-headed lanternflies have heads shaped like peanuts.
 🦗 Peanut-headed Lanternfly: Peanut-headed lanternfly heads may look like lizard heads.
 🦗 Peanut-headed Lanternfly: Peanut-headed lanternflies flash eyespots.
 🦗 Thorn Bug: Thorn bugs feed on plant sap.
@@ -1819,6 +1827,7 @@
 🐧 Kumimanu: Kumimanu is the heaviest penguin known.
 🐦 American Bittern: American bitterns are nicknamed "thunder-pumpers."
 🦩 Greater Flamingo: Greater flamingos are the largest flamingos.
+🐦 Great Bustard: Great bustards were reintroduced to England's Salisbury Plain.
 🦢 Whooper Swan: Whooper swans have trumpet-like calls.
 🦢 Whooper Swan: Whooper swans migrate from Iceland to Britain and Ireland.
 🦢 Brant: Brant geese breed in the high Arctic.
@@ -1994,6 +2003,7 @@
 🐝 European Beewolf: European beewolves hunt honeybees.
 🐝 Sawflies: Sawflies saw into plants to lay eggs.
 🐝 Squash Bees: Squash bees spread with farming.
+🐝 Eastern Honey Bee: Eastern honey bees are smaller than western honey bees.
 🐜 Red Wood Ant: Red wood ants farm aphids.
 🐜 Amazon Ants: Amazon ants can't feed themselves.
 🐜 Giant Amazonian Ants: Giant Amazonian ants sting painfully.
@@ -2073,6 +2083,7 @@
 🐭 Garden Dormouse: Garden dormice have tufted tails.
 🐭 African Dormouse: African dormice live in trees.
 🐭 Wood Mouse: Wood mice store seeds.
+🐭 Wood Mouse: Wood mice can shed their tail skin.
 🐭 Yellow-necked Mouse: Yellow-necked mice climb trees.
 🐭 Yellow-necked Mouse: Yellow-necked mice enter houses in winter.
 🐭 Deer Mouse: Deer mice have white bellies.
@@ -2111,6 +2122,7 @@
 🐚 Tiger Cowrie: Tiger cowries cover their shells with their mantle.
 🐚 Goose Barnacle: Goose barnacles are eaten in Spain.
 ⭐ Blue Linckia: Blue linckias are bright blue.
+⭐ Blue Linckia: Blue linckias can regrow from one arm.
 🥒 Leopard Sea Cucumber: Leopard sea cucumbers live on reefs.
 🪼 Spotted Lagoon Jelly: Spotted lagoon jellies grow algae inside them.
 🪼 Atlantic Sea Nettle: Atlantic sea nettles sting.
@@ -2154,3 +2166,20 @@
 🐦 Red-legged Honeycreeper: Male red-legged honeycreepers are blue.
 🐦 Bananaquit: Bananaquits drink sugar water.
 🐦 Blackburnian Warbler: Blackburnian warblers have orange throats.
+🦆 Little Grebe: Little grebes are called dabchicks.
+🦆 Red-throated Loon: Red-throated loons fly to sea to fish.
+🐦 Southern Giant Petrel: Some southern giant petrels are white.
+🐦 Masked Booby: Masked boobies have black masks.
+🐦 Striated Heron: Striated herons crouch.
+🐦 Striated Heron: Striated herons live in mangroves.
+🐦 Little Bittern: Little bitterns are tiny herons.
+🐦 White Ibis: White ibises are common in Florida.
+🦆 Red-breasted Goose: Red-breasted geese nest near falcons.
+🦆 Red-breasted Goose: Red-breasted geese are vulnerable.
+🦆 Common Shelduck: Common shelduck chicks gather in crèches.
+🦆 Common Goldeneye: Common goldeneye wings whistle.
+🦆 Common Goldeneye: Common goldeneyes throw their heads back to court.
+🦆 Smew: Smews dive for fish.
+🦆 Ruddy Duck: Male ruddy ducks have blue bills.
+🦆 Musk Duck: A musk duck named Ripper copied the words "you bloody fool."
+🦆 Whistling Duck: Whistling ducks perch in trees.

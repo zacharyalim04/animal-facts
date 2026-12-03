@@ -1,0 +1,37 @@
+# New birds (batch x24): Name | Scientific name | rank | meaning
+Little Grebe | Tachybaptus ruficollis | | Greek tachys "fast" + bapto "dip"; Latin "red-necked".
+Pied-billed Grebe | Podilymbus podiceps | | Podiceps + Colymbus.
+Red-throated Loon | Gavia stellata | | Latin gavia "seabird"; "starry".
+Short-tailed Shearwater | Ardenna tenuirostris | | Latin "slender-billed".
+European Storm Petrel | Hydrobates pelagicus | | Greek hydor "water" + bates "walker".
+Southern Giant Petrel | Macronectes giganteus | | Greek makros "large" + nektes "swimmer".
+Light-mantled Albatross | Phoebetria palpebrata | | Greek phoibetria "prophetess"; Latin "eyelid".
+White-tailed Tropicbird | Phaethon lepturus | | Greek "slender tail".
+Masked Booby | Sula dactylatra | | Norse sula "gannet"; Greek "finger".
+European Shag | Gulosus aristotelis | | Latin "gluttonous"; honors Aristotle.
+Snowy Egret | Egretta thula | | Mapuche thula.
+Striated Heron | Butorides striata | | Latin "striped".
+Purple Heron | Ardea purpurea | | Latin "purple".
+Tricolored Heron | Egretta tricolor | | "three-colored".
+Reddish Egret | Egretta rufescens | | Latin "reddish".
+Goliath Heron | Ardea goliath | | Biblical Goliath.
+Little Bittern | Ixobrychus minutus | | Greek ixos "reed" + brychomai "roar"; Latin "tiny".
+Painted Stork | Mycteria leucocephala | | Greek "white-headed".
+Asian Openbill | Anastomus oscitans | | Greek "mouth-opening"; Latin "gaping".
+White Ibis | Eudocimus albus | | Greek eudokimos "famous"; Latin "white".
+Hadada Ibis | Bostrychia hagedash | | Greek bostrychos "curl".
+Chilean Flamingo | Phoenicopterus chilensis | | "of Chile".
+Tundra Swan | Cygnus columbianus | | "of the Columbia River".
+Red-breasted Goose | Branta ruficollis | | Latin "red-necked".
+Common Shelduck | Tadorna tadorna | | French tadorne.
+Eurasian Teal | Anas crecca | | Swedish krecka, its call.
+Eurasian Wigeon | Mareca penelope | | Greek Penelope.
+Garganey | Spatula querquedula | | Latin "teal".
+Canvasback | Aythya valisineria | | Greek aithyia "seabird"; wild celery.
+Tufted Duck | Aythya fuligula | | Latin "sooty-throated".
+Bufflehead | Bucephala albeola | | Greek "bull-headed"; Latin "white".
+Common Goldeneye | Bucephala clangula | | Latin "noisy".
+Smew | Mergellus albellus | | Latin "little diver"; "white".
+Ruddy Duck | Oxyura jamaicensis | | Greek oxys "sharp" + oura "tail".
+Musk Duck | Biziura lobata | | Latin "lobed".
+Whistling Duck | Dendrocygna | genus | Greek dendron "tree" + kyknos "swan".

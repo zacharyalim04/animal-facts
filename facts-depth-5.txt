@@ -237,6 +237,7 @@
 🦑 Vampire Squid: Vampire squid can turn themselves inside out, wrapping their webbed arms over their bodies.
 🐚 Chambered Nautilus: Nautiluses can have around 90 tentacles, which have no suckers.
 🦐 Mantis Shrimp: Mantis shrimp have up to 16 types of color receptors, compared with our three.
+🦐 Mantis Shrimp: A mantis shrimp's strike creates bubbles that collapse with a flash of light and heat.
 🦐 Pistol Shrimp: Pistol shrimp snap their claws so fast they create a bubble that pops with a loud bang.
 🦐 Pistol Shrimp: Pistol shrimp colonies are so noisy they can interfere with submarine sonar.
 🦀 Coconut Crab: The coconut crab is the largest land invertebrate, with legs spanning about a meter.
@@ -367,6 +368,7 @@
 🐜 Numbat: Numbats eat up to about 20,000 termites a day.
 🐜 Numbat: Numbats are one of the few marsupials active only during the day.
 🦘 Tree Kangaroos: Tree kangaroos live high in rainforest trees and can jump down from about 18 meters without getting hurt.
+🦘 Tree Kangaroos: Unlike their ground-dwelling cousins, tree kangaroos can walk backward and move their legs independently.
 🐾 Cuscuses: Cuscuses are slow-moving marsupials with grasping tails, living in rainforest trees.
 🐋 Blue Whale: Blue whales eat mainly krill, and an adult can eat up to about 3.6 tonnes in a day.
 🐋 Blue Whale: Blue whales filter food through baleen plates made of keratin, like fingernails.
@@ -380,6 +382,7 @@
 🐋 Bowhead Whale: Bowheads have the thickest blubber of any animal, up to about 50 centimeters.
 🐬 Vaquita: The vaquita is the world's most endangered marine mammal; 2025 surveys found only about 7 to 10 left.
 🐬 Vaquita: Vaquitas are the smallest porpoises, about 1.5 meters long.
+🐬 Amazon River Dolphin: Botos can bend their necks and swim through flooded forests, weaving between trees.
 🐾 West Indian Manatee: Manatees can't survive in water colder than about 20°C for long periods.
 🐾 Dugong: Dugongs can live around 70 years.
 🦭 Steller Sea Lion: Steller sea lions are the largest sea lions; males can weigh about 1,000 kilograms.
@@ -1084,6 +1087,7 @@
 🐕 Black-backed Jackal: Black-backed jackals eat rodents, insects, fruit, and carrion.
 🐺 African Golden Wolf: The African golden wolf was long thought to be a jackal until DNA studies in 2015 showed it was a separate species.
 🐺 African Golden Wolf: African golden wolves eat rodents, insects, birds, and fruit.
+🐾 Common Genet: Common genets can squeeze through any gap their heads fit through.
 🐾 Banded Mongoose: Banded mongooses live in groups of about 20 to 40.
 🐾 Banded Mongoose: Banded mongooses smash hard eggs and millipedes by throwing them against rocks.
 🐾 Dwarf Mongoose: Dwarf mongooses are the smallest carnivores in Africa.
@@ -1206,10 +1210,12 @@
 🦥 Hoffmann's Two-toed Sloth: Two-toed sloths have only five to seven neck vertebrae, while most mammals have seven.
 🐀 Degu: Degus are among the few rodents active during the day.
 🐀 Degu: Degus can see ultraviolet light.
+🦔 Brazilian Porcupine: Brazilian porcupines have prehensile tails that they wrap around branches.
 🐀 Pacarana: The pacarana is a large, slow-moving rodent that can weigh about 15 kilograms.
 🐀 Pacarana: Pacarana means "false paca" in Tupi.
 🐀 Pacarana: Pacaranas are the only living member of their rodent family.
 🐒 Northern Muriqui: Northern muriquis are critically endangered, with fewer than 1,000 left.
+🐒 Night Monkeys: Night monkeys are the only truly nocturnal monkeys.
 🐒 White-faced Saki: White-faced sakis can leap about 10 meters between trees.
 🐒 Cotton-top Tamarin: Cotton-top tamarins are critically endangered.
 🐒 Cotton-top Tamarin: Cotton-top tamarins have more than 30 different calls.
@@ -1458,6 +1464,7 @@
 🐦 Huia: The last confirmed sighting of a huia was in 1907.
 🐦 Huia: A single huia feather sold for a record price at auction in 2010.
 🐦 New Zealand Bellbird: Captain Cook's naturalist Joseph Banks described the bellbird's song as the most melodious wild music he had ever heard.
+🐦 Weka: Weka are flightless rails found only in New Zealand.
 🐍 Black-necked Spitting Cobra: Black-necked spitting cobras can spray venom accurately at a target's eyes from about 2–3 meters away.
 🐍 Black-necked Spitting Cobra: Spitting cobras squeeze muscles around their venom glands to force venom out of forward-facing holes in their fangs.
 🐍 Indian Cobra: Indian cobras have long been used by snake charmers, though the snakes are deaf to the flute's tune and follow its movement instead.
@@ -1606,6 +1613,7 @@
 🐟 Wels Catfish: Wels catfish can reach about 2.7 meters long.
 🐟 Channel Catfish: Channel catfish feed at night.
 🐟 Elephantnose Fish: Elephantnose fish use electric fields to sense their surroundings.
+🐟 Yellow Perch: Yellow perch are common in the Great Lakes.
 🐟 Common Bream: Common bream have deep, flat bodies.
 🐟 Koi: Koi can live over 50 years.
 🐟 Koi: A koi named Hanako reportedly lived about 226 years.
@@ -1652,12 +1660,14 @@
 🦀 Ghost Crabs: Ghost crabs can run at about 4 meters per second.
 🦀 European Green Crab: European green crabs are one of the world's worst invasive species.
 🦞 European Lobster: European lobsters can live over 50 years.
+🦞 Reef Lobsters: Reef lobsters are small and colorful.
 🪱 Feather Duster Worms: Feather duster worms have feathery crowns.
 🪱 Pompeii Worm: Pompeii worms live on hydrothermal vents.
 🪱 Pompeii Worm: Pompeii worms can survive temperatures up to about 80°C at their tails.
 🪱 Pompeii Worm: Pompeii worms have bacteria on their backs.
 🪱 Lugworm: Lugworm blood can carry about 40 times more oxygen than human blood.
 🪱 Acorn Worms: Acorn worms are distant relatives of vertebrates.
+🪼 Atolla Jellyfish: Atolla jellyfish are red.
 🪼 Mauve Stinger: Mauve stingers wiped out a salmon farm in Northern Ireland in 2007.
 🪼 Crystal Jelly: Green fluorescent protein from crystal jellies won a Nobel Prize in 2008.
 🪼 Golden Jellyfish: Golden jellyfish have algae inside them.
@@ -1718,12 +1728,14 @@
 🪲 Click Beetles: Click beetle larvae are called wireworms.
 🪲 Rove Beetles: Some rove beetles release toxins that burn skin.
 🪲 Golden Tortoise Beetle: Golden tortoise beetle larvae cover themselves with their own droppings.
+🪲 Violin Beetle: Violin beetles spray acid.
 🪲 Emerald Ash Borer: Emerald ash borer larvae tunnel under bark.
 🪲 Emerald Ash Borer: Emerald ash borers arrived from Asia.
 🦗 Wandering Glider: Wandering gliders make the longest migration of any insect, about 18,000 kilometers across the Indian Ocean.
 🦗 Helicopter Damselflies: Helicopter damselflies have wingspans up to about 19 centimeters.
 🦗 Chinese Mantis: Chinese mantises were introduced to the United States in 1896.
 🦗 Giant Wētā: A giant wētā was once recorded weighing about 71 grams.
+🦗 Painted Grasshopper: Painted grasshoppers live in deserts and grasslands.
 🦗 Mormon Cricket: A statue in Salt Lake City honors seagulls that ate Mormon crickets in 1848.
 🦗 Spotted Lanternfly: Spotted lanternflies arrived in Pennsylvania in 2014.
 🪲 Giant Water Bugs: Male giant water bugs carry eggs on their backs in some species.
@@ -1745,6 +1757,7 @@
 🪰 Tsetse Flies: Tsetse mothers feed their larvae milk.
 🪰 Crane Flies: Crane fly larvae are called leatherjackets.
 🪰 Botflies: Botfly larvae grow under skin.
+🦟 Biting Midges: Biting midges are tiny.
 🐝 Fig Wasps: Each fig species has its own wasp.
 🐝 Giant Ichneumon Wasps: Giant ichneumon wasps find larvae inside trees.
 🐝 Wallace's Giant Bee: Wallace's giant bee was rediscovered in 2019.
@@ -1843,6 +1856,7 @@
 🦇 Townsend's Big-eared Bat: Townsend's big-eared bats hibernate in caves.
 🦇 New Zealand Long-tailed Bat: New Zealand long-tailed bats were named Bird of the Year in 2021.
 🐋 Ambulocetus: Ambulocetus lived about 49 million years ago.
+🐋 Basilosaurus: Basilosaurus was an early whale mistakenly named "king lizard."
 🐋 Basilosaurus: Basilosaurus could reach about 18 meters long.
 🐋 Livyatan: Livyatan had teeth up to about 36 centimeters long.
 🦭 Caribbean Monk Seal: Caribbean monk seals were declared extinct in 2008.
@@ -1966,6 +1980,7 @@
 🐦 Twelve-wired Bird-of-paradise: Male twelve-wired birds-of-paradise have 12 wire-like feathers.
 🐦 Scarlet Robin: Scarlet robins pounce on insects.
 🦜 Major Mitchell's Cockatoo: Major Mitchell's cockatoos can live over 80 years.
+🐧 Erect-crested Penguin: Erect-crested penguins have upright yellow crests.
 🐧 Erect-crested Penguin: Erect-crested penguins are endangered.
 🐟 Smalltooth Sawfish: Smalltooth sawfish were the first marine fish listed as endangered in the United States, in 2003.
 🐟 Atlantic Sturgeon: Atlantic sturgeon can live about 60 years.
@@ -1973,6 +1988,7 @@
 🐟 Beluga Sturgeon: Beluga sturgeon can live over 100 years.
 🐟 Lake Sturgeon: Lake sturgeon can live over 150 years.
 🐟 Lake Sturgeon: Lake sturgeon can weigh over 90 kilograms.
+🐟 Spotted Gar: Spotted gar can breathe air with their swim bladders.
 🐟 Australian Lungfish: An Australian lungfish named Granddad lived over 90 years at Chicago's Shedd Aquarium.
 🐟 Australian Lungfish: Australian lungfish have barely changed in about 100 million years.
 🐟 Indonesian Coelacanth: The Indonesian coelacanth was found at a fish market in 1997.
@@ -1983,6 +1999,7 @@
 🐟 Pacific Hagfish: A truck carrying hagfish spilled on an Oregon highway in 2017.
 🐟 Dorab Wolf-herring: Dorab wolf-herrings can reach about 1 meter long.
 🐟 Black Ghost Knifefish: Black ghost knifefish sense with weak electric fields.
+🐟 Banded Knifefish: Banded knifefish make weak electric signals.
 🐟 Electric Catfish: Electric catfish can produce up to about 350 volts.
 🐟 Glass Catfish: Glass catfish show their bones and organs.
 🐟 Redtail Catfish: Redtail catfish can reach about 1.8 meters long.
@@ -2013,6 +2030,7 @@
 🐟 Red Snapper: Red snapper can live over 50 years.
 🐟 Nassau Grouper: Nassau groupers can live about 30 years.
 🐟 Ballan Wrasse: Ballan wrasse can live about 29 years.
+🐟 Convict Surgeonfish: Convict surgeonfish graze in schools.
 🐟 Pennant Bannerfish: Pennant bannerfish eat plankton.
 🐟 Blue-green Chromis: Blue-green chromis eat plankton.
 🐟 Spotted Mandarin: Spotted mandarins eat tiny crustaceans.
@@ -2024,6 +2042,7 @@
 🐟 Ocean Pout: Ocean pouts guard eggs.
 🐟 Pacific Halibut: Pacific halibut can weigh over 200 kilograms.
 🐟 Pacific Halibut: Pacific halibut can live over 50 years.
+🦋 Eastern Tiger Swallowtail: Eastern tiger swallowtails are yellow with black tiger stripes.
 🦋 Eastern Tiger Swallowtail: The eastern tiger swallowtail is the state butterfly of Virginia and several other states.
 🦋 Question Mark Butterfly: Question mark butterflies hibernate as adults.
 🦋 Marbled White: Marbled whites are black and white like a chessboard.
@@ -2088,6 +2107,7 @@
 🐍 Habu: Habu can reach about 2.4 meters long.
 🐍 Hundred-pacer: Hundred-pacers were named from a legend that a bite victim could walk only 100 paces.
 🐍 Pygmy Rattlesnake: Pygmy rattlesnakes are under about 60 centimeters long.
+🐍 Woma Python: Woma pythons live in deserts.
 🐍 Amethystine Python: Amethystine pythons can reach about 5 meters.
 🐍 Dumeril's Boa: Dumeril's boas live in Madagascar.
 🐍 Rainbow Boa: Rainbow boas hunt at night.
@@ -2110,6 +2130,7 @@
 🐢 Spur-thighed Tortoise: Spur-thighed tortoises hibernate.
 🐢 Spur-thighed Tortoise: Spur-thighed tortoises can live over 100 years.
 🐢 Russian Tortoise: Russian tortoises were the first animals to travel around the Moon, in 1968.
+🐭 Tuco-tuco: Tuco-tucos rarely leave their burrows.
 🐭 Garden Dormouse: Garden dormice hibernate.
 🐭 Grasshopper Mouse: Grasshopper mice are carnivores.
 🐭 Cactus Mouse: Cactus mice can go into torpor.
@@ -2154,3 +2175,10 @@
 🐦 Common Redpoll: Common redpolls survive -50°C.
 🐦 House Finch: House finches were released in New York in 1940.
 🐦 Western Meadowlark: Western meadowlarks have yellow chests.
+🐦 Short-tailed Shearwater: Short-tailed shearwaters migrate around the Pacific each year.
+🐦 Southern Giant Petrel: Southern giant petrels spit oil at intruders.
+🐦 European Shag: European shags dive to 40 meters.
+🐦 Goliath Heron: Goliath herons stand about 1.5 meters tall.
+🐦 Little Bittern: Little bitterns freeze when threatened.
+🦆 Common Shelduck: Common shelducks molt in the Wadden Sea.
+🦆 Eurasian Wigeon: Eurasian wigeons whistle.
