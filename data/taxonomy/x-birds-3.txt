@@ -1,0 +1,107 @@
+# New birds (batch x09): Name | Scientific name | rank | meaning | rename
+Vogelkop Bowerbird | Amblyornis inornata | | Greek amblys "blunt" + ornis "bird"; Latin inornata "unadorned".
+Wilson's Bird-of-paradise | Diphyllodes respublica | | Greek di "two" + phyllon "leaf"; respublica "republic", named by Charles Bonaparte for his republican views.
+King of Saxony Bird-of-paradise | Pteridophora alberti | | Greek pteris "fern" + phoros "bearing"; honors King Albert of Saxony.
+Superb Bird-of-paradise | Lophorina superba | | Greek lophos "crest"; Latin superba "splendid".
+Red-capped Manakin | Ceratopipra mentalis | | Greek keras "horn" + pipra, a small bird; Latin mentalis "of the chin".
+Club-winged Manakin | Machaeropterus deliciosus | | Greek machaira "sword" + pteron "wing"; Latin deliciosus "delightful".
+Three-wattled Bellbird | Procnias tricarunculatus | | Procne, a woman turned into a bird in Greek myth; Latin "three-wattled".
+White Bellbird | Procnias albus | | Latin albus "white".
+Screaming Piha | Lipaugus vociferans | | Greek lipaugēs "lacking light"; Latin vociferans "shouting".
+Scissor-tailed Flycatcher | Tyrannus forficatus | | Latin tyrannus "tyrant"; forficatus "scissor-shaped".
+Loggerhead Shrike | Lanius ludovicianus | | Lanius is Latin for "butcher"; "of Louisiana".
+Red-backed Shrike | Lanius collurio | | Greek kollyriōn, a thrush-sized bird.
+Fork-tailed Drongo | Dicrurus adsimilis | | Greek dikros "forked" + oura "tail"; Latin adsimilis "similar".
+Willie Wagtail | Rhipidura leucophrys | | Greek rhipis "fan" + oura "tail"; leukos "white" + ophrys "eyebrow".
+Steller's Jay | Cyanocitta stelleri | | Greek kyanos "blue" + kitta "jay"; honors naturalist Georg Steller.
+Eurasian Jay | Garrulus glandarius | | Latin garrulus "chattering"; glandarius "of acorns".
+Clark's Nutcracker | Nucifraga columbiana | | Latin nux "nut" + frangere "to break"; "of the Columbia River". Named in English for explorer William Clark.
+Florida Scrub-Jay | Aphelocoma coerulescens | | Greek apheles "smooth" + komē "hair"; Latin coerulescens "bluish".
+Western Jackdaw | Coloeus monedula | | Greek koloios "jackdaw"; Latin monedula "jackdaw", perhaps from moneta "money", for its love of shiny things.
+Rook | Corvus frugilegus | | Corvus is Latin for "raven"; frugilegus "fruit-gathering".
+Red-billed Chough | Pyrrhocorax pyrrhocorax | | Greek pyrrhos "flame-colored" + korax "raven".
+Bohemian Waxwing | Bombycilla garrulus | | Greek bombyx "silk" + Latin cilla "tail"; garrulus "chattering".
+Cedar Waxwing | Bombycilla cedrorum | | Latin cedrorum "of the cedars".
+Eurasian Blue Tit | Cyanistes caeruleus | | Greek kyanos "blue"; Latin caeruleus "sky blue".
+Long-tailed Tit | Aegithalos caudatus | | Greek aigithalos, a small bird; Latin caudatus "tailed".
+Bearded Reedling | Panurus biarmicus | | Greek pan "all" + oura "tail"; "of Biarmia", an old name for part of northern Russia.
+Eurasian Wren | Troglodytes troglodytes | | Greek trōglodytēs "cave-dweller", for how it creeps into crevices.
+Carolina Wren | Thryothorus ludovicianus | | Greek thryon "reed" + thouros "rushing"; "of Louisiana".
+White-breasted Nuthatch | Sitta carolinensis | | Sitta from Greek sittē, a woodpecker-like bird; "of Carolina".
+Eurasian Treecreeper | Certhia familiaris | | Greek kerthios, a small tree-dwelling bird; Latin familiaris "familiar, common".
+Gray Catbird | Dumetella carolinensis | | Latin dumetum "thicket" + -ella "little".
+Brown Thrasher | Toxostoma rufum | | Greek toxon "bow" + stoma "mouth"; Latin rufum "reddish".
+Eastern Bluebird | Sialia sialis | | Greek sialis, a kind of bird.
+Mountain Bluebird | Sialia currucoides | | Latin "like a curruca", a warbler.
+Wood Thrush | Hylocichla mustelina | | Greek hylē "woods" + kichlē "thrush"; Latin mustelinus "weasel-colored".
+Hermit Thrush | Catharus guttatus | | Greek katharos "pure"; Latin guttatus "spotted".
+Song Thrush | Turdus philomelos | | Turdus is Latin for "thrush"; Philomela, turned into a songbird in Greek myth.
+Common Blackbird | Turdus merula | | Latin merula "blackbird".
+Fieldfare | Turdus pilaris | | Latin pilaris "hair-like", perhaps from an old confusion.
+Northern Wheatear | Oenanthe oenanthe | | Greek oinos "wine" + anthos "flower", as it returns when grapevines bloom.
+Bluethroat | Luscinia svecica | | Luscinia is Latin for "nightingale"; svecica "of Sweden".
+Warbling White-eye | Zosterops japonicus | | Greek zōstēr "girdle" + ōps "eye", for its white eye-ring; "of Japan".
+Eurasian Blackcap | Sylvia atricapilla | | Latin silva "woodland"; ater "black" + capillus "hair".
+Common Reed Warbler | Acrocephalus scirpaceus | | Greek akros "highest" + kephalē "head"; Latin scirpus "rush".
+Kirtland's Warbler | Setophaga kirtlandii | | Greek sēs "moth" + phagein "to eat"; honors Ohio naturalist Jared Kirtland.
+Yellow Warbler | Setophaga petechia | | Latin petechia "red spot", for the male's streaks.
+Blackpoll Warbler | Setophaga striata | | Latin striata "striped".
+American Redstart | Setophaga ruticilla | | Latin rutilus "red" + cilla, "tail".
+Prothonotary Warbler | Protonotaria citrea | | Named after Catholic clerks called prothonotaries, who wore yellow robes; Latin citrea "lemon-yellow".
+Scarlet Tanager | Piranga olivacea | | Piranga from a Tupi name; Latin olivacea "olive-green", describing the female.
+Paradise Tanager | Tangara chilensis | | Tangara from a Tupi name; chilensis "of Chile", a mistake.
+Painted Bunting | Passerina ciris | | Latin passer "sparrow"; Ciris, a girl turned into a bird in Greek myth.
+Indigo Bunting | Passerina cyanea | | Greek kyaneos "dark blue".
+Snow Bunting | Plectrophenax nivalis | | Greek plēktron "spur" + phenax "impostor"; Latin nivalis "snowy".
+Evening Grosbeak | Hesperiphona vespertina | | Greek hespera "evening" + phōnē "voice"; Latin vespertina "of the evening".
+Red Crossbill | Loxia curvirostra | | Greek loxos "crosswise"; Latin curvus "curved" + rostrum "bill".
+American Goldfinch | Spinus tristis | | Greek spinos, a finch; Latin tristis "sad".
+European Goldfinch | Carduelis carduelis | | Latin carduus "thistle".
+Eurasian Bullfinch | Pyrrhula pyrrhula | | Greek pyrrhoulas, a red-colored bird.
+Hawfinch | Coccothraustes coccothraustes | | Greek kokkos "seed" + thrauein "to shatter".
+Atlantic Canary | Serinus canaria | | Serinus from the French serin; "of the Canary Islands".
+Medium Ground Finch | Geospiza fortis | | Greek gē "earth" + spiza "finch"; Latin fortis "strong".
+Woodpecker Finch | Camarhynchus pallidus | | Greek kamara "arch" + rhynchos "bill"; Latin pallidus "pale".
+Vampire Ground Finch | Geospiza septentrionalis | | Latin septentrionalis "northern".
+Java Sparrow | Padda oryzivora | | Padda from the Malay padi, "rice"; Latin oryza "rice" + vorare "to eat".
+Red-winged Blackbird | Agelaius phoeniceus | | Greek agelaios "flocking"; phoinikeos "crimson".
+Bobolink | Dolichonyx oryzivorus | | Greek dolichos "long" + onyx "claw"; Latin "rice-eating".
+Baltimore Oriole | Icterus galbula | | Greek ikteros "jaundice", for its yellow; Latin galbula, a yellow bird. Named for Lord Baltimore's orange-and-black coat of arms.
+Common Grackle | Quiscalus quiscula | | Quiscalus may come from a Latin word for quail, or be a made-up name.
+Brown-headed Cowbird | Molothrus ater | | Greek molobros "greedy beggar"; Latin ater "black".
+Montezuma Oropendola | Psarocolius montezuma | | Greek psar "starling" + kolios "woodpecker"; honors Aztec emperor Moctezuma.
+Eastern Meadowlark | Sturnella magna | | Latin sturnus "starling" + -ella "little"; magna "large".
+White-crowned Sparrow | Zonotrichia leucophrys | | Greek zōnē "band" + thrix "hair"; leukos "white" + ophrys "eyebrow".
+Dark-eyed Junco | Junco hyemalis | | Junco from Latin juncus "rush"; hyemalis "of winter".
+Eurasian Skylark | Alauda arvensis | | Alauda is Latin for "lark"; arvensis "of the fields".
+Horned Lark | Eremophila alpestris | | Greek erēmos "desert" + philos "loving"; Latin alpestris "of high mountains".
+Purple Martin | Progne subis | | Procne, a woman turned into a swallow in Greek myth; subis, a bird that breaks eagles' eggs in Latin legend.
+Cliff Swallow | Petrochelidon pyrrhonota | | Greek petra "rock" + chelidōn "swallow"; pyrrhos "red" + nōtos "back".
+Tree Swallow | Tachycineta bicolor | | Greek tachys "fast" + kinētos "moving"; Latin bicolor "two-colored".
+Sand Martin | Riparia riparia | | Latin riparius "of riverbanks".
+White Wagtail | Motacilla alba | | Latin motacilla, from movere "to move" + cilla "tail"; alba "white".
+Dunnock | Prunella modularis | | Prunella from the German Braunelle, "little brown one"; Latin modularis "singing".
+Superb Starling | Lamprotornis superbus | | Greek lampros "shining" + ornis "bird"; Latin superbus "splendid".
+Common Myna | Acridotheres tristis | | Greek akris "locust" + thēras "hunter"; Latin tristis "sad".
+Common Hill Myna | Gracula religiosa | | Latin graculus "jackdaw"; religiosa, for its being kept at temples.
+Red-billed Oxpecker | Buphagus erythroynchus | | Greek bous "ox" + phagein "to eat"; erythros "red" + rhynchos "bill".
+Eurasian Golden Oriole | Oriolus oriolus | | From Latin aureolus "golden".
+Indian Paradise Flycatcher | Terpsiphone paradisi | | Greek terpsis "delight" + phōnē "voice"; "of paradise".
+Red-whiskered Bulbul | Pycnonotus jocosus | | Greek pyknos "dense" + nōtos "back"; Latin jocosus "merry".
+Common Tailorbird | Orthotomus sutorius | | Greek orthos "straight" + tomos "cutting"; Latin sutor "cobbler, sewer".
+Noisy Miner | Manorina melanocephala | | Manorina is of uncertain origin; Greek melas "black" + kephalē "head".
+New Holland Honeyeater | Phylidonyris novaehollandiae | | Greek philos "loving" + hēdonē "pleasure", roughly; "of New Holland".
+Regent Honeyeater | Anthochaera phrygia | | Greek anthos "flower" + chairō "to enjoy"; Latin phrygius "embroidered".
+Splendid Fairywren | Malurus splendens | | Greek malakos "soft" + oura "tail"; Latin splendens "shining".
+Pied Butcherbird | Cracticus nigrogularis | | Greek kraktikos "noisy"; Latin niger "black" + gula "throat".
+Apostlebird | Struthidea cinerea | | Greek strouthos "sparrow" + -idea "like"; Latin cinerea "ash-gray". Named for living in groups of about twelve.
+White-winged Chough | Corcorax melanorhamphos | | Greek korax "raven"; melas "black" + rhamphos "bill".
+Rifleman | Acanthisitta chloris | | Greek akantha "thorn" + sittē, a small bird; chlōris "greenfinch".
+North Island Saddleback | Philesturnus rufusater | | Greek philos "loving" + Latin sturnus "starling"; rufus "red" + ater "black".
+North Island Kōkako | Callaeas wilsoni | | Greek kallaion "cock's wattle", for its blue wattles; wilsoni honors a naturalist named Wilson.
+Hihi | Notiomystis cincta | | Greek notios "southern" + mystis "initiate"; Latin cincta "girdled".
+Huia | Heteralocha acutirostris | | Greek heteros "different" + alochos "wife", as male and female bills differed; Latin acutus "sharp" + rostrum "bill".
+New Zealand Bellbird | Anthornis melanura | | Greek anthos "flower" + ornis "bird"; melas "black" + oura "tail".
+Weka | Gallirallus australis | | Latin gallus "chicken" + rallus "rail"; australis "southern".
+Pūkeko | Porphyrio melanotus | | Greek porphyrion "purple bird"; melas "black" + nōtos "back".
+Rainbow Pitta | Pitta iris | | Pitta from a Telugu word for "small bird"; Iris, the Greek goddess of the rainbow.

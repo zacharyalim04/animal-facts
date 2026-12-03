@@ -1,11 +1,13 @@
 🐧 Gentoo Penguin: Gentoo penguins are the fastest swimming penguins, reaching about 36 km/h.
 🐧 Gentoo Penguin: Gentoo penguins have bright orange-red bills and a white stripe across their heads.
+🐧 Little Penguin: Little penguins are the smallest penguins, standing only about 33 centimeters tall.
 🐧 Galápagos Penguin: The Galápagos penguin is the only penguin that lives naturally north of the equator.
 🐧 Galápagos Penguin: Galápagos penguins pant and stretch out their flippers to stay cool in the tropical heat.
 🦅 Bald Eagle: Bald eagles were removed from the U.S. endangered species list in 2007 after a remarkable recovery.
 🦅 Golden Eagle: Golden eagles can dive at speeds over 240 km/h.
 🦅 Harpy Eagle: Harpy eagles have back talons up to about 12 centimeters long, as big as a grizzly bear's claws.
 🐦 Emu: In 1932, the Australian army fought the "Great Emu War" against emus damaging crops, and the emus won.
+🐦 Southern Cassowary: Cassowaries have a dagger-like claw up to about 12 centimeters long on each foot.
 🥝 Kiwi: Kiwi birds lay an egg that is about 20 percent of the mother's body weight.
 🦜 Kākāpō: Kākāpō may live 60 years or more.
 🦜 Scarlet Macaw: Scarlet macaws can live 40 to 50 years or more.
@@ -14,10 +16,12 @@
 🦜 Rainbow Lorikeet: Rainbow lorikeets are some of the most colorful birds in Australia.
 🦜 Budgerigar: Wild budgies are green and yellow; blue and other colors come from captive breeding.
 🦜 Budgerigar: Wild budgerigars fly around the Australian outback in flocks that can number in the thousands.
+🐦 Superb Lyrebird: The superb lyrebird appears on the back of Australia's 10-cent coin.
 🐦 Satin Bowerbird: Male satin bowerbirds build stick structures called bowers to impress females.
 🐦 Satin Bowerbird: Satin bowerbirds decorate their bowers with blue objects, including bottle caps and straws.
 🦩 Lesser Flamingo: Over a million lesser flamingos can gather at some lakes in East Africa.
 🦩 Lesser Flamingo: Lesser flamingos breed mainly at Lake Natron in Tanzania, a lake so salty and caustic few predators go there.
+🐦 Bee Hummingbird: The bee hummingbird of Cuba is the smallest bird in the world, about 5 to 6 centimeters long.
 🐦 Wandering Albatross: The wandering albatross has the longest wingspan of any living bird, up to about 3.5 meters.
 🐦 Laysan Albatross: An albatross named Wisdom, first banded in 1956, is the oldest known wild bird and was still laying eggs in her 70s.
 🐦 Laysan Albatross: Laysan albatross pairs perform elaborate courtship dances with bill clacking and sky-pointing.
@@ -35,6 +39,7 @@
 🐦 Lilac-breasted Roller: Lilac-breasted rollers have up to eight different colors in their feathers.
 🐦 Hoatzin: Hoatzin chicks have claws on their wings to help them climb trees.
 🐦 Hoatzin: Hoatzins digest leaves by fermenting them, which gives them a bad smell and the nickname "stinkbird."
+🦅 Andean Condor: The Andean condor is one of the heaviest flying birds, with a wingspan over 3 meters.
 🦅 Andean Condor: An Andean condor was recorded flying over 170 kilometers without flapping its wings.
 🦅 California Condor: In 1987 there were only 27 California condors left, and all were taken into captivity to save them.
 🦅 California Condor: California condors have a wingspan of about 3 meters, the largest of any North American land bird.
@@ -109,6 +114,7 @@
 🦗 Periodical Cicadas: Periodical cicadas spend 13 or 17 years underground before emerging all at once.
 🦗 Periodical Cicadas: In 2024, two cicada broods emerged together for the first time since 1803.
 🦗 Water Striders: Water striders walk on water thanks to water-repellent hairs on their legs.
+🐜 Termites: Some termite mounds in Africa can be over 9 meters tall.
 🦟 Mosquitoes: Only female mosquitoes bite; they need blood to make eggs.
 🦟 Mosquitoes: Mosquitoes are drawn to the carbon dioxide we breathe out.
 🪰 Housefly: Houseflies taste with their feet.
@@ -244,11 +250,14 @@
 🦌 Springbok: Springboks can leap up to about 3.5 meters (11 feet) high.
 🐭 Naked Mole-rat: Naked mole-rats can live more than 30 years, far longer than other rodents their size.
 🐭 Naked Mole-rat: Naked mole-rats can survive about 18 minutes without oxygen.
+🦊 Bat-eared Fox: Bat-eared foxes have more teeth than most mammals, up to 50.
 🦊 Bat-eared Fox: Their enormous ears can be over 13 centimeters long.
 🐈 Caracal: Caracals can leap about 3 meters into the air to snatch birds in flight.
+🐅 Amur Tiger: Amur tiger numbers dropped to around 40 in the 1940s but have since recovered to several hundred.
 🦧 Sumatran Orangutan: In 2017 scientists described a new species, the Tapanuli orangutan, also from Sumatra.
 🐒 Philippine Tarsier: Tarsiers can't move their eyes, so they rotate their heads about 180 degrees in each direction.
 🐫 Bactrian Camel: A thirsty camel can drink over 100 liters of water in about 10 to 15 minutes.
+🐃 Yak: Wild yaks live on the Tibetan Plateau at elevations above 4,000 meters.
 🐃 European Bison: European bison went extinct in the wild in the 1920s and were brought back from zoo animals.
 🐐 Alpine Ibex: Alpine ibex were nearly wiped out in the 1800s but recovered from a small group in Italy.
 🐾 Virginia Opossum: Opossums have 50 teeth, more than any other North American land mammal.
@@ -256,10 +265,12 @@
 🦔 North American Porcupine: A porcupine can have around 30,000 quills.
 🦌 Pronghorn: Pronghorns are the fastest land animals in the Americas, reaching about 88 km/h (55 mph).
 🐆 Mountain Lion: Mountain lions can leap about 4.5 meters straight up.
+🐆 Mountain Lion: P-22, a famous mountain lion, lived in Los Angeles' Griffith Park for about a decade.
 🦇 Mexican Free-tailed Bat: Mexican free-tailed bats have been clocked flying at about 160 km/h, among the fastest flight speeds of any animal.
 🦇 Mexican Free-tailed Bat: The Congress Avenue Bridge in Austin, Texas, shelters up to about 1.5 million bats.
 🐇 American Pika: Pikas are sensitive to heat and can be harmed by temperatures as mild as about 25°C.
 🐜 Giant Anteater: A giant anteater's tongue can be about 60 centimeters long and flick up to 150 times a minute.
+🐜 Giant Anteater: Giant anteaters can eat around 30,000 ants and termites a day.
 🦙 Vicuña: Vicuñas have lower incisor teeth that keep growing, like a rodent's.
 🐒 Howler Monkeys: Howler monkeys are the loudest land animals in the New World; their calls can carry about 5 kilometers.
 🐒 Common Squirrel Monkey: Squirrel monkeys live in big troops that can include up to 100 monkeys.
@@ -269,7 +280,9 @@
 🐜 Numbat: Numbats eat up to about 20,000 termites a day.
 🦘 Tree Kangaroos: Tree kangaroos live high in rainforest trees and can jump down from about 18 meters without getting hurt.
 🐋 Sperm Whale: Sperm whales can dive over 1,000 meters deep and hold their breath for over an hour.
+🐋 Gray Whale: Gray whales make one of the longest migrations of any mammal, up to about 20,000 kilometers round-trip.
 🐋 Bowhead Whale: Bowheads have the longest baleen of any whale, up to about 4 meters.
+🐋 Bowhead Whale: Bowheads have the thickest blubber of any animal, up to about 50 centimeters.
 🐬 Vaquita: The vaquita is the world's most endangered marine mammal; 2025 surveys found only about 7 to 10 left.
 🐬 Vaquita: Vaquitas are the smallest porpoises, about 1.5 meters long.
 🐾 West Indian Manatee: Manatees can't survive in water colder than about 20°C for long periods.
@@ -357,6 +370,7 @@
 🫏 Donkey: Donkeys were domesticated in Africa about 7,000 years ago.
 🫏 Donkey: A donkey's loud bray can be heard over 3 kilometers away.
 🐹 Golden Hamster: Nearly all pet golden hamsters are descended from a few caught in Syria in 1930.
+🦌 White-tailed Deer: A male deer's antlers can grow up to about 2.5 centimeters a day in summer.
 🦌 Elk: Elk antlers can weigh about 18 kilograms for a pair.
 🦌 Pudús: The pudú is one of the smallest deer in the world, standing only about 35 to 45 centimeters tall.
 🦊 Arctic Fox: Arctic foxes can survive temperatures as low as -50°C.
@@ -766,26 +780,37 @@
 🐾 Pangolins: The giant pangolin is the largest pangolin, weighing up to about 33 kilograms.
 🐃 Cape Buffalo: Cape buffalo weigh up to about 900 kilograms.
 🐈 Serval: Servals can leap more than 2 meters into the air to catch birds.
+🐈 Serval: Servals can weigh up to about 18 kilograms.
+🐾 Rock Hyrax: Rock hyraxes live in colonies of up to about 50 animals.
 🐾 Rock Hyrax: Hyraceum built up over thousands of years has been used by scientists to study past climates.
 🐒 Mandrill: Mandrill males can weigh around 30 kilograms, about three times as much as females.
 🐒 Mandrill: Mandrill hordes in Gabon have been counted at more than 800 animals.
 🐅 Amur Tiger: Amur tigers are the largest tiger subspecies, with males weighing over 200 kilograms.
+🐅 Amur Tiger: Amur tigers may roam territories of over 1,000 square kilometers.
 🐅 Amur Tiger: An Amur tiger's fur can be over 5 centimeters thick in winter.
+🐅 Sumatran Tiger: There are fewer than about 600 Sumatran tigers left in the wild.
 🦧 Sumatran Orangutan: Sumatran orangutans are critically endangered, with around 14,000 left.
 🦧 Sumatran Orangutan: The Tapanuli orangutan, the third orangutan species, has fewer than 800 individuals.
 🐒 Proboscis Monkey: A male proboscis monkey's nose can grow longer than 10 centimeters.
+🐒 Japanese Macaque: Japanese macaques live in troops of 20 to 100 animals.
 🐒 Japanese Macaque: Japanese macaques can live over 25 years.
 🐒 Japanese Macaque: Researchers in Japan have studied macaques on Koshima Island since the 1950s.
+🐫 Bactrian Camel: Wild Bactrian camels are critically endangered, with fewer than about 1,000 left in China and Mongolia.
 🐫 Bactrian Camel: Bactrian camels can survive temperatures from about -40°C in winter to 40°C in summer.
+🦏 Indian Rhinoceros: Indian rhino numbers have grown from fewer than 200 in the early 1900s to over 4,000 today.
 🦏 Sumatran Rhinoceros: Sumatran rhinos are critically endangered, with fewer than about 50 left.
 🦇 Indian Flying Fox: Indian flying foxes are one of the largest bats in the world, with wingspans of up to about 1.5 meters.
 🦌 Saiga Antelope: In 2015, a bacterial disease killed over 200,000 saigas in just a few weeks.
 🦌 Saiga Antelope: Kazakhstan's saiga population grew to well over a million by 2023.
+🦌 Saiga Antelope: Saigas can run at speeds of about 80 kilometers per hour.
 🐃 Yak: Wild yaks are much larger than domestic yaks, and males can weigh over 1,000 kilograms.
 🐃 Yak: Yaks can survive temperatures as low as -40°C.
+🐃 Yak: Yaks can't handle heat well and become uncomfortable above about 15°C.
 🐃 Takin: Takins can weigh up to about 350 kilograms.
 🐃 Takin: Takins live in herds that can number up to about 100 in summer.
 🐕 Dhole: Dhole packs can have more than 30 members.
+🦊 Raccoon Dog: Raccoon dogs were introduced to Europe from Asia in the 1900s for the fur trade.
+🐿️ Eurasian Red Squirrel: Red squirrels weigh only about 300 grams.
 🐈 Eurasian Lynx: Eurasian lynx can weigh up to about 30 kilograms.
 🐃 European Bison: European bison can weigh up to about 900 kilograms.
 🐃 European Bison: There are now over 10,000 European bison in herds across Europe.
@@ -802,21 +827,29 @@
 🦇 Mexican Free-tailed Bat: Mexican free-tailed bats can fly up to about 3,000 meters high to catch insects.
 🐜 Giant Anteater: Giant anteaters have a body temperature of about 33°C, one of the lowest among mammals.
 🦙 Vicuña: Vicuñas live at elevations of about 3,500 to 5,000 meters in the Andes.
+🦙 Vicuña: Vicuñas were nearly hunted to extinction, with only around 6,000 left by the 1960s.
 🐒 Golden Lion Tamarin: Golden lion tamarin numbers have grown to over 4,000 thanks to reintroduction and forest corridors.
 🐒 Common Squirrel Monkey: Squirrel monkeys live in groups of up to about 500 monkeys.
+🐒 Pygmy Marmoset: Pygmy marmosets can turn their heads 180 degrees.
 🐾 Kinkajou: Kinkajous have tongues about 13 centimeters long for licking nectar and honey.
 🐆 Ocelot: Only around 100 ocelots remain in the United States, all in southern Texas.
 🐭 Long-tailed Chinchilla: Chinchillas can jump up to about 1.8 meters.
+🦌 White-tailed Deer: White-tailed deer can jump about 3 meters high.
 🐃 Musk Ox: Musk oxen were reintroduced to Alaska from Greenland in the 1930s.
+🐃 Musk Ox: Musk oxen can weigh up to about 400 kilograms.
 🦊 Arctic Fox: Arctic fox litters can have more than 10 pups, among the largest of any carnivore.
 🐇 Arctic Hare: Arctic hares can run at about 60 kilometers per hour.
 🐾 Wolverine: One wolverine climbed about 1,500 meters up a mountain in under 90 minutes.
+🦦 North American River Otter: River otters can dive to about 18 meters.
+🦦 Asian Small-clawed Otter: Asian small-clawed otters live in family groups of up to about 15.
 🦔 Short-beaked Echidna: Echidnas can live for 45 years or more.
 🐜 Numbat: Numbats have about 50 teeth.
+🫏 Donkey: Donkeys can live 40 years or more.
 🐑 Sheep: Dolly the sheep, born in 1996, was the first mammal cloned from an adult cell.
 🐜 Giant Anteater: Giant anteaters have a sense of smell about 40 times stronger than a human's.
 🐘 African Forest Elephant: African forest elephants were recognized as a separate species from savanna elephants in 2021 by the IUCN.
 🦌 Sable Antelope: Male sable antelopes have huge, backward-curving horns that can grow over 1.5 meters long.
+🦌 Sable Antelope: Sable antelopes live in herds of about 10 to 30 females and young led by one bull.
 🦌 Gemsbok: Gemsboks can let their body temperature rise above 45°C on hot days without harm.
 🦌 Gemsbok: Gemsboks were introduced to New Mexico in the 1960s and 70s and now live wild there.
 🦌 Scimitar-horned Oryx: The scimitar-horned oryx was declared extinct in the wild in 2000.
@@ -825,6 +858,7 @@
 🦌 Lesser Kudu: Lesser kudus can leap over 2 meters high.
 🦌 Steenbok: Steenboks are small antelopes, standing about 50 centimeters tall.
 🦌 Royal Antelope: The royal antelope is the smallest antelope in the world, about 25 centimeters tall at the shoulder.
+🦌 Royal Antelope: Royal antelopes weigh only about 2 to 3 kilograms.
 🦌 Royal Antelope: Royal antelopes can leap about 2.5 meters in one bound.
 🦌 Topi: Topis can run at about 70 kilometers per hour.
 🦓 Mountain Zebra: The Cape mountain zebra fell to fewer than 100 animals in the 1950s but has recovered to thousands.
@@ -846,10 +880,14 @@
 🦌 Barasingha: Barasingha in Kanha National Park recovered from about 66 animals in 1970 to over 1,000.
 🦌 Reeves's Muntjac: Reeves's muntjacs escaped from Woburn Abbey in England in the early 1900s and spread across the country.
 🦌 Saola: The saola was discovered by scientists in 1992 in Vietnam.
+🫏 Kiang: Kiangs live on the Tibetan Plateau at elevations up to about 5,300 meters.
+🐎 Przewalski's Horse: All living Przewalski's horses descend from about 12 to 15 animals.
 🐎 Przewalski's Horse: Przewalski's horses were reintroduced to Mongolia in the 1990s.
 🐏 Argali: Argali horns can be about 1.9 meters long when measured along the curve.
 🦌 Tibetan Antelope: Tibetan antelopes live at elevations up to 5,500 meters.
+🐿️ Indian Giant Squirrel: Indian giant squirrels can be up to about 1 meter long, including their tails.
 🐿️ Indian Giant Squirrel: Indian giant squirrels can leap about 6 meters between trees.
+🐿️ Japanese Giant Flying Squirrel: Japanese giant flying squirrels can glide about 160 meters.
 🐃 Tamaraw: Fewer than about 600 tamaraws remain.
 🦏 Javan Rhinoceros: There are thought to be fewer than 80 Javan rhinos left.
 🦏 Javan Rhinoceros: The last Javan rhino in Vietnam was killed by poachers in 2010.
@@ -861,6 +899,7 @@
 🐁 Edible Dormouse: Edible dormice were introduced to England in 1902 by Walter Rothschild.
 🐁 Eurasian Harvest Mouse: Harvest mice weigh only about 6 grams.
 🐁 European Water Vole: Water voles in Britain have declined by over 90 percent, partly because of escaped American minks.
+🦇 Common Pipistrelle: A single common pipistrelle can eat over 3,000 tiny insects in a night.
 🦇 Greater Horseshoe Bat: Greater horseshoe bats can live 30 years.
 🦊 Swift Fox: Swift foxes disappeared from Canada in the 1930s and were reintroduced from 1983.
 🦊 Island Fox: Island foxes recovered so quickly that they were removed from the endangered list in 2016.
@@ -875,10 +914,12 @@
 🐗 Mountain Tapir: Mountain tapirs live in cloud forests and grasslands up to about 4,500 meters.
 🦔 Giant Armadillo: Giant armadillos are the largest armadillos, weighing up to about 50 kilograms.
 🦔 Giant Armadillo: Giant armadillos have the most teeth of any land mammal, up to about 100.
+🦔 Giant Armadillo: Giant armadillos have huge middle claws on their front feet, up to about 20 centimeters long.
 🦔 Giant Armadillo: Giant armadillo burrows are used by more than 20 other species.
 🦔 Southern Three-banded Armadillo: The Brazilian three-banded armadillo was the mascot of the 2014 World Cup in Brazil.
 🐾 Southern Tamandua: Southern tamanduas can eat around 9,000 ants a day.
 🐀 Pacarana: The pacarana is a large, slow-moving rodent that can weigh about 15 kilograms.
+🐒 Northern Muriqui: Northern muriquis are critically endangered, with fewer than 1,000 left.
 🐒 White-faced Saki: White-faced sakis can leap about 10 meters between trees.
 🦌 Huemul: Huemuls are endangered, with only about 1,500 left.
 🐁 Monito del Monte: The monito del monte is a tiny marsupial closely related to Australian marsupials.
@@ -886,9 +927,12 @@
 🦘 Yellow-footed Rock-wallaby: Yellow-footed rock-wallabies can jump about 4 meters.
 🐾 Common Brushtail Possum: Brushtail possums were introduced to New Zealand in 1837 and are now a major pest there.
 🐁 Honey Possum: Honey possums weigh only about 7 to 10 grams.
+🐁 Feathertail Glider: Feathertail gliders weigh only about 10 to 14 grams.
 🐁 Leadbeater's Possum: Leadbeater's possum was thought to be extinct until it was rediscovered in 1961.
+🐾 Eastern Quoll: Eastern quolls disappeared from mainland Australia in the 1960s but survived in Tasmania.
 🐾 Eastern Quoll: Eastern quolls were reintroduced to the mainland in 2018.
 🐁 Brown Antechinus: Brown antechinus mothers carry up to about 10 babies on their nipples.
+🐾 Northern Hairy-nosed Wombat: The population fell to about 35 in the 1980s but has grown to over 400.
 🦔 Western Long-beaked Echidna: Attenborough's long-beaked echidna was rediscovered in 2023 after not being recorded for over 60 years.
 🐁 Mahogany Glider: Mahogany gliders were thought extinct until they were rediscovered in 1989.
 🐁 Mahogany Glider: Mahogany gliders can glide about 60 meters.
@@ -896,10 +940,13 @@
 🐺 Thylacine: Thylacines were declared extinct in the 1980s, though people still report sightings.
 🐺 Thylacine: Scientists have sequenced the thylacine genome from museum specimens.
 🐋 Gray Whale: A gray whale was seen in the Mediterranean Sea in 2021, far from its usual range.
+🐋 Bowhead Whale: Harpoon tips from the 1800s have been found in living bowhead whales.
+🐋 Fin Whale: Fin whales are among the fastest whales, reaching about 40 kilometers per hour.
 🐋 Fin Whale: Fin whales can live about 80 to 90 years.
 🐬 Vaquita: The vaquita was only described by scientists in 1958.
 🐬 Harbor Porpoise: Harbor porpoises must eat often to stay warm, about 10 percent of their body weight daily.
 🐾 West Indian Manatee: Manatees can eat about 10 percent of their body weight in plants a day.
+🐾 Dugong: Dugongs can live about 70 years.
 🦭 Northern Elephant Seal: Male northern elephant seals can weigh over 2,000 kilograms.
 🦭 Northern Elephant Seal: Northern elephant seals were hunted down to perhaps 100 animals in the 1890s.
 🦭 Weddell Seal: Weddell seals can dive about 600 meters deep.
@@ -927,11 +974,14 @@
 🦉 Eurasian Eagle-owl: Eurasian eagle-owls have wingspans of up to about 1.9 meters.
 🦉 Great Grey Owl: Great grey owls can hear voles under about 60 centimeters of snow.
 🦉 Little Owl: Little owls were introduced to Britain in the 1800s.
+🦉 Northern Spotted Owl: Northern spotted owls became the center of a major forest protection fight in the 1990s.
+🪶 Great Egret: In the late 1800s, egrets were killed in huge numbers for their plumes to decorate hats.
 🪶 Little Egret: Little egrets have spread north into Britain since the 1990s.
 🪶 Cattle Egret: Cattle egrets spread from Africa to the Americas on their own in the late 1800s.
 🪶 Eurasian Spoonbill: Eurasian spoonbills returned to breed in Britain in 2010 after hundreds of years.
 🪶 Wood Stork: Wood storks snap their bills shut on fish in about 25 milliseconds, one of the fastest reflexes of any vertebrate.
 🪶 Wood Stork: Wood storks were moved from endangered to threatened in 2014.
+🪶 Saddle-billed Stork: Saddle-billed storks are among the tallest storks, about 1.5 meters tall.
 🪶 Brown Pelican: Brown pelicans were endangered because of DDT but recovered and were delisted in 2009.
 🪶 Brown Pelican: A brown pelican's pouch can hold about 11 liters of water.
 🪶 Great Cormorant: Great cormorants can dive about 30 meters deep.
@@ -956,6 +1006,7 @@
 🐓 Red Junglefowl: Chickens were first domesticated from red junglefowl in Southeast Asia, perhaps around 3,500 years ago.
 🐦 Northern Bobwhite: Northern bobwhite numbers have dropped sharply since the 1960s.
 🦚 Congo Peafowl: The Congo peafowl was identified in 1936 from two feathers found in a museum and a stuffed specimen.
+🕊️ Passenger Pigeon: Passenger pigeons were hunted to extinction by the early 1900s.
 🕊️ Passenger Pigeon: The last passenger pigeon, Martha, died at the Cincinnati Zoo in 1914.
 🦤 Dodo: Dodos were extinct by the late 1600s, less than a century after Europeans arrived.
 🕊️ Pink Pigeon: Pink pigeons fell to only about 10 birds around 1990.
@@ -979,5 +1030,38 @@
 🐧 Great Auk: The last known pair of great auks was killed on an island off Iceland in 1844.
 🐧 Great Auk: Great auks stood about 80 centimeters tall.
 🐦 Elephant Bird: Elephant birds may have weighed over 700 kilograms, among the heaviest birds ever.
+🐦 Elephant Bird: Elephant bird eggs were about 150 times bigger than a chicken egg.
+🐦 Moa: The largest moa stood about 3.6 meters tall with their necks stretched up.
 🐦 Moa: Moa were hunted to extinction within about 200 years of people arriving in New Zealand.
 🐦 Somali Ostrich: The Somali ostrich was recognized as a separate species from the common ostrich in 2014.
+🐦 King of Saxony Bird-of-paradise: Male King of Saxony birds-of-paradise have two head plumes up to about 50 centimeters long, twice their body length.
+🐦 Superb Bird-of-paradise: In 2018, scientists showed that the Vogelkop superb bird-of-paradise is a separate species.
+🐦 White Bellbird: The white bellbird has the loudest bird call ever recorded, at about 125 decibels.
+🐦 Screaming Piha: Screaming piha calls can reach about 116 decibels.
+🐦 Red-backed Shrike: Red-backed shrikes disappeared as a regular breeding bird in Britain in the 1990s.
+🐦 Eurasian Jay: A single Eurasian jay can bury around 5,000 acorns in autumn.
+🐦 Clark's Nutcracker: Clark's nutcrackers can store over 30,000 pine seeds in a single season.
+🐦 Clark's Nutcracker: Clark's nutcrackers have a pouch under their tongues that holds about 100 seeds.
+🐦 Red-billed Chough: Red-billed choughs returned to Cornwall in 2001 after about 50 years.
+🐦 Eurasian Blue Tit: Blue tits famously learned to peck through milk bottle tops to drink the cream in 1920s Britain.
+🐦 Eurasian Blue Tit: Blue tits can lay up to about 14 eggs in a nest.
+🐦 Eurasian Blue Tit: Blue tit parents may make over 1,000 feeding trips a day to their chicks.
+🐦 Long-tailed Tit: Long-tailed tits build domed nests from moss, lichen, and spider silk lined with up to about 2,000 feathers.
+🐦 Carolina Wren: Male Carolina wrens may sing nearly 3,000 times in a day.
+🐦 Brown Thrasher: Brown thrashers may have the largest song repertoires of any North American bird, with over 1,100 song types.
+🐦 Kirtland's Warbler: Kirtland's warblers fell to about 167 singing males in 1974 and 1987.
+🐦 Kirtland's Warbler: Kirtland's warblers recovered to over 2,000 pairs and were removed from the endangered list in 2019.
+🐦 Evening Grosbeak: Evening grosbeak numbers have dropped sharply since the 1980s.
+🐦 Hawfinch: A hawfinch's bill can exert a force of about 50 kilograms or more.
+🐦 Medium Ground Finch: During a 1977 drought, medium ground finches with bigger beaks survived better, showing evolution in action.
+🐦 Brown-headed Cowbird: A female brown-headed cowbird can lay over 40 eggs in a season.
+🐦 Brown-headed Cowbird: Cowbird eggs have been found in the nests of over 220 species.
+🐦 Montezuma Oropendola: Montezuma oropendolas weave hanging nests up to about 1.8 meters long.
+🐦 White-crowned Sparrow: White-crowned sparrows in San Francisco changed their songs during the quiet of the 2020 lockdown.
+🐦 Eurasian Skylark: Skylarks can sing over 300 different syllables.
+🐦 Cliff Swallow: Cliff swallows build gourd-shaped nests out of about 1,000 mud pellets each.
+🐦 Indian Paradise Flycatcher: Male Indian paradise flycatchers have tail streamers up to about 30 centimeters long.
+🐦 Apostlebird: Apostlebirds were named because they were thought to travel in groups of 12, like the apostles.
+🐦 Rifleman: The rifleman is New Zealand's smallest bird, weighing about 6 grams.
+🐦 Huia: The last confirmed sighting of a huia was in 1907.
+🐦 Huia: A single huia feather sold for a record price at auction in 2010.
