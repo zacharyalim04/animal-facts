@@ -1,0 +1,450 @@
+# category: birds
+# Batch x08: new birds (gamebirds, pigeons, parrots, nightjars, swifts, hummingbirds, kingfishers, woodpeckers, extinct birds)
+
+@ Greater Sage-Grouse | 🐦 | north-america | United States, Canada | audubon, usfws
+- Male greater sage-grouse inflate two yellow air sacs on their chests that make popping sounds.
+- Greater sage-grouse gather at the same display grounds, called leks, year after year.
+- Greater sage-grouse eat almost nothing but sagebrush leaves in winter.
+- Greater sage-grouse have lost about half of their original habitat.
+
+@ Ruffed Grouse | 🐦 | north-america | United States, Canada | audubon, cornell
+- Male ruffed grouse "drum" by beating their wings rapidly in the air, making a sound like a motor starting.
+- Ruffed grouse dive into snow to roost and stay warm in winter.
+- Ruffed grouse grow comb-like scales on their toes in winter that act like snowshoes.
+- The ruffed grouse is the state bird of Pennsylvania.
+
+@ Greater Prairie-Chicken | 🐦 | north-america | United States | audubon, usfws
+- Male greater prairie-chickens inflate orange neck sacs and make a booming sound.
+- Greater prairie-chickens raise long neck feathers like horns during displays.
+- The Attwater's prairie-chicken of Texas is one of the most endangered birds in North America.
+- The extinct heath hen was an eastern subspecies of the greater prairie-chicken.
+
+@ Black Grouse | 🐦 | europe, asia | Scotland, Sweden, Finland, Russia, Austria | rspb, bbc
+- Male black grouse have lyre-shaped tails and red eyebrows.
+- Male black grouse gather at leks at dawn to bubble, hiss, and fight.
+- Black grouse numbers have fallen sharply in Britain.
+- Female black grouse are called greyhens and are brown and speckled.
+
+@ Common Pheasant | 🐦 | asia, europe, north-america | China, United Kingdom, United States, Hungary, Korea | rspb, britannica
+- Common pheasants are native to Asia but have been introduced around the world for hunting.
+- Tens of millions of pheasants are released each year in the United Kingdom.
+- Male common pheasants have red face wattles and long tails.
+- The common pheasant is the state bird of South Dakota.
+
+@ Golden Pheasant | 🐦 | asia | China | britannica
+- Male golden pheasants have golden crests, red bodies, and orange capes.
+- Golden pheasants spread their striped capes over their faces when displaying.
+- Golden pheasants are native to mountain forests of western China.
+- Despite their bright colors, golden pheasants are hard to spot in the wild.
+
+@ Himalayan Monal | 🐦 | asia | Nepal, India, Bhutan, Pakistan, Afghanistan | britannica
+- Male Himalayan monals have iridescent feathers in green, blue, purple, and copper.
+- The Himalayan monal is the national bird of Nepal.
+- Himalayan monals dig in the ground for roots and insects with their strong bills.
+- Himalayan monals live at elevations of about 2,100 to 4,500 meters.
+
+@ Great Argus | 🐦 | asia | Malaysia, Indonesia, Thailand | britannica
+- Male great arguses have huge wing feathers covered in eye-like spots.
+- Male great arguses clear "dance floors" on the forest floor to display.
+- When displaying, male great arguses fan their wings into a huge circle.
+- Charles Darwin used the great argus as an example of sexual selection.
+
+@ Satyr Tragopan | 🐦 | asia | Nepal, India, Bhutan, China | britannica
+- Male satyr tragopans inflate a colorful patterned throat flap called a lappet.
+- Male satyr tragopans have two small blue horns that pop up during displays.
+- Satyr tragopans live in Himalayan forests.
+- Satyr tragopans nest in trees, unusual for pheasants.
+
+@ Red Junglefowl | 🐓 | asia | India, Thailand, Vietnam, Indonesia, Malaysia | britannica, smag
+- The red junglefowl is the main wild ancestor of the domestic chicken.
+- Chickens were first domesticated from red junglefowl in Southeast Asia, perhaps around 3,500 years ago.
+- Red junglefowl look like small, sleek, wild chickens.
+- Red junglefowl can fly short distances into trees to roost.
+
+@ Helmeted Guineafowl | 🐦 | africa | Kenya, South Africa, Tanzania, Zambia, Botswana | britannica
+- Helmeted guineafowl have a bony casque on top of their heads.
+- Helmeted guineafowl eat ticks and are kept on farms to control them.
+- Helmeted guineafowl live in flocks that roost together in trees.
+- Helmeted guineafowl make loud, harsh alarm calls.
+
+@ Vulturine Guineafowl | 🐦 | africa | Kenya, Ethiopia, Somalia, Tanzania | britannica
+- Vulturine guineafowl have bare blue heads like a vulture's.
+- Vulturine guineafowl have striking cobalt-blue chests with white stripes.
+- Vulturine guineafowl live in multi-level societies, a structure once thought unique to mammals.
+- Vulturine guineafowl rarely drink, getting water from food.
+
+@ Malleefowl | 🐦 | oceania | Australia | ausmus, britannica
+- Malleefowl build huge mounds of sand and leaves to incubate their eggs.
+- Male malleefowl check the mound's temperature with their bills and adjust it by adding or removing sand.
+- Malleefowl chicks dig out of the mound and live on their own from birth.
+- Malleefowl mounds can be about 4.5 meters wide.
+
+@ Australian Brushturkey | 🐦 | oceania | Australia | ausmus, britannica
+- Male brushturkeys build huge compost mounds that heat their eggs.
+- Brushturkeys tell the temperature of their mounds by sticking their heads in.
+- Brushturkey chicks can fly within hours of hatching.
+- Brushturkeys often rake up suburban gardens in Sydney and Brisbane to build mounds.
+
+@ Northern Bobwhite | 🐦 | north-america | United States, Mexico, Cuba | audubon, cornell
+- Northern bobwhites are named after the male's whistled "bob-white" call.
+- Bobwhite coveys sleep in a circle facing outward, ready to burst away in all directions.
+- Northern bobwhite numbers have dropped sharply since the 1960s.
+
+@ California Quail | 🐦 | north-america | United States, Mexico | audubon, cornell
+- California quail have a teardrop-shaped plume on their foreheads.
+- The California quail is the state bird of California.
+- California quail live in groups called coveys.
+- California quail have a "chi-ca-go" call.
+
+@ Common Quail | 🐦 | europe, asia, africa | Spain, France, Italy, Morocco, Russia | rspb, britannica
+- Common quails are the only European gamebirds that migrate long distances.
+- Common quails are heard far more often than seen.
+- Common quails make a "wet-my-lips" call.
+- Common quails are among the smallest birds in their family.
+
+@ Congo Peafowl | 🦚 | africa | Democratic Republic of the Congo | britannica, zsl
+- The Congo peafowl is the only peafowl native to Africa.
+- The Congo peafowl was identified in 1936 from two feathers found in a museum and a stuffed specimen.
+- Male Congo peafowl lack the long train of Indian peacocks.
+- Congo peafowl live only in the Democratic Republic of the Congo.
+
+@ Green Peafowl | 🦚 | asia | Myanmar, Thailand, Vietnam, Cambodia, Indonesia | britannica
+- Green peafowl are taller and more slender than Indian peafowl.
+- Both male and female green peafowl have colorful feathers.
+- Green peafowl are endangered.
+- Green peafowl have a narrow, upright crest.
+
+@ Mourning Dove | 🕊️ | north-america | United States, Canada, Mexico | audubon, cornell
+- Mourning doves are named for their sad, cooing call.
+- Mourning doves' wings make a whistling sound when they take off.
+- Mourning doves are among the most hunted birds in North America.
+- Mourning dove parents feed their chicks crop milk.
+- Mourning doves can drink brackish water.
+
+@ Victoria Crowned Pigeon | 🕊️ | oceania | Indonesia, Papua New Guinea | britannica, sdzoo
+- Victoria crowned pigeons are among the largest pigeons in the world.
+- Victoria crowned pigeons have lacy blue crests with white tips.
+- Victoria crowned pigeons live on the forest floor of New Guinea.
+- Victoria crowned pigeons make deep, booming calls.
+
+@ Nicobar Pigeon | 🕊️ | asia | India, Indonesia, Philippines, Malaysia, Papua New Guinea | britannica
+- Nicobar pigeons are the closest living relatives of the extinct dodo.
+- Nicobar pigeons have shimmering green and copper feathers.
+- Nicobar pigeons travel between small islands to feed.
+- Nicobar pigeons have a hackle of long neck feathers.
+
+@ Passenger Pigeon | 🕊️ | north-america | United States, Canada | si, audubon
+- Passenger pigeons were once the most abundant birds in North America, numbering in the billions.
+- Passenger pigeon flocks could take days to pass overhead.
+- Passenger pigeons were hunted to extinction by the early 1900s.
+- The last passenger pigeon, Martha, died at the Cincinnati Zoo in 1914.
+- Martha's body is kept at the Smithsonian Institution.
+
+@ Dodo | 🦤 | africa | Mauritius | nhm, britannica
+- The dodo was a flightless pigeon that lived only on the island of Mauritius.
+- Dodos were extinct by the late 1600s, less than a century after Europeans arrived.
+- Introduced rats, pigs, and monkeys that ate dodo eggs helped drive them to extinction.
+- Dodos were probably not as fat as old paintings show.
+- The dodo's closest living relative is the Nicobar pigeon.
+- The phrase "dead as a dodo" comes from its extinction.
+
+@ Pink Pigeon | 🕊️ | africa | Mauritius | zsl, britannica
+- The pink pigeon lives only on Mauritius.
+- Pink pigeons fell to only about 10 birds around 1990.
+- Captive breeding has brought pink pigeon numbers up to several hundred.
+- Pink pigeons have a pale pink head and body.
+
+@ Eurasian Collared Dove | 🕊️ | europe, asia, north-america | Turkey, India, United Kingdom, United States, Germany | rspb, audubon
+- Eurasian collared doves spread from Turkey across Europe in the 1900s.
+- Eurasian collared doves reached Britain in the 1950s.
+- Eurasian collared doves were introduced to the Bahamas and spread across North America.
+- Eurasian collared doves have a black half-collar on the back of their necks.
+
+@ Blue-and-yellow Macaw | 🦜 | south-america | Brazil, Venezuela, Bolivia, Colombia, Peru | sdzoo, britannica
+- Blue-and-yellow macaws eat clay from riverbanks, which may help with sodium or neutralize toxins.
+- Blue-and-yellow macaws mate for life.
+- Blue-and-yellow macaws can live over 50 years.
+- Blue-and-yellow macaws have bare white faces with lines of tiny black feathers.
+
+@ Monk Parakeet | 🦜 | south-america, north-america, europe | Argentina, Uruguay, United States, Spain, Italy | audubon, britannica
+- Monk parakeets are the only parrots that build stick nests.
+- Monk parakeet nests can be huge, with separate rooms for several pairs.
+- Wild monk parakeets live in cities such as New York, Chicago, Barcelona, and Madrid.
+- Monk parakeets often nest on power poles and towers.
+
+@ Rose-ringed Parakeet | 🦜 | asia, africa, europe | India, Pakistan, United Kingdom, Netherlands, Senegal | rspb, britannica
+- Rose-ringed parakeets are the most widely introduced parrot in the world.
+- Tens of thousands of rose-ringed parakeets live wild in London.
+- Male rose-ringed parakeets have a black and pink ring around their necks.
+- Rose-ringed parakeets can learn to mimic human speech.
+
+@ Eclectus Parrot | 🦜 | oceania | Australia, Papua New Guinea, Indonesia, Solomon Islands | ausmus, britannica
+- Male eclectus parrots are bright green, while females are red and purple.
+- Male and female eclectus parrots look so different they were once thought to be separate species.
+- Female eclectus parrots compete fiercely for nest holes.
+- Eclectus parrots have hair-like feathers.
+
+@ Galah | 🦜 | oceania | Australia | ausmus, britannica
+- Galahs are pink and gray cockatoos.
+- Galahs often hang upside down from wires and branches, apparently for fun.
+- In Australian slang, a "galah" means a silly person.
+- Galahs are found across almost all of Australia.
+
+@ Cockatiel | 🦜 | oceania | Australia | ausmus, britannica
+- Cockatiels are the smallest members of the cockatoo family.
+- Cockatiels are among the most popular pet birds in the world.
+- Male cockatiels are better singers and whistlers than females.
+- Wild cockatiels live in Australia's dry interior.
+
+@ Palm Cockatoo | 🦜 | oceania | Australia, Papua New Guinea, Indonesia | ausmus, natgeo
+- Male palm cockatoos drum on hollow trees with sticks they shape themselves.
+- Each male palm cockatoo has his own drumming style.
+- Palm cockatoos have red cheek patches that change color when they're excited.
+- Palm cockatoos have one of the largest bills of any parrot.
+
+@ Swift Parrot | 🦜 | oceania | Australia | ausmus, britannica
+- Swift parrots migrate across the sea between Tasmania and mainland Australia.
+- Swift parrots are critically endangered.
+- Sugar gliders introduced to Tasmania prey on swift parrot nests.
+- Swift parrots feed on eucalyptus nectar.
+
+@ Night Parrot | 🦜 | oceania | Australia | ausmus, natgeo
+- The night parrot is one of the most mysterious birds in the world.
+- Night parrots were not photographed alive until 2013.
+- Night parrots live in spinifex grassland in Australia's deserts.
+- Night parrots are nocturnal and spend most of their time on the ground.
+
+@ Orange-bellied Parrot | 🦜 | oceania | Australia | ausmus, britannica
+- Orange-bellied parrots breed only in southwest Tasmania.
+- Orange-bellied parrots fell to fewer than 20 wild birds in 2016.
+- Captive breeding and releases have increased orange-bellied parrot numbers.
+- Orange-bellied parrots migrate across Bass Strait each year.
+
+@ Carolina Parakeet | 🦜 | north-america | United States | si, audubon
+- The Carolina parakeet was the only parrot native to the eastern United States.
+- Carolina parakeets went extinct in the early 1900s.
+- The last captive Carolina parakeet, Incas, died at the Cincinnati Zoo in 1918.
+- Carolina parakeets ate cocklebur seeds, which are toxic to many animals.
+
+@ Lear's Macaw | 🦜 | south-america | Brazil | britannica
+- Lear's macaws live only in a small area of Bahia, Brazil.
+- Lear's macaws nest in sandstone cliffs.
+- Lear's macaws eat mostly licuri palm nuts.
+- Lear's macaw numbers have grown from about 60 in the 1980s to over 2,000.
+
+@ Puerto Rican Amazon | 🦜 | north-america | Puerto Rico | usfws, britannica
+- The Puerto Rican amazon is the only native parrot left in Puerto Rico.
+- Puerto Rican amazons fell to only 13 birds in 1975.
+- Hurricane Maria in 2017 killed many wild Puerto Rican amazons.
+- Puerto Rican amazons are green with a red forehead.
+
+@ Great Blue Turaco | 🐦 | africa | Democratic Republic of the Congo, Cameroon, Uganda, Kenya, Gabon | britannica
+- The great blue turaco is the largest turaco.
+- Great blue turacos run along branches like squirrels.
+- Great blue turacos eat mostly fruit and leaves.
+- Turacos have unique copper-based pigments in their feathers, found in no other birds.
+
+@ Smooth-billed Ani | 🐦 | south-america, north-america | Brazil, Colombia, Venezuela, Cuba, Puerto Rico | britannica
+- Smooth-billed anis are cuckoos that live in groups and share a nest.
+- Several ani females lay eggs in one communal nest.
+- Smooth-billed anis have huge, ridged black bills.
+- Smooth-billed anis often follow cattle to catch insects.
+
+@ European Nightjar | 🐦 | europe, africa, asia | United Kingdom, Spain, Russia, Kenya, Zambia | rspb, bbc
+- European nightjars make a long, mechanical churring sound at night.
+- European nightjars have huge mouths for catching moths in flight.
+- European nightjars are so well camouflaged they look like dead bark.
+- An old myth claimed nightjars drank milk from goats, giving them the name goatsucker.
+
+@ Common Poorwill | 🐦 | north-america | United States, Mexico, Canada | audubon, cornell
+- The common poorwill is the only bird known to hibernate.
+- Poorwills can stay in torpor for weeks in winter.
+- The Hopi name for the poorwill means "the sleeping one."
+- Poorwills are named for their "poor-will" call.
+
+@ Eastern Whip-poor-will | 🐦 | north-america | United States, Canada, Mexico | audubon, cornell
+- Eastern whip-poor-wills repeat their name over and over through the night.
+- One whip-poor-will was recorded calling over 1,000 times without stopping.
+- Eastern whip-poor-wills time their nesting with the full moon, when hunting is easier.
+- Eastern whip-poor-wills lay eggs directly on leaf litter.
+
+@ Common Nighthawk | 🐦 | north-america, south-america | United States, Canada, Brazil, Argentina, Mexico | audubon, cornell
+- Common nighthawks are not hawks; they're nightjars.
+- Male common nighthawks dive and make a booming sound with their wings.
+- Common nighthawks often nest on flat gravel rooftops in cities.
+- Common nighthawks migrate from North America to South America.
+
+@ Chimney Swift | 🐦 | north-america, south-america | United States, Canada, Peru, Brazil | audubon, cornell
+- Chimney swifts can't perch; they cling to vertical surfaces.
+- Chimney swifts build nests of twigs glued together with their saliva.
+- Thousands of chimney swifts can swirl into a single chimney to roost.
+- Chimney swifts winter in the Amazon basin.
+
+@ White-throated Needletail | 🐦 | asia, oceania | Russia, China, Japan, Australia | britannica
+- White-throated needletails are often said to be among the fastest flying birds in level flight.
+- White-throated needletails have spiny tail feathers.
+- White-throated needletails migrate from Siberia to Australia.
+- White-throated needletails rarely land, except at their nests.
+
+@ Edible-nest Swiftlet | 🐦 | asia | Indonesia, Malaysia, Thailand, Vietnam, Philippines | britannica
+- Edible-nest swiftlets build nests almost entirely from their own saliva.
+- Their nests are used to make bird's nest soup, a costly delicacy.
+- Edible-nest swiftlets use echolocation clicks to find their way in dark caves.
+- People build special buildings to attract edible-nest swiftlets.
+
+@ Marvelous Spatuletail | 🐦 | south-america | Peru | britannica
+- Male marvelous spatuletails have only four tail feathers.
+- Male spatuletails wave their spatules around their heads during courtship.
+- Marvelous spatuletails live only in a small area of northern Peru.
+
+@ Costa's Hummingbird | 🐦 | north-america | United States, Mexico | audubon, cornell
+- Male Costa's hummingbirds have a purple crown and long purple "mustache" feathers.
+- Costa's hummingbirds live in deserts and can go into torpor on cold nights.
+- Male Costa's hummingbirds make a high whistle while diving in front of females.
+- Costa's hummingbirds feed on desert flowers like chuparosa.
+
+@ Giant Hummingbird | 🐦 | south-america | Chile, Peru, Argentina, Bolivia, Ecuador | britannica, natgeo
+- The giant hummingbird is the largest hummingbird in the world.
+- Giant hummingbirds weigh about 20 grams, about eight times more than a ruby-throated hummingbird.
+- Giant hummingbirds beat their wings slower than other hummingbirds, only about 15 times a second.
+- In 2024, scientists found that giant hummingbirds are actually two species, one of which migrates high into the Andes.
+
+@ Calliope Hummingbird | 🐦 | north-america | United States, Canada, Mexico | audubon, cornell
+- Calliope hummingbirds are the smallest birds in the United States and Canada.
+- Calliope hummingbirds weigh about 2.5 grams.
+- Calliope hummingbirds migrate about 9,000 kilometers round trip.
+- Male calliope hummingbirds have magenta streaks on their throats.
+
+@ Belted Kingfisher | 🐦 | north-america | United States, Canada, Mexico | audubon, cornell
+- Female belted kingfishers are more colorful than males, with an extra rusty band.
+- Belted kingfishers dig nesting tunnels up to about 2 meters into riverbanks.
+- Belted kingfishers make a loud rattling call.
+- Belted kingfishers hover over water before diving.
+
+@ Pied Kingfisher | 🐦 | africa, asia | Kenya, Egypt, India, Israel, South Africa | britannica
+- Pied kingfishers hover over water better than any other kingfisher.
+- Pied kingfishers can fish far from shore because they don't need a perch.
+- Pied kingfishers are black and white.
+- Young pied kingfishers often help their parents raise the next brood.
+
+@ Rainbow Bee-eater | 🐦 | oceania, asia | Australia, Papua New Guinea, Indonesia | ausmus, britannica
+- Rainbow bee-eaters are the only bee-eaters in Australia.
+- Rainbow bee-eaters remove stingers by rubbing bees against a branch.
+- Rainbow bee-eaters nest in tunnels in sandy ground.
+- Rainbow bee-eaters have long, thin central tail feathers.
+
+@ Southern Carmine Bee-eater | 🐦 | africa | Zambia, Botswana, Zimbabwe, Namibia, South Africa | britannica
+- Southern carmine bee-eaters nest in colonies of thousands in riverbanks.
+- Southern carmine bee-eaters ride on the backs of kori bustards to catch insects they flush.
+- Southern carmine bee-eaters are bright pinkish-red.
+- Southern carmine bee-eaters gather near bushfires to catch fleeing insects.
+
+@ European Roller | 🐦 | europe, asia, africa | Spain, Hungary, Turkey, Kenya, South Africa | rspb, britannica
+- European rollers are named for their rolling, tumbling display flights.
+- European rollers are bright turquoise with chestnut backs.
+- European roller chicks vomit a foul-smelling orange liquid to deter predators.
+- European rollers migrate from Europe to southern Africa.
+
+@ Turquoise-browed Motmot | 🐦 | north-america | Mexico, Guatemala, Costa Rica, El Salvador, Nicaragua | britannica
+- Turquoise-browed motmots have racket-shaped tail tips.
+- Motmots swing their tails like a pendulum to warn predators that they've been seen.
+- The turquoise-browed motmot is the national bird of El Salvador and Nicaragua.
+- Motmots nest in tunnels dug into banks.
+
+@ Jamaican Tody | 🐦 | north-america | Jamaica | britannica
+- Jamaican todies are tiny green birds with bright red throats.
+- Jamaican todies live only in Jamaica.
+- Jamaican todies nest in burrows they dig into earth banks.
+- Jamaican todies make a buzzing sound with their wings.
+
+@ Elegant Trogon | 🐦 | north-america | Mexico, United States, Guatemala | audubon, cornell
+- Elegant trogons are the only trogons that regularly nest in the United States.
+- Birdwatchers travel to Arizona's canyons to see elegant trogons.
+- Elegant trogons have coppery-green backs and red bellies.
+- Elegant trogons make a call like a croaking frog or barking dog.
+
+@ Toco Toucan | 🐦 | south-america | Brazil, Argentina, Bolivia, Paraguay, Guyana | sdzoo, britannica
+- The toco toucan is the largest toucan.
+- A toco toucan's bill is about a third of its body length.
+- Toco toucans use their bills to release body heat, like a radiator.
+- A toucan's bill is light because it's made of keratin over a spongy bone structure.
+- Toco toucans sometimes eat eggs and nestlings of other birds.
+
+@ Collared Aracari | 🐦 | north-america, south-america | Mexico, Costa Rica, Panama, Colombia, Venezuela | britannica
+- Collared aracaris are small toucans.
+- Collared aracaris roost together in tree holes, sometimes five or six at once.
+- Collared aracaris tuck their tails over their backs to fit in roost holes.
+- Collared aracaris have a red band across their yellow bellies.
+
+@ Emerald Toucanet | 🐦 | north-america, south-america | Mexico, Costa Rica, Panama, Colombia, Peru | britannica
+- Emerald toucanets are small, bright green toucans.
+- Emerald toucanets live in mountain cloud forests.
+- Emerald toucanets often nest in old woodpecker holes.
+- Emerald toucanets make a barking call.
+
+@ Pileated Woodpecker | 🐦 | north-america | United States, Canada | audubon, cornell
+- Pileated woodpeckers are the largest common woodpeckers in North America.
+- Pileated woodpeckers dig large rectangular holes in trees to find carpenter ants.
+- Pileated woodpecker holes provide shelter for owls, ducks, and bats.
+
+@ Northern Flicker | 🐦 | north-america | United States, Canada, Mexico, Cuba | audubon, cornell
+- Northern flickers often feed on the ground, eating ants.
+- Northern flickers can eat thousands of ants a day.
+- Northern flickers have yellow or red feather shafts in their wings.
+- The northern flicker is the state bird of Alabama.
+
+@ Ivory-billed Woodpecker | 🐦 | north-america | United States, Cuba | audubon, si
+- The ivory-billed woodpecker was the largest woodpecker in the United States.
+- Disputed sightings since 2004 have kept hope alive that ivory-billed woodpeckers still exist.
+- Ivory-billed woodpeckers needed huge areas of old forest.
+
+@ Red-headed Woodpecker | 🐦 | north-america | United States, Canada | audubon, cornell
+- Red-headed woodpeckers catch insects in flight, unusual for woodpeckers.
+- Red-headed woodpeckers hide food in cracks and cover it with bark or wood.
+- Adult red-headed woodpeckers have completely red heads.
+- Red-headed woodpeckers have declined sharply.
+
+@ Great Spotted Woodpecker | 🐦 | europe, asia | United Kingdom, Germany, Poland, Russia, Japan | rspb, bbc
+- Great spotted woodpeckers drum loudly on dead branches to claim their territory.
+- Great spotted woodpeckers wedge pine cones into "anvils" to pick out seeds.
+- Great spotted woodpeckers sometimes raid other birds' nest boxes for chicks.
+- Great spotted woodpeckers have a red patch under their tails.
+
+@ Yellow-bellied Sapsucker | 🐦 | north-america | United States, Canada, Mexico | audubon, cornell
+- Yellow-bellied sapsuckers drill rows of small holes in trees and drink the sap.
+- Hummingbirds often feed at sapsucker wells.
+- Yellow-bellied sapsuckers eat insects trapped in sap.
+- Yellow-bellied sapsuckers drum with a stuttering rhythm.
+
+@ Eurasian Wryneck | 🐦 | europe, asia, africa | Poland, Spain, Russia, Kenya, Senegal | rspb, britannica
+- Wrynecks are woodpeckers that can't drill holes.
+- Wrynecks twist their necks like a snake and hiss when threatened.
+- Wrynecks were used in ancient Greek love charms.
+- Wrynecks eat mostly ants.
+
+@ Great Auk | 🐧 | oceans, europe, north-america | Iceland, Canada, Greenland, Scotland, Norway | nhm, britannica
+- The great auk was a large, flightless seabird of the North Atlantic.
+- The great auk was the original "penguin"; the name was later given to southern birds that looked like it.
+- The last known pair of great auks was killed on an island off Iceland in 1844.
+- Great auks stood about 80 centimeters tall.
+- Great auks were hunted for their meat, eggs, feathers, and oil.
+
+@ Elephant Bird | 🐦 | africa | Madagascar | nhm, britannica
+- Elephant birds were giant flightless birds that lived on Madagascar.
+- Elephant birds may have weighed over 700 kilograms, among the heaviest birds ever.
+- Elephant bird eggs were about 150 times bigger than a chicken egg.
+- Elephant birds went extinct about 1,000 years ago.
+- Elephant birds' closest living relatives are kiwis.
+
+@ Moa | 🐦 | oceania | New Zealand | nhm, britannica
+- Moa were giant flightless birds that lived only in New Zealand.
+- The largest moa stood about 3.6 meters tall with their necks stretched up.
+- Moa had no wings at all, not even tiny ones.
+- Moa were hunted to extinction within about 200 years of people arriving in New Zealand.
+- The extinct Haast's eagle was big enough to hunt moa.
+
+@ Somali Ostrich | 🐦 | africa | Somalia, Ethiopia, Kenya | britannica
+- The Somali ostrich was recognized as a separate species from the common ostrich in 2014.
+- Male Somali ostriches have blue-gray skin on their necks and legs.
+- Somali ostriches live in the Horn of Africa.
+- Somali ostriches browse on bushes more than common ostriches.

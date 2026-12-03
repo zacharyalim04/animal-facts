@@ -1,0 +1,75 @@
+# New birds (batch x08): Name | Scientific name | rank | meaning | rename
+Greater Sage-Grouse | Centrocercus urophasianus | | Greek kentron "spike" + kerkos "tail"; oura "tail" + phasianos "pheasant".
+Ruffed Grouse | Bonasa umbellus | | Latin bonasus "bison", for its drumming; umbella "sunshade", for its neck ruff.
+Greater Prairie-Chicken | Tympanuchus cupido | | Greek tympanon "drum" + echein "to have", for its neck sacs; Cupid, the god of love.
+Black Grouse | Lyrurus tetrix | | Greek lyra "lyre" + oura "tail"; tetrix, an ancient name for a grouse.
+Common Pheasant | Phasianus colchicus | | "Bird of the Phasis River" in Colchis, now Georgia, where Greeks first found it.
+Golden Pheasant | Chrysolophus pictus | | Greek chrysos "gold" + lophos "crest"; Latin pictus "painted".
+Himalayan Monal | Lophophorus impejanus | | Greek lophos "crest" + phoros "bearing"; honors Lady Mary Impey, who kept birds in India.
+Great Argus | Argusianus argus | | Argus, the hundred-eyed giant of Greek myth, for the eyespots on its wings.
+Satyr Tragopan | Tragopan satyra | | Greek tragos "goat" + Pan, the goat-horned god, for its horns; satyrs were horned woodland spirits.
+Red Junglefowl | Gallus gallus | | Gallus is Latin for "rooster".
+Helmeted Guineafowl | Numida meleagris | | Numida "of Numidia" in North Africa; meleagris, Greek for guineafowl.
+Vulturine Guineafowl | Acryllium vulturinum | | Greek akris "peak"; Latin vulturinus "vulture-like", for its bare head.
+Malleefowl | Leipoa ocellata | | Greek leipō "to leave" + ōon "egg", because it leaves its eggs in a mound; Latin ocellata "with eyespots".
+Australian Brushturkey | Alectura lathami | | Greek alektōr "rooster" + oura "tail"; honors English naturalist John Latham.
+Northern Bobwhite | Colinus virginianus | | Colinus from a Nahuatl name for quail; "of Virginia".
+California Quail | Callipepla californica | | Greek kallos "beauty" + peplos "robe".
+Common Quail | Coturnix coturnix | | Coturnix is Latin for "quail".
+Congo Peafowl | Afropavo congensis | | "African peacock of the Congo".
+Green Peafowl | Pavo muticus | | Pavo is Latin for "peacock"; muticus "docked", perhaps for its lack of spurs.
+Mourning Dove | Zenaida macroura | | Honors Zénaïde Bonaparte, wife of ornithologist Charles Bonaparte; Greek makros "long" + oura "tail".
+Victoria Crowned Pigeon | Goura victoria | | Goura from a New Guinean name; honors Queen Victoria.
+Nicobar Pigeon | Caloenas nicobarica | | Greek kalos "beautiful" + oinas "dove"; "of the Nicobar Islands".
+Passenger Pigeon | Ectopistes migratorius | | Greek ektopistēs "wanderer"; Latin migratorius "migrating".
+Dodo | Raphus cucullatus | | Raphus from Greek rhaphos, possibly "bustard"; Latin cucullatus "hooded".
+Pink Pigeon | Nesoenas mayeri | | Greek nēsos "island" + oinas "dove"; honors a Mr. Mayer.
+Eurasian Collared Dove | Streptopelia decaocto | | Greek streptos "collar" + peleia "dove"; decaocto, Greek "eighteen", from a legend about its call.
+Blue-and-yellow Macaw | Ara ararauna | | Ara and ararauna come from Tupi names for macaws.
+Monk Parakeet | Myiopsitta monachus | | Greek myia "fly" + psitta "parrot"; Latin monachus "monk", for its gray hood.
+Rose-ringed Parakeet | Psittacula krameri | | "Little parrot"; honors Austrian naturalist Wilhelm Kramer.
+Eclectus Parrot | Eclectus roratus | | Greek eklektos "chosen"; Latin roratus "bedewed".
+Galah | Eolophus roseicapilla | | Greek ēōs "dawn" + lophos "crest"; Latin roseus "pink" + capillus "hair". Galah is from the Yuwaalaraay language.
+Cockatiel | Nymphicus hollandicus | | "Nymph of New Holland", an old name for Australia.
+Palm Cockatoo | Probosciger aterrimus | | Latin proboscis + gerere "to carry", for its huge bill; aterrimus "very black".
+Swift Parrot | Lathamus discolor | | Honors John Latham; Latin discolor "of different colors".
+Night Parrot | Pezoporus occidentalis | | Greek pezoporos "going on foot"; Latin occidentalis "western".
+Orange-bellied Parrot | Neophema chrysogaster | | Greek neos "new" + phēmē "voice"; chrysos "gold" + gastēr "belly".
+Carolina Parakeet | Conuropsis carolinensis | | "Like Conurus", an old parakeet genus; "of Carolina".
+Lear's Macaw | Anodorhynchus leari | | Greek anodōn "toothless" + rhynchos "bill"; honors Edward Lear, the nonsense poet and bird painter.
+Puerto Rican Amazon | Amazona vittata | | "Of the Amazon"; Latin vittata "banded".
+Great Blue Turaco | Corythaeola cristata | | Greek korys "helmet" + aiolos "speckled"; Latin cristata "crested".
+Smooth-billed Ani | Crotophaga ani | | Greek krotōn "tick" + phagein "to eat".
+European Nightjar | Caprimulgus europaeus | | Latin capra "goat" + mulgere "to milk", from a myth that nightjars drank goats' milk.
+Common Poorwill | Phalaenoptilus nuttallii | | Greek phalaina "moth" + ptilon "feather"; honors English naturalist Thomas Nuttall.
+Eastern Whip-poor-will | Antrostomus vociferus | | Greek antron "cave" + stoma "mouth", for its huge gape; Latin vociferus "loud".
+Common Nighthawk | Chordeiles minor | | Greek chordē "string" + deilē "evening".
+Chimney Swift | Chaetura pelagica | | Greek chaitē "bristle" + oura "tail"; pelagicus "of the sea", a mistake.
+White-throated Needletail | Hirundapus caudacutus | | Latin hirundo "swallow" + Greek apous "footless"; Latin cauda "tail" + acutus "sharp".
+Edible-nest Swiftlet | Aerodramus fuciphagus | | Greek aēr "air" + dromos "running"; Latin fucus "seaweed" + Greek phagein "to eat", from a belief its nests were made of seaweed.
+Marvelous Spatuletail | Loddigesia mirabilis | | Honors English nurseryman George Loddiges; Latin mirabilis "wonderful".
+Costa's Hummingbird | Calypte costae | | Greek kalyptē "covered"; honors French nobleman Louis Marie Pantaleon Costa.
+Giant Hummingbird | Patagona gigas | | "Of Patagonia"; Greek gigas "giant".
+Calliope Hummingbird | Selasphorus calliope | | Greek selas "flame" + phoros "carrying"; Calliope was the Muse of epic poetry.
+Belted Kingfisher | Megaceryle alcyon | | Greek megas "great" + kēryle, a kingfisher; Alcyone was turned into a kingfisher in Greek myth.
+Pied Kingfisher | Ceryle rudis | | Latin rudis "rough".
+Rainbow Bee-eater | Merops ornatus | | Greek merops "bee-eater"; Latin ornatus "decorated".
+Southern Carmine Bee-eater | Merops nubicoides | | "Like the Nubian bee-eater".
+European Roller | Coracias garrulus | | Greek korakias "raven-like"; Latin garrulus "chattering".
+Turquoise-browed Motmot | Eumomota superciliosa | | Greek eu "good" + motmot, a name imitating its call; Latin superciliosa "eyebrowed".
+Jamaican Tody | Todus todus | | Todus from a Latin name for a small bird.
+Elegant Trogon | Trogon elegans | | Greek trōgōn "nibbling", for how it gnaws nest holes; Latin elegans "elegant".
+Toco Toucan | Ramphastos toco | | Greek rhamphēstēs "big-beaked one"; toco from a Tupi name.
+Collared Aracari | Pteroglossus torquatus | | Greek pteron "feather" + glōssa "tongue", for its feathery tongue; Latin torquatus "collared".
+Emerald Toucanet | Aulacorhynchus prasinus | | Greek aulax "furrow" + rhynchos "bill"; prasinos "leek-green".
+Pileated Woodpecker | Dryocopus pileatus | | Greek drys "tree" + kopis "cleaver"; Latin pileatus "capped".
+Northern Flicker | Colaptes auratus | | Greek kolaptēs "chiseler"; Latin auratus "golden".
+Ivory-billed Woodpecker | Campephilus principalis | | Greek kampē "caterpillar" + philos "loving"; Latin principalis "princely".
+Red-headed Woodpecker | Melanerpes erythrocephalus | | Greek melas "black" + herpēs "creeper"; erythros "red" + kephalē "head".
+Great Spotted Woodpecker | Dendrocopos major | | Greek dendron "tree" + kopos "striking"; Latin major "larger".
+Yellow-bellied Sapsucker | Sphyrapicus varius | | Greek sphyra "hammer" + Latin picus "woodpecker"; varius "variegated".
+Eurasian Wryneck | Jynx torquilla | | Greek iynx, the wryneck, a bird used in love spells; Latin torquere "to twist".
+Great Auk | Pinguinus impennis | | Pinguinus, the original "penguin", perhaps from Welsh pen gwyn "white head"; Latin impennis "without flight feathers".
+Elephant Bird | Aepyornis maximus | | Greek aipys "tall" + ornis "bird"; Latin maximus "largest".
+Moa | Dinornithiformes | order | Greek deinos "terrible" + ornis "bird". Moa is the Māori name. | Moa
+Somali Ostrich | Struthio molybdophanes | | Greek strouthos "ostrich"; molybdos "lead" + phanes "appearing", for its blue-gray skin.
