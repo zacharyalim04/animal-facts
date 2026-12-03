@@ -4,6 +4,8 @@
 🐧 Emperor Penguin: Thousands of emperor penguins huddle together and slowly rotate so everyone gets a turn in the warm middle.
 🐧 Emperor Penguin: Emperor penguins can dive over 500 meters deep and hold their breath for over 20 minutes.
 🐧 Emperor Penguin: Some emperor penguin colonies can be spotted from space by the brown stains of their droppings on the ice.
+🐧 Little Penguin: Little penguins are also called fairy penguins in Australia and little blue penguins in New Zealand.
+🐧 African Penguin: African penguins are sometimes called jackass penguins because their call sounds like a donkey's bray.
 🦅 Bald Eagle: Bald eagles build the largest nests of any North American bird, sometimes over 2.5 meters wide.
 🦅 Bald Eagle: One bald eagle nest in Florida was about 6 meters deep and weighed about 2 tonnes.
 🦅 Bald Eagle: Bald eagles aren't bald; the name comes from an old word meaning "white-headed."
@@ -77,6 +79,7 @@
 🦋 Monarch Butterfly: No single monarch makes the full round trip; it takes several generations.
 🦋 Monarch Butterfly: Monarch caterpillars eat milkweed, which makes them taste bad and toxic to predators.
 🦋 Monarch Butterfly: The final generation of monarchs each year can live about eight months, far longer than the others.
+🦋 Blue Morpho Butterfly: The underside of a blue morpho's wing is brown with eyespots for camouflage.
 ✨ Fireflies: Fireflies are actually beetles, not flies.
 ✨ Fireflies: Firefly light is the most efficient light in the world, losing almost no energy as heat.
 ✨ Fireflies: Each firefly species has its own flashing pattern to find mates.
@@ -319,6 +322,7 @@
 🐻 Brown Bear: Brown bears can smell food from kilometers away.
 🐻 Brown Bear: Brown bears can lose up to a third of their body weight during winter hibernation.
 🐻 Brown Bear: Alaska's Katmai National Park holds a "Fat Bear Week" contest celebrating its chunkiest brown bears.
+🦫 Eurasian Beaver: Beaver dams create wetlands that help many other animals and reduce flooding.
 🦌 Reindeer: Reindeer are the only deer in which both males and females grow antlers.
 🦌 Reindeer: In North America, wild reindeer are called caribou.
 🦌 Reindeer: Reindeer eyes change from gold in summer to blue in winter to see better in the dark.
@@ -327,6 +331,7 @@
 🦌 Reindeer: Reindeer can see ultraviolet light, which helps them spot lichen and predators in the snow.
 🐒 Barbary Macaque: Barbary macaques are the only wild monkeys living in Europe, on the Rock of Gibraltar.
 🐾 Pine Marten: Pine martens are expert climbers that can rotate their back feet to climb down trees headfirst.
+🦦 Eurasian Otter: Eurasian otters can close their ears and nostrils when they dive.
 🦬 American Bison: The American bison is the largest land mammal in North America.
 🦬 American Bison: Bison can run up to about 55 km/h (35 mph) and jump fences nearly 2 meters high.
 🦬 American Bison: Tens of millions of bison once roamed North America, but by the late 1800s fewer than about 1,000 were left.
@@ -528,6 +533,7 @@
 🐍 Green Anaconda: The green anaconda is the heaviest snake in the world, weighing up to about 250 kilograms.
 🐍 Green Anaconda: Anacondas spend much of their time in water, with eyes and nostrils on top of their heads.
 🐍 Green Anaconda: Anacondas give birth to live babies instead of laying eggs.
+🐍 Inland Taipan: The inland taipan has the most toxic venom of any land snake.
 🦎 Axolotl: Axolotls can regrow lost limbs, parts of their hearts, spinal cords, and even parts of their brains.
 🦎 Axolotl: Axolotls keep their baby features, like feathery gills, their whole lives, a trait called neoteny.
 🦎 Axolotl: Wild axolotls live only in the canals and lakes of Xochimilco near Mexico City.
@@ -587,6 +593,7 @@
 🦌 Elk: Male elk "bugle" with a loud, high-pitched call in the fall.
 🐃 Musk Ox: Musk oxen form a circle with their horns facing out to protect calves from wolves.
 🐃 Musk Ox: Musk oxen lived alongside woolly mammoths during the Ice Age.
+🐭 Norway Lemming: Lemmings stay active all winter in tunnels under the snow.
 🐾 Wolverine: Wolverines are the largest land-dwelling members of the weasel family.
 🦦 North American River Otter: River otters can stay underwater for up to about eight minutes.
 🐭 Shrews: Some shrews must eat every few hours or they starve.
@@ -848,6 +855,7 @@
 🐒 Aye-aye: Aye-ayes have a small extra digit, called a pseudothumb, on each wrist.
 🦊 Fennec Fox: Fennec foxes are nocturnal to avoid the desert heat.
 🐾 Pangolins: Pangolin babies ride on their mothers' tails.
+🐾 Pangolins: Some African pangolins walk on their hind legs, using their tail for balance.
 🐃 Cape Buffalo: Cape buffalo are one of Africa's "Big Five" animals.
 🦊 Bat-eared Fox: Bat-eared foxes usually live in pairs and are monogamous.
 🐈 Caracal: Caracals can go a long time without drinking.
@@ -927,6 +935,7 @@
 🦌 Saiga Antelope: Male saigas have amber-colored horns that are prized in traditional medicine, which drives poaching.
 🐃 Yak: Yaks are used to carry loads in the Himalayas.
 🦊 Raccoon Dog: Raccoon dogs bark less than other canines and make more whining sounds.
+🐾 Binturong: Binturongs are vulnerable because of habitat loss.
 🦊 Red Fox: Red foxes can be red, silver, black, or a mix called "cross" foxes.
 🦊 Red Fox: Red foxes can run at about 50 kilometers per hour.
 🦊 Red Fox: Red foxes have vertical pupils like cats.
@@ -1086,6 +1095,7 @@
 😈 Tasmanian Devil: Tasmanian devils screech and growl loudly when feeding together.
 😈 Tasmanian Devil: Tasmanian devils store fat in their tails.
 🐿️ Sugar Glider: Sugar gliders have a thin membrane of skin called a patagium.
+🐇 Greater Bilby: Bilbies don't need to drink water.
 🐶 Domestic Dog: Dogs can understand pointing gestures from humans.
 🐶 Domestic Dog: Some dogs can learn the names of hundreds of objects.
 🐶 Domestic Dog: A dog's sense of smell is tens of thousands of times more sensitive than a human's.
@@ -1104,6 +1114,7 @@
 🐴 Horse: Horses were domesticated on the steppes about 5,500 years ago.
 🐴 Horse: Przewalski's horse is the only truly wild horse species still alive.
 🐴 Horse: A horse's hooves are made of keratin and grow continuously.
+🫏 Donkey: A mule is the offspring of a male donkey and a female horse.
 🐄 Cow: A dairy cow can produce over 25 liters of milk a day.
 🐄 Cow: Cows can recognize faces of other cows and people.
 🐄 Cow: Cows have nearly 360-degree vision.
@@ -1143,6 +1154,7 @@
 🐒 De Brazza's Monkey: De Brazza's monkeys have white beards and an orange crescent on their foreheads.
 🦇 Hammer-headed Bat: Hammer-headed bats are the largest bats in Africa.
 🦌 Barasingha: Barasingha eat mostly grasses and water plants.
+🦌 Reeves's Muntjac: Muntjacs are among the oldest known deer.
 🦌 Père David's Deer: Père David's deer went extinct in the wild in China and survived only in captivity.
 🦌 Saola: No scientist has ever seen a saola in the wild.
 🐎 Przewalski's Horse: A wild herd of Przewalski's horses lives in the Chernobyl Exclusion Zone.
@@ -1154,7 +1166,9 @@
 🐒 Red-shanked Douc: Red-shanked doucs eat mostly leaves.
 🦦 European Mink: The European mink is one of the most endangered mammals in Europe.
 🦦 European Mink: European minks live along rivers and streams.
+🦊 Kit Fox: Kit foxes have huge ears that help them lose heat in the desert.
 🐾 Ringtail: The ringtail is the state mammal of Arizona.
+🐾 American Marten: American martens need old forests with fallen logs.
 🐗 Collared Peccary: Collared peccaries live in herds and rub against each other to share a group scent.
 🦌 Mule Deer: Mule deer have black-tipped tails.
 🐏 Dall Sheep: Dall sheep are the only wild white sheep in the world.
@@ -1176,6 +1190,8 @@
 🦘 Common Wallaroo: Wallaroos live in rocky, hilly areas.
 🦘 Woylie: Woylies are also called brush-tailed bettongs.
 🦘 Long-nosed Potoroo: Long-nosed potoroos are small relatives of kangaroos.
+🐾 Striped Possum: Striped possums give off a strong musky smell.
+🐾 Northern Hairy-nosed Wombat: Northern hairy-nosed wombats live mainly in Epping Forest National Park in Queensland.
 🦇 Grey-headed Flying Fox: Grey-headed flying foxes pollinate eucalyptus trees.
 🐋 Blue Whale: A blue whale can reach about 30 meters long and weigh around 150 tonnes or more.
 🐋 Blue Whale: A blue whale's heartbeat can be detected from about 3 kilometers away.
@@ -1230,10 +1246,13 @@
 🐻‍❄️ Polar Bear: Pregnant polar bears dig snow dens where they give birth in winter.
 🐻‍❄️ Polar Bear: Polar bears are vulnerable because melting sea ice makes it harder to hunt.
 🐻‍❄️ Polar Bear: Polar bears and grizzly bears sometimes breed, producing "pizzly" or "grolar" bears.
+🦭 Hawaiian Monk Seal: Hawaiian monk seals are the state mammal of Hawaii.
+🦭 Hawaiian Monk Seal: Most Hawaiian monk seals live in the remote Northwestern Hawaiian Islands.
 🐋 Pilot Whales: Pilot whales are actually large dolphins.
 🐬 False Killer Whale: False killer whales near Hawaii are endangered.
 🐬 Short-beaked Common Dolphin: Common dolphins can form superpods of thousands of animals.
 🐬 Hector's Dolphin: Hector's dolphins are among the smallest dolphins in the world.
+🐬 Commerson's Dolphin: Commerson's dolphins can swim upside down.
 🦭 Bearded Seal: Bearded seals have long, thick whiskers that look like a mustache.
 🦭 Ringed Seal: Ringed seals use their claws to keep breathing holes open in thick ice.
 🦭 Ross Seal: Ross seals live in thick pack ice that ships rarely reach.
@@ -1251,6 +1270,7 @@
 🦅 Crowned Eagle: Crowned eagles are powerful enough to kill monkeys and small antelopes.
 🦅 Crowned Eagle: Crowned eagle chicks stay with their parents for almost a year.
 🦅 American Kestrel: American kestrels bob their tails after landing.
+🦅 Northern Harrier: Male northern harriers sometimes have several mates at once.
 🦉 Northern Saw-whet Owl: Northern saw-whet owls are about the size of a robin.
 🦉 Northern Saw-whet Owl: Northern saw-whet owls are very tame and often let people get close.
 🦉 Tawny Owl: Tawny owls are the most common owls in Britain.
@@ -1259,6 +1279,7 @@
 🪶 Little Egret: Little egrets have two long plumes on the backs of their heads in breeding season.
 🪶 Black Heron: The shade from a black heron's wings attracts fish and cuts glare on the water.
 🪶 Scarlet Ibis: Scarlet ibises roost by the thousands in mangroves at Caroni Swamp in Trinidad.
+🪶 Roseate Spoonbill: Roseate spoonbills get their pink color from their diet, like flamingos.
 🪶 Saddle-billed Stork: Saddle-billed storks hunt fish, frogs, and crabs in wetlands.
 🪶 Black Stork: Black storks have glossy black feathers with a green and purple sheen.
 🦆 Northern Shoveler: Male northern shovelers have green heads and chestnut sides.
@@ -1287,6 +1308,7 @@
 🕊️ Nicobar Pigeon: Nicobar pigeons have a hackle of long neck feathers.
 🕊️ Pink Pigeon: Pink pigeons have a pale pink head and body.
 🦜 Monk Parakeet: Monk parakeet nests can be huge, with separate rooms for several pairs.
+🦜 Rose-ringed Parakeet: Rose-ringed parakeets are the most widely introduced parrot in the world.
 🦜 Rose-ringed Parakeet: Male rose-ringed parakeets have a black and pink ring around their necks.
 🦜 Palm Cockatoo: Male palm cockatoos drum on hollow trees with sticks they shape themselves.
 🦜 Swift Parrot: Swift parrots feed on eucalyptus nectar.
@@ -1294,11 +1316,14 @@
 🐦 Smooth-billed Ani: Several ani females lay eggs in one communal nest.
 🐦 Eastern Whip-poor-will: Eastern whip-poor-wills lay eggs directly on leaf litter.
 🐦 Common Nighthawk: Male common nighthawks dive and make a booming sound with their wings.
+🐦 Costa's Hummingbird: Male Costa's hummingbirds have a purple crown and long purple "mustache" feathers.
+🐦 Pied Kingfisher: Pied kingfishers can fish far from shore because they don't need a perch.
 🐦 European Roller: European rollers migrate from Europe to southern Africa.
 🐦 Emerald Toucanet: Emerald toucanets live in mountain cloud forests.
 🐦 Northern Flicker: The northern flicker is the state bird of Alabama.
 🐦 Great Spotted Woodpecker: Great spotted woodpeckers have a red patch under their tails.
 🐧 Great Auk: The great auk was the original "penguin"; the name was later given to southern birds that looked like it.
+🐦 Wilson's Bird-of-paradise: Male Wilson's birds-of-paradise have a bald, bright blue head with a black cross pattern.
 🐦 Wilson's Bird-of-paradise: Male Wilson's birds-of-paradise have two curling violet tail feathers.
 🐦 Red-capped Manakin: Male red-capped manakins display at leks to attract females.
 🐦 Club-winged Manakin: Club-winged manakins live in cloud forests of Colombia and Ecuador.
@@ -1319,13 +1344,16 @@
 🐦 Bluethroat: Bluethroats breed as far north as the Arctic tundra.
 🐦 Blackpoll Warbler: Blackpoll warblers nearly double their weight with fat before migrating.
 🐦 Scarlet Tanager: Male scarlet tanagers turn yellow-green in winter.
+🐦 Snow Bunting: Male snow buntings rub their bellies on snow to wear down their brown feather tips and reveal white breeding plumage.
 🐦 Red Crossbill: Some red crossbills' bills cross to the left and some to the right.
+🐦 European Goldfinch: European goldfinches use their thin bills to pick seeds from thistles and teasels.
 🐦 Eurasian Bullfinch: Male Eurasian bullfinches have bright rosy-pink chests.
 🐦 Vampire Ground Finch: Vampire ground finches also roll seabird eggs against rocks to break them.
 🐦 Montezuma Oropendola: Montezuma oropendolas nest in colonies, with dozens of nests in one tree.
 🐦 Eastern Meadowlark: Eastern meadowlarks aren't larks; they're related to blackbirds and orioles.
 🐦 Dark-eyed Junco: Dark-eyed juncos are nicknamed "snowbirds" because they arrive at feeders in winter.
 🐦 Dark-eyed Junco: Dark-eyed juncos flash white outer tail feathers when they fly.
+🐦 Eurasian Skylark: Skylark numbers have fallen sharply in Europe because of farming changes.
 🐦 Purple Martin: Purple martins in eastern North America nest almost entirely in birdhouses provided by people.
 🐦 Dunnock: Dunnocks have very complicated love lives, with groups of several males and females sharing mates.
 🐦 Dunnock: Dunnocks are often raised as cuckoo hosts.
@@ -1349,6 +1377,7 @@
 🐍 Twig Snake: Twig snakes look just like twigs and can stay perfectly still.
 🐍 Arafura File Snake: Arafura file snakes may eat only once a month or less.
 🐍 Brahminy Blind Snake: Brahminy blind snakes have spread around the world in the soil of potted plants.
+🐍 Sunbeam Snake: Sunbeam snakes have rainbow-colored scales that shine in sunlight.
 🦎 Emerald Tree Monitor: Emerald tree monitors are bright green.
 🦎 Common Chameleon: The common chameleon is the only chameleon native to Europe.
 🦎 Common Chameleon: Common chameleons live in southern Spain, Portugal, and Greek islands.
@@ -1362,6 +1391,7 @@
 🦎 Madagascar Giant Day Gecko: Unlike most geckos, day geckos are active during the day.
 🦎 Burton's Legless Lizard: Burton's legless lizards look like snakes but have ear openings.
 🦎 Eastern Glass Lizard: Glass lizards live in sandy areas of the southeastern United States.
+🦎 Mexican Mole Lizard: Mexican mole lizards look like pink worms.
 🦎 Caiman Lizard: Caiman lizards have strong jaws to crush snails.
 🦎 Gould's Monitor: Gould's monitors are also called sand goannas.
 🐊 Cuban Crocodile: Cuban crocodiles are aggressive.
@@ -1378,8 +1408,10 @@
 🐸 Harlequin Toad: Harlequin toads live near fast-flowing streams.
 🐸 White's Tree Frog: White's tree frogs are nicknamed "dumpy frogs" for their chubby appearance.
 🐸 Water-holding Frog: Water-holding frogs can survive underground for years during droughts.
+🐸 Turtle Frog: Turtle frogs eat termites.
 🐸 Malabar Gliding Frog: Malabar gliding frogs make foam nests above water.
 🐸 Indian Dancing Frogs: Indian dancing frogs kick because their noisy streams make calls hard to hear.
+🐸 Indian Dancing Frogs: Indian dancing frogs live only in the Western Ghats.
 🐸 Túngara Frog: Female túngara frogs prefer males with more chucks.
 🐸 Bornean Foot-flagging Frog: Foot-flagging frogs flash their white feet.
 🐸 Couch's Spadefoot: Couch's spadefoots spend most of the year buried underground.
@@ -1392,6 +1424,7 @@
 🐸 Mexican Caecilian: Mexican caecilians give birth to live young.
 🐸 Mexican Caecilian: Mexican caecilians burrow in soil.
 🐸 Mexican Caecilian: Mexican caecilians are legless.
+🐸 African Clawed Frog: African clawed frogs spread chytrid fungus around the world.
 🐸 African Clawed Frog: African clawed frogs live in water and rarely leave.
 🐸 Desert Rain Frog: Desert rain frogs live in sand dunes along the coast.
 🐸 Kihansi Spray Toad: Kihansi spray toads lived only in the spray zone of one waterfall in Tanzania.
@@ -1403,6 +1436,7 @@
 🦈 Pacific Sleeper Shark: Pacific sleeper sharks swim very slowly.
 🦈 Leopard Shark: Leopard sharks have dark saddles and spots.
 🦈 Leopard Shark: Leopard sharks dig clams from mud.
+🐟 Spotted Eagle Ray: Spotted eagle rays have white spots on dark backs.
 🐟 Spotted Eagle Ray: Spotted eagle rays leap out of the water.
 🐟 Bowmouth Guitarfish: Bowmouth guitarfish are critically endangered.
 🐟 Atlantic Mackerel: Atlantic mackerel have no swim bladders and must keep swimming.
@@ -1417,9 +1451,12 @@
 🐟 Banggai Cardinalfish: Banggai cardinalfish live only around Indonesia's Banggai Islands.
 🐟 Banggai Cardinalfish: Banggai cardinalfish are endangered from the aquarium trade.
 🐟 Yellowhead Jawfish: Yellowhead jawfish live in burrows in sand.
+🐟 Ornate Ghost Pipefish: Female ornate ghost pipefish carry eggs in their fins.
+🐟 Longhorn Cowfish: Longhorn cowfish have horn-like spines on their heads.
 🐟 Snake Eels: Snake eels have pointed tails for digging.
 🐟 Sarcastic Fringehead: Fighting sarcastic fringeheads press their mouths together.
 🐟 Sarcastic Fringehead: Sarcastic fringeheads are aggressive.
+🐟 Flashlight Fish: Flashlight fish hunt at night.
 🐟 Plainfin Midshipman: Male plainfin midshipman hum to attract females.
 🐟 Oyster Toadfish: Oyster toadfish have flown in space.
 🐟 Marine Hatchetfish: Marine hatchetfish are shaped like hatchets.
@@ -1445,6 +1482,7 @@
 🦑 Bigfin Squids: Bigfin squids live in deep water.
 🦑 Giant Cuttlefish: Giant cuttlefish gather in huge numbers to breed near Whyalla, South Australia.
 🦑 Striped Pyjama Squid: Striped pyjama squid are actually a type of bobtail squid.
+🦐 Banded Coral Shrimp: Banded coral shrimp clean parasites off fish.
 🦐 Banded Coral Shrimp: Banded coral shrimp have red and white bands.
 🦐 Harlequin Shrimp: Harlequin shrimp eat only sea stars.
 🦐 Harlequin Shrimp: Harlequin shrimp have white bodies with pink spots.
@@ -1464,6 +1502,7 @@
 🪱 Feather Duster Worms: Feather duster worms filter food from water.
 🪱 Sea Mouse: Sea mouse spines shine with rainbow colors.
 🪼 Fried Egg Jellyfish: Fried egg jellyfish live in the Mediterranean.
+🪼 Fried Egg Jellyfish: Fried egg jellyfish have algae inside.
 🪼 Pacific Sea Nettle: Pacific sea nettles sting.
 🪼 Cannonball Jellyfish: Cannonball jellyfish have mild stings.
 🪼 Crystal Jelly: Crystal jellies glow green.
@@ -1473,10 +1512,12 @@
 🪸 Grooved Brain Coral: Grooved brain coral grows slowly.
 ⭐ Sea Lilies: Sea lilies can crawl on their arms.
 ⭐ Pacific Blood Star: Pacific blood stars brood their young.
+⭐ Cushion Stars: Cushion stars have very short arms.
 ⭐ Fire Urchin: Fire urchins are red and orange.
 ⭐ Flower Urchin: Flower urchins have flower-like pincers.
 🐌 Abalones: Abalone shells have rainbow-colored mother-of-pearl.
 🐌 Chitons: Chitons have eyes made of mineral in their shells.
+🐌 Violet Sea Snail: Violet sea snails are purple.
 🐚 Geoduck: Geoducks are popular seafood in China.
 🐚 Blue Mussel: Blue mussel glue inspired medical adhesives.
 🧽 Venus's Flower Basket: Venus's flower baskets were given as wedding gifts in Japan.
@@ -1493,11 +1534,15 @@
 🦋 Spongy Moth: Female European spongy moths can't fly.
 🦋 Spongy Moth: Spongy moths were formerly called gypsy moths.
 🦋 Six-spot Burnet: Six-spot burnets fly during the day.
+🦋 Greater Wax Moth: Greater wax moth caterpillars can break down plastic.
 🦋 Greater Wax Moth: Greater wax moths are pests in beehives.
 🪲 Tiger Beetles: Tiger beetles have huge jaws.
+🪲 Whirligig Beetles: Whirligig beetles release bad smells.
+🪲 Click Beetles: Some click beetles glow.
 🪲 Emerald Ash Borer: Emerald ash borers are shiny green.
 🦗 Wandering Glider: Wandering gliders are also called globe skimmers.
 🦗 Chinese Mantis: Chinese mantises lay eggs in foam cases.
+🦗 Peanut-headed Lanternfly: Peanut-headed lanternfly heads may look like lizard heads.
 🦗 Peanut-headed Lanternfly: Peanut-headed lanternflies flash eyespots.
 🦗 Thorn Bug: Thorn bugs feed on plant sap.
 🪲 Backswimmers: Backswimmers hunt tadpoles.
@@ -1521,3 +1566,29 @@
 🐛 Illacme Millipede: Illacme millipedes are tiny.
 🐌 Pacific Banana Slug: Pacific banana slugs eat leaves and mushrooms.
 🐌 Roman Snail: Roman snails are eaten as escargot.
+🦣 American Mastodon: American mastodons were not mammoths; they belonged to a separate, older family.
+🦣 Columbian Mammoth: The Waco Mammoth National Monument in Texas preserves a herd of Columbian mammoths.
+🐘 Deinotherium: Deinotherium lived alongside early humans.
+🦥 Jefferson's Ground Sloth: Megalonyx lived as far north as Alaska and Yukon.
+🦏 Western Black Rhinoceros: Poaching for horns wiped out the western black rhino.
+🦘 Toolache Wallaby: Toolache wallabies were hunted for fur.
+🐭 Bramble Cay Melomys: The Bramble Cay melomys was the first mammal declared extinct because of climate change.
+🐭 Bramble Cay Melomys: Bramble Cay melomys lived on a tiny island in the Torres Strait.
+🐭 Bramble Cay Melomys: Rising seas and storm surges destroyed the Bramble Cay melomys' habitat.
+🐘 Sri Lankan Elephant: Sri Lankan elephants are the largest Asian elephants.
+🐆 Sunda Clouded Leopard: Sunda clouded leopards have the longest canine teeth for their size of any living cat.
+🐆 Sunda Clouded Leopard: Sunda clouded leopards climb down trees headfirst.
+🐆 Amur Leopard: Amur leopards are among the rarest big cats.
+🦁 Barbary Lion: Barbary lions had large, dark manes.
+🐒 Tonkin Snub-nosed Monkey: Tonkin snub-nosed monkeys have blue faces and pink lips.
+🐒 Red-faced Spider Monkey: Red-faced spider monkeys have red faces.
+🐒 Panamanian White-faced Capuchin: Panamanian white-faced capuchins rub plants on their fur as insect repellent.
+🐒 Sportive Lemurs: Sportive lemurs eat leaves.
+🐹 Bush Hyrax: Bush hyraxes share burrows with rock hyraxes.
+🦔 Desert Hedgehog: Desert hedgehogs are immune to some venoms.
+🦔 African Pygmy Hedgehog: African pygmy hedgehogs are popular pets.
+🦇 Spectral Bat: Spectral bats are the largest carnivorous bats in the Americas.
+🦇 Spotted Bat: Spotted bats roost on cliffs.
+🦇 Seba's Short-tailed Bat: Seba's short-tailed bats are very common.
+🦇 Northern Ghost Bat: Northern ghost bats are rare.
+🦇 Madagascar Sucker-footed Bat: Madagascar sucker-footed bats roost head up.

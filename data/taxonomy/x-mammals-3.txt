@@ -1,0 +1,90 @@
+# New mammals (batch x15): Name | Scientific name | rank | meaning
+Woolly Mammoth | Mammuthus primigenius | | Latinized from Russian mamont; Latin primigenius "first-born".
+American Mastodon | Mammut americanum | | Mammut from Russian mamont; "American".
+Columbian Mammoth | Mammuthus columbi | | Honors Christopher Columbus.
+Woolly Rhinoceros | Coelodonta antiquitatis | | Greek koilos "hollow" + odous "tooth"; Latin antiquitas "antiquity".
+Saber-toothed Cat | Smilodon fatalis |  | Greek smilē "knife" + odous "tooth"; Latin fatalis "deadly".
+American Lion | Panthera atrox | | Greek panthēr; Latin atrox "fierce".
+Cave Bear | Ursus spelaeus | | Latin ursus "bear"; Greek spēlaion "cave".
+Short-faced Bear | Arctodus simus | | Greek arktos "bear" + odous "tooth"; Latin simus "snub-nosed".
+Dire Wolf | Aenocyon dirus | | Greek ainos "dreadful" + kyōn "dog"; Latin dirus "fearsome".
+Irish Elk | Megaloceros giganteus | | Greek megalos "great" + keras "horn"; Latin giganteus "giant".
+Aurochs | Bos primigenius | | Latin bos "ox"; primigenius "first-born".
+Quagga | Equus quagga quagga | subspecies | Latin equus "horse"; quagga from the Khoikhoi name, imitating its call.
+Giant Ground Sloth | Megatherium americanum | | Greek megas "great" + thērion "beast"; "American".
+Glyptodon | Glyptodon clavipes | | Greek glyptos "carved" + odous "tooth"; Latin clava "club" + pes "foot".
+Diprotodon | Diprotodon optatum | | Greek di "two" + prōtos "first" + odous "tooth"; Latin optatus "desired".
+Marsupial Lion | Thylacoleo carnifex |  | Greek thylakos "pouch" + Latin leo "lion"; carnifex "executioner".
+Giant Short-faced Kangaroo | Procoptodon goliah |  | Greek pro "forward" + koptein "to cut" + odous "tooth"; Goliath.
+Elasmotherium | Elasmotherium sibiricum | | Greek elasmos "plate" + thērion "beast"; "Siberian".
+Paraceratherium | Paraceratherium | genus | Greek para "near" + keras "horn" + thērion "beast".
+Deinotherium | Deinotherium | genus | Greek deinos "terrible" + thērion "beast".
+Jefferson's Ground Sloth | Megalonyx jeffersonii |  | Greek megalē "great" + onyx "claw"; honors Thomas Jefferson.
+Ambulocetus | Ambulocetus natans | | Latin ambulare "to walk" + cetus "whale"; natans "swimming".
+Basilosaurus | Basilosaurus cetoides | | Greek basileus "king" + sauros "lizard"; "whale-like".
+Livyatan | Livyatan melvillei | | Hebrew Livyatan "Leviathan"; honors Herman Melville.
+Gigantopithecus | Gigantopithecus blacki | | Greek gigas "giant" + pithēkos "ape"; honors anatomist Davidson Black.
+Bluebuck | Hippotragus leucophaeus | | "Horse-goat"; Greek leukos "white" + phaios "gray".
+Pyrenean Ibex | Capra pyrenaica pyrenaica | subspecies | Latin capra "goat"; "of the Pyrenees".
+Western Black Rhinoceros | Diceros bicornis longipes | subspecies | Greek di "two" + keras "horn"; Latin longipes "long-footed".
+Caribbean Monk Seal | Neomonachus tropicalis | | "New monk"; Latin tropicalis "tropical".
+Toolache Wallaby | Notamacropus greyi | | Greek notos "south" + makros "long" + pous "foot"; honors George Grey.
+Bramble Cay Melomys | Melomys rubicola | | Greek melos "limb" + mys "mouse"; Latin rubus "bramble" + colere "to inhabit".
+Sri Lankan Elephant | Elephas maximus maximus | subspecies | Greek elephas "elephant"; Latin maximus "largest".
+Bornean Elephant | Elephas maximus borneensis | subspecies | "Of Borneo".
+Northern White Rhinoceros | Ceratotherium simum cottoni | subspecies | Greek keras "horn" + thērion "beast"; simos "flat-nosed"; honors Powell Cotton.
+Sunda Clouded Leopard | Neofelis diardi |  | Greek neos "new" + Latin felis "cat"; honors French naturalist Pierre-Médard Diard.
+Amur Leopard | Panthera pardus orientalis | subspecies | Greek pardos "leopard"; Latin orientalis "eastern".
+Arabian Leopard | Panthera pardus nimr | subspecies | Arabic nimr "leopard".
+Asiatic Lion | Panthera leo persica | subspecies | Latin leo "lion"; "Persian".
+Asiatic Cheetah | Acinonyx jubatus venaticus | subspecies | Greek akinētos "unmoving" + onyx "claw"; Latin jubatus "maned"; venaticus "of hunting".
+Barbary Lion | Panthera leo leo | subspecies | "Lion".
+King Cheetah | Acinonyx jubatus | | Greek akinētos "unmoving" + onyx "claw"; Latin jubatus "maned".
+White Bengal Tiger | Panthera tigris tigris | subspecies | Greek tigris "tiger".
+Gee's Golden Langur | Trachypithecus geei |  | Greek trachys "rough" + pithēkos "ape"; honors naturalist E.P. Gee.
+Tonkin Snub-nosed Monkey | Rhinopithecus avunculus |  | Greek rhis "nose" + pithēkos "ape"; Latin avunculus "uncle".
+Yunnan Snub-nosed Monkey | Rhinopithecus bieti |  | "Nose ape"; honors French missionary Félix Biet.
+Javan Slow Loris | Nycticebus javanicus | | Greek nyx "night" + kēbos "monkey"; "of Java".
+Gursky's Spectral Tarsier | Tarsius spectrumgurskyae |  | Latin tarsus "ankle"; spectrum "ghost" + honors Sharon Gursky.
+Allen's Swamp Monkey | Allenopithecus nigroviridis | | Honors American zoologist Joel Allen + Greek pithēkos "ape"; Latin niger "black" + viridis "green".
+Kipunji | Rungwecebus kipunji | | "Monkey of Mount Rungwe"; kipunji is the local name.
+Golden-headed Lion Tamarin | Leontopithecus chrysomelas | | Greek leōn "lion" + pithēkos "ape"; chrysos "gold" + melas "black".
+Red-faced Spider Monkey | Ateles paniscus | | Greek atelēs "imperfect", for its missing thumb; "little Pan".
+Brown Spider Monkey | Ateles hybridus | | "Imperfect"; Latin hybrida "mongrel".
+Panamanian White-faced Capuchin | Cebus imitator |  | Greek kēbos "monkey"; Latin imitator "imitator".
+Bearded Capuchin | Sapajus libidinosus | | Sapajou, a Tupi name; Latin libidinosus "lustful".
+Venezuelan Red Howler | Alouatta seniculus |  | Alouatta from a French name; Latin seniculus "little old man".
+Hairy-eared Dwarf Lemur | Allocebus trichotis | | Greek allos "other" + kēbos "monkey"; thrix "hair" + ous "ear".
+Coquerel's Sifaka | Propithecus coquereli | | Greek pro "before" + pithēkos "ape"; honors French naturalist Charles Coquerel.
+Golden Bamboo Lemur | Hapalemur aureus | | Greek hapalos "gentle" + lemur; Latin aureus "golden".
+Mongoose Lemur | Eulemur mongoz | | "True lemur"; mongoz from a local name.
+Sportive Lemurs | Lepilemur | genus | Greek lepidos "pretty" + lemur.
+Bush Hyrax | Heterohyrax brucei | | Greek heteros "different" + hyrax "shrew-mouse"; honors Scottish explorer James Bruce.
+Tree Hyraxes | Dendrohyrax | genus | Greek dendron "tree" + hyrax.
+Giant Golden Mole | Chrysospalax trevelyani | | Greek chrysos "gold" + spalax "mole"; honors a Trevelyan.
+Cape Golden Mole | Chrysochloris asiatica | | Greek chrysos "gold" + chlōros "green".
+Hispaniolan Solenodon | Solenodon paradoxus |  | Greek sōlēn "channel" + odous "tooth"; "strange".
+Round-eared Sengi | Macroscelides proboscideus |  | Greek makros "long" + skelos "leg"; proboscis.
+Desert Hedgehog | Paraechinus aethiopicus | | Greek para "near" + echinos "hedgehog"; "Ethiopian".
+Long-eared Hedgehog | Hemiechinus auritus | | Greek hēmi "half" + echinos; Latin auritus "eared".
+African Pygmy Hedgehog | Atelerix albiventris |  | Greek atelēs "imperfect"; Latin albus "white" + venter "belly".
+Etruscan Shrew | Suncus etruscus | | Suncus, from a local name; "Etruscan".
+Eurasian Water Shrew | Neomys fodiens |  | Greek neos "new" + mys "mouse"; Latin fodiens "digging".
+Armored Shrew | Scutisorex somereni |  | Latin scutum "shield" + sorex "shrew"; honors Robert van Someren.
+Russian Desman | Desmana moschata | | Swedish desman "musk"; Latin moschata "musky".
+Eastern Mole | Scalopus aquaticus | | Greek skalops "mole"; Latin aquaticus "aquatic".
+Spectral Bat | Vampyrum spectrum | | "Vampire"; Latin spectrum "ghost".
+Fishing Bat | Noctilio leporinus |  | Latin noctis "night"; leporinus "hare-like".
+Wrinkle-faced Bat | Centurio senex | | Latin centurio "centurion"; senex "old man".
+Tube-lipped Nectar Bat | Anoura fistulata | | Greek an "without" + oura "tail"; Latin fistulata "tube-like".
+Lesser Long-nosed Bat | Leptonycteris yerbabuenae | | Greek leptos "slender" + nykteris "bat"; "of Yerba Buena".
+Pallas's Long-tongued Bat | Glossophaga soricina | | Greek glōssa "tongue" + phagein "to eat"; Latin soricinus "shrew-like".
+Mexican Long-tongued Bat | Choeronycteris mexicana | | Greek choiros "pig" + nykteris "bat"; "Mexican".
+Spotted Bat | Euderma maculatum | | Greek eu "good" + derma "skin"; Latin maculatum "spotted".
+Townsend's Big-eared Bat | Corynorhinus townsendii | | Greek korynē "club" + rhis "nose"; honors naturalist John Townsend.
+Common Noctule | Nyctalus noctula | | Greek nyktalos "sleepy"; Latin noctua "night owl".
+Daubenton's Bat | Myotis daubentonii | | Greek mys "mouse" + ous "ear"; honors French naturalist Louis Daubenton.
+Seba's Short-tailed Bat | Carollia perspicillata | | Carollia, a coined name; Latin perspicillatus "spectacled".
+Northern Ghost Bat | Diclidurus albus |  | Greek diklis "double-folding" + oura "tail"; Latin albus "white".
+Madagascar Sucker-footed Bat | Myzopoda aurita |  | Greek myzein "to suck" + pous "foot"; Latin auritus "eared".
+New Zealand Long-tailed Bat | Chalinolobus tuberculatus |  | Greek chalinos "bridle" + lobos "lobe"; Latin tuberculatus "knobby".

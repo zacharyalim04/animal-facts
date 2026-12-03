@@ -275,7 +275,6 @@
 🐈 Caracal: Caracals can leap about 3 meters into the air to snatch birds in flight.
 🐈 Serval: Servals can hear rodents moving underground and pounce from above.
 🦡 Honey Badger: Honey badgers raid beehives for honey and bee larvae.
-🐺 Ethiopian Wolf: The Ethiopian wolf is Africa's most endangered carnivore.
 🐒 Gelada: Geladas are the only primates that eat mainly grass.
 🐒 Gelada: Geladas live in some of the largest primate gatherings, with hundreds of monkeys together.
 🐅 Amur Tiger: Amur tiger numbers dropped to around 40 in the 1940s but have since recovered to several hundred.
@@ -284,7 +283,6 @@
 🐒 Proboscis Monkey: Proboscis monkeys live only on the island of Borneo.
 🐒 Proboscis Monkey: Proboscis monkeys are excellent swimmers and have partly webbed feet.
 🐒 Proboscis Monkey: Proboscis monkeys have big, pot-bellied stomachs that help digest tough leaves.
-🐒 Slow Lorises: Slow lorises are the only venomous primates.
 🐒 Philippine Tarsier: Tarsiers can't move their eyes, so they rotate their heads about 180 degrees in each direction.
 🐒 Philippine Tarsier: Tarsiers are entirely carnivorous primates, eating insects and small animals.
 🐻 Sun Bear: A sun bear's tongue can be over 20 centimeters long, perfect for licking honey and insects out of trees.
@@ -1130,7 +1128,6 @@
 🐬 Short-beaked Common Dolphin: Common dolphins can swim at over 60 kilometers per hour in short bursts.
 🐬 Hector's Dolphin: Māui dolphins, a subspecies of Hector's dolphin, number only about 50.
 🐬 Ganges River Dolphin: Ganges river dolphins are almost blind and find their way by echolocation.
-🐬 Atlantic Spotted Dolphin: Atlantic spotted dolphins in the Bahamas have been studied for decades by researchers who swim with them.
 🐬 Dall's Porpoise: Dall's porpoises are among the fastest small cetaceans, reaching about 55 kilometers per hour.
 🦭 Steller's Sea Cow: Steller's sea cows were huge relatives of manatees that grew up to about 8 meters long.
 🦭 Steller's Sea Cow: Steller's sea cows were hunted to extinction within 27 years of being discovered in 1741.
@@ -1245,7 +1242,6 @@
 🐦 Red-billed Chough: Red-billed choughs returned to Cornwall in 2001 after about 50 years.
 🐦 Eurasian Blue Tit: Blue tits famously learned to peck through milk bottle tops to drink the cream in 1920s Britain.
 🐦 Eurasian Blue Tit: Blue tits can lay up to about 14 eggs in a nest.
-🐦 Eurasian Blue Tit: Blue tits can see ultraviolet patterns on each other's crowns.
 🐦 Eurasian Blue Tit: Blue tit parents may make over 1,000 feeding trips a day to their chicks.
 🐦 Long-tailed Tit: Long-tailed tits build domed nests from moss, lichen, and spider silk lined with up to about 2,000 feathers.
 🐦 Carolina Wren: Male Carolina wrens may sing nearly 3,000 times in a day.
@@ -1262,7 +1258,6 @@
 🐦 Evening Grosbeak: Evening grosbeak numbers have dropped sharply since the 1980s.
 🐦 Hawfinch: A hawfinch's bill can exert a force of about 50 kilograms or more.
 🐦 Medium Ground Finch: During a 1977 drought, medium ground finches with bigger beaks survived better, showing evolution in action.
-🐦 Java Sparrow: Java sparrows can learn to tell apart different styles of music in experiments.
 🐦 Bobolink: Bobolinks migrate about 20,000 kilometers round trip to South America.
 🐦 Brown-headed Cowbird: A female brown-headed cowbird can lay over 40 eggs in a season.
 🐦 Brown-headed Cowbird: Cowbird eggs have been found in the nests of over 220 species.
@@ -1353,7 +1348,6 @@
 🐸 Alpine Newt: Alpine newts live in mountain ponds up to about 2,500 meters.
 🐸 Alpine Salamander: Alpine salamanders live in mountains up to about 2,800 meters.
 🐸 Rough-skinned Newt: Rough-skinned newts carry enough toxin to kill many people.
-🐸 Rough-skinned Newt: Common garter snakes have evolved resistance to rough-skinned newt toxins.
 🐸 Rough-skinned Newt: In 1979, a man in Oregon died after swallowing a rough-skinned newt on a dare.
 🐸 Eastern Red-backed Salamander: Eastern red-backed salamanders may be the most numerous vertebrates in some northeastern forests.
 🐸 Greater Siren: Greater sirens can reach about 1 meter long.
@@ -1520,3 +1514,81 @@
 🐌 Giant African Land Snail: Giant African land snails eat over 500 plants.
 🐌 Roman Snail: Roman snails can live over 30 years.
 🐌 Leopard Slug: Leopard slugs can reach about 20 centimeters.
+🦣 Woolly Mammoth: The last woolly mammoths lived on Wrangel Island until about 4,000 years ago, after the Great Pyramid of Giza was built.
+🦣 Woolly Mammoth: Woolly mammoths had tusks up to about 4 meters long.
+🦣 American Mastodon: Mastodons disappeared about 11,000 years ago.
+🦣 Columbian Mammoth: Columbian mammoths were bigger than woolly mammoths, standing about 4 meters at the shoulder.
+🦏 Woolly Rhinoceros: Woolly rhinoceroses had a front horn over 1 meter long.
+🦏 Woolly Rhinoceros: Woolly rhinos died out about 14,000 years ago.
+🐅 Saber-toothed Cat: Smilodon had canine teeth up to about 28 centimeters long.
+🐅 Saber-toothed Cat: Smilodon could open its jaws about 120 degrees.
+🐅 Saber-toothed Cat: Over 2,000 Smilodon fossils have been found at the La Brea Tar Pits.
+🦁 American Lion: American lions were about 25% bigger than modern lions.
+🦁 American Lion: American lions died out about 11,000 years ago.
+🐻 Cave Bear: Cave bears were about 30% bigger than brown bears.
+🐻 Cave Bear: Cave bears died out about 24,000 years ago.
+🐻 Short-faced Bear: The giant short-faced bear could stand about 3.4 meters tall on its hind legs.
+🐻 Short-faced Bear: Short-faced bears were among the largest land carnivores of the Ice Age.
+🐻 Short-faced Bear: Short-faced bears died out about 11,000 years ago.
+🐺 Dire Wolf: Over 4,000 dire wolf skeletons have been found at the La Brea Tar Pits.
+🐺 Dire Wolf: DNA studies found that dire wolves were only distantly related to gray wolves.
+🐺 Dire Wolf: Dire wolves died out about 13,000 years ago.
+🦌 Irish Elk: Irish elk had antlers up to about 3.6 meters wide, the largest of any deer.
+🦌 Irish Elk: Irish elk survived in Siberia until about 7,700 years ago.
+🐂 Aurochs: The last aurochs died in Poland's Jaktorów Forest in 1627.
+🐂 Aurochs: Aurochs bulls stood about 1.8 meters at the shoulder.
+🦓 Quagga: The last quagga died in Amsterdam Zoo in 1883.
+🦓 Quagga: The quagga was the first extinct animal to have its DNA studied, in 1984.
+🦓 Quagga: DNA showed the quagga was a type of plains zebra.
+🦔 Glyptodon: A glyptodon's shell was made of over 1,000 bony plates.
+🦔 Glyptodon: Glyptodons died out about 10,000 years ago.
+🦛 Diprotodon: Diprotodon was the largest marsupial that ever lived, about the size of a hippo.
+🦛 Diprotodon: Diprotodons died out about 40,000 years ago.
+🦁 Marsupial Lion: The marsupial lion had one of the strongest bites of any mammal for its size.
+🦘 Giant Short-faced Kangaroo: Procoptodon was the largest kangaroo ever, standing about 2 meters tall.
+🦏 Elasmotherium: Elasmotherium survived until about 39,000 years ago.
+🦏 Elasmotherium: Elasmotherium weighed about 3.5 tons.
+🦏 Paraceratherium: Paraceratherium stood about 4.8 meters at the shoulder.
+🦏 Paraceratherium: Paraceratherium lived about 34–23 million years ago.
+🦥 Jefferson's Ground Sloth: Thomas Jefferson described Megalonyx fossils in 1797.
+🦍 Gigantopithecus: Gigantopithecus was the largest ape that ever lived, possibly about 3 meters tall.
+🦌 Bluebuck: The bluebuck was the first large African mammal to go extinct in recorded history.
+🦌 Bluebuck: The bluebuck died out around 1800.
+🐐 Pyrenean Ibex: The last Pyrenean ibex, named Celia, died in 2000.
+🐐 Pyrenean Ibex: In 2003, a cloned Pyrenean ibex was born, making it the first extinct animal to be brought back.
+🐐 Pyrenean Ibex: The cloned Pyrenean ibex died minutes after birth.
+🦏 Western Black Rhinoceros: The western black rhino was declared extinct in 2011.
+🦏 Western Black Rhinoceros: The western black rhino was a subspecies of black rhino.
+🦘 Toolache Wallaby: The toolache wallaby went extinct around 1939.
+🐘 Sri Lankan Elephant: Only about 7% of male Sri Lankan elephants have tusks.
+🦏 Northern White Rhinoceros: The last male northern white rhino, Sudan, died in 2018.
+🦏 Northern White Rhinoceros: Scientists are trying to save northern white rhinos using IVF and southern white rhino surrogates.
+🐆 Sunda Clouded Leopard: Sunda clouded leopards were recognized as a separate species in 2006.
+🐆 Amur Leopard: Amur leopard numbers have grown from about 30 to over 100.
+🐆 Amur Leopard: Amur leopards have thick coats up to about 7 centimeters long in winter.
+🐆 Arabian Leopard: Fewer than about 200 Arabian leopards remain.
+🦁 Asiatic Lion: Asiatic lions numbered about 20 in the early 1900s and now number over 600.
+🐆 Asiatic Cheetah: Fewer than about 30 Asiatic cheetahs may remain.
+🦁 Barbary Lion: Barbary lions vanished from the wild in the 20th century.
+🐆 King Cheetah: King cheetahs were once thought to be a separate species.
+🐅 White Bengal Tiger: Most white tigers in zoos descend from one tiger caught in 1951.
+🐒 Tonkin Snub-nosed Monkey: Fewer than about 250 Tonkin snub-nosed monkeys remain.
+🐒 Yunnan Snub-nosed Monkey: Yunnan snub-nosed monkeys live higher than any other primate except humans.
+🐒 Javan Slow Loris: Javan slow lorises lick venom from glands on their arms.
+🐒 Kipunji: The kipunji was discovered in 2003.
+🐒 Kipunji: The kipunji was the first new monkey genus found in Africa in over 80 years.
+🐒 Panamanian White-faced Capuchin: Panamanian white-faced capuchins were used as organ grinder monkeys.
+🐒 Bearded Capuchin: Bearded capuchins have used stone tools for at least 3,000 years.
+🐒 Hairy-eared Dwarf Lemur: Hairy-eared dwarf lemurs were rediscovered in 1989.
+🐒 Golden Bamboo Lemur: Golden bamboo lemurs were discovered in 1985.
+🐀 Etruscan Shrew: Etruscan shrews are among the smallest mammals by weight, at about 1.8 grams.
+🐀 Etruscan Shrew: Etruscan shrew hearts beat up to about 1,500 times a minute.
+🦇 Fishing Bat: Fishing bats use echolocation to find ripples.
+🦇 Lesser Long-nosed Bat: Lesser long-nosed bats were removed from the endangered list in 2018.
+🦇 New Zealand Long-tailed Bat: New Zealand long-tailed bats were named Bird of the Year in 2021.
+🐋 Ambulocetus: Ambulocetus lived about 49 million years ago.
+🐋 Basilosaurus: Basilosaurus could reach about 18 meters long.
+🐋 Livyatan: Livyatan had teeth up to about 36 centimeters long.
+🦭 Caribbean Monk Seal: Caribbean monk seals were declared extinct in 2008.
+🦭 Caribbean Monk Seal: Christopher Columbus's crew killed Caribbean monk seals in 1494.
+🦭 Caribbean Monk Seal: The last Caribbean monk seal was seen in 1952.

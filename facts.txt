@@ -7610,3 +7610,361 @@
 🐛 Springtails: Springtails are among the most numerous animals.
 🐛 Springtails: Springtails live in Antarctica.
 🐛 Springtails: Snow fleas are springtails.
+🦣 Woolly Mammoth: Woolly mammoths were about the size of modern African elephants.
+🦣 Woolly Mammoth: The last woolly mammoths lived on Wrangel Island until about 4,000 years ago, after the Great Pyramid of Giza was built.
+🦣 Woolly Mammoth: Woolly mammoths had tusks up to about 4 meters long.
+🦣 Woolly Mammoth: Frozen woolly mammoth calves have been found in Siberian permafrost with skin and hair intact.
+🦣 Woolly Mammoth: Ice Age people built huts from mammoth bones in what is now Ukraine.
+🦣 American Mastodon: American mastodons were not mammoths; they belonged to a separate, older family.
+🦣 American Mastodon: Mastodon teeth had cone-shaped cusps for chewing twigs and leaves.
+🦣 American Mastodon: American mastodons lived in forests from Alaska to Mexico.
+🦣 American Mastodon: Mastodons disappeared about 11,000 years ago.
+🦣 Columbian Mammoth: Columbian mammoths were bigger than woolly mammoths, standing about 4 meters at the shoulder.
+🦣 Columbian Mammoth: Columbian mammoths had less hair than woolly mammoths because they lived in warmer places.
+🦣 Columbian Mammoth: The Waco Mammoth National Monument in Texas preserves a herd of Columbian mammoths.
+🦣 Columbian Mammoth: Columbian mammoth fossils are common at the La Brea Tar Pits.
+🦏 Woolly Rhinoceros: Woolly rhinoceroses had a front horn over 1 meter long.
+🦏 Woolly Rhinoceros: Woolly rhinos appear in cave paintings at Chauvet Cave in France.
+🦏 Woolly Rhinoceros: Woolly rhinos used their flat horns to sweep snow off plants.
+🦏 Woolly Rhinoceros: Woolly rhinos died out about 14,000 years ago.
+🐅 Saber-toothed Cat: Smilodon had canine teeth up to about 28 centimeters long.
+🐅 Saber-toothed Cat: Smilodon could open its jaws about 120 degrees.
+🐅 Saber-toothed Cat: Over 2,000 Smilodon fossils have been found at the La Brea Tar Pits.
+🐅 Saber-toothed Cat: Smilodon is the state fossil of California.
+🐅 Saber-toothed Cat: Smilodon was not closely related to modern tigers.
+🦁 American Lion: The American lion was one of the largest cats that ever lived.
+🦁 American Lion: American lions were about 25% bigger than modern lions.
+🦁 American Lion: American lions lived from Alaska to Mexico.
+🦁 American Lion: American lions died out about 11,000 years ago.
+🐻 Cave Bear: Cave bears were about 30% bigger than brown bears.
+🐻 Cave Bear: Thousands of cave bear skeletons have been found in European caves.
+🐻 Cave Bear: Cave bears ate mostly plants.
+🐻 Cave Bear: Cave bears died out about 24,000 years ago.
+🐻 Short-faced Bear: The giant short-faced bear could stand about 3.4 meters tall on its hind legs.
+🐻 Short-faced Bear: Short-faced bears were among the largest land carnivores of the Ice Age.
+🐻 Short-faced Bear: Short-faced bears had long legs for walking long distances.
+🐻 Short-faced Bear: Short-faced bears died out about 11,000 years ago.
+🐺 Dire Wolf: Over 4,000 dire wolf skeletons have been found at the La Brea Tar Pits.
+🐺 Dire Wolf: Dire wolves were heavier than gray wolves, with stronger bites.
+🐺 Dire Wolf: DNA studies found that dire wolves were only distantly related to gray wolves.
+🐺 Dire Wolf: Dire wolves died out about 13,000 years ago.
+🦌 Irish Elk: Irish elk had antlers up to about 3.6 meters wide, the largest of any deer.
+🦌 Irish Elk: Irish elk weren't elk and didn't live only in Ireland.
+🦌 Irish Elk: Irish elk skeletons are common in Irish bogs.
+🦌 Irish Elk: Irish elk survived in Siberia until about 7,700 years ago.
+🐂 Aurochs: Aurochs were the wild ancestors of domestic cattle.
+🐂 Aurochs: The last aurochs died in Poland's Jaktorów Forest in 1627.
+🐂 Aurochs: Aurochs bulls stood about 1.8 meters at the shoulder.
+🐂 Aurochs: Aurochs are painted in the Lascaux cave in France.
+🐂 Aurochs: Breeders in Europe are trying to recreate aurochs-like cattle.
+🦓 Quagga: Quaggas had stripes only on their front half.
+🦓 Quagga: The last quagga died in Amsterdam Zoo in 1883.
+🦓 Quagga: The quagga was the first extinct animal to have its DNA studied, in 1984.
+🦓 Quagga: DNA showed the quagga was a type of plains zebra.
+🦓 Quagga: The Quagga Project in South Africa breeds zebras to look like quaggas.
+🦥 Giant Ground Sloth: Megatherium was about the size of an elephant.
+🦥 Giant Ground Sloth: Megatherium could stand on its hind legs to reach leaves.
+🦥 Giant Ground Sloth: Charles Darwin collected giant ground sloth fossils in Argentina.
+🦥 Giant Ground Sloth: Megatherium had huge claws.
+🦔 Glyptodon: Glyptodons were giant armadillo relatives the size of a small car.
+🦔 Glyptodon: A glyptodon's shell was made of over 1,000 bony plates.
+🦔 Glyptodon: Early humans may have used glyptodon shells as shelters.
+🦔 Glyptodon: Glyptodons died out about 10,000 years ago.
+🦛 Diprotodon: Diprotodon was the largest marsupial that ever lived, about the size of a hippo.
+🦛 Diprotodon: Diprotodons were plant-eaters related to wombats.
+🦛 Diprotodon: Diprotodons lived alongside early Aboriginal Australians.
+🦛 Diprotodon: Diprotodons died out about 40,000 years ago.
+🦁 Marsupial Lion: The marsupial lion had one of the strongest bites of any mammal for its size.
+🦁 Marsupial Lion: Marsupial lions had blade-like teeth for slicing.
+🦁 Marsupial Lion: Marsupial lions had a large claw on each thumb.
+🦁 Marsupial Lion: Marsupial lions were related to wombats and koalas.
+🦘 Giant Short-faced Kangaroo: Procoptodon was the largest kangaroo ever, standing about 2 meters tall.
+🦘 Giant Short-faced Kangaroo: Procoptodon had a flat face.
+🦘 Giant Short-faced Kangaroo: Procoptodon had a single large toe on each foot.
+🦘 Giant Short-faced Kangaroo: Procoptodon may have walked instead of hopping.
+🦏 Elasmotherium: Elasmotherium was a giant rhino nicknamed the "Siberian unicorn."
+🦏 Elasmotherium: Elasmotherium had a huge dome on its forehead.
+🦏 Elasmotherium: Elasmotherium survived until about 39,000 years ago.
+🦏 Elasmotherium: Elasmotherium weighed about 3.5 tons.
+🦏 Paraceratherium: Paraceratherium was one of the largest land mammals ever.
+🦏 Paraceratherium: Paraceratherium stood about 4.8 meters at the shoulder.
+🦏 Paraceratherium: Paraceratherium was a hornless rhino.
+🦏 Paraceratherium: Paraceratherium lived about 34–23 million years ago.
+🐘 Deinotherium: Deinotherium had tusks that curved downward from its lower jaw.
+🐘 Deinotherium: Deinotherium was one of the largest elephant relatives.
+🐘 Deinotherium: Deinotherium lived alongside early humans.
+🐘 Deinotherium: Deinotherium may have used its tusks to strip bark.
+🦥 Jefferson's Ground Sloth: Thomas Jefferson described Megalonyx fossils in 1797.
+🦥 Jefferson's Ground Sloth: Jefferson thought Megalonyx was a giant lion.
+🦥 Jefferson's Ground Sloth: Megalonyx lived as far north as Alaska and Yukon.
+🦥 Jefferson's Ground Sloth: Megalonyx is the state fossil of West Virginia.
+🦍 Gigantopithecus: Gigantopithecus was the largest ape that ever lived, possibly about 3 meters tall.
+🦍 Gigantopithecus: Gigantopithecus is known mostly from teeth and jaws.
+🦍 Gigantopithecus: The first Gigantopithecus teeth were found in Chinese medicine shops.
+🦍 Gigantopithecus: Gigantopithecus was related to orangutans.
+🦌 Bluebuck: The bluebuck was the first large African mammal to go extinct in recorded history.
+🦌 Bluebuck: The bluebuck died out around 1800.
+🦌 Bluebuck: Bluebucks were antelopes with blue-gray coats.
+🦌 Bluebuck: Only a few bluebuck specimens survive in museums.
+🐐 Pyrenean Ibex: The last Pyrenean ibex, named Celia, died in 2000.
+🐐 Pyrenean Ibex: In 2003, a cloned Pyrenean ibex was born, making it the first extinct animal to be brought back.
+🐐 Pyrenean Ibex: The cloned Pyrenean ibex died minutes after birth.
+🐐 Pyrenean Ibex: Pyrenean ibexes lived in the Pyrenees mountains.
+🦏 Western Black Rhinoceros: The western black rhino was declared extinct in 2011.
+🦏 Western Black Rhinoceros: Western black rhinos lived in Cameroon.
+🦏 Western Black Rhinoceros: Poaching for horns wiped out the western black rhino.
+🦏 Western Black Rhinoceros: The western black rhino was a subspecies of black rhino.
+🦘 Toolache Wallaby: The toolache wallaby was considered the most elegant wallaby.
+🦘 Toolache Wallaby: The toolache wallaby went extinct around 1939.
+🦘 Toolache Wallaby: Toolache wallabies were very fast runners.
+🦘 Toolache Wallaby: Toolache wallabies were hunted for fur.
+🐭 Bramble Cay Melomys: The Bramble Cay melomys was the first mammal declared extinct because of climate change.
+🐭 Bramble Cay Melomys: Bramble Cay melomys lived on a tiny island in the Torres Strait.
+🐭 Bramble Cay Melomys: Rising seas and storm surges destroyed the Bramble Cay melomys' habitat.
+🐘 Sri Lankan Elephant: Sri Lankan elephants are the largest Asian elephants.
+🐘 Sri Lankan Elephant: Only about 7% of male Sri Lankan elephants have tusks.
+🐘 Sri Lankan Elephant: Sri Lankan elephants gather at Minneriya National Park each year.
+🐘 Sri Lankan Elephant: Sri Lankan elephants have patches of pale skin.
+🐘 Bornean Elephant: Bornean elephants are the smallest elephants.
+🐘 Bornean Elephant: Bornean elephants are nicknamed "pygmy elephants."
+🐘 Bornean Elephant: Bornean elephants have large ears and long tails.
+🐘 Bornean Elephant: Bornean elephants live in northeastern Borneo.
+🦏 Northern White Rhinoceros: Only two northern white rhinos are left, both female.
+🦏 Northern White Rhinoceros: The last male northern white rhino, Sudan, died in 2018.
+🦏 Northern White Rhinoceros: Scientists are trying to save northern white rhinos using IVF and southern white rhino surrogates.
+🦏 Northern White Rhinoceros: The last two northern white rhinos live at Ol Pejeta Conservancy in Kenya.
+🐆 Sunda Clouded Leopard: Sunda clouded leopards have the longest canine teeth for their size of any living cat.
+🐆 Sunda Clouded Leopard: Sunda clouded leopards live only on Borneo and Sumatra.
+🐆 Sunda Clouded Leopard: Sunda clouded leopards were recognized as a separate species in 2006.
+🐆 Sunda Clouded Leopard: Sunda clouded leopards climb down trees headfirst.
+🐆 Amur Leopard: Amur leopards are among the rarest big cats.
+🐆 Amur Leopard: Amur leopard numbers have grown from about 30 to over 100.
+🐆 Amur Leopard: Amur leopards have thick coats up to about 7 centimeters long in winter.
+🐆 Amur Leopard: Amur leopards live in the Russian Far East.
+🐆 Arabian Leopard: Arabian leopards are the smallest leopards.
+🐆 Arabian Leopard: Fewer than about 200 Arabian leopards remain.
+🐆 Arabian Leopard: Arabian leopards live in rocky mountains.
+🐆 Arabian Leopard: Arabian leopards are critically endangered.
+🦁 Asiatic Lion: Asiatic lions live only in and around India's Gir Forest.
+🦁 Asiatic Lion: Asiatic lions numbered about 20 in the early 1900s and now number over 600.
+🦁 Asiatic Lion: Male Asiatic lions have smaller manes than African lions.
+🦁 Asiatic Lion: Asiatic lions have a fold of skin along their bellies.
+🐆 Asiatic Cheetah: Asiatic cheetahs survive only in Iran.
+🐆 Asiatic Cheetah: Fewer than about 30 Asiatic cheetahs may remain.
+🐆 Asiatic Cheetah: Asiatic cheetahs once lived from India to Arabia.
+🐆 Asiatic Cheetah: Asiatic cheetahs are critically endangered.
+🦁 Barbary Lion: Barbary lions once lived in North Africa.
+🦁 Barbary Lion: Barbary lions had large, dark manes.
+🦁 Barbary Lion: Barbary lions fought in Roman arenas.
+🦁 Barbary Lion: Barbary lions vanished from the wild in the 20th century.
+🐆 King Cheetah: King cheetahs have stripes and blotches instead of spots.
+🐆 King Cheetah: King cheetahs are caused by a rare gene.
+🐆 King Cheetah: King cheetahs were once thought to be a separate species.
+🐆 King Cheetah: King cheetahs are very rare.
+🐅 White Bengal Tiger: White tigers are Bengal tigers with a rare gene.
+🐅 White Bengal Tiger: White tigers have blue eyes.
+🐅 White Bengal Tiger: White tigers are very rare in the wild.
+🐅 White Bengal Tiger: Most white tigers in zoos descend from one tiger caught in 1951.
+🐒 Gee's Golden Langur: Gee's golden langurs have golden fur.
+🐒 Gee's Golden Langur: Gee's golden langurs live in Assam and Bhutan.
+🐒 Gee's Golden Langur: Gee's golden langurs eat leaves.
+🐒 Gee's Golden Langur: Gee's golden langurs are endangered.
+🐒 Tonkin Snub-nosed Monkey: Tonkin snub-nosed monkeys have blue faces and pink lips.
+🐒 Tonkin Snub-nosed Monkey: Fewer than about 250 Tonkin snub-nosed monkeys remain.
+🐒 Tonkin Snub-nosed Monkey: Tonkin snub-nosed monkeys live in Vietnam.
+🐒 Tonkin Snub-nosed Monkey: Tonkin snub-nosed monkeys are critically endangered.
+🐒 Yunnan Snub-nosed Monkey: Yunnan snub-nosed monkeys live higher than any other primate except humans.
+🐒 Yunnan Snub-nosed Monkey: Yunnan snub-nosed monkeys live in snowy forests.
+🐒 Yunnan Snub-nosed Monkey: Yunnan snub-nosed monkeys eat lichen.
+🐒 Yunnan Snub-nosed Monkey: Yunnan snub-nosed monkeys have pink lips.
+🐒 Javan Slow Loris: Javan slow lorises are venomous.
+🐒 Javan Slow Loris: Javan slow lorises lick venom from glands on their arms.
+🐒 Javan Slow Loris: Javan slow lorises are critically endangered.
+🐒 Javan Slow Loris: Javan slow lorises are trapped for the pet trade.
+🐒 Gursky's Spectral Tarsier: Gursky's spectral tarsiers have huge eyes.
+🐒 Gursky's Spectral Tarsier: Gursky's spectral tarsiers sing duets.
+🐒 Gursky's Spectral Tarsier: Gursky's spectral tarsiers eat insects.
+🐒 Gursky's Spectral Tarsier: Gursky's spectral tarsiers live on Sulawesi.
+🐒 Allen's Swamp Monkey: Allen's swamp monkeys swim and dive.
+🐒 Allen's Swamp Monkey: Allen's swamp monkeys have webbed fingers.
+🐒 Allen's Swamp Monkey: Allen's swamp monkeys live in swamps.
+🐒 Allen's Swamp Monkey: Allen's swamp monkeys eat fruit and insects.
+🐒 Kipunji: The kipunji was discovered in 2003.
+🐒 Kipunji: Kipunjis make a honk-bark call.
+🐒 Kipunji: Kipunjis live in Tanzanian mountains.
+🐒 Kipunji: The kipunji was the first new monkey genus found in Africa in over 80 years.
+🐒 Golden-headed Lion Tamarin: Golden-headed lion tamarins have golden manes.
+🐒 Golden-headed Lion Tamarin: Golden-headed lion tamarins live in Bahia, Brazil.
+🐒 Golden-headed Lion Tamarin: Golden-headed lion tamarins sleep in tree holes.
+🐒 Golden-headed Lion Tamarin: Golden-headed lion tamarins are endangered.
+🐒 Red-faced Spider Monkey: Red-faced spider monkeys have red faces.
+🐒 Red-faced Spider Monkey: Red-faced spider monkeys use their tails as extra hands.
+🐒 Red-faced Spider Monkey: Red-faced spider monkeys eat fruit.
+🐒 Red-faced Spider Monkey: Red-faced spider monkeys have no thumbs.
+🐒 Brown Spider Monkey: Brown spider monkeys are critically endangered.
+🐒 Brown Spider Monkey: Brown spider monkeys live in Colombia and Venezuela.
+🐒 Brown Spider Monkey: Some brown spider monkeys have blue eyes.
+🐒 Brown Spider Monkey: Brown spider monkeys eat fruit.
+🐒 Panamanian White-faced Capuchin: Panamanian white-faced capuchins rub plants on their fur as insect repellent.
+🐒 Panamanian White-faced Capuchin: Panamanian white-faced capuchins use tools.
+🐒 Panamanian White-faced Capuchin: Panamanian white-faced capuchins have white faces.
+🐒 Panamanian White-faced Capuchin: Panamanian white-faced capuchins were used as organ grinder monkeys.
+🐒 Bearded Capuchin: Bearded capuchins crack nuts using stone hammers and anvils.
+🐒 Bearded Capuchin: Bearded capuchins have used stone tools for at least 3,000 years.
+🐒 Bearded Capuchin: Young bearded capuchins learn nut-cracking by watching adults.
+🐒 Bearded Capuchin: Bearded capuchins live in Brazil's dry forests.
+🐒 Venezuelan Red Howler: Venezuelan red howlers have red fur.
+🐒 Venezuelan Red Howler: Venezuelan red howler calls carry far.
+🐒 Venezuelan Red Howler: Venezuelan red howlers eat leaves.
+🐒 Venezuelan Red Howler: Venezuelan red howlers rest for long periods.
+🐒 Hairy-eared Dwarf Lemur: Hairy-eared dwarf lemurs have tufted ears.
+🐒 Hairy-eared Dwarf Lemur: Hairy-eared dwarf lemurs are tiny.
+🐒 Hairy-eared Dwarf Lemur: Hairy-eared dwarf lemurs were rediscovered in 1989.
+🐒 Hairy-eared Dwarf Lemur: Hairy-eared dwarf lemurs have long tongues.
+🐒 Coquerel's Sifaka: Coquerel's sifakas leap sideways on the ground.
+🐒 Coquerel's Sifaka: Coquerel's sifakas have white fur with chestnut patches.
+🐒 Coquerel's Sifaka: Coquerel's sifakas eat leaves.
+🐒 Coquerel's Sifaka: Coquerel's sifakas are endangered.
+🐒 Golden Bamboo Lemur: Golden bamboo lemurs eat bamboo with cyanide.
+🐒 Golden Bamboo Lemur: Golden bamboo lemurs eat enough cyanide daily to kill a human.
+🐒 Golden Bamboo Lemur: Golden bamboo lemurs were discovered in 1985.
+🐒 Golden Bamboo Lemur: Golden bamboo lemurs are critically endangered.
+🐒 Mongoose Lemur: Mongoose lemurs switch between day and night activity.
+🐒 Mongoose Lemur: Mongoose lemurs drink nectar.
+🐒 Mongoose Lemur: Mongoose lemurs live in Madagascar and Comoros.
+🐒 Mongoose Lemur: Mongoose lemurs are critically endangered.
+🐒 Sportive Lemurs: Sportive lemurs eat leaves.
+🐒 Sportive Lemurs: Sportive lemurs sleep in tree holes.
+🐒 Sportive Lemurs: Sportive lemurs are nocturnal.
+🐒 Sportive Lemurs: Sportive lemurs raise their fists like boxers.
+🐹 Bush Hyrax: Bush hyraxes are related to elephants.
+🐹 Bush Hyrax: Bush hyraxes share burrows with rock hyraxes.
+🐹 Bush Hyrax: Bush hyraxes eat leaves.
+🐹 Bush Hyrax: Bush hyraxes live in rocks.
+🐹 Tree Hyraxes: Tree hyraxes scream loudly at night.
+🐹 Tree Hyraxes: Tree hyraxes live in trees.
+🐹 Tree Hyraxes: Tree hyraxes are related to elephants.
+🐹 Tree Hyraxes: Tree hyraxes eat leaves.
+🐀 Giant Golden Mole: Giant golden moles are the largest golden moles.
+🐀 Giant Golden Mole: Giant golden moles are blind.
+🐀 Giant Golden Mole: Giant golden moles live in forests.
+🐀 Giant Golden Mole: Giant golden moles are endangered.
+🐀 Cape Golden Mole: Cape golden moles have shiny fur.
+🐀 Cape Golden Mole: Cape golden moles are blind.
+🐀 Cape Golden Mole: Cape golden moles swim through sand.
+🐀 Cape Golden Mole: Cape golden moles eat insects.
+🐀 Hispaniolan Solenodon: Hispaniolan solenodons are venomous.
+🐀 Hispaniolan Solenodon: Hispaniolan solenodons have long snouts.
+🐀 Hispaniolan Solenodon: Hispaniolan solenodons survived the asteroid that killed dinosaurs.
+🐀 Hispaniolan Solenodon: Hispaniolan solenodons are endangered.
+🐀 Round-eared Sengi: Round-eared sengis are elephant relatives.
+🐀 Round-eared Sengi: Round-eared sengis have long noses.
+🐀 Round-eared Sengi: Round-eared sengis run fast.
+🐀 Round-eared Sengi: Round-eared sengis live in deserts.
+🦔 Desert Hedgehog: Desert hedgehogs eat scorpions.
+🦔 Desert Hedgehog: Desert hedgehogs are immune to some venoms.
+🦔 Desert Hedgehog: Desert hedgehogs live in deserts.
+🦔 Desert Hedgehog: Desert hedgehogs have dark faces.
+🦔 Long-eared Hedgehog: Long-eared hedgehogs have long ears.
+🦔 Long-eared Hedgehog: Long-eared hedgehogs run fast.
+🦔 Long-eared Hedgehog: Long-eared hedgehogs live in deserts.
+🦔 Long-eared Hedgehog: Long-eared hedgehogs eat insects.
+🦔 African Pygmy Hedgehog: African pygmy hedgehogs are popular pets.
+🦔 African Pygmy Hedgehog: African pygmy hedgehogs have four toes on their back feet.
+🦔 African Pygmy Hedgehog: African pygmy hedgehogs eat insects.
+🦔 African Pygmy Hedgehog: African pygmy hedgehogs roll into balls.
+🐀 Etruscan Shrew: Etruscan shrews are among the smallest mammals by weight, at about 1.8 grams.
+🐀 Etruscan Shrew: Etruscan shrew hearts beat up to about 1,500 times a minute.
+🐀 Etruscan Shrew: Etruscan shrews eat up to twice their weight daily.
+🐀 Etruscan Shrew: Etruscan shrews live around the Mediterranean.
+🐀 Eurasian Water Shrew: Eurasian water shrews are venomous.
+🐀 Eurasian Water Shrew: Eurasian water shrews dive for food.
+🐀 Eurasian Water Shrew: Eurasian water shrews have hairy feet.
+🐀 Eurasian Water Shrew: Eurasian water shrews trap air in their fur.
+🐀 Armored Shrew: Armored shrews have super-strong backbones.
+🐀 Armored Shrew: Armored shrews can survive being stood on by adults.
+🐀 Armored Shrew: Armored shrews live in Central Africa.
+🐀 Armored Shrew: Armored shrews are also called hero shrews.
+🐀 Russian Desman: Russian desmans have long, flexible snouts.
+🐀 Russian Desman: Russian desmans live in burrows by rivers.
+🐀 Russian Desman: Russian desmans are endangered.
+🐀 Russian Desman: Russian desmans smell musky.
+🐀 Eastern Mole: Eastern moles dig tunnels quickly.
+🐀 Eastern Mole: Eastern moles can smell underwater by blowing bubbles.
+🐀 Eastern Mole: Eastern moles have big front feet.
+🐀 Eastern Mole: Eastern moles eat earthworms.
+🦇 Spectral Bat: Spectral bats are the largest carnivorous bats in the Americas.
+🦇 Spectral Bat: Spectral bats eat birds.
+🦇 Spectral Bat: Spectral bats live in pairs.
+🦇 Spectral Bat: Spectral bats wrap their wings around each other.
+🦇 Fishing Bat: Fishing bats catch fish with their feet.
+🦇 Fishing Bat: Fishing bats use echolocation to find ripples.
+🦇 Fishing Bat: Fishing bats have long claws.
+🦇 Fishing Bat: Fishing bats are also called greater bulldog bats.
+🦇 Wrinkle-faced Bat: Wrinkle-faced bats have wrinkled faces.
+🦇 Wrinkle-faced Bat: Wrinkle-faced bats have a fold of skin they pull over their faces like a mask.
+🦇 Wrinkle-faced Bat: Wrinkle-faced bats eat fruit.
+🦇 Wrinkle-faced Bat: Wrinkle-faced bats have one of the strongest bites of any bat.
+🦇 Tube-lipped Nectar Bat: Tube-lipped nectar bats have the longest tongues relative to body length of any mammal.
+🦇 Tube-lipped Nectar Bat: Tube-lipped nectar bats store their tongues in their chests.
+🦇 Tube-lipped Nectar Bat: Tube-lipped nectar bats pollinate flowers.
+🦇 Lesser Long-nosed Bat: Lesser long-nosed bats pollinate agave plants used to make tequila.
+🦇 Lesser Long-nosed Bat: Lesser long-nosed bats were removed from the endangered list in 2018.
+🦇 Lesser Long-nosed Bat: Lesser long-nosed bats migrate.
+🦇 Lesser Long-nosed Bat: Lesser long-nosed bats drink nectar.
+🦇 Pallas's Long-tongued Bat: Pallas's long-tongued bats hover like hummingbirds.
+🦇 Pallas's Long-tongued Bat: Pallas's long-tongued bats have hairy tongues.
+🦇 Pallas's Long-tongued Bat: Pallas's long-tongued bats drink nectar.
+🦇 Pallas's Long-tongued Bat: Pallas's long-tongued bats are tiny.
+🦇 Mexican Long-tongued Bat: Mexican long-tongued bats drink from hummingbird feeders.
+🦇 Mexican Long-tongued Bat: Mexican long-tongued bats have long snouts.
+🦇 Mexican Long-tongued Bat: Mexican long-tongued bats live in caves.
+🦇 Mexican Long-tongued Bat: Mexican long-tongued bats migrate.
+🦇 Spotted Bat: Spotted bats have three white spots.
+🦇 Spotted Bat: Spotted bats have the largest ears of any North American bat.
+🦇 Spotted Bat: Spotted bat calls can be heard by people.
+🦇 Spotted Bat: Spotted bats roost on cliffs.
+🦇 Townsend's Big-eared Bat: Townsend's big-eared bats have huge ears.
+🦇 Townsend's Big-eared Bat: Townsend's big-eared bats curl their ears when sleeping.
+🦇 Townsend's Big-eared Bat: Townsend's big-eared bats hibernate in caves.
+🦇 Townsend's Big-eared Bat: Townsend's big-eared bats eat moths.
+🦇 Common Noctule: Common noctules are among the largest bats in Britain.
+🦇 Common Noctule: Common noctules fly high.
+🦇 Common Noctule: Common noctules roost in trees.
+🦇 Common Noctule: Common noctules fly before dark.
+🦇 Daubenton's Bat: Daubenton's bats catch insects from water surfaces.
+🦇 Daubenton's Bat: Daubenton's bats are called water bats.
+🦇 Daubenton's Bat: Daubenton's bats use their feet to catch prey.
+🦇 Daubenton's Bat: Daubenton's bats live near rivers.
+🦇 Seba's Short-tailed Bat: Seba's short-tailed bats spread seeds.
+🦇 Seba's Short-tailed Bat: Seba's short-tailed bats eat fruit.
+🦇 Seba's Short-tailed Bat: Seba's short-tailed bats are very common.
+🦇 Seba's Short-tailed Bat: Seba's short-tailed bats roost in caves.
+🦇 Northern Ghost Bat: Northern ghost bats are white.
+🦇 Northern Ghost Bat: Northern ghost bats roost under palm leaves.
+🦇 Northern Ghost Bat: Northern ghost bats eat insects.
+🦇 Northern Ghost Bat: Northern ghost bats are rare.
+🦇 Madagascar Sucker-footed Bat: Madagascar sucker-footed bats have pads on their wrists and ankles.
+🦇 Madagascar Sucker-footed Bat: Madagascar sucker-footed bats roost in rolled leaves.
+🦇 Madagascar Sucker-footed Bat: Madagascar sucker-footed bats roost head up.
+🦇 Madagascar Sucker-footed Bat: Madagascar sucker-footed bats live only in Madagascar.
+🦇 New Zealand Long-tailed Bat: New Zealand long-tailed bats are one of New Zealand's only native land mammals.
+🦇 New Zealand Long-tailed Bat: New Zealand long-tailed bats are critically endangered.
+🦇 New Zealand Long-tailed Bat: New Zealand long-tailed bats were named Bird of the Year in 2021.
+🦇 New Zealand Long-tailed Bat: New Zealand long-tailed bats eat insects.
+🐋 Ambulocetus: Ambulocetus was an early whale that could walk on land.
+🐋 Ambulocetus: Ambulocetus means "walking whale."
+🐋 Ambulocetus: Ambulocetus lived about 49 million years ago.
+🐋 Ambulocetus: Ambulocetus hunted like a crocodile.
+🐋 Basilosaurus: Basilosaurus was an early whale mistakenly named "king lizard."
+🐋 Basilosaurus: Basilosaurus had tiny back legs.
+🐋 Basilosaurus: Basilosaurus fossils are found in Egypt's Valley of the Whales.
+🐋 Basilosaurus: Basilosaurus could reach about 18 meters long.
+🐋 Livyatan: Livyatan was a giant prehistoric sperm whale.
+🐋 Livyatan: Livyatan had teeth up to about 36 centimeters long.
+🐋 Livyatan: Livyatan lived alongside megalodon.
+🐋 Livyatan: Livyatan is named after Herman Melville, author of Moby-Dick.
+🦭 Caribbean Monk Seal: Caribbean monk seals were declared extinct in 2008.
+🦭 Caribbean Monk Seal: Christopher Columbus's crew killed Caribbean monk seals in 1494.
+🦭 Caribbean Monk Seal: The last Caribbean monk seal was seen in 1952.
+🦭 Caribbean Monk Seal: Caribbean monk seals were hunted for oil.
