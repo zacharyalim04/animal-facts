@@ -121,7 +121,6 @@
 🐿️ Black-tailed Prairie Dog: Prairie dog calls are so detailed they can describe a predator's type, size, and even color.
 🐿️ Eastern Chipmunk: Chipmunks can carry several nuts at once in their stretchy cheek pouches.
 🦇 Little Brown Bat: A single little brown bat can eat hundreds of mosquito-sized insects in an hour.
-🐜 Giant Anteater: Baby anteaters ride on their mother's back, with stripes that line up to hide them.
 🦙 Vicuña: The vicuña is Peru's national animal and appears on its coat of arms.
 🐻 Spectacled Bear: Spectacled bears build platforms in trees to rest and eat fruit.
 🐒 Golden Lion Tamarin: Conservation work helped golden lion tamarins grow from a few hundred to thousands.
@@ -317,7 +316,6 @@
 🦍 Cross River Gorilla: Cross River gorillas sometimes throw sticks and grass at people who come near.
 🦍 Cross River Gorilla: Cross River gorillas are very hard to see and are often studied through camera traps.
 🦇 Straw-colored Fruit Bat: Straw-colored fruit bats spread seeds that help regrow African forests.
-🦇 Hammer-headed Bat: Male hammer-headed bats have huge heads and lips to make loud honking calls.
 🐃 Wild Water Buffalo: Wild water buffaloes spend much of their time wallowing in mud and water.
 🐃 Wild Water Buffalo: Domestic water buffaloes are descended from wild water buffaloes.
 🐃 Wild Water Buffalo: Water buffalo milk is used to make mozzarella cheese.
@@ -343,7 +341,6 @@
 🦌 Tibetan Antelope: Shahtoosh shawls are banned because several chiru are killed to make one.
 🦊 Tibetan Fox: Tibetan foxes have strangely square-shaped faces.
 🦊 Tibetan Fox: Tibetan foxes mainly hunt pikas.
-🦊 Tibetan Fox: Tibetan foxes sometimes follow brown bears to catch pikas the bears dig out.
 🦊 Corsac Fox: Corsac foxes are more social than most foxes and sometimes share dens.
 🐈 Asian Golden Cat: Asian golden cats are about twice the size of a house cat.
 🐈 Asian Golden Cat: In parts of Thailand, the Asian golden cat is called the "fire cat."
@@ -367,7 +364,6 @@
 🐗 Babirusas: A babirusa's tusks can curve back and grow into its own skull if not worn down.
 🐗 Babirusas: Babirusas lick mineral-rich soil at volcanic springs.
 🐃 Lowland Anoa: Anoas are the smallest wild cattle in the world.
-🦏 Javan Rhinoceros: Javan rhinos have one horn, and females often have just a bump.
 🐒 Western Hoolock Gibbon: Hoolock gibbons are the only apes found in India.
 🐒 Red-shanked Douc: Red-shanked doucs have red legs, white forearms, gray bodies, and golden faces.
 🐒 Crab-eating Macaque: Crab-eating macaques at Uluwatu Temple in Bali steal items from tourists and trade them back for food.
@@ -433,7 +429,6 @@
 🐁 Honey Possum: Honey possums have brush-tipped tongues for collecting nectar.
 🐁 Honey Possum: Male honey possums produce the longest sperm of any mammal.
 🐁 Honey Possum: Honey possums are important pollinators of plants such as banksias.
-🐁 Feathertail Glider: Feathertail gliders have flat tails fringed with stiff hairs like a feather.
 🐾 Striped Possum: Striped possums have an extra-long fourth finger for pulling grubs out of wood, like the aye-aye.
 🐁 Fat-tailed Dunnart: Fat-tailed dunnarts eat insects and spiders.
 🐾 Northern Hairy-nosed Wombat: A predator-proof fence protects the main northern hairy-nosed wombat colony.
@@ -691,7 +686,6 @@
 🐦 Screaming Piha: Screaming pihas are plain gray and rarely seen even when heard.
 🐦 Scissor-tailed Flycatcher: Scissor-tailed flycatchers perform "sky dances" with zigzags and backward somersaults.
 🐦 Loggerhead Shrike: Loggerhead shrikes impale prey on thorns and barbed wire.
-🐦 Loggerhead Shrike: Loggerhead shrikes are nicknamed "butcher birds."
 🐦 Fork-tailed Drongo: Fork-tailed drongos have glossy black feathers and forked tails.
 🐦 Willie Wagtail: Willie wagtails constantly wag their tails side to side.
 🐦 Steller's Jay: Steller's jays have tall black crests.
@@ -703,6 +697,7 @@
 🐦 Long-tailed Tit: Long-tailed tits whose own nests fail often help relatives raise their chicks.
 🐦 Eurasian Wren: The Eurasian wren is one of the loudest birds for its size.
 🐦 Eurasian Wren: Male Eurasian wrens build several nests, and the female picks one.
+🐦 Eurasian Wren: Dozens of wrens have been found huddled together in a single nest box on cold nights.
 🐦 Carolina Wren: Carolina wrens nest in odd places such as boots, mailboxes, and flowerpots.
 🐦 White-breasted Nuthatch: White-breasted nuthatches respond to chickadee alarm calls.
 🐦 Eurasian Treecreeper: Eurasian treecreepers spiral up tree trunks like mice.
@@ -743,7 +738,6 @@
 🐦 Java Sparrow: Java sparrows are endangered in the wild because of trapping for the pet trade.
 🐦 Red-winged Blackbird: Male red-winged blackbirds have red and yellow shoulder patches.
 🐦 Red-winged Blackbird: Red-winged blackbird males may have several mates in their territory.
-🐦 Common Grackle: Common grackles sometimes follow plows to catch insects.
 🐦 Montezuma Oropendola: Male Montezuma oropendolas bow forward with a gurgling call.
 🐦 Eastern Meadowlark: Eastern meadowlarks have bright yellow chests with a black V.
 🐦 Eastern Meadowlark: Eastern meadowlarks build grass nests with roofs on the ground.
@@ -804,7 +798,6 @@
 🐍 Rosy Boa: Rosy boas give birth to live young.
 🐍 Eastern Kingsnake: Eastern kingsnakes eat other snakes, including venomous ones.
 🐍 Milk Snake: Milk snakes are nonvenomous.
-🐍 Twig Snake: Twig snakes are also called bird snakes or vine snakes.
 🐍 Mangrove Snake: Mangrove snakes eat birds, lizards, and frogs.
 🐍 Rough Green Snake: Rough green snakes are gentle and rarely bite.
 🐍 Black Rat Snake: Black rat snakes shake their tails in leaves when threatened, like rattlesnakes.
@@ -828,7 +821,6 @@
 🦎 Collared Lizard: Male collared lizards can be bright blue-green.
 🦎 Collared Lizard: The collared lizard is the state reptile of Oklahoma.
 🦎 Common Side-blotched Lizard: Male side-blotched lizards come in three throat colors that compete like rock-paper-scissors.
-🦎 Green Basilisk: Male green basilisks have tall crests on their heads, backs, and tails.
 🦎 Green Basilisk: Green basilisks are bright green with blue spots.
 🦎 Australian Water Dragon: Australian water dragons are common in Brisbane and Sydney parks.
 🦎 Australian Water Dragon: Australian water dragons wave their arms to communicate.
@@ -901,6 +893,7 @@
 🐸 Eastern Spadefoot: Eastern spadefoots have vertical pupils.
 🐸 Green Frog: Green frogs make a call that sounds like a loose banjo string.
 🐸 Green Frog: Green frogs can jump far to escape.
+🐸 Crawfish Frog: Crawfish frogs live in crayfish burrows.
 🐸 Crawfish Frog: Crawfish frogs make a loud snoring call.
 🐸 European Tree Frog: European tree frogs are bright green.
 🐸 European Tree Frog: European tree frogs were once used as weather forecasters in Germany.
@@ -1003,7 +996,6 @@
 🐟 Picasso Triggerfish: Picasso triggerfish have patterns that look like abstract art.
 🐟 Picasso Triggerfish: Picasso triggerfish blow water to uncover prey.
 🐟 Copperband Butterflyfish: Copperband butterflyfish have a fake eyespot near their tails.
-🐟 Copperband Butterflyfish: Copperband butterflyfish have orange bands.
 🐟 Emperor Angelfish: Emperor angelfish have blue and yellow stripes as adults.
 🐟 Queen Angelfish: Queen angelfish have a blue "crown" on their heads.
 🐟 Queen Angelfish: Queen angelfish eat sponges.
@@ -1194,7 +1186,6 @@
 🦋 Julia Butterfly: Julia butterfly caterpillars eat passionflower vines.
 🦋 Orange Oakleaf: Orange oakleaf butterflies look exactly like dead leaves when their wings are closed.
 🦋 Orange Oakleaf: Orange oakleaf wing patterns even mimic leaf veins and mold spots.
-🦋 Cracker Butterflies: Cracker butterflies rest head down on tree trunks.
 🦋 Malachite Butterfly: Malachite butterflies are green and black, like the mineral malachite.
 🦋 Malachite Butterfly: Malachite butterflies eat rotting fruit and bird droppings.
 🦋 Goliath Birdwing: Male Goliath birdwings are green, orange, and black.
@@ -1273,7 +1264,6 @@
 🪰 Stalk-eyed Flies: Stalk-eyed flies have eyes on long stalks.
 🪰 Stalk-eyed Flies: Male stalk-eyed flies compare eye widths.
 🪰 Tsetse Flies: Tsetse flies spread sleeping sickness.
-🪰 Crane Flies: Crane flies are also called daddy longlegs.
 🪰 Crane Flies: Crane flies lose legs easily.
 🪰 Botflies: Human botflies lay eggs on mosquitoes.
 🪰 Botflies: Botflies are bee-like.
@@ -1454,7 +1444,6 @@
 🦈 Helicoprion: Helicoprion was related to ratfish.
 🐟 Xiphactinus: A Xiphactinus fossil was found with a whole fish in its stomach.
 🪲 Trilobites: Trilobites could roll into balls.
-🐚 Ammonites: Ammonites died out with the dinosaurs.
 🦐 Anomalocaris: Anomalocaris had spiny grasping arms.
 🦐 Anomalocaris: Anomalocaris parts were first thought to be three different animals.
 🪱 Hallucigenia: Hallucigenia was first reconstructed upside down.
@@ -1580,7 +1569,6 @@
 🐟 Glass Catfish: Glass catfish are popular aquarium fish.
 🐟 Piraíba: Piraíba are called "goliath catfish."
 🐟 Walking Catfish: Walking catfish can wriggle across land.
-🐟 Zebra Pleco: Zebra plecos have black and white stripes.
 🐟 Zebra Pleco: Zebra plecos are threatened by a dam.
 🐟 Tiger Barb: Tiger barbs nip other fish's fins.
 🐟 Harlequin Rasbora: Harlequin rasboras have a black triangle patch.
@@ -1634,7 +1622,6 @@
 🐟 Cobia: Cobia grow fast.
 🐟 Greater Amberjack: Greater amberjacks are the largest jacks.
 🐟 Greater Amberjack: Greater amberjacks hunt in groups.
-🐟 Japanese Amberjack: Japanese amberjack are called hamachi or buri.
 🐟 Japanese Amberjack: Japanese amberjack have different names at each age.
 🐟 Japanese Amberjack: Japanese amberjack are farmed in Japan.
 🐟 Florida Pompano: Florida pompano are prized food fish.
@@ -1807,7 +1794,6 @@
 🦟 Whiteflies: Whiteflies are tiny white insects.
 🦟 Psyllids: Psyllids are jumping plant lice.
 🦟 Psyllids: Some psyllid nymphs make sugary covers called lerps.
-🦗 House Cricket: House crickets are farmed for human food.
 🦗 Snowy Tree Cricket: Snowy tree crickets are pale green.
 🦗 Snowy Tree Cricket: Snowy tree crickets sing in unison.
 🦗 Cave Crickets: Cave crickets can't chirp.
@@ -1949,7 +1935,6 @@
 🦎 Cunningham's Skink: Cunningham's skinks have spiny scales.
 🦎 Cunningham's Skink: Cunningham's skinks eat plants and insects.
 🦎 Great Desert Skink: Great desert skinks are vulnerable.
-🦎 Earless Dragons: Earless dragons have no ear openings.
 🐢 Common Musk Turtle: Common musk turtles are called "stinkpots."
 🐢 Blanding's Turtle: Blanding's turtles are endangered.
 🐢 Northern Map Turtle: Northern map turtles eat snails and mussels.
@@ -2001,6 +1986,7 @@
 🐀 Bosavi Woolly Rat: Bosavi woolly rats are not afraid of people.
 🐀 Bosavi Woolly Rat: Bosavi woolly rats are among the largest rats.
 🐀 Water Rat: Water rats eat cane toads safely.
+🐀 Water Rat: Water rats have waterproof fur.
 🐹 Roborovski Hamster: Roborovski hamsters are the smallest hamsters.
 🐭 Fat-tailed Gerbil: Fat-tailed gerbils are calm.
 🐭 Lesser Egyptian Jerboa: Lesser Egyptian jerboas hop on two legs.
@@ -2112,7 +2098,6 @@
 🐦 Western Tanager: Western tanagers live in forests.
 🐦 Green Honeycreeper: Male green honeycreepers are bright green.
 🐦 Green Honeycreeper: Green honeycreepers eat fruit.
-🐦 Red-legged Honeycreeper: Red-legged honeycreepers have red legs.
 🐦 Black-and-white Warbler: Black-and-white warblers have zebra stripes.
 🐦 Black-and-white Warbler: Black-and-white warblers arrive early in spring.
 🐦 Ovenbird: Ovenbirds are warblers.
@@ -2130,7 +2115,6 @@
 🐦 White-tailed Tropicbird: White-tailed tropicbirds nest in cliffs.
 🐦 Masked Booby: Masked booby chicks push siblings from nests.
 🐦 Masked Booby: Masked boobies plunge-dive.
-🐦 European Shag: European shags have green-glossed feathers.
 🐦 European Shag: European shags dry wings spread out.
 🐦 Snowy Egret: Snowy egrets have yellow feet.
 🐦 Snowy Egret: Snowy egret plume hunting led to bird protection laws.
@@ -2188,7 +2172,6 @@
 🦡 Sable: Sables live in forests.
 🦡 Least Weasel: Least weasels eat voles.
 🦡 Steppe Polecat: Steppe polecats live in grasslands.
-🦡 Steppe Polecat: Steppe polecats eat ground squirrels.
 🦡 Steppe Polecat: Steppe polecats are pale.
 🦡 Marbled Polecat: Marbled polecats arch their tails to warn.
 🦡 Marbled Polecat: Marbled polecats live in deserts.
@@ -2268,7 +2251,6 @@
 🐒 Grey-cheeked Mangabey: Grey-cheeked mangabeys have shaggy capes.
 🐒 Sooty Mangabey: Sooty mangabeys are gray.
 🐒 Sooty Mangabey: Sooty mangabeys forage on the ground.
-🐒 Sooty Mangabey: Sooty mangabeys live in groups.
 🐒 Northern White-cheeked Gibbon: Male northern white-cheeked gibbons are black with white cheeks.
 🐒 Northern White-cheeked Gibbon: Northern white-cheeked gibbons are critically endangered.
 🦧 Tapanuli Orangutan: Tapanuli orangutans are the rarest great apes.
@@ -2285,3 +2267,63 @@
 🐒 Red-bellied Lemur: Red-bellied lemurs live in pairs.
 🐒 Red-bellied Lemur: Red-bellied lemurs live in rainforests.
 🐒 Greater Bamboo Lemur: Greater bamboo lemurs eat cyanide-rich bamboo.
+🦅 Red-shouldered Hawk: Red-shouldered hawks live in wet woods.
+🦅 Ferruginous Hawk: Ferruginous hawks have feathered legs.
+🦅 Ferruginous Hawk: Ferruginous hawks eat prairie dogs.
+🦅 Galápagos Hawk: Galápagos hawks are fearless of people.
+🦅 Galápagos Hawk: Galápagos hawks eat iguanas.
+🦅 Mississippi Kite: Mississippi kites eat insects in flight.
+🦅 Mississippi Kite: Mississippi kites dive at people near nests.
+🦅 Brahminy Kite: Brahminy kites have white heads and red-brown bodies.
+🦅 Brahminy Kite: Brahminy kites are linked to the god Vishnu.
+🦅 Brahminy Kite: Brahminy kites are Jakarta's mascot.
+🦅 Western Marsh Harrier: Western marsh harriers fly low over reeds.
+🦅 Western Marsh Harrier: Western marsh harriers pass food in midair.
+🦅 Western Marsh Harrier: Western marsh harriers nearly vanished from Britain.
+🦅 Montagu's Harrier: Volunteers protect Montagu's harrier nests from harvesters.
+🦅 Crested Serpent Eagle: Crested serpent eagles eat snakes.
+🦅 Crested Serpent Eagle: Crested serpent eagles call over forests.
+🦅 Crested Serpent Eagle: Crested serpent eagles have yellow faces.
+🦅 White-bellied Sea Eagle: White-bellied sea eagles honk.
+🦅 White-bellied Sea Eagle: White-bellied sea eagles mate for life.
+🦅 White-bellied Sea Eagle: White-bellied sea eagles eat fish.
+🦅 Spanish Imperial Eagle: Spanish imperial eagles have white shoulders.
+🦅 Tawny Eagle: Tawny eagles are brown.
+🦅 Booted Eagle: Booted eagles are small eagles.
+🦅 Ornate Hawk-eagle: Ornate hawk-eagles have crests.
+🦅 Ornate Hawk-eagle: Ornate hawk-eagles have striped bellies.
+🦅 Black-and-chestnut Eagle: Black-and-chestnut eagles live in the Andes.
+🦅 White-backed Vulture: White-backed vultures nest in trees.
+🦅 Hooded Vulture: Hooded vultures live in towns.
+🦅 Palm-nut Vulture: Palm-nut vultures are mostly vegetarian.
+🦅 Palm-nut Vulture: Palm-nut vultures catch crabs.
+🦅 White-headed Vulture: White-headed vultures have pink bills.
+🦅 White-headed Vulture: White-headed vultures kill small prey.
+🦅 Laughing Falcon: Laughing falcons laugh loudly.
+🦅 Laughing Falcon: Laughing falcons have black masks.
+🦅 Laughing Falcon: Laughing falcons sing duets.
+🦅 Lesser Kestrel: Lesser kestrels nest in colonies on old buildings.
+🦅 Lesser Kestrel: Lesser kestrels have pale claws.
+🦅 Saker Falcon: Saker falcons hunt ground squirrels.
+🦅 Lanner Falcon: Lanner falcons hunt in pairs.
+🦅 Lanner Falcon: Lanner falcons live in deserts.
+🦅 Eleonora's Falcon: Eleonora's falcons breed in late summer.
+🦅 Eleonora's Falcon: Eleonora's falcons migrate to Madagascar.
+🦅 Collared Falconet: Collared falconets catch insects.
+🦉 Pel's Fishing Owl: Pel's fishing owls are ginger.
+🦉 Pel's Fishing Owl: Pel's fishing owls live in the Okavango.
+🦉 Ural Owl: Ural owls live in forests.
+🦉 Boreal Owl: Boreal owls live in conifer forests.
+🦉 Northern Pygmy Owl: Northern pygmy owls hunt by day.
+🦉 Western Screech Owl: Western screech owls eat insects.
+🦉 Flammulated Owl: Flammulated owls have dark eyes.
+🦉 Flammulated Owl: Flammulated owls eat moths.
+🦉 Flammulated Owl: Flammulated owls migrate.
+🦉 Northern Hawk Owl: Northern hawk owls hunt by day.
+🦉 Northern Hawk Owl: Northern hawk owls look like hawks.
+🦉 Northern Hawk Owl: Northern hawk owls perch on treetops.
+🦉 Southern Boobook: Southern boobooks are Australia's smallest owls.
+🦉 Morepork: Moreporks eat weta.
+🦉 Australian Masked Owl: Australian masked owls have heart-shaped faces.
+🦉 Australian Masked Owl: Australian masked owls nest in tree hollows.
+🦉 Oriental Bay Owl: Oriental bay owls are rarely seen.

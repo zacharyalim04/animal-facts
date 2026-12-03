@@ -1,0 +1,53 @@
+# New birds (batch x28): Name | Scientific name | rank | meaning
+Sharp-shinned Hawk | Accipiter striatus | | Latin "striped".
+Red-shouldered Hawk | Buteo lineatus | | Latin buteo "buzzard"; "lined".
+Broad-winged Hawk | Buteo platypterus | | Greek "broad-winged".
+Ferruginous Hawk | Buteo regalis | | Latin "royal".
+Galápagos Hawk | Buteo galapagoensis | | "of Galápagos".
+Hawaiian Hawk | Buteo solitarius | | Latin "solitary".
+Black-winged Kite | Elanus caeruleus | | Greek elanos "kite"; Latin "blue".
+Mississippi Kite | Ictinia mississippiensis | | Greek iktinos "kite".
+Brahminy Kite | Haliastur indus | | Greek hals "sea" + astur "hawk".
+Western Marsh Harrier | Circus aeruginosus | | Greek kirkos "circle"; Latin "rusty".
+Hen Harrier | Circus cyaneus | | Greek "dark blue".
+Montagu's Harrier | Circus pygargus | | Greek "white rump".
+Short-toed Snake Eagle | Circaetus gallicus | | Greek kirkos + aetos "eagle"; Latin "French".
+Crested Serpent Eagle | Spilornis cheela | | Greek spilos "spot" + ornis.
+White-bellied Sea Eagle | Icthyophaga leucogaster | | Greek "white belly".
+Spanish Imperial Eagle | Aquila adalberti | | Honors Prince Adalbert.
+Eastern Imperial Eagle | Aquila heliaca | | Greek "of the sun".
+Steppe Eagle | Aquila nipalensis | | "of Nepal".
+Tawny Eagle | Aquila rapax | | Latin "grasping".
+Booted Eagle | Hieraaetus pennatus | | Greek hierax "hawk" + aetos; Latin "feathered".
+Ornate Hawk-eagle | Spizaetus ornatus | | Greek spiza + aetos; Latin "ornate".
+Black-and-chestnut Eagle | Spizaetus isidori | | Honors Isidore.
+White-backed Vulture | Gyps africanus | | Greek gyps "vulture".
+Hooded Vulture | Necrosyrtes monachus | | Greek "corpse-dragger".
+Palm-nut Vulture | Gypohierax angolensis | | Greek gyps + hierax.
+White-headed Vulture | Trigonoceps occipitalis | | Greek "triangle head".
+Laughing Falcon | Herpetotheres cachinnans | | Greek "reptile hunter"; Latin "laughing".
+Lesser Kestrel | Falco naumanni | | Honors Naumann.
+Saker Falcon | Falco cherrug | | Hindi charkh.
+Lanner Falcon | Falco biarmicus | | "of Perm".
+Prairie Falcon | Falco mexicanus | | "of Mexico".
+Aplomado Falcon | Falco femoralis | | Latin "thighed".
+Bat Falcon | Falco rufigularis | | Latin "red-throated".
+Eleonora's Falcon | Falco eleonorae | | Honors Eleonora of Arborea.
+Pygmy Falcon | Polihierax semitorquatus | | Greek polios "gray" + hierax.
+Collared Falconet | Microhierax caerulescens | | Greek "small hawk".
+Spotted Eagle-owl | Bubo africanus | | "African".
+Verreaux's Eagle-owl | Ketupa lactea | | Malay ketupa; Latin "milky".
+Pel's Fishing Owl | Scotopelia peli | | Greek skotos "dark" + peleia "dove".
+Ural Owl | Strix uralensis | | "of the Urals".
+Boreal Owl | Aegolius funereus | | Latin "funereal".
+Eurasian Pygmy Owl | Glaucidium passerinum | | Greek glaukos "gray"; Latin "sparrow-like".
+Northern Pygmy Owl | Glaucidium gnoma | | Greek gnome.
+Western Screech Owl | Megascops kennicottii | | Honors Kennicott.
+Eurasian Scops Owl | Otus scops | | Greek skops.
+Flammulated Owl | Psiloscops flammeolus | | Latin "flame-colored".
+Northern Hawk Owl | Surnia ulula | | Latin ulula "screech owl".
+Powerful Owl | Ninox strenua | | Latin "strong".
+Southern Boobook | Ninox boobook | | Australian call name.
+Morepork | Ninox novaeseelandiae | | Name from its call.
+Australian Masked Owl | Tyto novaehollandiae | | "of New Holland".
+Oriental Bay Owl | Phodilus badius | | Greek phos + deilos; Latin "chestnut".

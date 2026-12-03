@@ -11,6 +11,7 @@
 🦅 Bald Eagle: Bald eagles were removed from the U.S. endangered species list in 2007 after a remarkable recovery.
 🦅 Golden Eagle: Golden eagles can dive at speeds over 240 km/h.
 🦅 Harpy Eagle: Harpy eagles have back talons up to about 12 centimeters long, as big as a grizzly bear's claws.
+🦅 Philippine Eagle: Philippine eagle pairs raise just one chick every two years.
 🐦 Emu: In 1932, the Australian army fought the "Great Emu War" against emus damaging crops, and the emus won.
 🐦 Emu: Emus can sprint about 50 km/h.
 🐦 Southern Cassowary: Cassowaries have a dagger-like claw up to about 12 centimeters long on each foot.
@@ -293,6 +294,7 @@
 🦓 Okapi: Okapis were not described by Western scientists until the early 1900s.
 🐒 Aye-aye: Aye-ayes are the world's largest nocturnal primate.
 🐒 Aye-aye: An aye-aye's teeth keep growing throughout its life, much like a rodent's.
+🐃 Blue Wildebeest: Wildebeest are a type of antelope, even though they look a bit like cattle.
 🦌 Springbok: Springboks can leap up to about 3.5 meters (11 feet) high.
 🐭 Naked Mole-rat: Naked mole-rats can live more than 30 years, far longer than other rodents their size.
 🐭 Naked Mole-rat: Naked mole-rats can survive about 18 minutes without oxygen.
@@ -911,6 +913,7 @@
 🐒 Aye-aye: Aye-ayes also use their thin finger to scoop out coconut flesh and nectar.
 🐾 Fossa: Fossas can weigh up to about 10 kilograms.
 🦌 Gerenuk: Gerenuks can live without drinking water at all.
+🦌 Gerenuk: Gerenuks have special joints in their hips that help them balance on their hind legs.
 🐃 Blue Wildebeest: Wildebeest can run at about 80 kilometers per hour.
 🦌 Springbok: Springboks can run at around 88 kilometers per hour.
 🐭 Naked Mole-rat: Naked mole-rat colonies can have up to about 300 members.
@@ -1126,6 +1129,7 @@
 🐂 Gaur: Gaur bulls can weigh over 1,000 kilograms.
 🐂 Banteng: A herd of feral bantengs lives in northern Australia, descended from animals brought in the 1800s.
 🐃 Wild Water Buffalo: Wild water buffaloes have the widest horns of any living bovid, spanning up to about 2 meters.
+🐃 Wild Water Buffalo: Wild water buffaloes are endangered, with only a few thousand left.
 🦌 Barasingha: Barasingha in Kanha National Park recovered from about 66 animals in 1970 to over 1,000.
 🦌 Reeves's Muntjac: Reeves's muntjacs escaped from Woburn Abbey in England in the early 1900s and spread across the country.
 🦌 Père David's Deer: The Duke of Bedford gathered the last Père David's deer at Woburn Abbey in England, saving the species.
@@ -1150,6 +1154,7 @@
 🐈 Asian Golden Cat: Asian golden cats hunt rodents, birds, and small deer.
 🐈 Flat-headed Cat: Flat-headed cats weigh only about 1.5 to 2.5 kilograms.
 🦇 Sunda Colugo: Colugos can glide over 100 meters between trees.
+🦇 Sunda Colugo: Colugos are also called flying lemurs, but they are not lemurs and they don't fly.
 🦇 Sunda Colugo: Colugos are among the closest living relatives of primates.
 🐿️ Common Treeshrew: Treeshrews are close relatives of primates.
 🐿️ Indian Giant Squirrel: Indian giant squirrels can be up to about 1 meter long, including their tails.
@@ -1159,6 +1164,7 @@
 🐃 Tamaraw: Fewer than about 600 tamaraws remain.
 🦏 Javan Rhinoceros: There are thought to be fewer than 80 Javan rhinos left.
 🦏 Javan Rhinoceros: The last Javan rhino in Vietnam was killed by poachers in 2010.
+🐒 Western Hoolock Gibbon: Male hoolock gibbons are black, while females are golden brown.
 🐒 Rhesus Macaque: A rhesus macaque named Albert II became the first primate in space in 1949.
 🐒 Rhesus Macaque: Rhesus macaques live in more habitats than any primate except humans.
 🐒 Rhesus Macaque: A colony of rhesus macaques lives on Cayo Santiago island in Puerto Rico and has been studied since 1938.
@@ -1172,6 +1178,7 @@
 🐁 Edible Dormouse: Edible dormice hibernate for up to about seven months a year.
 🐁 Edible Dormouse: Edible dormice were introduced to England in 1902 by Walter Rothschild.
 🐁 Eurasian Harvest Mouse: Harvest mice weigh only about 6 grams.
+🐁 Eurasian Harvest Mouse: Harvest mice have prehensile tails that help them climb grass stalks.
 🐁 Eurasian Harvest Mouse: Harvest mice are among the smallest rodents in Europe.
 🐁 European Water Vole: Water voles in Britain have declined by over 90 percent, partly because of escaped American minks.
 🦇 Common Pipistrelle: Common pipistrelles weigh only about 5 grams.
@@ -1482,6 +1489,7 @@
 🐦 Common Hill Myna: Wild common hill mynas don't usually imitate other species.
 🐦 Eurasian Golden Oriole: Golden orioles sing a flute-like "weela-weeoo."
 🐦 Indian Paradise Flycatcher: Male Indian paradise flycatchers have tail streamers up to about 30 centimeters long.
+🐦 Red-whiskered Bulbul: Red-whiskered bulbuls were introduced to Florida, Australia, and Mauritius.
 🐦 Regent Honeyeater: Some young regent honeyeaters are forgetting their own species' song because there are too few adults to learn from.
 🐦 Regent Honeyeater: Zoo-bred regent honeyeaters are taught their song with recordings before release.
 🐦 Splendid Fairywren: Splendid fairywrens have long, upright tails.
@@ -1599,6 +1607,7 @@
 🐸 Rough-skinned Newt: Rough-skinned newts carry enough toxin to kill many people.
 🐸 Rough-skinned Newt: Common garter snakes have evolved resistance to rough-skinned newt toxins.
 🐸 Rough-skinned Newt: In 1979, a man in Oregon died after swallowing a rough-skinned newt on a dare.
+🐸 California Newt: California newts migrate to breeding streams after rain.
 🐸 Red Salamander: Red salamanders live near springs and streams.
 🐸 Eastern Red-backed Salamander: Eastern red-backed salamanders may be the most numerous vertebrates in some northeastern forests.
 🐸 Northern Two-lined Salamander: Northern two-lined salamanders have two dark lines down their backs.
@@ -1606,6 +1615,7 @@
 🐸 Two-toed Amphiuma: Two-toed amphiumas can reach over 1 meter long.
 🐸 Mexican Caecilian: Baby Mexican caecilians feed on secretions inside their mother.
 🐸 Atretochoana: Atretochoana was known only from museum specimens until 2011.
+🐸 Seychelles Frog: Seychelles frogs are among the smallest frogs in the world.
 🐸 African Clawed Frog: African clawed frogs were used for pregnancy tests in the 1940s and 1950s.
 🐸 Kihansi Spray Toad: Kihansi spray toads were declared extinct in the wild in 2009 after a dam reduced the spray.
 🦈 Blue Shark: A female blue shark can give birth to over 100 pups at once.
@@ -1656,6 +1666,7 @@
 🐟 Channel Catfish: Channel catfish feed at night.
 🐟 Elephantnose Fish: Elephantnose fish use electric fields to sense their surroundings.
 🐟 Yellow Perch: Yellow perch are common in the Great Lakes.
+🐟 Brook Trout: Brook trout have worm-like markings on their backs.
 🐟 Common Bream: Common bream have deep, flat bodies.
 🐟 Koi: Koi can live over 50 years.
 🐟 Koi: A koi named Hanako reportedly lived about 226 years.
@@ -1711,6 +1722,7 @@
 🪱 Lugworm: Lugworm blood can carry about 40 times more oxygen than human blood.
 🪱 Acorn Worms: Acorn worms are distant relatives of vertebrates.
 🪼 Atolla Jellyfish: Atolla jellyfish are red.
+🪼 Atolla Jellyfish: Atolla jellyfish live in deep water.
 🪼 Mauve Stinger: Mauve stingers wiped out a salmon farm in Northern Ireland in 2007.
 🪼 Crystal Jelly: Green fluorescent protein from crystal jellies won a Nobel Prize in 2008.
 🪼 Golden Jellyfish: Golden jellyfish have algae inside them.
@@ -1807,6 +1819,7 @@
 🪰 Botflies: Botfly larvae grow under skin.
 🦟 Biting Midges: Biting midges are tiny.
 🐝 Fig Wasps: Each fig species has its own wasp.
+🐝 European Hornet: European hornets fly at night.
 🐝 Giant Ichneumon Wasps: Giant ichneumon wasps find larvae inside trees.
 🐝 Wallace's Giant Bee: Wallace's giant bee was rediscovered in 2019.
 🐝 Asian Hornet: Asian hornets arrived in France around 2004.
@@ -2006,6 +2019,7 @@
 🦅 Argentavis: Argentavis lived about 6 million years ago.
 🦅 Pelagornis: Pelagornis had the largest wingspan of any known bird, about 6.4 meters.
 🦅 Gastornis: Gastornis was a giant flightless bird about 2 meters tall.
+🐦 Hesperornis: Hesperornis was a flightless diving bird with teeth.
 🐦 Hesperornis: Hesperornis lived about 80 million years ago.
 🐧 Kumimanu: Kumimanu was a giant penguin weighing about 150 kilograms.
 🐧 Kumimanu: Kumimanu lived about 57 million years ago.
@@ -2016,6 +2030,7 @@
 🦩 Greater Flamingo: A greater flamingo at Adelaide Zoo lived to over 83 years.
 🐦 Siberian Crane: Siberian cranes migrate about 5,000 kilometers.
 🐦 Great Bustard: Male great bustards are among the heaviest flying birds, at up to about 18 kilograms.
+🐦 Houbara Bustard: Houbara bustards live in deserts.
 🦆 King Eider: King eiders dive deeper than 40 meters.
 🦆 Long-tailed Duck: Long-tailed ducks can dive deeper than about 60 meters.
 🦆 Long-tailed Duck: Long-tailed ducks molt several times a year.
@@ -2092,6 +2107,7 @@
 🐟 Red Snapper: Red snapper can live over 50 years.
 🐟 Nassau Grouper: Nassau groupers can live about 30 years.
 🐟 Oriental Sweetlips: Oriental sweetlips have stripes and spots.
+🐟 Spanish Hogfish: Spanish hogfish change sex.
 🐟 Ballan Wrasse: Ballan wrasse can live about 29 years.
 🐟 Convict Surgeonfish: Convict surgeonfish graze in schools.
 🐟 Pennant Bannerfish: Pennant bannerfish eat plankton.
@@ -2108,6 +2124,7 @@
 🐟 Pacific Halibut: Pacific halibut can live over 50 years.
 🦋 Eastern Tiger Swallowtail: Eastern tiger swallowtails are yellow with black tiger stripes.
 🦋 Eastern Tiger Swallowtail: The eastern tiger swallowtail is the state butterfly of Virginia and several other states.
+🦋 Cairns Birdwing: Cairns birdwings are Australia's largest butterflies.
 🦋 Question Mark Butterfly: Question mark butterflies hibernate as adults.
 🦋 Marbled White: Marbled whites are black and white like a chessboard.
 🦋 Isabella Tiger Moth: Isabella tiger moth caterpillars are woolly bears.
@@ -2135,9 +2152,11 @@
 🪲 Mealworm Beetle: Mealworms are the larvae of mealworm beetles.
 🪲 Common Furniture Beetle: Common furniture beetle larvae are called woodworm.
 🪲 Common Furniture Beetle: Furniture beetle larvae live in wood for years.
+🪲 Common Furniture Beetle: Furniture beetles are small.
 🪲 Common Glow-worm: Common glow-worm larvae eat snails.
 🪲 Railroad Worms: Railroad worms are beetle larvae.
 🪲 Clown Beetles: Clown beetles eat fly larvae.
+🪲 Clown Beetles: Clown beetles are shiny.
 🦗 Double Drummer Cicada: Double drummer cicadas can reach about 120 decibels.
 🦗 Leafhoppers: Leafhoppers jump.
 🦗 Snowy Tree Cricket: Count snowy tree cricket chirps in 13 seconds and add 40 to get Fahrenheit.
@@ -2149,6 +2168,7 @@
 🦗 Lord Howe Island Stick Insect: Lord Howe Island stick insects were found on Ball's Pyramid in 2001.
 🦗 Chan's Megastick: Chan's megastick is one of the longest insects, about 57 centimeters.
 🦗 Chan's Megastick: Chan's megastick was described in 2008.
+🦗 Jungle Nymph: Female jungle nymphs are bright green.
 🪳 American Cockroach: American cockroaches can run about 50 body lengths a second.
 🪲 Cathedral Termites: Cathedral termite mounds can be over 5 meters tall.
 🪲 Magnetic Termites: Magnetic termites build thin mounds that point north-south.
@@ -2162,6 +2182,7 @@
 🐝 Gall Wasps: Gall wasp larvae live inside galls.
 🐝 Fairyflies: Fairyflies lay eggs in other insects' eggs.
 🐝 Africanized Honey Bee: Africanized honey bees escaped from a Brazilian lab in 1957.
+🐝 Africanized Honey Bee: Africanized honey bees chase threats far.
 🐜 Dracula Ants: Dracula ants have the fastest known animal movement, snapping jaws at about 320 km/h.
 🐜 Dracula Ants: Dracula ants drink the blood of their larvae.
 🐜 Giant Amazonian Ants: Giant Amazonian ants are about 3 centimeters long.
@@ -2193,8 +2214,10 @@
 🦎 Regal Horned Lizard: Regal horned lizards have crowns of horns.
 🦎 New Mexico Whiptail: New Mexico whiptails clone themselves.
 🦎 New Mexico Whiptail: New Mexico whiptails formed from two other species.
+🦎 Cunningham's Skink: Cunningham's skinks live in family groups.
 🐢 Blanding's Turtle: Blanding's turtles can live over 80 years.
 🐢 Blanding's Turtle: Blanding's turtles seem to not age.
+🐢 Northern Map Turtle: Northern map turtles have map-like lines.
 🐢 Burmese Star Tortoise: Breeding programs have produced over 14,000 Burmese star tortoises.
 🐢 Spur-thighed Tortoise: Spur-thighed tortoises hibernate.
 🐢 Spur-thighed Tortoise: Spur-thighed tortoises can live over 100 years.
@@ -2222,8 +2245,10 @@
 🐿️ European Ground Squirrel: European ground squirrels hibernate.
 🐿️ Gunnison's Prairie Dog: Gunnison's prairie dogs hibernate.
 🐿️ Utah Prairie Dog: Utah prairie dogs hibernate.
+🐇 Riverine Rabbit: Riverine rabbits are critically endangered.
 🐇 Hispid Hare: Hispid hares live in tall grass.
 🦇 Indiana Bat: Indiana bats hibernate in clusters.
+🦇 Tent-making Bat: Tent-making bats eat fruit.
 🦇 Large Flying Fox: Large flying foxes have wingspans of about 1.5 meters.
 🦇 Golden-capped Fruit Bat: Golden-capped fruit bats have wingspans of about 1.7 meters.
 🐭 Northern Short-tailed Shrew: Northern short-tailed shrews use echolocation.
@@ -2244,10 +2269,16 @@
 🐦 Cetti's Warbler: Cetti's warblers colonized Britain in the 1970s.
 🐦 Bushtit: Bushtits weigh about 5 grams.
 🐦 Marsh Wren: Marsh wrens destroy other birds' eggs.
+🐦 Mistle Thrush: Mistle thrushes are called stormcocks.
+🐦 Lark Bunting: Lark buntings sing in flight.
 🐦 Yellowhammer: Yellowhammers are bright yellow.
+🐦 Lazuli Bunting: Lazuli buntings are named after lapis lazuli.
+🐦 Rose-breasted Grosbeak: Rose-breasted grosbeaks migrate.
 🐦 Common Redpoll: Common redpolls survive -50°C.
 🐦 House Finch: House finches were released in New York in 1940.
+🐦 Western Meadowlark: The western meadowlark is the state bird of six US states.
 🐦 Western Meadowlark: Western meadowlarks have yellow chests.
+🐦 Black-and-white Warbler: Black-and-white warblers nest on the ground.
 🐦 Ovenbird: Ovenbirds walk on the ground.
 🐦 Short-tailed Shearwater: Short-tailed shearwaters migrate around the Pacific each year.
 🐦 Southern Giant Petrel: Southern giant petrels spit oil at intruders.
@@ -2258,6 +2289,7 @@
 🦆 Common Shelduck: Common shelducks nest in rabbit burrows.
 🦆 Common Shelduck: Common shelducks molt in the Wadden Sea.
 🦆 Eurasian Wigeon: Eurasian wigeons whistle.
+🦆 Ruddy Duck: Ruddy ducks were removed from the UK.
 🐈 Pampas Cat: Pampas cats vary in color.
 🐈 Bay Cat: Bay cats were first photographed alive in 1998.
 🦊 Cape Fox: Cape foxes eat mice.
@@ -2282,6 +2314,15 @@
 🦧 Tapanuli Orangutan: Fewer than about 800 Tapanuli orangutans remain.
 🐒 Slender Loris: Slender lorises have huge eyes.
 🐒 Senegal Bushbaby: Senegal bushbabies leap over 2 meters.
+🐒 Golden-crowned Sifaka: Golden-crowned sifakas are critically endangered.
 🐒 Golden-crowned Sifaka: Golden-crowned sifakas were described in 1988.
+🐒 Greater Bamboo Lemur: Greater bamboo lemurs have tufted ears.
 🐒 Fat-tailed Dwarf Lemur: Fat-tailed dwarf lemurs hibernate up to 7 months.
 🐒 Fat-tailed Dwarf Lemur: Fat-tailed dwarf lemurs were the first tropical primates found to hibernate.
+🦅 Hawaiian Hawk: Hawaiian hawks are called io.
+🦅 Spanish Imperial Eagle: Spanish imperial eagles recovered from about 30 pairs.
+🦅 Tawny Eagle: Tawny eagles live on savannas.
+🦅 Pygmy Falcon: Pygmy falcons weigh about 60 grams.
+🦉 Eurasian Scops Owl: Eurasian scops owls beep like sonar.
+🦉 Northern Hawk Owl: Northern hawk owls can spot voles 800 meters away.
+🦉 Oriental Bay Owl: Oriental bay owls are related to barn owls.

@@ -1,0 +1,314 @@
+# category: birds
+# Batch x28: hawks, eagles, falcons and owls
+
+@ Sharp-shinned Hawk | 🦅 | north-america | United States, Canada, Mexico | cornell, britannica
+- Sharp-shinned hawks are North America's smallest hawks.
+- Sharp-shinned hawks hunt songbirds at feeders.
+- Sharp-shinned hawks weave through trees.
+- Female sharp-shinned hawks are much bigger than males.
+
+@ Red-shouldered Hawk | 🦅 | north-america | United States, Canada, Mexico | cornell, britannica
+- Red-shouldered hawks have red shoulders.
+- Blue jays imitate red-shouldered hawk calls.
+- Red-shouldered hawks live in wet woods.
+- Red-shouldered hawks eat frogs and snakes.
+
+@ Broad-winged Hawk | 🦅 | north-america, south-america | United States, Canada, Peru, Colombia | cornell, britannica
+- Broad-winged hawks migrate in huge flocks called kettles.
+- Over a million broad-winged hawks pass Veracruz each fall.
+- Broad-winged hawks winter in South America.
+- Broad-winged hawks have banded tails.
+
+@ Ferruginous Hawk | 🦅 | north-america | United States, Canada, Mexico | cornell, britannica
+- Ferruginous hawks are the largest North American hawks.
+- Ferruginous hawks have feathered legs.
+- Ferruginous hawks eat prairie dogs.
+- Ferruginous hawks have rusty backs.
+
+@ Galápagos Hawk | 🦅 | south-america | Ecuador | britannica
+- Galápagos hawks have no natural predators.
+- Galápagos hawk females mate with several males.
+- Galápagos hawks are fearless of people.
+- Galápagos hawks eat iguanas.
+
+@ Hawaiian Hawk | 🦅 | oceania | United States | usfws, britannica
+- Hawaiian hawks live only on the Big Island.
+- Hawaiian hawks are called io.
+- Hawaiian hawks were a symbol of royalty.
+- Hawaiian hawks come in dark and light forms.
+
+@ Black-winged Kite | 🦅 | africa, europe, asia | Kenya, Spain, India, South Africa | britannica
+- Black-winged kites have red eyes.
+- Black-winged kites hover like kestrels.
+- Black-winged kites have black shoulders.
+- Black-winged kites eat mice.
+
+@ Mississippi Kite | 🦅 | north-america, south-america | United States, Argentina, Paraguay | cornell, britannica
+- Mississippi kites eat insects in flight.
+- Mississippi kites nest in towns.
+- Mississippi kites dive at people near nests.
+- Mississippi kites migrate to South America.
+
+@ Brahminy Kite | 🦅 | asia, oceania | India, Thailand, Indonesia, Australia | britannica
+- Brahminy kites have white heads and red-brown bodies.
+- Brahminy kites are linked to the god Vishnu.
+- Brahminy kites scavenge in harbors.
+- Brahminy kites are Jakarta's mascot.
+
+@ Western Marsh Harrier | 🦅 | europe, asia, africa | United Kingdom, Netherlands, Spain, Kenya | rspb, britannica
+- Western marsh harriers fly low over reeds.
+- Western marsh harriers pass food in midair.
+- Western marsh harriers nest in reedbeds.
+- Western marsh harriers nearly vanished from Britain.
+
+@ Hen Harrier | 🦅 | europe, asia | United Kingdom, France, Russia, Ireland | rspb, britannica
+- Male hen harriers are gray and called gray ghosts.
+- Male hen harriers do sky dances.
+- Hen harriers nest on moors.
+- Hen harriers are persecuted on grouse moors.
+
+@ Montagu's Harrier | 🦅 | europe, africa, asia | Spain, France, Poland, Senegal | rspb, britannica
+- Montagu's harriers nest in wheat fields.
+- Montagu's harriers migrate to Africa.
+- Montagu's harriers are slender.
+- Volunteers protect Montagu's harrier nests from harvesters.
+
+@ Short-toed Snake Eagle | 🦅 | europe, asia, africa | Spain, France, India, Turkey | britannica
+- Short-toed snake eagles eat snakes.
+- Short-toed snake eagles hover.
+- Short-toed snake eagles have owl-like heads.
+- Short-toed snake eagles swallow snakes whole.
+
+@ Crested Serpent Eagle | 🦅 | asia | India, Thailand, Malaysia, Taiwan | britannica
+- Crested serpent eagles raise their crests when alarmed.
+- Crested serpent eagles eat snakes.
+- Crested serpent eagles call over forests.
+- Crested serpent eagles have yellow faces.
+
+@ White-bellied Sea Eagle | 🦅 | asia, oceania | Australia, India, Indonesia, Thailand | ausmus, britannica
+- White-bellied sea eagles have white bellies.
+- White-bellied sea eagles honk.
+- White-bellied sea eagles mate for life.
+- White-bellied sea eagles eat fish.
+
+@ Spanish Imperial Eagle | 🦅 | europe | Spain, Portugal | britannica
+- Spanish imperial eagles have white shoulders.
+- Spanish imperial eagles recovered from about 30 pairs.
+- Spanish imperial eagles eat rabbits.
+- Spanish imperial eagles are vulnerable.
+
+@ Eastern Imperial Eagle | 🦅 | europe, asia | Hungary, Kazakhstan, Russia, Turkey | britannica
+- Eastern imperial eagles have golden heads.
+- Eastern imperial eagles nest in tall lone trees.
+- Eastern imperial eagles eat ground squirrels.
+- Eastern imperial eagles are vulnerable.
+
+@ Steppe Eagle | 🦅 | asia, africa | Kazakhstan, Mongolia, India, Kenya | britannica
+- Steppe eagles nest on the ground.
+- Steppe eagles eat ground squirrels.
+- Steppe eagles are endangered.
+- Steppe eagles die on power lines.
+
+@ Tawny Eagle | 🦅 | africa, asia | Kenya, Tanzania, India, South Africa | britannica
+- Tawny eagles steal food.
+- Tawny eagles scavenge.
+- Tawny eagles are brown.
+- Tawny eagles live on savannas.
+
+@ Booted Eagle | 🦅 | europe, africa, asia | Spain, Portugal, Turkey, Senegal | britannica
+- Booted eagles have feathered legs.
+- Booted eagles are small eagles.
+- Booted eagles come in pale and dark forms.
+- Booted eagles migrate to Africa.
+
+@ Ornate Hawk-eagle | 🦅 | south-america, north-america | Brazil, Mexico, Peru, Costa Rica | britannica
+- Ornate hawk-eagles have crests.
+- Ornate hawk-eagles hunt birds.
+- Ornate hawk-eagles live in rainforests.
+- Ornate hawk-eagles have striped bellies.
+
+@ Black-and-chestnut Eagle | 🦅 | south-america | Colombia, Ecuador, Peru, Venezuela | britannica
+- Black-and-chestnut eagles live in the Andes.
+- Black-and-chestnut eagles eat monkeys.
+- Black-and-chestnut eagles are endangered.
+- Black-and-chestnut eagles have crests.
+
+@ White-backed Vulture | 🦅 | africa | Kenya, Tanzania, South Africa, Botswana | britannica
+- White-backed vultures are critically endangered.
+- White-backed vultures die from poisoned carcasses.
+- White-backed vultures nest in trees.
+- White-backed vultures gather at kills.
+
+@ Hooded Vulture | 🦅 | africa | Senegal, Ghana, Kenya, Ethiopia | britannica
+- Hooded vultures blush when excited.
+- Hooded vultures live in towns.
+- Hooded vultures are critically endangered.
+- Hooded vultures are small.
+
+@ Palm-nut Vulture | 🦅 | africa | Gabon, Nigeria, Angola, Kenya | britannica
+- Palm-nut vultures eat oil palm fruit.
+- Palm-nut vultures are mostly vegetarian.
+- Palm-nut vultures catch crabs.
+- Palm-nut vultures are white and black.
+
+@ White-headed Vulture | 🦅 | africa | Kenya, Tanzania, South Africa, Zambia | britannica
+- White-headed vultures have pink bills.
+- White-headed vultures often arrive first at carcasses.
+- White-headed vultures kill small prey.
+- White-headed vultures are critically endangered.
+
+@ Laughing Falcon | 🦅 | south-america, north-america | Brazil, Mexico, Peru, Costa Rica | britannica
+- Laughing falcons laugh loudly.
+- Laughing falcons eat snakes.
+- Laughing falcons have black masks.
+- Laughing falcons sing duets.
+
+@ Lesser Kestrel | 🦅 | europe, africa, asia | Spain, Greece, Turkey, South Africa | britannica
+- Lesser kestrels nest in colonies on old buildings.
+- Lesser kestrels eat insects.
+- Lesser kestrels migrate to Africa.
+- Lesser kestrels have pale claws.
+
+@ Saker Falcon | 🦅 | asia, europe | Mongolia, Kazakhstan, Hungary, China | britannica
+- Saker falcons are prized in Arab falconry.
+- Saker falcons are linked to the Turul, a mythical bird of Hungary.
+- Saker falcons hunt ground squirrels.
+- Saker falcons are endangered.
+
+@ Lanner Falcon | 🦅 | africa, europe | Kenya, South Africa, Italy, Egypt | britannica
+- Lanner falcons hunt in pairs.
+- Lanner falcons catch birds in flight.
+- Lanner falcons are used in falconry.
+- Lanner falcons live in deserts.
+
+@ Prairie Falcon | 🦅 | north-america | United States, Canada, Mexico | cornell, britannica
+- Prairie falcons hunt ground squirrels.
+- Prairie falcons nest on cliffs.
+- Prairie falcons have dark armpits.
+- Prairie falcons fly fast and low.
+
+@ Aplomado Falcon | 🦅 | north-america, south-america | Mexico, Argentina, Brazil, United States | britannica
+- Aplomado falcons hunt in pairs.
+- Aplomado falcons were reintroduced to Texas.
+- Aplomado falcons chase prey on foot.
+- Aplomado falcons have striped faces.
+
+@ Bat Falcon | 🦅 | south-america, north-america | Brazil, Mexico, Peru, Costa Rica | britannica
+- Bat falcons hunt bats at dusk.
+- Bat falcons are small.
+- Bat falcons eat in flight.
+- Bat falcons have black heads.
+
+@ Eleonora's Falcon | 🦅 | europe, africa | Greece, Spain, Italy, Madagascar | britannica
+- Eleonora's falcons breed in late summer.
+- Eleonora's falcons hunt migrating songbirds.
+- Eleonora's falcons migrate to Madagascar.
+- Eleonora's falcons nest in colonies.
+
+@ Pygmy Falcon | 🦅 | africa | Kenya, Tanzania, Namibia, South Africa | britannica
+- Pygmy falcons are Africa's smallest raptors.
+- Pygmy falcons live in sociable weaver nests.
+- Pygmy falcons eat lizards.
+- Pygmy falcons weigh about 60 grams.
+
+@ Collared Falconet | 🦅 | asia | India, Thailand, Myanmar, Nepal | britannica
+- Collared falconets are among the smallest raptors.
+- Collared falconets are sparrow-sized.
+- Collared falconets catch insects.
+- Collared falconets nest in old barbet holes.
+
+@ Spotted Eagle-owl | 🦉 | africa | South Africa, Kenya, Namibia, Zimbabwe | britannica
+- Spotted eagle-owls have ear tufts.
+- Spotted eagle-owls nest on buildings.
+- Spotted eagle-owls have yellow eyes.
+- Spotted eagle-owls eat insects.
+
+@ Verreaux's Eagle-owl | 🦉 | africa | Kenya, Tanzania, South Africa, Botswana | britannica
+- Verreaux's eagle-owls are Africa's largest owls.
+- Verreaux's eagle-owls have pink eyelids.
+- Verreaux's eagle-owls eat hedgehogs.
+- Verreaux's eagle-owls grunt.
+
+@ Pel's Fishing Owl | 🦉 | africa | Botswana, Zambia, Zimbabwe, Kenya | britannica
+- Pel's fishing owls catch fish.
+- Pel's fishing owls have bare legs.
+- Pel's fishing owls are ginger.
+- Pel's fishing owls live in the Okavango.
+
+@ Ural Owl | 🦉 | europe, asia | Finland, Sweden, Russia, Japan | britannica
+- Ural owls attack people near nests.
+- Ural owls have round faces.
+- Ural owls have long tails.
+- Ural owls live in forests.
+
+@ Boreal Owl | 🦉 | north-america, europe, asia | Canada, Sweden, Russia, United States | cornell, britannica
+- Boreal owls have lopsided ears.
+- Boreal owls nest in woodpecker holes.
+- Boreal owls live in conifer forests.
+- Boreal owls are called Tengmalm's owls in Europe.
+
+@ Eurasian Pygmy Owl | 🦉 | europe, asia | Finland, Sweden, Germany, Russia | britannica
+- Eurasian pygmy owls are Europe's smallest owls.
+- Eurasian pygmy owls store food in holes.
+- Eurasian pygmy owls hunt by day.
+- Eurasian pygmy owls flick their tails.
+
+@ Northern Pygmy Owl | 🦉 | north-america | United States, Canada, Mexico | cornell, britannica
+- Northern pygmy owls have fake eyes on the backs of their heads.
+- Northern pygmy owls hunt by day.
+- Northern pygmy owls are tiny.
+- Northern pygmy owls attack birds bigger than themselves.
+
+@ Western Screech Owl | 🦉 | north-america | United States, Canada, Mexico | cornell, britannica
+- Western screech owls make bouncing-ball calls.
+- Western screech owls nest in tree holes.
+- Western screech owls eat insects.
+- Western screech owls have ear tufts.
+
+@ Eurasian Scops Owl | 🦉 | europe, africa, asia | Spain, Italy, Greece, Turkey | britannica
+- Eurasian scops owls beep like sonar.
+- Eurasian scops owls migrate to Africa.
+- Eurasian scops owls eat insects.
+- Eurasian scops owls look like bark.
+
+@ Flammulated Owl | 🦉 | north-america | United States, Mexico, Canada | cornell, britannica
+- Flammulated owls have dark eyes.
+- Flammulated owls eat moths.
+- Flammulated owls migrate.
+- Flammulated owls throw their voices.
+
+@ Northern Hawk Owl | 🦉 | north-america, europe, asia | Canada, Finland, Russia, United States | cornell, britannica
+- Northern hawk owls hunt by day.
+- Northern hawk owls look like hawks.
+- Northern hawk owls perch on treetops.
+- Northern hawk owls can spot voles 800 meters away.
+
+@ Powerful Owl | 🦉 | oceania | Australia | ausmus, britannica
+- Powerful owls are Australia's largest owls.
+- Powerful owls eat possums.
+- Powerful owls hold prey all day.
+- Powerful owls live in Melbourne and Sydney parks.
+
+@ Southern Boobook | 🦉 | oceania | Australia, Papua New Guinea, Indonesia | ausmus, britannica
+- Southern boobooks call "boo-book."
+- Southern boobooks are Australia's smallest owls.
+- Southern boobooks eat insects.
+- Southern boobooks live in cities.
+
+@ Morepork | 🦉 | oceania | New Zealand | britannica
+- Moreporks call "more-pork."
+- Moreporks are called ruru in Māori.
+- Moreporks are New Zealand's only native owl still living.
+- Moreporks eat weta.
+
+@ Australian Masked Owl | 🦉 | oceania | Australia, Papua New Guinea | ausmus, britannica
+- Australian masked owls are barn owls.
+- Australian masked owls have heart-shaped faces.
+- Australian masked owls screech.
+- Australian masked owls nest in tree hollows.
+
+@ Oriental Bay Owl | 🦉 | asia | India, Thailand, Malaysia, Indonesia | britannica
+- Oriental bay owls have V-shaped faces.
+- Oriental bay owls are related to barn owls.
+- Oriental bay owls live in forests.
+- Oriental bay owls are rarely seen.
