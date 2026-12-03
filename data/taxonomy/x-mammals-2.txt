@@ -1,0 +1,76 @@
+# New mammals (batch x05): Name | Scientific name | rank | meaning | rename
+Gray Fox | Urocyon cinereoargenteus | | Greek oura "tail" + kyōn "dog"; Latin cinereus "ash-gray" + argenteus "silvery".
+Kit Fox | Vulpes macrotis | | Vulpes is Latin for "fox"; Greek makros "large" + ous "ear".
+Swift Fox | Vulpes velox | | Latin velox "swift".
+Island Fox | Urocyon littoralis | | "Tail dog"; Latin littoralis "of the shore".
+Ringtail | Bassariscus astutus | | Greek bassaris "fox" + -iskos "little"; Latin astutus "cunning".
+American Marten | Martes americana | | Martes is Latin for "marten".
+American Mink | Neogale vison | | Greek neos "new" + galē "weasel"; vison is a Swedish word for a mink-like animal.
+Collared Peccary | Dicotyles tajacu | | Greek di "two" + kotylē "cup", for a scent gland once mistaken for a second navel; tajacu from a Tupi name. It is also called the javelina.
+White-lipped Peccary | Tayassu pecari | | From Tupi names for the animal.
+Mule Deer | Odocoileus hemionus | | Greek odous "tooth" + koilos "hollow"; hēmionos "mule", for its big ears.
+Dall Sheep | Ovis dalli | | Ovis is Latin for "sheep"; honors American naturalist William Healey Dall.
+Thirteen-lined Ground Squirrel | Ictidomys tridecemlineatus | | Greek iktis "weasel" + mys "mouse"; Latin "thirteen-lined".
+Southern Flying Squirrel | Glaucomys volans | | Greek glaukos "gray" + mys "mouse"; Latin volans "flying".
+American Red Squirrel | Tamiasciurus hudsonicus | | Greek tamias "storer" + skiouros "squirrel"; "of Hudson Bay".
+Fox Squirrel | Sciurus niger | | Greek skia "shadow" + oura "tail": "shadow-tail"; Latin niger "black".
+Yellow-bellied Marmot | Marmota flaviventris | | Marmota from a Latin phrase meaning "mountain mouse"; flavus "yellow" + venter "belly".
+Eastern Cottontail | Sylvilagus floridanus | | Latin silva "forest" + Greek lagōs "hare"; "of Florida".
+Black-tailed Jackrabbit | Lepus californicus | | Lepus is Latin for "hare"; "of California".
+Coypu | Myocastor coypus | | Greek mys "mouse" + kastōr "beaver"; coypú from the Mapuche language. It is also called nutria.
+Muskrat | Ondatra zibethicus | | Ondatra is a Huron name for the animal; Latin zibethicus "musky, like a civet".
+Hoary Bat | Aeorestes cinereus | | Greek aeros "air" + orestes "mountain dweller"; Latin cinereus "ash-gray".
+Big Brown Bat | Eptesicus fuscus | | Greek "house flier"; Latin fuscus "dark brown".
+Pallid Bat | Antrozous pallidus | | Greek antron "cave" + zōon "animal"; Latin pallidus "pale".
+Jaguarundi | Herpailurus yagouaroundi | | Greek herpein "to creep" + ailouros "cat"; yagouaroundi from a Tupi-Guarani name.
+Margay | Leopardus wiedii | | "Leopard"; honors German explorer Prince Maximilian of Wied-Neuwied.
+Geoffroy's Cat | Leopardus geoffroyi | | Honors French naturalist Étienne Geoffroy Saint-Hilaire.
+Kodkod | Leopardus guigna | | Guigna and kodkod are both Mapuche names for the cat.
+Culpeo | Lycalopex culpaeus | | Greek lykos "wolf" + alōpēx "fox"; culpeo from a Mapuche word meaning "madness" or "folly".
+Crab-eating Fox | Cerdocyon thous | | Greek kerdō "fox" + kyōn "dog"; thōs, Greek for "jackal".
+Short-eared Dog | Atelocynus microtis | | Greek atelēs "imperfect" + kyōn "dog"; mikros "small" + ous "ear".
+Mountain Tapir | Tapirus pinchaque | | Tapir from a Tupi word for the animal; pinchaque, an Andean name for a legendary beast.
+Giant Armadillo | Priodontes maximus | | Greek priōn "saw" + odous "tooth"; Latin maximus "largest".
+Southern Three-banded Armadillo | Tolypeutes matacus | | Greek tolypeuein "to roll up into a ball"; matacus from a local name.
+Silky Anteater | Cyclopes didactylus | | Cyclopes, the one-eyed giants of Greek myth; Greek di "two" + daktylos "finger".
+Southern Tamandua | Tamandua tetradactyla | | Tamandua from a Tupi name meaning "ant-trapper"; Greek "four-fingered".
+Hoffmann's Two-toed Sloth | Choloepus hoffmanni | | Greek chōlos "lame" + pous "foot"; honors German naturalist Karl Hoffmann.
+Pygmy Three-toed Sloth | Bradypus pygmaeus | | Greek bradys "slow" + pous "foot"; pygmaios "dwarf".
+Degu | Octodon degus | | Greek oktō "eight" + odous "tooth", for the figure-eight pattern on its molars; degu from a Mapuche name.
+Brazilian Porcupine | Coendou prehensilis | | Coendou from a Tupi name; Latin prehensilis "able to grasp".
+Pacarana | Dinomys branickii | | Greek deinos "terrible" + mys "mouse"; honors Polish count Konstanty Branicki.
+Woolly Monkey | Lagothrix | genus | Greek lagōs "hare" + thrix "hair", for its soft fur. | Woolly Monkeys
+Northern Muriqui | Brachyteles hypoxanthus | | Greek brachys "short" + telos "end", for its short thumbs; hypo "beneath" + xanthos "yellow".
+Night Monkey | Aotus | genus | Greek a "without" + ous "ear", for its hidden ears. | Night Monkeys
+White-faced Saki | Pithecia pithecia | | Greek pithēkos "ape".
+Emperor Tamarin | Saguinus imperator | | Saguinus from a Tupi name; Latin imperator "emperor", for its long white mustache.
+Cotton-top Tamarin | Saguinus oedipus | | Oedipus, a king of Greek myth, perhaps from Greek oidipous "swollen foot".
+Common Marmoset | Callithrix jacchus | | Greek kallos "beauty" + thrix "hair"; Iacchus, a name of the god Dionysus.
+Huemul | Hippocamelus bisulcus | | Greek hippos "horse" + kamēlos "camel"; Latin bisulcus "cloven-hoofed". Huemul is a Mapuche name.
+Marsh Deer | Blastocerus dichotomus | | Greek blastos "sprout" + keras "horn"; dichotomos "forked".
+Monito del Monte | Dromiciops gliroides | | Greek dromikos "swift" + ōps "face"; Latin glis "dormouse" + Greek oides "like". Monito del monte is Spanish for "little monkey of the bush".
+Water Opossum | Chironectes minimus | | Greek cheir "hand" + nēktēs "swimmer"; Latin minimus "smallest". It is also called the yapok.
+Eastern Grey Kangaroo | Macropus giganteus | | Greek makros "large" + pous "foot"; Latin giganteus "giant".
+Common Wallaroo | Osphranter robustus | | Greek osphrantēr "smeller", for its large nose; Latin robustus "sturdy".
+Yellow-footed Rock-wallaby | Petrogale xanthopus | | Greek petra "rock" + galē "weasel"; xanthos "yellow" + pous "foot".
+Musky Rat-kangaroo | Hypsiprymnodon moschatus | | Greek hypsi "high" + prymnos "rump" + odous "tooth"; Latin moschatus "musky".
+Woylie | Bettongia penicillata | | Bettongia from an Aboriginal Australian name; Latin penicillatus "brush-tailed".
+Long-nosed Potoroo | Potorous tridactylus | | From an Aboriginal Australian name; Greek "three-toed".
+Common Brushtail Possum | Trichosurus vulpecula | | Greek thrix "hair" + oura "tail"; Latin vulpecula "little fox".
+Common Ringtail Possum | Pseudocheirus peregrinus | | Greek pseudēs "false" + cheir "hand"; Latin peregrinus "wanderer".
+Honey Possum | Tarsipes rostratus | | Latin tarsus "ankle" + pes "foot"; rostratus "beaked".
+Feathertail Glider | Acrobates pygmaeus | | Greek akrobatēs "tightrope walker"; pygmaios "dwarf".
+Leadbeater's Possum | Gymnobelideus leadbeateri | | Greek gymnos "naked" + Belideus, a glider genus; honors English naturalist Benjamin Leadbeater.
+Striped Possum | Dactylopsila trivirgata | | Greek daktylos "finger" + psilos "bare"; Latin trivirgata "three-striped".
+Eastern Quoll | Dasyurus viverrinus | | Greek dasys "hairy" + oura "tail"; Latin viverrinus "ferret-like".
+Brown Antechinus | Antechinus stuartii | | Greek anti "like" + echinos "hedgehog"; honors Australian Charles Stuart.
+Fat-tailed Dunnart | Sminthopsis crassicaudata | | Greek sminthos "mouse" + opsis "appearance"; Latin crassus "thick" + cauda "tail".
+Southern Marsupial Mole | Notoryctes typhlops | | Greek notos "south" + oryktēs "digger"; typhlos "blind" + ōps "eye".
+Northern Hairy-nosed Wombat | Lasiorhinus krefftii | | Greek lasios "hairy" + rhis "nose"; honors German-Australian zoologist Gerard Krefft.
+Western Long-beaked Echidna | Zaglossus bruijni | | Greek za "very" + glōssa "tongue"; honors Dutch trader Antonie de Bruijn.
+Grey-headed Flying Fox | Pteropus poliocephalus | | Greek pteron "wing" + pous "foot"; polios "gray" + kephalē "head".
+Ghost Bat | Macroderma gigas | | Greek makros "large" + derma "skin"; gigas "giant".
+Tasmanian Pademelon | Thylogale billardierii | | Greek thylakos "pouch" + galē "weasel"; honors French botanist Jacques Labillardière. Pademelon comes from an Aboriginal Australian name.
+Mahogany Glider | Petaurus gracilis | | Greek petauron "springboard"; Latin gracilis "slender".
+Lowland Streaked Tenrec | Hemicentetes semispinosus | | Greek hēmi "half" + kentētēs "stinger"; Latin semispinosus "half-spiny".
+Thylacine | Thylacinus cynocephalus | | Greek thylakos "pouch"; kyōn "dog" + kephalē "head": "pouched dog-head". It is also called the Tasmanian tiger.
