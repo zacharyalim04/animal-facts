@@ -659,7 +659,17 @@ document.addEventListener("change", (e) => {
 // ---------- boot ----------
 (async function boot() {
   applyTheme(currentTheme());
-  if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
+  if ("serviceWorker" in navigator) {
+    // Always check for a new version of the app; once it takes over, reload so it shows right away.
+    const hadController = !!navigator.serviceWorker.controller;
+    navigator.serviceWorker.register("sw.js", { updateViaCache: "none" }).then((reg) => {
+      document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible") reg.update().catch(() => {}); });
+    }).catch(() => {});
+    let reloaded = false;
+    navigator.serviceWorker.addEventListener("controllerchange", () => {
+      if (hadController && !reloaded) { reloaded = true; location.reload(); }
+    });
+  }
   try {
     const res = await fetch("data/facts.json");
     DB = prepare(await res.json());
