@@ -1,0 +1,699 @@
+# category: birds
+# Batch x07: new birds (penguins, raptors, owls, waterbirds, seabirds, shorebirds)
+
+@ Chinstrap Penguin | 🐧 | polar | Antarctica, South Georgia | antarctica, natgeo
+- Chinstrap penguins are named for the thin black line under their chins.
+- Chinstrap penguins take thousands of "microsleeps" a day, each lasting only about four seconds.
+- Chinstrap penguins are among the most numerous penguins, with millions of breeding pairs.
+- Chinstrap penguins build nests out of small stones.
+- Chinstrap penguins can dive about 70 meters for krill.
+
+@ Macaroni Penguin | 🐧 | polar, south-america | South Georgia, Chile, Argentina, Antarctica | antarctica, britannica
+- Macaroni penguins have bright orange-yellow crests above their eyes.
+- Macaroni penguins are the most numerous penguin species, with around 6 million breeding pairs.
+- Macaroni penguins lay two eggs, but the first, smaller egg is usually abandoned.
+- Macaroni penguins breed in huge, noisy colonies.
+
+@ Southern Rockhopper Penguin | 🐧 | polar, south-america | Falkland Islands, Argentina, Chile, New Zealand | antarctica, britannica
+- Rockhopper penguins hop from rock to rock with both feet together instead of waddling.
+- Rockhopper penguins can jump about 1.5 meters high.
+- Rockhopper penguins have spiky yellow and black crests.
+- Rockhopper penguins sometimes nest among albatrosses.
+- Rockhopper penguin numbers have dropped sharply in recent decades.
+
+@ Yellow-eyed Penguin | 🐧 | oceania | New Zealand | britannica, natgeo
+- Yellow-eyed penguins are among the rarest penguins in the world.
+- Yellow-eyed penguins nest in forests and scrub, out of sight of other penguins.
+- The Māori name for the yellow-eyed penguin is hoiho, meaning "noise shouter."
+- Yellow-eyed penguins appear on New Zealand's five-dollar note.
+
+@ Humboldt Penguin | 🐧 | south-america | Peru, Chile | britannica, sdzoo
+- Humboldt penguins live along the coasts of Peru and Chile.
+- Humboldt penguins dig nests into guano, piles of seabird droppings.
+- Humboldt penguins have pink bare skin around their eyes that helps them cool off.
+- Humboldt penguins are vulnerable.
+
+@ Magellanic Penguin | 🐧 | south-america | Argentina, Chile, Falkland Islands | britannica, natgeo
+- Magellanic penguins nest in burrows dug into the ground.
+- Magellanic penguins return to the same burrow and partner year after year.
+- Magellanic penguins can swim thousands of kilometers on their winter migrations.
+- A Magellanic penguin named Dindim swam to visit the Brazilian man who rescued him for several years.
+- Punta Tombo in Argentina has one of the largest Magellanic penguin colonies.
+
+@ Fiordland Penguin | 🐧 | oceania | New Zealand | britannica
+- Fiordland penguins nest in rainforests on New Zealand's South Island.
+- Fiordland penguins have yellow eyebrow stripes.
+- Fiordland penguins swim thousands of kilometers to the Southern Ocean after breeding.
+- The Māori name for the Fiordland penguin is tawaki.
+
+@ Harris's Hawk | 🦅 | north-america, south-america | United States, Mexico, Chile, Argentina | audubon, cornell
+- Harris's hawks hunt in cooperative groups, unusual for birds of prey.
+- Harris's hawks sometimes stand on each other's backs, a behavior called "stacking."
+- Harris's hawks are popular in falconry because they are calm and social.
+- Harris's hawks work together to flush rabbits out of bushes.
+
+@ Northern Goshawk | 🦅 | north-america, europe, asia | United States, Canada, Germany, Russia, Sweden | rspb, cornell
+- Northern goshawks are fierce hunters that chase birds through dense forest.
+- Northern goshawks fiercely defend their nests, sometimes attacking people.
+- Goshawks were prized by medieval nobles for falconry.
+- Northern goshawks can chase prey on foot.
+
+@ Cooper's Hawk | 🦅 | north-america | United States, Canada, Mexico | cornell, audubon
+- Cooper's hawks often hunt songbirds at backyard feeders.
+- Cooper's hawks can fly fast through tangles of branches.
+- Many adult Cooper's hawks have healed chest bone fractures from crashing during chases.
+- Cooper's hawks sometimes drown their prey.
+
+@ Common Buzzard | 🦅 | europe, asia, africa | United Kingdom, Germany, France, Spain, Russia | rspb, bbc
+- The common buzzard is one of the most widespread birds of prey in Europe.
+- Common buzzards make a mewing call like a cat.
+- Common buzzards often walk in fields hunting for earthworms.
+- Common buzzards soar in circles on rising warm air.
+
+@ Black Kite | 🦅 | europe, asia, africa, oceania | India, Spain, Russia, Australia, Kenya | rspb, britannica
+- The black kite may be the most numerous bird of prey in the world.
+- Black kites in Australia have been seen spreading fires by carrying burning sticks.
+- Black kites gather in huge numbers in cities in India.
+- Black kites often snatch food from people's hands.
+
+@ Snail Kite | 🦅 | north-america, south-america | United States, Brazil, Argentina, Venezuela, Cuba | audubon, cornell
+- Snail kites eat almost nothing but apple snails.
+- Snail kites have thin, strongly hooked bills to pull snails from their shells.
+- In Florida, snail kites are endangered.
+- Snail kites have adapted to eat larger invasive apple snails.
+
+@ Swallow-tailed Kite | 🦅 | north-america, south-america | United States, Mexico, Brazil, Colombia | audubon, cornell
+- Swallow-tailed kites have long, deeply forked tails.
+- Swallow-tailed kites eat and drink while flying.
+- Swallow-tailed kites migrate from the southeastern United States to South America.
+- Swallow-tailed kites catch insects and lizards from treetops.
+
+@ Crested Caracara | 🦅 | north-america, south-america | Mexico, United States, Brazil, Argentina, Venezuela | audubon, cornell
+- Crested caracaras are falcons that often walk on the ground.
+- Crested caracaras eat carrion, insects, and small animals.
+- A caracara on a cactus eating a snake may have inspired the image on Mexico's flag.
+- Crested caracaras throw their heads back over their shoulders when calling.
+
+@ Martial Eagle | 🦅 | africa | South Africa, Kenya, Tanzania, Botswana, Namibia | britannica
+- The martial eagle is Africa's largest eagle.
+- Martial eagles can spot prey from several kilometers away.
+- Martial eagles hunt guineafowl, monitor lizards, and small antelopes.
+- Martial eagles are endangered.
+
+@ Crowned Eagle | 🦅 | africa | South Africa, Kenya, Uganda, Democratic Republic of the Congo | britannica
+- Crowned eagles are powerful enough to kill monkeys and small antelopes.
+- Crowned eagles have the strongest talons of any African eagle.
+- The Taung Child, a famous early human fossil, may have been killed by a crowned eagle-like bird.
+- Crowned eagle chicks stay with their parents for almost a year.
+
+@ Wedge-tailed Eagle | 🦅 | oceania | Australia, Papua New Guinea | ausmus, britannica
+- The wedge-tailed eagle is Australia's largest bird of prey.
+- Wedge-tailed eagles have diamond-shaped tails.
+- Wedge-tailed eagles can soar at heights of about 1,800 meters.
+- Wedge-tailed eagles sometimes hunt kangaroos in pairs.
+
+@ White-tailed Eagle | 🦅 | europe, asia | Norway, Scotland, Germany, Poland, Russia | rspb, bbc
+- White-tailed eagles have wingspans of up to about 2.5 meters.
+- White-tailed eagles are nicknamed "flying barn doors."
+- White-tailed eagles were wiped out in Britain and reintroduced to Scotland from 1975.
+- White-tailed eagles have been reintroduced to the Isle of Wight in England.
+
+@ Verreaux's Eagle | 🦅 | africa | South Africa, Zimbabwe, Ethiopia, Kenya | britannica
+- Verreaux's eagles hunt mostly rock hyraxes.
+- Verreaux's eagles are black with a white V on their backs.
+- Verreaux's eagles nest on cliff ledges.
+- Verreaux's eagles are also called black eagles.
+
+@ Egyptian Vulture | 🦅 | africa, europe, asia | Spain, India, Ethiopia, Egypt, Turkey | rspb, britannica
+- Egyptian vultures throw stones to crack open ostrich eggs.
+- Egyptian vultures were sacred in ancient Egypt.
+- Egyptian vultures have yellow faces and white feathers.
+- Egyptian vultures are endangered.
+
+@ King Vulture | 🦅 | north-america, south-america | Mexico, Brazil, Peru, Colombia, Panama | sdzoo, britannica
+- King vultures have brightly colored heads of orange, purple, red, and yellow.
+- King vultures use their strong bills to tear open tough carcasses for other vultures.
+- King vultures can smell food partly by following turkey vultures.
+- King vultures soar for hours without flapping.
+
+@ Cinereous Vulture | 🦅 | europe, asia | Spain, Mongolia, China, Turkey, Greece | britannica
+- The cinereous vulture is one of the largest birds of prey in the world.
+- Cinereous vultures have wingspans of nearly 3 meters.
+- Cinereous vultures build huge stick nests in trees.
+- Cinereous vultures fly over the Himalayas during migration.
+
+@ Merlin | 🦅 | north-america, europe, asia | United States, Canada, United Kingdom, Russia | rspb, cornell
+- Merlins are small, fast falcons that hunt songbirds.
+- Merlins fly low and fast to surprise their prey.
+- Merlins have moved into many North American cities.
+- Medieval noblewomen often hunted with merlins.
+
+@ American Kestrel | 🦅 | north-america, south-america | United States, Canada, Mexico, Argentina, Chile | cornell, audubon
+- The American kestrel is the smallest falcon in North America.
+- American kestrels hover in place while hunting.
+- Kestrels can see ultraviolet light, which may help them track the urine trails of voles.
+- American kestrels bob their tails after landing.
+
+@ Northern Harrier | 🦅 | north-america | United States, Canada, Mexico | cornell, audubon
+- Northern harriers have owl-like faces that help them hunt by sound.
+- Northern harriers fly low over fields and marshes.
+- Male northern harriers are called "gray ghosts."
+- Male northern harriers sometimes have several mates at once.
+
+@ Eurasian Eagle-owl | 🦉 | europe, asia | Spain, Germany, Russia, Finland, China | rspb, britannica
+- The Eurasian eagle-owl is one of the largest owls in the world.
+- Eurasian eagle-owls have wingspans of up to about 1.9 meters.
+- Eurasian eagle-owls have huge orange eyes and long ear tufts.
+- Eurasian eagle-owls can hunt animals as large as foxes and young deer.
+
+@ Great Grey Owl | 🦉 | north-america, europe, asia | Canada, United States, Finland, Sweden, Russia | cornell, britannica
+- Great grey owls are among the tallest owls in the world.
+- Great grey owls can hear voles under about 60 centimeters of snow.
+- Great grey owls plunge face-first into snow to catch prey.
+- Much of a great grey owl's size is feathers; it weighs less than a snowy owl.
+
+@ Northern Saw-whet Owl | 🦉 | north-america | United States, Canada, Mexico | cornell, audubon
+- Northern saw-whet owls are about the size of a robin.
+- The saw-whet owl's name may come from a call that sounds like a saw being sharpened.
+- Northern saw-whet owls hunt mice at night in forests.
+- Northern saw-whet owls are very tame and often let people get close.
+
+@ Elf Owl | 🦉 | north-america | United States, Mexico | cornell, audubon
+- The elf owl is the smallest owl in the world, about the size of a sparrow.
+- Elf owls often nest in old woodpecker holes in saguaro cacti.
+- Elf owls eat mostly insects and scorpions.
+- Elf owls play dead when caught.
+
+@ Little Owl | 🦉 | europe, asia, africa | Germany, France, Spain, Greece, Iran | rspb, britannica
+- Little owls were the symbol of the goddess Athena and appeared on ancient Greek coins.
+- Little owls are often active during the day.
+- Little owls bob their heads when alarmed.
+- Little owls were introduced to Britain in the 1800s.
+
+@ Tawny Owl | 🦉 | europe, asia | United Kingdom, France, Germany, Poland, Iran | rspb, bbc
+- The classic "twit-twoo" owl call is actually a male and female tawny owl calling to each other.
+- Tawny owls are the most common owls in Britain.
+- Tawny owls stay in the same territory their whole adult lives.
+- Tawny owls are fierce defenders of their nests.
+
+@ Northern Spotted Owl | 🦉 | north-america | United States, Canada | usfws, audubon
+- Northern spotted owls live in old-growth forests of the Pacific Northwest.
+- Northern spotted owls are threatened by logging and competition with barred owls.
+- Northern spotted owls became the center of a major forest protection fight in the 1990s.
+- Northern spotted owls have dark eyes, unlike most owls.
+
+@ Blakiston's Fish Owl | 🦉 | asia | Russia, Japan, China | natgeo, britannica
+- Blakiston's fish owl is the largest owl in the world by some measures.
+- Blakiston's fish owls catch fish in rivers that don't freeze in winter.
+- Blakiston's fish owls live in the forests of Russia's Far East and Japan's Hokkaido.
+- Blakiston's fish owls are endangered.
+
+@ Short-eared Owl | 🦉 | north-america, south-america, europe, asia | United States, Canada, United Kingdom, Argentina, Russia | rspb, cornell
+- Short-eared owls are among the most widespread owls in the world.
+- Short-eared owls hunt during the day, often over open grasslands.
+- Short-eared owls nest on the ground.
+- Short-eared owls' "ear" tufts are so short they are hard to see.
+
+@ Barred Owl | 🦉 | north-america | United States, Canada, Mexico | cornell, audubon
+- Barred owls' call sounds like "Who cooks for you? Who cooks for you-all?"
+- Barred owls have spread west and now compete with spotted owls.
+- Barred owls have dark brown eyes.
+- Barred owls catch fish by wading into shallow water.
+
+@ Eastern Screech Owl | 🦉 | north-america | United States, Canada, Mexico | cornell, audubon
+- Eastern screech owls make a horse-like whinny and a soft trill, not a scream.
+- Eastern screech owls come in gray and reddish forms.
+- Eastern screech owls sometimes bring live blind snakes to their nests, which eat insect larvae there.
+- Eastern screech owls can live in backyard nest boxes.
+
+@ Great Egret | 🪶 | north-america, south-america, europe, asia, africa, oceania | United States, Brazil, India, Australia, France | audubon, cornell
+- Great egrets grow long, lacy breeding feathers called plumes.
+- In the late 1800s, egrets were killed in huge numbers for their plumes to decorate hats.
+- Outrage over plume hunting helped launch the bird conservation movement and the National Audubon Society.
+- Great egrets stand still for long periods before spearing fish.
+
+@ Little Egret | 🪶 | europe, asia, africa, oceania | United Kingdom, France, Spain, India, Australia | rspb, britannica
+- Little egrets have black legs with bright yellow feet.
+- Little egrets have spread north into Britain since the 1990s.
+- Little egrets stir up mud with their feet to flush out prey.
+- Little egrets have two long plumes on the backs of their heads in breeding season.
+
+@ Cattle Egret | 🪶 | africa, north-america, south-america, asia, oceania | United States, Brazil, India, Kenya, Australia | audubon, britannica
+- Cattle egrets follow grazing animals to catch the insects they stir up.
+- Cattle egrets spread from Africa to the Americas on their own in the late 1800s.
+- Cattle egrets often follow tractors and lawnmowers.
+- Cattle egrets turn orange-buff on the head and back in breeding season.
+
+@ Black Heron | 🪶 | africa | Kenya, Tanzania, Senegal, Madagascar, Botswana | britannica
+- Black herons spread their wings over their heads like an umbrella while fishing.
+- The shade from a black heron's wings attracts fish and cuts glare on the water.
+- Black herons are sometimes called umbrella birds.
+- Black herons have yellow feet, nicknamed "golden slippers."
+
+@ Grey Heron | 🪶 | europe, asia, africa | United Kingdom, France, Netherlands, India, Kenya | rspb, bbc
+- Grey herons nest in colonies called heronries, high in trees.
+- Grey herons can stand motionless for long periods while waiting for fish.
+- Grey herons sometimes eat ducklings, rats, and moles.
+- Grey herons fly with their necks pulled back in an S-shape.
+
+@ Boat-billed Heron | 🪶 | north-america, south-america | Mexico, Costa Rica, Brazil, Colombia, Peru | britannica
+- Boat-billed herons have wide, scoop-shaped bills.
+- Boat-billed herons hunt at night with their large eyes.
+- Boat-billed herons clap their bills loudly.
+- Boat-billed herons live in mangroves and swamps.
+
+@ Scarlet Ibis | 🪶 | south-america | Trinidad and Tobago, Venezuela, Brazil, Colombia, Suriname | britannica, sdzoo
+- Scarlet ibises get their bright red color from pigments in the crabs and shrimp they eat.
+- Scarlet ibises are national birds of Trinidad and Tobago.
+- Scarlet ibises roost by the thousands in mangroves at Caroni Swamp in Trinidad.
+- Young scarlet ibises are gray-brown and slowly turn red.
+
+@ Sacred Ibis | 🪶 | africa | Egypt, Kenya, South Africa, Ethiopia, Madagascar | britannica, nhm
+- Ancient Egyptians worshipped the sacred ibis as a symbol of the god Thoth.
+- Millions of ibis mummies have been found in ancient Egyptian tombs.
+- Sacred ibises no longer live in Egypt.
+- Sacred ibises have bare black heads and necks.
+
+@ Roseate Spoonbill | 🪶 | north-america, south-america | United States, Mexico, Brazil, Argentina, Cuba | audubon, cornell
+- Roseate spoonbills sweep their spoon-shaped bills side to side in water to catch food.
+- Roseate spoonbills get their pink color from their diet, like flamingos.
+- Roseate spoonbills were nearly wiped out in Florida by plume hunters.
+- Roseate spoonbills have bald, greenish heads.
+
+@ Eurasian Spoonbill | 🪶 | europe, asia, africa | Netherlands, Spain, India, China, Mauritania | rspb, britannica
+- Eurasian spoonbills are white with yellow-tipped black bills.
+- Eurasian spoonbills returned to breed in Britain in 2010 after hundreds of years.
+- Eurasian spoonbills feel for prey with their bills rather than looking.
+- Eurasian spoonbills nest in colonies.
+
+@ Wood Stork | 🪶 | north-america, south-america | United States, Mexico, Brazil, Cuba, Argentina | audubon, usfws
+- Wood storks are the only storks that breed in the United States.
+- Wood storks snap their bills shut on fish in about 25 milliseconds, one of the fastest reflexes of any vertebrate.
+- Wood storks have bald, scaly gray heads.
+- Wood storks were moved from endangered to threatened in 2014.
+
+@ Jabiru | 🪶 | south-america, north-america | Brazil, Argentina, Mexico, Belize, Paraguay | britannica
+- The jabiru is the tallest flying bird in South and Central America.
+- Jabirus have a red band around their bare black necks.
+- Jabirus build huge stick nests in tall trees.
+- The jabiru is the symbol of Brazil's Pantanal.
+
+@ Saddle-billed Stork | 🪶 | africa | Kenya, Tanzania, Botswana, Zambia, South Africa | britannica
+- Saddle-billed storks have red-and-black bills with a yellow "saddle" on top.
+- Male saddle-billed storks have brown eyes and females have yellow eyes.
+- Saddle-billed storks are among the tallest storks, about 1.5 meters tall.
+- Saddle-billed storks hunt fish, frogs, and crabs in wetlands.
+
+@ Black Stork | 🪶 | europe, asia, africa | Poland, Spain, Estonia, Russia, South Africa | britannica
+- Black storks are shy forest birds, unlike white storks that nest on rooftops.
+- Black storks have glossy black feathers with a green and purple sheen.
+- Black storks migrate from Europe to Africa.
+- Black storks have red bills and legs.
+
+@ American White Pelican | 🪶 | north-america | United States, Canada, Mexico | audubon, cornell
+- American white pelicans don't dive; they scoop up fish while swimming.
+- American white pelicans fish in teams, herding fish into shallow water.
+- Breeding American white pelicans grow a hard plate on top of their bills.
+- American white pelicans have wingspans of about 2.7 meters.
+
+@ Brown Pelican | 🪶 | north-america, south-america | United States, Mexico, Peru, Ecuador, Caribbean | audubon, usfws
+- Brown pelicans plunge-dive headfirst from the air to catch fish.
+- Brown pelicans have air sacs under their skin that cushion the impact of dives.
+- Brown pelicans were endangered because of DDT but recovered and were delisted in 2009.
+- The brown pelican is the state bird of Louisiana.
+- A brown pelican's pouch can hold about 11 liters of water.
+
+@ Great White Pelican | 🪶 | africa, europe, asia | Kenya, Tanzania, Romania, Turkey, India | britannica
+- Great white pelicans breed in huge colonies at African lakes.
+- Breeding great white pelicans turn pinkish.
+- Great white pelicans fish cooperatively in groups.
+- Great white pelicans nest in Romania's Danube Delta.
+
+@ Dalmatian Pelican | 🪶 | europe, asia | Greece, Turkey, Albania, Mongolia, Russia | britannica
+- The Dalmatian pelican is the largest pelican.
+- Dalmatian pelicans have curly feathers on their heads.
+- Dalmatian pelicans' pouches turn bright orange-red in breeding season.
+- Dalmatian pelicans are among the heaviest flying birds.
+
+@ Australian Pelican | 🪶 | oceania | Australia, Papua New Guinea | ausmus, britannica
+- The Australian pelican has the longest bill of any living bird, up to about 50 centimeters.
+- Australian pelicans flock to desert lakes like Kati Thanda-Lake Eyre when they fill with water.
+- Australian pelicans can soar to great heights on rising air.
+- Australian pelicans are found across Australia.
+
+@ Flightless Cormorant | 🪶 | south-america | Ecuador | natgeo, britannica
+- The flightless cormorant lives only on the Galápagos Islands.
+- The flightless cormorant is the only cormorant that cannot fly.
+- Flightless cormorants have tiny wings about a third the size needed for flight.
+- Flightless cormorants dive to catch eels and octopuses.
+
+@ Great Cormorant | 🪶 | europe, asia, africa, north-america, oceania | China, Japan, United Kingdom, Australia, Canada | rspb, britannica
+- Great cormorants hold their wings out to dry after diving.
+- Cormorant feathers are less waterproof than ducks', helping them sink and dive.
+- Fishermen in China and Japan have trained cormorants to catch fish for centuries.
+- Great cormorants can dive about 30 meters deep.
+
+@ Anhinga | 🪶 | north-america, south-america | United States, Mexico, Brazil, Argentina, Cuba | audubon, cornell
+- Anhingas swim with only their snake-like necks above water, earning the nickname "snakebird."
+- Anhingas spear fish with their sharp bills.
+- Anhingas lack waterproof feathers and must dry their wings in the sun.
+- Anhingas are sometimes called "water turkeys."
+
+@ Northern Shoveler | 🦆 | north-america, europe, asia, africa | United States, Canada, United Kingdom, India, Russia | audubon, rspb
+- Northern shovelers have huge, spoon-shaped bills.
+- Northern shoveler bills have comb-like edges for straining food from water.
+- Groups of northern shovelers swim in circles to stir up food.
+- Male northern shovelers have green heads and chestnut sides.
+
+@ Harlequin Duck | 🦆 | north-america, asia, europe | United States, Canada, Iceland, Greenland, Russia | audubon, cornell
+- Harlequin ducks live in fast, rough mountain streams and coastal surf.
+- Male harlequin ducks have bold blue, chestnut, and white patterns.
+- Many harlequin ducks have healed bone fractures from life in rough water.
+- Harlequin ducks squeak like mice.
+
+@ Hooded Merganser | 🦆 | north-america | United States, Canada | audubon, cornell
+- Male hooded mergansers can raise and lower a fan-shaped white crest.
+- Hooded mergansers have serrated bills for gripping fish.
+- Hooded mergansers can see well underwater thanks to a special eyelid.
+- Hooded mergansers nest in tree holes.
+
+@ Black Swan | 🦢 | oceania | Australia, New Zealand | ausmus, britannica
+- Black swans are native to Australia.
+- Black swans have white flight feathers that show when they fly.
+- Black swans are the state bird of Western Australia.
+- Europeans believed all swans were white until Dutch explorers saw black swans in 1697.
+- Some black swan pairs are made up of two males that raise cygnets together.
+
+@ Trumpeter Swan | 🦢 | north-america | United States, Canada | audubon, usfws
+- Trumpeter swans are the largest native waterfowl in North America.
+- Trumpeter swans make a loud, horn-like call.
+- Trumpeter swans fell to only about 70 known birds in the lower 48 United States in 1935.
+- Trumpeter swans now number in the tens of thousands.
+
+@ Snow Goose | 🪿 | north-america, polar | Canada, United States, Russia, Mexico | audubon, cornell
+- Snow geese migrate in huge flocks of hundreds of thousands.
+- Snow geese come in white and dark "blue goose" forms.
+- Snow geese breed in the Arctic tundra.
+- Snow goose numbers have grown so much that they damage Arctic tundra habitat.
+
+@ Barnacle Goose | 🪿 | europe, polar | Greenland, Norway, Scotland, Netherlands, Russia | rspb, bbc
+- Medieval Europeans believed barnacle geese hatched from barnacles on driftwood.
+- Barnacle goose chicks leap from cliffs up to about 120 meters high just days after hatching.
+- Barnacle geese breed in the Arctic and winter in Britain and the Netherlands.
+- Barnacle geese have white faces and black necks.
+
+@ Nene | 🪿 | oceania | United States | usfws, cornell
+- The nene, or Hawaiian goose, is the state bird of Hawaii.
+- Nene fell to about 30 birds in the 1950s.
+- Nene were saved by captive breeding in Hawaii and at the Wildfowl Trust in England.
+- Nene have less webbing on their feet than other geese, helping them walk on lava.
+- Nene were once the rarest goose in the world.
+
+@ Egyptian Goose | 🪿 | africa, europe | Egypt, Kenya, South Africa, Netherlands, United Kingdom | britannica
+- Egyptian geese are actually more closely related to shelducks than true geese.
+- Egyptian geese were sacred in ancient Egypt.
+- Egyptian geese have dark brown patches around their eyes.
+- Egyptian geese have become common in parts of Europe after escaping from parks.
+
+@ Magpie Goose | 🪿 | oceania | Australia, Papua New Guinea | ausmus, britannica
+- Magpie geese are the only living members of their family.
+- Magpie geese have only partly webbed feet.
+- Magpie geese gather in huge flocks in northern Australian wetlands.
+- Male magpie geese often have two mates.
+
+@ Sandhill Crane | 🪶 | north-america | United States, Canada, Mexico, Cuba | audubon, cornell
+- Over half a million sandhill cranes gather on Nebraska's Platte River every spring.
+- Sandhill cranes dance by leaping, bowing, and tossing sticks.
+- Sandhill cranes paint themselves with mud to blend in.
+- Sandhill crane fossils show they have existed for millions of years.
+- Sandhill cranes mate for life.
+
+@ Common Crane | 🪶 | europe, asia, africa | Sweden, Germany, Spain, Russia, Israel | rspb, bbc
+- Common cranes returned to breed in Britain in 1979 after about 400 years.
+- Tens of thousands of common cranes stop in Israel's Hula Valley during migration.
+- Common cranes dance to strengthen their pair bonds.
+- Common cranes trumpet loudly as they fly in V-shaped flocks.
+
+@ Demoiselle Crane | 🪶 | asia, africa | Mongolia, Kazakhstan, India, Sudan, Chad | britannica
+- The demoiselle crane is the smallest crane species.
+- Demoiselle cranes fly over the Himalayas to reach India in winter.
+- Thousands of demoiselle cranes are fed by villagers in Khichan, India, every winter.
+- Demoiselle cranes have long white tufts behind their eyes.
+
+@ Limpkin | 🪶 | north-america, south-america | United States, Mexico, Brazil, Argentina, Cuba | audubon, cornell
+- Limpkins eat mainly apple snails.
+- Limpkins have a loud, wailing scream that is often used in jungle movies.
+- Limpkins walk with a limping gait, which gave them their name.
+- Limpkins have spread north in Florida and beyond, following invasive apple snails.
+
+@ Comb-crested Jacana | 🪶 | oceania, asia | Australia, Papua New Guinea, Indonesia | ausmus, britannica
+- Comb-crested jacanas have very long toes that let them walk on lily pads.
+- Comb-crested jacanas are nicknamed "lotus birds" or "Jesus birds."
+- Male jacanas incubate the eggs and care for the chicks.
+- Male jacanas can carry chicks under their wings, with legs dangling out.
+
+@ African Jacana | 🪶 | africa | Kenya, Botswana, South Africa, Nigeria, Uganda | britannica
+- African jacanas walk across floating plants on extremely long toes.
+- Female African jacanas mate with several males, which do all the parenting.
+- African jacanas have chestnut bodies and blue foreheads.
+- African jacana chicks can swim and dive soon after hatching.
+
+@ Western Grebe | 🪶 | north-america | United States, Canada, Mexico | audubon, cornell
+- Western grebes run across the water side by side in a courtship display called rushing.
+- Rushing western grebes can take over 20 steps per second.
+- Western grebes carry their chicks on their backs.
+- Western grebes spear fish with their sharp bills.
+
+@ Northern Fulmar | 🪶 | oceans, polar | Iceland, Scotland, Canada, Greenland, Norway | rspb, britannica
+- Northern fulmars spit a foul-smelling oil at intruders near their nests.
+- Fulmar oil can mat the feathers of predatory birds.
+- Northern fulmars can live over 40 years.
+- Northern fulmars have tube-shaped nostrils on their bills.
+
+@ Manx Shearwater | 🪶 | oceans, europe | United Kingdom, Ireland, Iceland, Brazil, Argentina | rspb, bbc
+- A Manx shearwater was recorded as at least 50 years old, flying an estimated 8 million kilometers in its life.
+- Manx shearwaters migrate from Britain to the coasts of Brazil and Argentina.
+- Manx shearwaters nest in burrows and visit them only at night.
+- Most of the world's Manx shearwaters breed on islands off Britain and Ireland.
+
+@ Sooty Shearwater | 🪶 | oceans | New Zealand, Chile, Australia, United States | britannica, cornell
+- Sooty shearwaters migrate about 64,000 kilometers a year in a figure-eight route across the Pacific.
+- Sooty shearwaters can dive about 70 meters deep.
+- Sooty shearwater chicks are harvested by Māori as "muttonbirds" or tītī.
+- Sooty shearwaters gather in huge flocks off California in summer.
+
+@ Wilson's Storm Petrel | 🪶 | oceans, polar | Antarctica, Chile, Argentina, United States | antarctica, cornell
+- Wilson's storm petrels are among the most numerous birds in the world.
+- Wilson's storm petrels patter their feet on the water's surface while feeding.
+- Wilson's storm petrels are about the size of a sparrow, yet live at sea.
+- Wilson's storm petrels breed in Antarctica and migrate to the North Atlantic.
+
+@ Black-browed Albatross | 🪶 | oceans | Falkland Islands, Chile, South Georgia, Australia | antarctica, britannica
+- Black-browed albatrosses have dark "eyebrows" that give them a stern look.
+- Most black-browed albatrosses breed on the Falkland Islands.
+- Black-browed albatrosses often follow fishing boats.
+- Black-browed albatrosses can live over 70 years.
+
+@ Short-tailed Albatross | 🪶 | oceans | Japan, United States | usfws, britannica
+- Short-tailed albatrosses were thought extinct in 1949 after feather hunting.
+- A few short-tailed albatrosses were rediscovered on Japan's Torishima Island in 1951.
+- Short-tailed albatross numbers have grown to several thousand.
+- Short-tailed albatrosses have bright pink bills.
+
+@ Red-footed Booby | 🪶 | oceans | Ecuador, Australia, Seychelles, United States, Mexico | britannica
+- Red-footed boobies are the smallest boobies.
+- Red-footed boobies nest in trees, unlike most boobies.
+- Red-footed boobies catch flying fish in midair.
+- Red-footed boobies have bright red feet and blue bills.
+
+@ Red-billed Tropicbird | 🪶 | oceans | Ecuador, Mexico, Brazil, Oman, Senegal | britannica
+- Red-billed tropicbirds have two very long white tail streamers.
+- Red-billed tropicbirds can barely walk and push themselves along on their bellies.
+- Red-billed tropicbirds plunge-dive for fish and squid.
+- Red-billed tropicbirds nest in cliff holes.
+
+@ European Herring Gull | 🪶 | europe | United Kingdom, Norway, Netherlands, France, Iceland | rspb, bbc
+- Herring gull chicks peck at the red spot on their parent's bill to get food.
+- Herring gulls are more likely to grab food that people have touched.
+- Herring gulls drop shellfish onto rocks to break them open.
+- Herring gull numbers have fallen on coasts but risen in cities.
+
+@ Black-legged Kittiwake | 🪶 | oceans, polar | Norway, Scotland, Iceland, Greenland, Canada | rspb, britannica
+- Kittiwakes say their own name: "kitti-waaake."
+- Kittiwakes nest on tiny cliff ledges.
+- Kittiwake chicks are born knowing to stay still, as their nests are so narrow.
+- Kittiwakes nesting on buildings in Newcastle, England, are the world's farthest-inland colony.
+
+@ Ivory Gull | 🪶 | polar | Canada, Greenland, Norway, Russia | britannica, polar
+- Ivory gulls are pure white with black legs.
+- Ivory gulls live in the high Arctic all year.
+- Ivory gulls follow polar bears to scavenge their leftovers.
+- Ivory gull numbers in Canada have fallen sharply.
+
+@ Black Skimmer | 🪶 | north-america, south-america | United States, Mexico, Brazil, Argentina, Venezuela | audubon, cornell
+- Black skimmers have lower bills longer than their upper bills.
+- Black skimmers fly low over water with their lower bill slicing the surface.
+- Black skimmers have vertical pupils like a cat's.
+- Black skimmers often feed at night.
+
+@ Common Tern | 🪶 | north-america, europe, asia, africa | United States, Canada, United Kingdom, Germany, Brazil | rspb, audubon
+- Common terns dive headfirst to catch small fish.
+- Male common terns offer fish to females during courtship.
+- Common terns dive-bomb people who come near their nests.
+- Common terns migrate as far as South America and Africa.
+
+@ Sooty Tern | 🪶 | oceans | Seychelles, United States, Mexico, Australia, Ascension Island | britannica
+- Sooty terns can stay airborne for years without landing on water or land.
+- Sooty terns' feathers aren't waterproof, so they can't rest on the sea.
+- Sooty terns nest in colonies of up to millions of birds.
+- Sooty terns are also called "wideawakes" for their loud calls.
+
+@ White Tern | 🪶 | oceans | United States, Seychelles, French Polynesia, Australia, Fiji | britannica
+- White terns lay their single egg directly on a bare tree branch with no nest.
+- White tern chicks have strong feet to cling to branches.
+- The white tern is the official bird of Honolulu.
+- White terns are also called fairy terns.
+
+@ Razorbill | 🪶 | oceans, europe | Iceland, United Kingdom, Canada, Norway, Finland | rspb, britannica
+- Razorbills are the closest living relatives of the extinct great auk.
+- Razorbill chicks jump into the sea before they can fly, followed by their fathers.
+- Razorbills can dive over 100 meters deep.
+- Razorbills have thick, black bills with a white stripe.
+
+@ Black Guillemot | 🪶 | oceans, polar | Iceland, Norway, Scotland, Canada, Greenland | rspb, britannica
+- Black guillemots have bright red legs and mouth linings.
+- Black guillemots have white wing patches.
+- Black guillemots nest in rock crevices and gaps in harbor walls.
+- Black guillemots turn mostly white in winter.
+
+@ Horned Puffin | 🪶 | oceans | United States, Russia, Canada | audubon, cornell
+- Horned puffins have a small fleshy "horn" above each eye.
+- Horned puffins have bright yellow and red bills in summer.
+- Horned puffins nest in rock crevices in Alaska.
+- Horned puffins can carry several fish at once crosswise in their bills.
+
+@ Crested Auklet | 🪶 | oceans | United States, Russia | audubon, cornell
+- Crested auklets smell like tangerines.
+- The citrus smell of crested auklets may help repel ticks.
+- Crested auklets have a curled crest of feathers on their foreheads.
+- Crested auklets breed in huge colonies on Alaskan islands.
+
+@ Marbled Murrelet | 🪶 | north-america, oceans | United States, Canada | audubon, usfws
+- Marbled murrelets are seabirds that nest high in old-growth forest trees.
+- The first marbled murrelet nest wasn't found until 1974.
+- Marbled murrelets fly up to about 80 kilometers inland to reach their nests.
+- Marbled murrelets are threatened by logging.
+
+@ South Polar Skua | 🪶 | polar | Antarctica | antarctica, britannica
+- South polar skuas have been seen near the South Pole, farther south than almost any other bird.
+- South polar skuas steal food from penguins and other birds.
+- South polar skuas migrate as far as the North Pacific and North Atlantic.
+- South polar skuas dive-bomb people who get near their nests.
+
+@ Great Skua | 🪶 | oceans, europe | Scotland, Iceland, Faroe Islands, Norway | rspb, bbc
+- Great skuas are nicknamed "bonxies" in Shetland.
+- Great skuas chase other seabirds until they drop their food.
+- Great skuas eat other seabirds, including puffins.
+- Great skuas strike people on the head to defend their nests.
+
+@ Red Knot | 🪶 | north-america, south-america, polar | United States, Canada, Argentina, Brazil | audubon, usfws
+- Red knots fly up to about 15,000 kilometers each way between the Arctic and southern South America.
+- Red knots depend on horseshoe crab eggs in Delaware Bay to refuel during migration.
+- A red knot nicknamed "Moonbird" flew far enough in his life to reach the Moon and back.
+- Red knots shrink their digestive organs before long flights.
+
+@ Sanderling | 🪶 | north-america, south-america, europe, africa, polar | United States, United Kingdom, Brazil, Chile, South Africa | audubon, rspb
+- Sanderlings run back and forth with the waves on sandy beaches.
+- Sanderlings have no back toe.
+- Sanderlings breed in the high Arctic.
+- Sanderlings are among the most widespread shorebirds.
+
+@ Ruddy Turnstone | 🪶 | north-america, europe, asia, oceania | United States, United Kingdom, Australia, Brazil, India | audubon, rspb
+- Ruddy turnstones flip over stones and seaweed to find food.
+- Ruddy turnstones eat almost anything, including soap and dead animals.
+- Ruddy turnstones have bright orange legs.
+- Ruddy turnstones breed in the Arctic and winter on coasts around the world.
+
+@ Pied Avocet | 🪶 | europe, asia, africa | United Kingdom, Netherlands, Spain, Kenya, Kazakhstan | rspb, bbc
+- Pied avocets have thin, upturned bills that they sweep through water.
+- The pied avocet is the symbol of the RSPB.
+- Pied avocets returned to breed in Britain in the 1940s after about 100 years.
+- Pied avocets fiercely chase away gulls from their nests.
+
+@ Black-winged Stilt | 🪶 | europe, asia, africa | Spain, India, Kenya, Turkey, Israel | rspb, britannica
+- Black-winged stilts have the longest legs relative to body size of any bird except flamingos.
+- Black-winged stilts have thin, bright pink legs.
+- Black-winged stilts' legs trail far behind them when they fly.
+- Black-winged stilts feed in shallow water.
+
+@ Eurasian Oystercatcher | 🪶 | europe, asia, africa | United Kingdom, Netherlands, Norway, Iceland, Russia | rspb, bbc
+- Eurasian oystercatchers have long orange-red bills.
+- Some oystercatchers hammer shells open, while others stab and cut the muscle.
+- Eurasian oystercatchers can live over 40 years.
+- Oystercatchers rarely eat oysters; they mainly eat mussels and cockles.
+
+@ Spoon-billed Sandpiper | 🪶 | asia, polar | Russia, Bangladesh, Myanmar, China, Thailand | britannica, wwf
+- Spoon-billed sandpipers have spoon-shaped bill tips.
+- Spoon-billed sandpipers are critically endangered.
+- Spoon-billed sandpipers breed only in a small part of Russia's far northeast.
+- Captive breeding and "head-starting" chicks are helping spoon-billed sandpipers.
+
+@ Ruff | 🪶 | europe, asia, africa | Netherlands, Sweden, Russia, Finland, Senegal | rspb, britannica
+- Male ruffs grow colorful feather collars in breeding season.
+- Male ruffs gather in display areas called leks to compete for females.
+- Some male ruffs look like females and sneak matings, an example of alternative breeding strategies.
+- Female ruffs are called reeves.
+
+@ Red-necked Phalarope | 🪶 | north-america, europe, oceans, polar | United States, Canada, Iceland, Finland, Scotland | rspb, audubon
+- Red-necked phalaropes spin in circles on water to create a whirlpool that pulls up food.
+- Female red-necked phalaropes are more colorful than males and compete for mates.
+- Male red-necked phalaropes incubate the eggs and raise the chicks.
+- Red-necked phalaropes spend the winter at sea.
+
+@ Eurasian Curlew | 🪶 | europe, asia, africa | United Kingdom, Ireland, Finland, Russia, Mauritania | rspb, bbc
+- The Eurasian curlew is the largest wading bird in Europe.
+- Eurasian curlews have long, down-curved bills.
+- The Eurasian curlew's bubbling call is a classic sound of moorlands.
+- Eurasian curlew numbers have fallen sharply in Britain and Ireland.
+
+@ Long-billed Curlew | 🪶 | north-america | United States, Canada, Mexico | audubon, cornell
+- Long-billed curlews have the longest bills of any North American shorebird.
+- A female long-billed curlew's bill can be about 20 centimeters long.
+- Long-billed curlews nest in grasslands, not on the coast.
+- Long-billed curlews probe for crabs and worms deep in mud.
+
+@ Wrybill | 🪶 | oceania | New Zealand | britannica
+- The wrybill is the only bird in the world with a bill that bends sideways.
+- Wrybill bills always bend to the right.
+- Wrybills use their sideways bills to reach insects under stones.
+- Wrybills breed on the braided rivers of New Zealand's South Island.
+
+@ Piping Plover | 🪶 | north-america | United States, Canada, Bahamas | audubon, usfws
+- Piping plovers nest on open sandy beaches.
+- Piping plovers are threatened, and beaches are often roped off to protect their nests.
+- Piping plovers are named for their whistling calls.
+- Two piping plovers named Monty and Rose became famous for nesting in Chicago in 2019.
+
+@ Northern Lapwing | 🪶 | europe, asia | United Kingdom, Netherlands, Germany, Russia, China | rspb, bbc
+- Northern lapwings have a wispy crest on their heads.
+- Northern lapwings are also called peewits after their call.
+- Northern lapwings tumble and roll through the air in spring displays.
+- Northern lapwing numbers have fallen sharply in Europe.
+
+@ Crab-plover | 🪶 | africa, asia | Oman, Somalia, Kenya, United Arab Emirates, India | britannica
+- Crab-plovers have heavy, dagger-like bills for eating crabs.
+- Crab-plovers are the only wading birds that nest in burrows.
+- Crab-plovers are the only members of their bird family.
+- Crab-plovers are black and white with long gray legs.
+
+@ American Woodcock | 🪶 | north-america | United States, Canada | audubon, cornell
+- American woodcocks bob their bodies back and forth as they walk, like they're dancing.
+- American woodcocks have eyes so far back on their heads that they can see behind them.
+- Male American woodcocks perform spiraling "sky dances" at dusk in spring.
+- American woodcocks can open the tips of their bills underground to grab worms.
+
+@ Common Snipe | 🪶 | europe, asia, africa | United Kingdom, Ireland, Russia, Finland, Kenya | rspb, bbc
+- Common snipes make a "drumming" sound with their outer tail feathers during display dives.
+- Common snipes have very long bills for probing mud.
+- Common snipes zigzag when flushed, which gave rise to the word "sniper" for skilled shooters.
+- Common snipes have camouflage patterns that make them hard to spot.
