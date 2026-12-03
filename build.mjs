@@ -199,7 +199,7 @@ for (const a of animals) {
 }
 
 const out = {
-  version: createHash("sha1").update(JSON.stringify([animals, facts])).digest("hex").slice(0, 8),
+  version: createHash("sha1").update(JSON.stringify([animals, facts]) + readFileSync("app.js", "utf8") + readFileSync("styles.css", "utf8") + readFileSync("index.html", "utf8")).digest("hex").slice(0, 8),
   sources: Object.fromEntries(Object.entries(SOURCES).map(([k, [name, domain]]) => [k, { name, domain }])),
   categories: Object.entries(CATEGORIES).map(([id, [name, emoji, color]]) => ({ id, name, emoji, color })),
   regions: Object.entries(REGIONS).map(([id, [name, emoji]]) => ({ id, name, emoji })),
