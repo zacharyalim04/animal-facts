@@ -1,0 +1,154 @@
+# New bugs (batch x14): Name | Scientific name | rank | meaning
+Western Tiger Swallowtail | Papilio rutulus | | Latin papilio "butterfly"; rutulus "reddish".
+Zebra Longwing | Heliconius charithonia | | Greek Helikōn, home of the Muses; charis "grace".
+Red Admiral | Vanessa atalanta | | Vanessa, a name invented by Jonathan Swift; Atalanta, a Greek huntress.
+Peacock Butterfly | Aglais io | | Greek aglaos "splendid"; Io, a lover of Zeus.
+Small Tortoiseshell | Aglais urticae | | "Splendid"; Latin urtica "nettle".
+Mourning Cloak | Nymphalis antiopa | | Greek nymphē "nymph"; Antiope, a queen in Greek myth.
+Common Brimstone | Gonepteryx rhamni | | Greek gōnia "angle" + pteryx "wing"; Rhamnus, buckthorn.
+Small White | Pieris rapae |  | Pieria, home of the Muses; Latin rapa "turnip".
+Common Blue | Polyommatus icarus | | Greek poly "many" + omma "eye"; Icarus, who flew too near the sun.
+Large Blue | Phengaris arion | | Greek phengos "light"; Arion, a legendary Greek poet.
+Karner Blue | Plebejus samuelis | | Latin plebeius "common"; honors American entomologist Samuel Scudder.
+Gulf Fritillary | Dione vanillae | | Dione, a Titaness; vanilla.
+Julia Butterfly | Dryas iulia | | Dryas, a tree nymph; Julia.
+Postman Butterfly | Heliconius melpomene | | "Of Helicon"; Melpomene, Muse of tragedy.
+Orange Oakleaf | Kallima inachus |  | Greek kallimos "beautiful"; Inachus, a river god.
+Cracker Butterflies | Hamadryas | genus | Hamadryas, a tree nymph of Greek myth.
+Malachite Butterfly | Siproeta stelenes | | Siproeta, a coined name; stelenes, a coined name.
+Ulysses Butterfly | Papilio ulysses | | Ulysses, the Greek hero Odysseus.
+Goliath Birdwing | Ornithoptera goliath | | Greek ornis "bird" + pteron "wing"; Goliath, the biblical giant.
+Apollo Butterfly | Parnassius apollo | | Mount Parnassus; Apollo, Greek god.
+Comet Moth | Argema mittrei | | Greek argema, an eye disease; honors French naturalist Mittre.
+Rosy Maple Moth | Dryocampa rubicunda | | Greek drys "oak" + kampē "caterpillar"; Latin rubicundus "reddish".
+Io Moth | Automeris io | | Greek autos "self" + meris "part"; Io, a lover of Zeus.
+Polyphemus Moth | Antheraea polyphemus | | Greek anthēros "flowery"; Polyphemus, a one-eyed Cyclops.
+Cecropia Moth | Hyalophora cecropia | | Greek hyalos "glass" + phoros "bearing"; Cecrops, a king of Athens.
+Death's-head Hawkmoth | Acherontia atropos | | Acheron, a river of the underworld; Atropos, a Fate.
+Hummingbird Hawk-moth | Macroglossum stellatarum | | Greek makros "long" + glōssa "tongue"; Latin stellatarum "of the stars".
+Spongy Moth | Lymantria dispar |  | Greek lymantēr "destroyer"; Latin dispar "unequal".
+Puss Moth | Cerura vinula | | Greek keras "horn" + oura "tail"; vinula, a coined name.
+Southern Flannel Moth | Megalopyge opercularis | | Greek megalē "large" + pygē "rump"; Latin operculum "lid".
+Poodle Moths | Artace | genus | Artace, an ancient city.
+Garden Tiger Moth | Arctia caja | | Greek arktos "bear"; caja, a coined name.
+Cinnabar Moth | Tyria jacobaeae | | Tyrian purple; ragwort, Jacobaea.
+Six-spot Burnet | Zygaena filipendulae | | Greek zygaina "hammerhead shark"; Filipendula, dropwort.
+Vampire Moths | Calyptra | genus | Greek kalyptra "veil".
+Greater Wax Moth | Galleria mellonella |  | Latin galleria "gallery"; mel "honey".
+Common Clothes Moth | Tineola bisselliella |  | Latin tinea "moth"; honors a Bissell.
+Yucca Moths | Tegeticula | genus | Latin teges "mat" + -ula.
+Tiger Beetles | Cicindelinae | subfamily | Latin cicindela "glowworm".
+Colorado Potato Beetle | Leptinotarsa decemlineata | | Greek leptos "thin" + tarsos "foot"; Latin decem "ten" + lineata "lined".
+Japanese Beetle | Popillia japonica | | Popillia, a coined name; "Japanese".
+Harlequin Ladybird | Harmonia axyridis |  | Harmonia, a goddess; axyridis, a coined name.
+Cockchafer | Melolontha melolontha | | Greek mēlolonthē, a beetle.
+Rainbow Stag Beetle | Phalacrognathus muelleri | | Greek phalakros "bald" + gnathos "jaw"; honors botanist Ferdinand von Mueller.
+Giraffe Weevil | Trachelophorus giraffa | | Greek trachēlos "neck" + phoros "bearing"; giraffe.
+Blister Beetles | Meloidae | family | Greek mēlolonthē, a beetle.
+Namib Desert Beetle | Stenocara gracilipes |  | Greek stenos "narrow" + kara "head"; Latin gracilis "slender" + pes "foot".
+Burying Beetles | Nicrophorus | genus | Greek nekros "corpse" + phoros "bearing".
+Whirligig Beetles | Gyrinidae | family | Greek gyrinos "tadpole".
+Click Beetles | Elateridae | family | Greek elatēr "driver".
+Rove Beetles | Staphylinidae | family | Greek staphylē "bunch of grapes".
+Golden Tortoise Beetle | Charidotella sexpunctata | | Greek charis "grace"; Latin sex "six" + punctata "spotted".
+Violin Beetle | Mormolyce phyllodes | | Greek mormolykē "bogey"; phyllōdēs "leaf-like".
+Sacred Scarab | Scarabaeus sacer | | Latin scarabaeus "beetle"; sacer "sacred".
+Emerald Ash Borer | Agrilus planipennis | | Greek agrios "wild"; Latin planus "flat" + penna "wing".
+Mountain Pine Beetle | Dendroctonus ponderosae | | Greek dendron "tree" + ktonos "killer"; ponderosa pine.
+Common Green Darner | Anax junius | | Greek anax "lord"; junius "of June".
+Wandering Glider | Pantala flavescens |  | Greek pan "all" + ala "wing"; Latin flavescens "yellowish".
+Emperor Dragonfly | Anax imperator | | "Lord"; Latin imperator "emperor".
+Banded Demoiselle | Calopteryx splendens | | Greek kalos "beautiful" + pteryx "wing"; Latin splendens "shining".
+Helicopter Damselflies | Pseudostigmatidae | family | Greek pseudēs "false" + stigma "mark".
+Ghost Mantis | Phyllocrania paradoxa | | Greek phyllon "leaf" + kranion "skull"; paradoxa "strange".
+Devil's Flower Mantis | Idolomantis diabolica | | Greek eidōlon "image" + mantis; Latin diabolicus "devilish".
+Chinese Mantis | Tenodera sinensis | | Greek tenōn "tendon" + derē "neck"; "Chinese".
+Giant Wētā | Deinacrida | genus | Greek deinos "terrible" + akris "grasshopper".
+European Mole Cricket | Gryllotalpa gryllotalpa |  | Latin gryllus "cricket" + talpa "mole".
+Painted Grasshopper | Dactylotum bicolor |  | Greek daktylos "finger"; Latin bicolor "two-colored".
+Eastern Lubber Grasshopper | Romalea microptera |  | Greek rhōmaleos "strong"; mikros "small" + pteron "wing".
+Mormon Cricket | Anabrus simplex | | Greek anabros "eating up"; Latin simplex "simple".
+Jerusalem Crickets | Stenopelmatus | genus | Greek stenos "narrow" + pelma "sole".
+Peanut-headed Lanternfly | Fulgora laternaria | | Latin fulgor "lightning"; laterna "lantern".
+Spotted Lanternfly | Lycorma delicatula | | Greek lykos "wolf" + horma "impulse"; Latin delicatula "dainty".
+Thorn Bug | Umbonia crassicornis | | Latin umbo "boss of a shield"; crassus "thick" + cornu "horn".
+Giant Water Bugs | Lethocerus | genus | Greek lēthē "forgetfulness" + keras "horn".
+Backswimmers | Notonectidae | family | Greek nōtos "back" + nēktēs "swimmer".
+Stink Bugs | Pentatomidae | family | Greek pente "five" + tomos "section".
+Bed Bug | Cimex lectularius | | Latin cimex "bug"; lectulus "small bed".
+Aphids | Aphidoidea | superfamily | From Greek, possibly a misreading of koris "bug".
+Froghoppers | Cercopoidea | superfamily | Greek kerkōps "a monkey" or "tailed one".
+Cochineal | Dactylopius coccus | | Greek daktylos "finger"; kokkos "berry".
+Lac Insect | Kerria lacca | | Honors William Kerr; Sanskrit lākṣā "lac".
+Earwigs | Dermaptera | order | Greek derma "skin" + pteron "wing".
+Silverfish | Lepisma saccharinum | | Greek lepis "scale"; Latin saccharum "sugar".
+Fleas | Siphonaptera | order | Greek siphōn "tube" + apteros "wingless".
+Head Louse | Pediculus humanus capitis | subspecies | Latin pediculus "louse"; humanus "human"; caput "head".
+Caddisflies | Trichoptera | order | Greek thrix "hair" + pteron "wing".
+Stoneflies | Plecoptera | order | Greek plekein "to fold" + pteron "wing".
+Scorpionflies | Mecoptera | order | Greek mēkos "length" + pteron "wing".
+Green Lacewings | Chrysopidae | family | Greek chrysos "gold" + ōps "eye".
+Owlflies | Ascalaphidae | family | Ascalaphus, turned into an owl in Greek myth.
+Hoverflies | Syrphidae | family | Greek syrphos "gnat".
+Horse Flies | Tabanidae | family | Latin tabanus "gadfly".
+Robber Flies | Asilidae | family | Latin asilus "gadfly".
+Stalk-eyed Flies | Diopsidae | family | Greek dia "through" + opsis "sight".
+Common Fruit Fly | Drosophila melanogaster |  | Greek drosos "dew" + philos "loving"; melas "black" + gastēr "belly".
+Tsetse Flies | Glossina | genus | Greek glōssa "tongue".
+Crane Flies | Tipulidae | family | Latin tipula "water spider".
+Botflies | Oestridae | family | Greek oistros "gadfly".
+Biting Midges | Ceratopogonidae | family | Greek keras "horn" + pōgōn "beard".
+Tarantula Hawks | Pepsis | genus | Greek pepsis "digestion".
+Emerald Cockroach Wasp | Ampulex compressa | | Greek ampulla "flask"; Latin compressa "flattened".
+Fig Wasps | Agaonidae | family | Greek agaos "admirable".
+Velvet Ants | Mutillidae | family | Latin mutilus "maimed".
+Yellowjackets | Vespula | genus | Latin vespa "wasp".
+European Hornet | Vespa crabro | | Latin vespa "wasp"; crabro "hornet".
+Potter Wasps | Eumeninae | subfamily | Eumenes, a Greek general.
+Cuckoo Wasps | Chrysididae | family | Greek chrysis "golden vessel".
+Giant Ichneumon Wasps | Megarhyssa | genus | Greek megas "large" + rhyssos "wrinkled".
+Sweat Bees | Halictidae | family | Greek halizein "to gather".
+Orchid Bees | Euglossini | tribe | Greek eu "good" + glōssa "tongue".
+Wallace's Giant Bee | Megachile pluto | | Greek megas "large" + cheilos "lip"; Pluto, god of the underworld.
+Stingless Bees | Meliponini | tribe | Greek meli "honey" + ponos "work".
+Asian Hornet | Vespa velutina | | "Wasp"; Latin velutinus "velvety".
+Pharaoh Ant | Monomorium pharaonis | | Greek monos "single" + morion "part"; "of the pharaohs".
+Argentine Ant | Linepithema humile | | Greek linon "thread" + epithēma "lid"; Latin humilis "humble".
+Carpenter Ants | Camponotus | genus | Greek kampē "bend" + nōtos "back".
+Driver Ants | Dorylus | genus | Greek dory "spear".
+Gliding Ant | Cephalotes atratus |  | Greek kephalē "head"; Latin atratus "dressed in black".
+Exploding Ants | Colobopsis | genus | Greek kolobos "docked" + opsis "appearance".
+Jack Jumper Ant | Myrmecia pilosula | | Greek myrmēx "ant"; Latin pilosula "slightly hairy".
+Brazilian Wandering Spiders | Phoneutria | genus | Greek phoneutria "murderess".
+Brown Recluse | Loxosceles reclusa | | Greek loxos "slanted" + skelos "leg"; Latin reclusa "hidden".
+Redback Spider | Latrodectus hasselti | | Greek latro "robber" + dēktēs "biter"; honors Dutch zoologist A.W.M. van Hasselt.
+Huntsman Spiders | Sparassidae | family | Greek sparassein "to tear".
+Golden Wheel Spider | Carparachne aureoflava | | Latin carpere "to pluck" + arachnē "spider"; aureus "golden" + flavus "yellow".
+Bolas Spiders | Mastophora | genus | Greek mastos "breast" + phoros "bearing".
+Spiny Orb-weaver | Gasteracantha cancriformis | | Greek gastēr "belly" + akantha "thorn"; Latin cancer "crab" + forma "shape".
+Wasp Spider | Argiope bruennichi | | Argiope, a nymph; honors Danish zoologist Morten Brünnich.
+European Garden Spider | Araneus diadematus |  | Latin araneus "spider"; diadematus "crowned".
+Crab Spiders | Thomisidae | family | Greek thōmix "cord".
+Ogre-faced Spider | Deinopis spinosa | | "Terrible eye"; Latin spinosa "spiny".
+Ant-mimic Spiders | Myrmarachne | genus | Greek myrmēx "ant" + arachnē "spider".
+Pirate Spiders | Mimetidae | family | Greek mimētēs "imitator".
+Cellar Spider | Pholcus phalangioides |  | Greek pholkos "bow-legged"; phalangion "spider".
+Harvestmen | Opiliones | order | Latin opilio "shepherd".
+Vinegaroons | Thelyphonida | order | Greek thēlys "female" + phonos "murder".
+Whip Spiders | Amblypygi | order | Greek amblys "blunt" + pygē "rump".
+Pseudoscorpions | Pseudoscorpiones | order | "False scorpions".
+Deathstalker | Leiurus quinquestriatus | | Greek leios "smooth" + oura "tail"; Latin quinque "five" + striatus "striped".
+Arizona Bark Scorpion | Centruroides sculpturatus | | Greek kentron "sting" + oura "tail"; Latin sculpturatus "carved".
+Ticks | Ixodida | order | Greek ixōdēs "like birdlime".
+Red Velvet Mites | Trombidiidae | family | Greek tromein "to tremble".
+House Dust Mites | Dermatophagoides | genus | Greek derma "skin" + phagein "to eat".
+Giant Desert Centipede | Scolopendra heros | | Greek skolopendra "centipede"; hērōs "hero".
+House Centipede | Scutigera coleoptrata | | Latin scutum "shield" + gerere "to bear"; Greek koleopteros "sheath-winged".
+Illacme Millipede | Illacme plenipes |  | Greek Illacme, a coined name; Latin plenus "full" + pes "foot".
+Yellow-spotted Millipede | Harpaphe haydeniana | | Greek harpē "sickle" + haphē "touch"; honors geologist Ferdinand Hayden.
+Common Rough Woodlouse | Porcellio scaber |  | Latin porcellio "woodlouse"; scaber "rough".
+Pacific Banana Slug | Ariolimax columbianus |  | Arion + Latin limax "slug"; "of the Columbia River".
+Giant African Land Snail | Achatina fulica | | Greek achatēs "agate"; Latin fulica "coot".
+Roman Snail | Helix pomatia | | Greek helix "spiral"; pōma "lid".
+Leopard Slug | Limax maximus | | Latin limax "slug"; maximus "largest".
+Springtails | Collembola | class | Greek kolla "glue" + embolon "peg".
