@@ -1,0 +1,772 @@
+# category: fish
+# Batch x12: new fish
+
+@ Blue Shark | 🦈 | oceans | United States, Portugal, Spain, Japan, South Africa | noaa, oceana
+- Blue sharks migrate across entire oceans, following currents in a huge loop around the Atlantic.
+- Blue sharks have long, slender bodies and bright blue backs.
+- A female blue shark can give birth to over 100 pups at once.
+- Blue sharks are one of the most heavily fished sharks in the world.
+
+@ Oceanic Whitetip Shark | 🦈 | oceans | United States, Bahamas, Egypt, Mexico | noaa, oceana
+- Oceanic whitetip sharks have long, rounded fins with white tips.
+- Oceanic whitetip sharks were once among the most common large animals on Earth.
+- Oceanic whitetip numbers have dropped sharply because their fins are valuable.
+- Oceanic whitetips often follow pilot whales to find food.
+
+@ Basking Shark | 🦈 | oceans, europe | United Kingdom, Ireland, United States, Canada, New Zealand | noaa, oceana
+- Basking sharks are the second-largest fish in the world, reaching about 10 meters.
+- Basking sharks filter plankton through their huge open mouths.
+- A basking shark can filter about 2,000 tons of water an hour.
+- Basking sharks gather off Scotland, Ireland, and Cornwall in summer.
+
+@ Goblin Shark | 🦈 | oceans | Japan, Australia, New Zealand, South Africa, United States | natgeo, oceana
+- Goblin sharks can shoot their jaws forward to catch prey.
+- Goblin sharks have long, flat snouts covered in sensors.
+- Goblin sharks have pinkish skin because blood vessels show through.
+- Goblin sharks belong to a family that's about 125 million years old.
+
+@ Frilled Shark | 🦈 | oceans | Japan, Portugal, Norway, Australia, New Zealand | natgeo, oceana
+- Frilled sharks have about 300 needle-like teeth in rows of three-pointed teeth.
+- Frilled sharks have frilly gill slits.
+- Frilled sharks may be pregnant for over three years, the longest known for any animal.
+- Frilled sharks look like eels and may lunge at prey like snakes.
+
+@ Thresher Shark | 🦈 | oceans | United States, United Kingdom, Mexico, Philippines, Portugal | noaa, oceana
+- Thresher sharks have tails as long as their bodies.
+- Thresher sharks slap their tails like whips to stun fish.
+- Divers in the Philippines watch thresher sharks at cleaning stations.
+- Thresher sharks can leap completely out of the water.
+
+@ Lemon Shark | 🦈 | oceans, north-america | United States, Bahamas, Brazil, Mexico | floridamus, noaa
+- Lemon sharks have yellowish skin that blends with sandy seafloors.
+- Lemon sharks return to the place they were born to give birth.
+- Young lemon sharks live in mangroves for protection.
+- Lemon sharks can rest on the seafloor while still breathing.
+
+@ Blacktip Reef Shark | 🦈 | oceans | Australia, Indonesia, Maldives, Fiji, French Polynesia | mbay, ausmus
+- Blacktip reef sharks have black tips on their fins.
+- Blacktip reef sharks swim in very shallow water, sometimes with fins sticking out.
+- Blacktip reef sharks are common on coral reefs of the Indian and Pacific oceans.
+- Blacktip reef sharks are shy and rarely dangerous.
+
+@ Whitetip Reef Shark | 🦈 | oceans | Australia, Indonesia, Costa Rica, Maldives, Philippines | noaa, ausmus
+- Whitetip reef sharks rest in caves during the day.
+- Whitetip reef sharks hunt in groups at night.
+- Whitetip reef sharks can push into narrow cracks in reefs to catch fish.
+- Whitetip reef sharks can breathe while resting on the seafloor.
+
+@ Nurse Shark | 🦈 | oceans | United States, Bahamas, Brazil, Belize, Mexico | floridamus, noaa
+- Nurse sharks suck prey out of holes with strong suction.
+- Nurse sharks rest in piles on the seafloor during the day.
+- Nurse sharks have whisker-like barbels near their mouths.
+- Nurse sharks are generally gentle but can bite if bothered.
+
+@ Tawny Nurse Shark | 🦈 | oceans | Australia, Indonesia, Maldives, Thailand, Philippines | ausmus
+- Tawny nurse sharks suck in octopus and fish.
+- Tawny nurse sharks rest in caves during the day.
+- Tawny nurse sharks live on reefs of the Indian and Pacific oceans.
+- Tawny nurse sharks are brown and slow-moving.
+
+@ Epaulette Shark | 🦈 | oceans, oceania | Australia, Papua New Guinea | ausmus, natgeo
+- Epaulette sharks can "walk" on their fins across reefs and between tide pools.
+- Epaulette sharks can survive with very little oxygen for hours.
+- Epaulette sharks have big black spots on their sides that look like eyes.
+- Epaulette sharks live on Australia's Great Barrier Reef.
+
+@ Port Jackson Shark | 🦈 | oceans, oceania | Australia, New Zealand | ausmus, britannica
+- Port Jackson sharks have spiral-shaped egg cases.
+- Port Jackson sharks crush sea urchins with flat teeth.
+- Port Jackson sharks have a spine in front of each back fin.
+
+@ Wobbegong | 🦈 | oceans, oceania | Australia, Indonesia | ausmus, britannica
+- Wobbegongs have frilly lobes around their mouths that look like seaweed.
+- Wobbegongs lie flat on the seafloor and ambush fish.
+- Wobbegongs can bite and hold on very tightly.
+- Wobbegongs are carpet sharks.
+
+@ Bonnethead | 🦈 | oceans | United States, Mexico, Bahamas, Brazil, Ecuador | floridamus, noaa
+- Bonnetheads are the only sharks known to eat and digest lots of seagrass.
+- Bonnetheads have shovel-shaped heads.
+- Bonnetheads are the smallest hammerhead sharks.
+- A female bonnethead in a zoo gave birth without a male.
+
+@ Scalloped Hammerhead | 🦈 | oceans | Costa Rica, Ecuador, Mexico, United States, Australia | noaa, oceana
+- Scalloped hammerheads gather in schools of hundreds near the Galápagos and Cocos Island.
+- Scalloped hammerheads have notched edges on their heads.
+- Scalloped hammerheads are critically endangered.
+- Scalloped hammerheads dive deep at night to hunt squid.
+
+@ Pacific Sleeper Shark | 🦈 | oceans, polar | United States, Russia, Japan, Canada | noaa, britannica
+- Pacific sleeper sharks can reach about 7 meters long.
+- Pacific sleeper sharks have eaten giant squid.
+- Pacific sleeper sharks swim very slowly.
+- Pacific sleeper sharks live in cold, deep waters of the North Pacific.
+
+@ Spiny Dogfish | 🦈 | oceans | United States, United Kingdom, Norway, Canada, Argentina | noaa, britannica
+- Spiny dogfish have pregnancies lasting about two years.
+- Spiny dogfish have venomous spines in front of their back fins.
+- Spiny dogfish swim in huge schools.
+- Spiny dogfish are commonly used in British fish and chips under names like "rock salmon."
+
+@ Small-spotted Catshark | 🦈 | oceans, europe | United Kingdom, France, Spain, Norway, Morocco | nhm, britannica
+- Small-spotted catsharks lay egg cases called mermaid's purses.
+- Small-spotted catsharks are common around Britain.
+- Small-spotted catsharks have cat-like eyes.
+- Small-spotted catsharks have rough skin once used as sandpaper.
+
+@ Swell Shark | 🦈 | oceans | United States, Mexico | mbay, natgeo
+- Swell sharks swallow water to puff up and wedge themselves into rock cracks.
+- Swell sharks glow green under blue light.
+- Swell sharks lay egg cases with tendrils.
+- Swell sharks live in kelp forests of California.
+
+@ Bramble Shark | 🦈 | oceans | South Africa, United Kingdom, Portugal, Japan, Australia | britannica
+- Bramble sharks are covered in thorn-like spikes.
+- Bramble sharks live in deep water.
+- Bramble sharks are rarely seen.
+- Bramble sharks eat smaller sharks and fish.
+
+@ Leopard Shark | 🦈 | oceans | United States, Mexico | mbay, noaa
+- Leopard sharks gather in warm shallow waters off La Jolla, California.
+- Leopard sharks have dark saddles and spots.
+- Leopard sharks dig clams from mud.
+- Leopard sharks are harmless to people.
+
+@ Pyjama Shark | 🦈 | oceans, africa | South Africa | britannica
+- Pyjama sharks have stripes like pajamas.
+- Pyjama sharks curl up and cover their eyes with their tails when caught.
+- Pyjama sharks live off South Africa.
+- Pyjama sharks hunt octopus.
+
+@ Sand Tiger Shark | 🦈 | oceans | United States, Australia, South Africa, Brazil, Japan | noaa, ausmus
+- Sand tiger shark embryos eat their siblings in the womb.
+- Sand tiger sharks gulp air to float in the water.
+- Sand tiger sharks have jagged teeth sticking out of their mouths.
+- Sand tiger sharks are popular in aquariums.
+
+@ Spotted Eagle Ray | 🐟 | oceans | United States, Mexico, Bahamas, Australia, Brazil | floridamus, noaa
+- Spotted eagle rays have white spots on dark backs.
+- Spotted eagle rays leap out of the water.
+- Spotted eagle rays crush clams with plate-like teeth.
+- Spotted eagle rays have long tails with venomous spines.
+
+@ Reef Manta Ray | 🐟 | oceans | Indonesia, Maldives, Australia, Mozambique, United States | mbay, noaa
+- Reef manta rays have some of the largest brains of any fish.
+- Reef manta rays visit cleaning stations on reefs.
+- Reef manta rays are identified by unique belly spots.
+- Reef manta rays can reach about 5 meters wide.
+
+@ Spinetail Devil Ray | 🐟 | oceans | Mexico, Philippines, Indonesia, United States | noaa, britannica
+- Devil rays leap high out of the water and slap down.
+- Devil rays gather in huge schools in the Gulf of California.
+- Devil rays have horn-like fins on their heads.
+- Devil rays filter plankton.
+
+@ Pacific Electric Ray | 🐟 | oceans | United States, Mexico | mbay, britannica
+- Pacific electric rays can produce about 45 volts.
+- Pacific electric rays stun fish with electric shocks.
+- Pacific electric rays have round bodies.
+- Pacific electric rays hide in sand.
+
+@ Bowmouth Guitarfish | 🐟 | oceans | Australia, Indonesia, Philippines, Thailand, India | britannica
+- Bowmouth guitarfish have rows of thorns on their heads.
+- Bowmouth guitarfish are critically endangered.
+- Bowmouth guitarfish look part shark and part ray.
+- Bowmouth guitarfish crush crabs with ridged teeth.
+
+@ Spotted Ratfish | 🐟 | oceans | United States, Canada, Mexico | mbay, britannica
+- Spotted ratfish are related to sharks.
+- Spotted ratfish have big green eyes.
+- Spotted ratfish have rat-like tails.
+- Spotted ratfish glide using large fins.
+
+@ Atlantic Mackerel | 🐟 | oceans, europe | United Kingdom, Norway, Ireland, Canada, United States | noaa, britannica
+- Atlantic mackerel have no swim bladders and must keep swimming.
+- Atlantic mackerel have wavy stripes on their backs.
+- Atlantic mackerel swim in huge schools.
+- Atlantic mackerel are oily and rich in omega-3 fats.
+
+@ Yellowfin Tuna | 🐟 | oceans | Mexico, Philippines, Indonesia, United States, Ecuador | noaa, britannica
+- Yellowfin tuna have bright yellow fins.
+- Yellowfin tuna can swim at up to about 75 kilometers per hour.
+- Yellowfin tuna often swim with dolphins.
+- Yellowfin tuna can reach over 180 kilograms.
+
+@ Skipjack Tuna | 🐟 | oceans | Japan, Indonesia, Philippines, Ecuador, Maldives | noaa, britannica
+- Skipjack tuna is the most commonly canned tuna.
+- Skipjack tuna have stripes on their bellies.
+- Skipjack tuna are dried and smoked to make katsuobushi in Japan.
+- Skipjack tuna grow and reproduce quickly.
+
+@ Wahoo | 🐟 | oceans | United States, Bahamas, Mexico, Hawaii, Australia | floridamus, britannica
+- Wahoo can swim at about 80 kilometers per hour.
+- Wahoo have razor-sharp teeth.
+- Wahoo have blue stripes on their sides.
+- Wahoo are prized by sport fishermen.
+
+@ Mahi-mahi | 🐟 | oceans | United States, Ecuador, Peru, Mexico, Costa Rica | noaa, britannica
+- Mahi-mahi means "strong-strong" in Hawaiian.
+- Male mahi-mahi have tall, square foreheads.
+- Mahi-mahi change colors quickly when caught.
+- Mahi-mahi grow fast, sometimes gaining several kilograms a month.
+
+@ Atlantic Blue Marlin | 🐟 | oceans | United States, Bahamas, Brazil, Mexico, Portugal | noaa, floridamus
+- Blue marlin can weigh over 800 kilograms.
+- Blue marlin slash at schools of fish with their bills.
+- Female blue marlin are much larger than males.
+- A blue marlin was the fish in Ernest Hemingway's "The Old Man and the Sea."
+
+@ Opah | 🐟 | oceans | United States, Hawaii, Australia, South Africa, Japan | noaa, natgeo
+- The opah was the first fish found to keep its whole body warm.
+- Opah warm their blood using heat from their swimming muscles.
+- Opah are round and silver with red fins.
+- Opah are also called moonfish.
+
+@ Giant Trevally | 🐟 | oceans | Australia, Seychelles, Maldives, Hawaii, South Africa | ausmus, natgeo
+- Giant trevally leap out of the water to catch seabirds.
+- Giant trevally can reach over 1.5 meters long.
+- Giant trevally hunt in groups.
+- Giant trevally are prized by fly fishermen.
+
+@ Great Barracuda | 🐟 | oceans | United States, Bahamas, Mexico, Brazil, Australia | floridamus, britannica
+- Great barracudas can swim at about 58 kilometers per hour.
+- Great barracudas are attracted to shiny objects.
+- Great barracudas have fang-like teeth.
+- Large barracudas can carry ciguatera toxin.
+
+@ Atlantic Tarpon | 🐟 | oceans | United States, Mexico, Brazil, Nigeria | floridamus, britannica
+- Atlantic tarpon gulp air at the surface.
+- Atlantic tarpon have huge silver scales.
+- Atlantic tarpon leap out of the water when hooked.
+- Atlantic tarpon can live over 50 years.
+
+@ Bonefish | 🐟 | oceans | United States, Bahamas, Belize, Mexico, Cuba | floridamus, britannica
+- Bonefish feed in shallow flats with their tails sticking out of the water.
+- Bonefish are nicknamed "gray ghosts."
+- Bonefish are prized by fly fishermen.
+- Bonefish have many small bones.
+
+@ Atlantic Halibut | 🐟 | oceans | Norway, Canada, United States, Iceland, Greenland | noaa, britannica
+- Atlantic halibut are the largest flatfish, reaching over 2.5 meters.
+- Young halibut swim upright, then one eye moves to the other side.
+- Atlantic halibut can live over 50 years.
+- Atlantic halibut are endangered from overfishing.
+
+@ European Plaice | 🐟 | oceans, europe | United Kingdom, Netherlands, Denmark, Norway, Iceland | nhm, britannica
+- European plaice have orange spots.
+- European plaice lie on their left side.
+- European plaice are common in British fish and chips.
+- European plaice bury themselves in sand.
+
+@ Peacock Flounder | 🐟 | oceans | Hawaii, Australia, Philippines, Indonesia | britannica
+- Peacock flounders have blue rings on their bodies.
+- Peacock flounders can change color in seconds.
+- Peacock flounders have eyes that move independently.
+- Peacock flounders hide in sand.
+
+@ Common Sole | 🐟 | oceans, europe | France, Netherlands, United Kingdom, Spain, Portugal | britannica
+- Common sole is also called Dover sole.
+- Common sole feed at night.
+- Common soles have both eyes on their right side.
+- Common sole is a famous dish in French cooking.
+
+@ American Shad | 🐟 | north-america, oceans | United States, Canada | usfws, britannica
+- American shad swim up rivers to spawn.
+- American shad can hear ultrasound, which helps them avoid dolphins.
+- American shad were an important food for early Americans.
+- American shad are bony fish.
+
+@ European Anchovy | 🐟 | oceans, europe | Spain, Italy, Turkey, Morocco, France | britannica
+- European anchovies are small, silvery fish.
+- European anchovies swim in huge schools.
+- European anchovies are salted and packed in oil.
+- European anchovies are fished in the Black Sea and Mediterranean.
+
+@ European Sardine | 🐟 | oceans, europe | Spain, Portugal, Morocco, France, Italy | britannica
+- European sardines are named after Sardinia.
+- European sardines swim in huge schools.
+- European sardines are grilled at festivals in Lisbon.
+- European sardines are also called pilchards.
+
+@ Capelin | 🐟 | oceans, polar | Iceland, Norway, Canada, Greenland, Russia | britannica
+- Capelin roll onto beaches in Newfoundland to spawn.
+- Capelin are food for whales, seabirds, and cod.
+- Capelin roe is sold as masago in sushi.
+- Capelin are small, silver fish.
+
+@ Pacific Bluefin Tuna | 🐟 | oceans | Japan, Mexico, United States, South Korea, Taiwan | noaa, natgeo
+- Pacific bluefin tuna cross the Pacific Ocean from Japan to California.
+- A Pacific bluefin tuna sold for about $3.1 million in Tokyo in 2019.
+- Pacific bluefin tuna can weigh over 450 kilograms.
+- Pacific bluefin tuna are warm-blooded.
+
+@ Humphead Parrotfish | 🐟 | oceans | Australia, Indonesia, Philippines, Maldives, Fiji | ausmus, britannica
+- Humphead parrotfish ram coral with their heads to break it.
+- Humphead parrotfish eat about 5 tons of coral a year each.
+- Humphead parrotfish sleep in groups.
+- Humphead parrotfish are the largest parrotfish.
+
+@ Yellow Tang | 🐟 | oceans | United States | britannica
+- Yellow tangs are bright yellow.
+- Yellow tangs have sharp spines on their tails.
+- Most yellow tangs in aquariums came from Hawaii.
+- Yellow tangs eat algae on reefs.
+
+@ Clown Triggerfish | 🐟 | oceans | Indonesia, Philippines, Australia, Maldives, Seychelles | britannica
+- Clown triggerfish have white spots on their bellies.
+- Clown triggerfish lock their spines in place.
+- Clown triggerfish have yellow lips.
+- Clown triggerfish are aggressive.
+
+@ Picasso Triggerfish | 🐟 | oceans | Hawaii, Australia, Seychelles, Maldives, Red Sea | britannica
+- Picasso triggerfish have patterns that look like abstract art.
+- Picasso triggerfish make grunting sounds.
+- Picasso triggerfish blow water to uncover prey.
+
+@ Copperband Butterflyfish | 🐟 | oceans | Indonesia, Philippines, Australia, Thailand | britannica
+- Copperband butterflyfish have long snouts.
+- Copperband butterflyfish have a fake eyespot near their tails.
+- Copperband butterflyfish eat aiptasia anemones.
+- Copperband butterflyfish have orange bands.
+
+@ Emperor Angelfish | 🐟 | oceans | Indonesia, Maldives, Philippines, Red Sea, Australia | britannica
+- Young emperor angelfish look completely different from adults.
+- Emperor angelfish have blue and yellow stripes as adults.
+- Emperor angelfish make clicking sounds.
+- Young emperor angelfish have blue and white rings.
+
+@ Queen Angelfish | 🐟 | oceans | Bahamas, Belize, Mexico, Brazil, United States | floridamus, britannica
+- Queen angelfish have a blue "crown" on their heads.
+- Queen angelfish eat sponges.
+- Young queen angelfish clean other fish.
+- Queen angelfish live on Caribbean reefs.
+
+@ Royal Gramma | 🐟 | oceans | Bahamas, Belize, Mexico, Venezuela | britannica
+- Royal grammas are purple in front and yellow in back.
+- Royal grammas swim upside down under ledges.
+- Royal grammas live on Caribbean reefs.
+- Royal grammas are popular aquarium fish.
+
+@ Banggai Cardinalfish | 🐟 | oceans | Indonesia | natgeo, britannica
+- Male Banggai cardinalfish carry eggs and babies in their mouths.
+- Banggai cardinalfish live only around Indonesia's Banggai Islands.
+- Banggai cardinalfish hide among sea urchin spines.
+- Banggai cardinalfish are endangered from the aquarium trade.
+
+@ Yellowhead Jawfish | 🐟 | oceans | Bahamas, Mexico, United States, Belize | floridamus, britannica
+- Male yellowhead jawfish carry eggs in their mouths.
+- Yellowhead jawfish live in burrows in sand.
+- Yellowhead jawfish hover above their burrows.
+- Yellowhead jawfish line their burrows with stones.
+
+@ Ribbon Eel | 🐟 | oceans | Indonesia, Philippines, Australia, Fiji, Maldives | britannica
+- Ribbon eels change color and sex as they age.
+- Young ribbon eels are black, males are blue, and females are yellow.
+- Ribbon eels have flared nostrils.
+- Ribbon eels poke out of holes in sand.
+
+@ Pygmy Seahorse | 🐟 | oceans | Indonesia, Philippines, Australia, Papua New Guinea | natgeo, britannica
+- Pygmy seahorses are smaller than 2 centimeters.
+- Pygmy seahorses match the color and bumps of sea fans.
+- Pygmy seahorses were discovered by accident in a sea fan collected for a museum.
+- Pygmy seahorses live their whole lives on one sea fan.
+
+@ Ornate Ghost Pipefish | 🐟 | oceans | Indonesia, Philippines, Maldives, Australia | britannica
+- Ornate ghost pipefish look like seahorse relatives.
+- Ornate ghost pipefish hide among sea lilies.
+- Female ornate ghost pipefish carry eggs in their fins.
+- Ornate ghost pipefish swim head down.
+
+@ Razorfish | 🐟 | oceans | Indonesia, Philippines, Australia, Maldives | britannica
+- Razorfish swim head down in groups.
+- Razorfish hide among sea urchin spines.
+- Razorfish have thin, flat bodies.
+- Razorfish are also called shrimpfish.
+
+@ Longhorn Cowfish | 🐟 | oceans | Indonesia, Philippines, Australia, Red Sea | britannica
+- Longhorn cowfish have horn-like spines on their heads.
+- Longhorn cowfish have box-shaped bodies.
+- Longhorn cowfish blow water to uncover prey.
+- Longhorn cowfish release toxin when stressed.
+
+@ Porcupinefish | 🐟 | oceans | Australia, Hawaii, Mexico, Brazil, Indonesia | britannica
+- Porcupinefish inflate into spiky balls.
+- Porcupinefish have spines that stand up when they inflate.
+- Porcupinefish crush snails with beak-like teeth.
+- Porcupinefish have big eyes for night hunting.
+
+@ Snake Eels | 🐟 | oceans | Indonesia, Philippines, Australia, United States, Mexico | britannica
+- Snake eels burrow into sand tail first.
+- Snake eels look like sea snakes.
+- Snake eels have pointed tails for digging.
+- Snake eels hunt at night.
+
+@ Sarcastic Fringehead | 🐟 | oceans | United States, Mexico | mbay, natgeo
+- Sarcastic fringeheads open their huge mouths to fight.
+- Fighting sarcastic fringeheads press their mouths together.
+- Sarcastic fringeheads live in shells and bottles.
+- Sarcastic fringeheads are aggressive.
+
+@ Lumpsucker | 🐟 | oceans, europe | Iceland, Norway, Canada, United Kingdom, Greenland | britannica
+- Lumpsuckers have suction cups on their bellies.
+- Lumpsucker roe is sold as cheap caviar.
+- Male lumpsuckers guard eggs.
+- Lumpsuckers are round and lumpy.
+
+@ Flashlight Fish | 🐟 | oceans | Bahamas, Mexico, Cayman Islands, Venezuela | britannica
+- Flashlight fish have glowing organs under their eyes.
+- Flashlight fish blink their lights on and off.
+- Flashlight fish get their light from bacteria.
+- Flashlight fish hunt at night.
+
+@ Pinecone Fish | 🐟 | oceans | Japan, Australia, Indonesia, Red Sea | britannica
+- Pinecone fish have armored scales.
+- Pinecone fish have glowing organs on their jaws.
+- Pinecone fish get their light from bacteria.
+- Pinecone fish live in caves.
+
+@ Neon Goby | 🐟 | oceans | United States, Bahamas, Belize, Mexico | floridamus, britannica
+- Neon gobies clean parasites off larger fish.
+- Neon gobies have bright blue stripes.
+- Neon gobies set up cleaning stations.
+- Neon gobies are tiny.
+
+@ Yellow Watchman Goby | 🐟 | oceans | Indonesia, Philippines, Australia, Japan | britannica
+- Yellow watchman gobies share burrows with pistol shrimp.
+- The goby watches for danger while the shrimp digs.
+- Yellow watchman gobies flick their tails to warn shrimp.
+- Yellow watchman gobies are yellow.
+
+@ Northern Clingfish | 🐟 | oceans | United States, Canada | britannica
+- Northern clingfish stick to rocks with suction cups.
+- Northern clingfish can hold up to about 150 times their own weight.
+- Northern clingfish inspired suction cup designs.
+- Northern clingfish live in tide pools.
+
+@ Atlantic Midshipman | 🐟 | oceans | United States, Mexico, Brazil | britannica
+- Atlantic midshipman have rows of glowing spots.
+- Atlantic midshipman are named for spots that resemble uniform buttons.
+- Atlantic midshipman bury in sand.
+- Atlantic midshipman hum.
+
+@ Plainfin Midshipman | 🐟 | oceans | United States, Canada | mbay, britannica
+- Male plainfin midshipman hum to attract females.
+- Plainfin midshipman humming has kept houseboat owners awake in California.
+- Plainfin midshipman have glowing spots.
+- Plainfin midshipman guard eggs.
+
+@ Oyster Toadfish | 🐟 | oceans | United States | noaa, britannica
+- Oyster toadfish make foghorn-like sounds.
+- Oyster toadfish have flown in space.
+- Oyster toadfish can survive in polluted water.
+- Oyster toadfish have warty skin.
+
+@ Marine Hatchetfish | 🐟 | oceans | United States, Japan, Australia, Brazil, South Africa | mbari, britannica
+- Marine hatchetfish have glowing bellies to hide their shadows.
+- Marine hatchetfish have tubular eyes.
+- Marine hatchetfish are shaped like hatchets.
+- Marine hatchetfish live in deep water.
+
+@ Black Swallower | 🐟 | oceans | United States, Brazil, Japan, South Africa | britannica
+- Black swallowers can swallow fish twice their length.
+- Black swallowers have stretchy stomachs.
+- Black swallowers sometimes die because their prey decomposes inside them.
+- Black swallowers live in deep water.
+
+@ Fangtooth | 🐟 | oceans | United States, Japan, Australia, South Africa | mbari, britannica
+- Fangtooths have the largest teeth for body size of any fish.
+- Fangtooths have sockets in the roofs of their mouths for their long teeth.
+- Fangtooths live at depths up to about 5,000 meters.
+- Fangtooths are small.
+
+@ Stoplight Loosejaw | 🐟 | oceans | United States, Japan, South Africa, Australia | mbari, britannica
+- Stoplight loosejaws make red light that most deep-sea animals can't see.
+- Stoplight loosejaws have no floor to their mouths.
+- Stoplight loosejaws use chlorophyll from food to see red light.
+- Stoplight loosejaws live in deep water.
+
+@ Lanternfishes | 🐟 | oceans | United States, Japan, Australia, South Africa, Brazil | mbari, britannica
+- Lanternfishes are among the most numerous vertebrates on Earth.
+- Lanternfishes rise to the surface at night to feed.
+- Lanternfishes have glowing spots.
+- Lanternfishes are food for whales, seals, and penguins.
+
+@ Tripod Fish | 🐟 | oceans | United States, Brazil, Japan | mbari, britannica
+- Tripod fish stand on the seafloor on stilt-like fins.
+- Tripod fish face into the current to catch prey.
+- Tripod fish live at depths up to about 4,700 meters.
+- Tripod fish have tiny eyes.
+
+@ Black Dragonfish | 🐟 | oceans | United States, Brazil, South Africa | britannica
+- Female black dragonfish have long chin barbels with glowing tips.
+- Baby black dragonfish have eyes on long stalks.
+- Male black dragonfish are much smaller than females.
+- Black dragonfish have fang-like teeth.
+
+@ Mariana Snailfish | 🐟 | oceans | Guam | natgeo, britannica
+- Mariana snailfish live deeper than almost any other fish, over 8,000 meters.
+- Mariana snailfish have soft, jelly-like bodies.
+- Mariana snailfish were described in 2017.
+- Mariana snailfish are top predators in the deep trench.
+
+@ Telescopefish | 🐟 | oceans | United States, Brazil, South Africa | britannica
+- Telescopefish have tubular eyes pointing forward.
+- Telescopefish can swallow large prey.
+- Telescopefish live in deep water.
+- Telescopefish have long tails.
+
+@ Oscar | 🐟 | south-america | Brazil, Peru, Colombia, Ecuador, Venezuela | britannica
+- Oscars recognize their owners.
+- Oscars have eyespots on their tails.
+- Oscars are popular aquarium fish.
+- Oscars live in the Amazon.
+
+@ Freshwater Angelfish | 🐟 | south-america | Brazil, Peru, Colombia, Ecuador, Venezuela | britannica
+- Freshwater angelfish have triangle-shaped bodies.
+- Freshwater angelfish live in the Amazon.
+- Freshwater angelfish pairs guard their eggs.
+- Freshwater angelfish are popular pets.
+
+@ Discus | 🐟 | south-america | Brazil, Peru, Colombia | britannica
+- Discus parents feed babies with mucus from their skin.
+- Discus are round and flat.
+- Discus live in the Amazon.
+- Discus are called "kings of the aquarium."
+
+@ Neon Tetra | 🐟 | south-america | Brazil, Peru, Colombia | britannica
+- Neon tetras have glowing blue and red stripes.
+- Neon tetras swim in schools.
+- Neon tetras live in blackwater streams.
+- Neon tetras are among the most popular aquarium fish.
+
+@ Cardinal Tetra | 🐟 | south-america | Brazil, Colombia, Venezuela | britannica
+- Cardinal tetras have a red stripe running the full length of their bodies.
+- Most cardinal tetras sold are wild-caught.
+- Cardinal tetras live in the Rio Negro.
+- Cardinal tetra fishing supports local communities.
+
+@ Zebrafish | 🐟 | asia | India, Bangladesh, Nepal, Pakistan | britannica
+- Zebrafish can regrow their hearts.
+- Zebrafish embryos are see-through.
+- Zebrafish are used in medical research.
+- Zebrafish share many genes with humans.
+
+@ Clown Loach | 🐟 | asia | Indonesia | britannica
+- Clown loaches have orange and black bands.
+- Clown loaches lie on their sides when resting.
+- Clown loaches make clicking sounds.
+- Clown loaches live in rivers of Borneo and Sumatra.
+
+@ Bristlenose Catfish | 🐟 | south-america | Brazil, Peru, Colombia, Venezuela | britannica
+- Male bristlenose catfish have bushy tentacles on their faces.
+- Bristlenose catfish eat algae.
+- Male bristlenose catfish guard eggs in caves.
+- Bristlenose catfish have armored bodies.
+
+@ Corydoras | 🐟 | south-america | Brazil, Peru, Colombia, Ecuador, Argentina | britannica
+- Corydoras catfish can breathe air through their guts.
+- Corydoras females hold eggs between their fins.
+- Corydoras catfish have armored plates.
+- Corydoras catfish dart to the surface for air.
+
+@ Candiru | 🐟 | south-america | Brazil, Peru, Colombia | britannica
+- Candirus are tiny catfish that feed on blood from fish gills.
+- Candirus are nearly transparent.
+- Stories of candirus swimming into humans are mostly myth.
+- Candirus live in the Amazon.
+
+@ Upside-down Catfish | 🐟 | africa | Congo, Cameroon, Central African Republic | britannica
+- Upside-down catfish swim upside down.
+- Upside-down catfish have dark bellies, unlike most fish.
+- Upside-down catfish feed at the water surface.
+- Upside-down catfish live in the Congo River.
+
+@ Wels Catfish | 🐟 | europe, asia | Germany, Spain, Hungary, Russia, Kazakhstan | britannica
+- Wels catfish can reach about 2.7 meters long.
+- Wels catfish in France have learned to catch pigeons on riverbanks.
+- Wels catfish have long whiskers.
+- Wels catfish are invasive in Spain.
+
+@ Channel Catfish | 🐟 | north-america | United States, Canada, Mexico | britannica
+- Channel catfish have taste buds all over their bodies.
+- Channel catfish are farmed in the United States.
+- Channel catfish have forked tails.
+- Channel catfish feed at night.
+
+@ Elephantnose Fish | 🐟 | africa | Nigeria, Congo, Cameroon, Benin | britannica
+- Elephantnose fish have very large brains for their size.
+- Elephantnose fish use electric fields to sense their surroundings.
+- Elephantnose fish have trunk-like chin extensions.
+- Elephantnose fish play with objects.
+
+@ Bichirs | 🐟 | africa | Nigeria, Congo, Senegal, Sudan, Uganda | britannica
+- Bichirs have lungs and breathe air.
+- Bichirs have rows of small fins along their backs.
+- Bichirs can crawl on land.
+- Bichirs are ancient fish.
+
+@ African Butterflyfish | 🐟 | africa | Nigeria, Cameroon, Congo | britannica
+- African butterflyfish have large fins like butterfly wings.
+- African butterflyfish can leap out of the water.
+- African butterflyfish feed at the surface.
+- African butterflyfish live in still waters.
+
+@ Northern Snakehead | 🐟 | asia, north-america | China, Korea, Russia, United States | usfws, britannica
+- Northern snakeheads can breathe air.
+- Northern snakeheads can survive out of water for days.
+- Northern snakeheads are invasive in the United States.
+- Northern snakehead parents guard their young.
+
+@ Largemouth Bass | 🐟 | north-america | United States, Canada, Mexico | britannica
+- Largemouth bass are the most popular sport fish in the United States.
+- Largemouth bass can swallow prey half their size.
+- Largemouth bass have been introduced around the world.
+- Largemouth bass ambush prey.
+
+@ Bluegill | 🐟 | north-america | United States, Canada | britannica
+- Bluegills have a black flap on their gills.
+- Bluegills nest in colonies.
+- Some male bluegills sneak into nests to fertilize eggs.
+- Bluegills are popular with young anglers.
+
+@ Yellow Perch | 🐟 | north-america | United States, Canada | britannica
+- Yellow perch have dark stripes.
+- Yellow perch lay eggs in long ribbons.
+- Yellow perch are common in the Great Lakes.
+- Yellow perch swim in schools.
+
+@ Walleye | 🐟 | north-america | United States, Canada | britannica
+- Walleyes have glassy eyes that help them see in dark water.
+- Walleyes feed at dawn and dusk.
+- Walleye is the state fish of Minnesota.
+- Walleyes are popular food fish.
+
+@ Brook Trout | 🐟 | north-america | United States, Canada | usfws, britannica
+- Brook trout are actually a type of char.
+- Brook trout live in cold, clean streams.
+- Brook trout have worm-like markings on their backs.
+
+@ Chinook Salmon | 🐟 | north-america, oceans | United States, Canada | noaa, britannica
+- Chinook salmon are the largest Pacific salmon.
+- Chinook salmon are also called king salmon.
+- Chinook salmon are key food for southern resident orcas.
+- Chinook salmon swim thousands of kilometers up the Yukon River.
+
+@ Coho Salmon | 🐟 | north-america, oceans | United States, Canada, Japan, Russia | noaa, britannica
+- Coho salmon are also called silver salmon.
+- Coho salmon turn red when spawning.
+- Coho salmon spend about a year in freshwater as young fish.
+- Coho salmon leap waterfalls.
+
+@ Brown Trout | 🐟 | europe, asia | United Kingdom, Ireland, Norway, Spain, Turkey | britannica
+- Brown trout have been introduced to every continent except Antarctica.
+- Sea-going brown trout are called sea trout.
+- Brown trout have red and black spots.
+- Brown trout are popular with fly fishermen.
+
+@ Grayling | 🐟 | europe | United Kingdom, Germany, Austria, Sweden, Finland | britannica
+- Graylings have tall, sail-like back fins.
+- Graylings smell like thyme.
+- Graylings live in clean, fast rivers.
+- Graylings are called "lady of the stream."
+
+@ Common Bream | 🐟 | europe | United Kingdom, Germany, Netherlands, Poland, Russia | britannica
+- Common bream have deep, flat bodies.
+- Common bream feed on the bottom.
+- Common bream swim in shoals.
+- Common bream are popular with anglers.
+
+@ Tench | 🐟 | europe | United Kingdom, Germany, France, Poland, Hungary | britannica
+- Tench are nicknamed "doctor fish" from a myth that their slime heals other fish.
+- Tench have small red eyes.
+- Tench live in still ponds.
+- Tench can survive in low-oxygen water.
+
+@ Koi | 🐟 | asia | Japan, China | britannica
+- Koi were bred from carp in Japan.
+- Koi can live over 50 years.
+- A koi named Hanako reportedly lived about 226 years.
+- Some koi sell for over a million dollars.
+
+@ Grass Carp | 🐟 | asia, north-america | China, Russia, United States | usfws, britannica
+- Grass carp eat lots of water plants.
+- Grass carp are used to control weeds.
+- Grass carp can eat up to their body weight in plants a day.
+- Grass carp are one of the most farmed fish in the world.
+
+@ Pacu | 🐟 | south-america | Brazil, Peru, Colombia, Venezuela, Bolivia | britannica
+- Pacus have human-like teeth.
+- Pacus are related to piranhas.
+- Pacus eat fruits and nuts that fall into water.
+- Pacus help spread tree seeds.
+
+@ Asian Arowana | 🐟 | asia | Indonesia, Malaysia, Thailand, Cambodia | britannica
+- Asian arowanas are among the most expensive aquarium fish in the world.
+- Asian arowanas are believed to bring luck.
+- Male Asian arowanas carry eggs in their mouths.
+- Asian arowanas are nicknamed "dragon fish."
+
+@ Payara | 🐟 | south-america | Venezuela, Brazil, Colombia, Peru, Bolivia | britannica
+- Payara have two long fangs on their lower jaws.
+- Payara have holes in their upper jaws for their fangs.
+- Payara are nicknamed "vampire fish."
+- Payara hunt piranhas.
+
+@ Goliath Tigerfish | 🐟 | africa | Congo, Tanzania | britannica
+- Goliath tigerfish have huge teeth.
+- Goliath tigerfish live in the Congo River.
+- Goliath tigerfish can weigh over 50 kilograms.
+- Goliath tigerfish hunt other fish.
+
+@ Somalian Cavefish | 🐟 | africa | Somalia | britannica
+- Somalian cavefish are blind.
+- Somalian cavefish are pink because they have no pigment.
+- Somalian cavefish have internal clocks that run on a cycle of about 47 hours.
+- Somalian cavefish live in underground water.
+
+@ Devils Hole Pupfish | 🐟 | north-america | United States | nps, usfws
+- Devils Hole pupfish live in a single water-filled cave in Nevada.
+- Devils Hole pupfish have one of the smallest ranges of any vertebrate.
+- Devils Hole pupfish numbers fell to 35 in 2013.
+- Devils Hole pupfish live in water at about 33°C.
+
+@ Mosquitofish | 🐟 | north-america | United States, Mexico | britannica
+- Mosquitofish eat mosquito larvae.
+- Mosquitofish were introduced around the world to control mosquitoes.
+- Mosquitofish give birth to live young.
+- Mosquitofish are invasive in many countries.
+
+@ Green Swordtail | 🐟 | north-america | Mexico, Guatemala, Honduras, Belize | britannica
+- Male green swordtails have sword-like tail extensions.
+- Female green swordtails prefer males with longer swords.
+- Green swordtails give birth to live young.
+- Green swordtails are popular aquarium fish.
+
+@ Turquoise Killifish | 🐟 | africa | Zimbabwe, Mozambique | britannica
+- Turquoise killifish live only a few months.
+- Turquoise killifish live in temporary ponds.
+- Turquoise killifish eggs survive dry seasons buried in mud.
+- Turquoise killifish are studied to understand aging.
+
+@ Mummichog | 🐟 | north-america | United States, Canada | britannica
+- Mummichogs were the first fish in space.
+- Mummichogs can survive in polluted water.
+- Mummichogs live in salt marshes.
+- Mummichogs can survive out of water for hours.
+
+@ Burbot | 🐟 | north-america, europe, asia | Canada, United States, Finland, Russia, Sweden | britannica
+- Burbot are the only freshwater cod.
+- Burbot spawn under ice in winter.
+- Burbot twist around each other in balls when spawning.
+- Burbot have a single whisker on their chins.
+
+@ Polar Cod | 🐟 | polar, oceans | Russia, Canada, Greenland, Norway | britannica
+- Polar cod have antifreeze in their blood.
+- Polar cod live under sea ice.
+- Polar cod are key food for seals and whales.
+
+@ Antarctic Toothfish | 🐟 | polar, oceans | Antarctica | antarctica, britannica
+- Antarctic toothfish have antifreeze proteins in their blood.
+- Antarctic toothfish can reach about 2 meters long.
+- Antarctic toothfish are sold as "Chilean sea bass," along with Patagonian toothfish.
+- Antarctic toothfish are hunted by Weddell seals.

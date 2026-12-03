@@ -6094,3 +6094,515 @@
 🐸 False Tomato Frog: False tomato frogs puff up when threatened.
 🐸 False Tomato Frog: False tomato frogs release sticky secretions.
 🐸 False Tomato Frog: False tomato frogs live in Madagascar's rainforests.
+🦈 Blue Shark: Blue sharks migrate across entire oceans, following currents in a huge loop around the Atlantic.
+🦈 Blue Shark: Blue sharks have long, slender bodies and bright blue backs.
+🦈 Blue Shark: A female blue shark can give birth to over 100 pups at once.
+🦈 Blue Shark: Blue sharks are one of the most heavily fished sharks in the world.
+🦈 Oceanic Whitetip Shark: Oceanic whitetip sharks have long, rounded fins with white tips.
+🦈 Oceanic Whitetip Shark: Oceanic whitetip sharks were once among the most common large animals on Earth.
+🦈 Oceanic Whitetip Shark: Oceanic whitetip numbers have dropped sharply because their fins are valuable.
+🦈 Oceanic Whitetip Shark: Oceanic whitetips often follow pilot whales to find food.
+🦈 Basking Shark: Basking sharks are the second-largest fish in the world, reaching about 10 meters.
+🦈 Basking Shark: Basking sharks filter plankton through their huge open mouths.
+🦈 Basking Shark: A basking shark can filter about 2,000 tons of water an hour.
+🦈 Basking Shark: Basking sharks gather off Scotland, Ireland, and Cornwall in summer.
+🦈 Goblin Shark: Goblin sharks can shoot their jaws forward to catch prey.
+🦈 Goblin Shark: Goblin sharks have long, flat snouts covered in sensors.
+🦈 Goblin Shark: Goblin sharks have pinkish skin because blood vessels show through.
+🦈 Goblin Shark: Goblin sharks belong to a family that's about 125 million years old.
+🦈 Frilled Shark: Frilled sharks have about 300 needle-like teeth in rows of three-pointed teeth.
+🦈 Frilled Shark: Frilled sharks have frilly gill slits.
+🦈 Frilled Shark: Frilled sharks may be pregnant for over three years, the longest known for any animal.
+🦈 Frilled Shark: Frilled sharks look like eels and may lunge at prey like snakes.
+🦈 Thresher Shark: Thresher sharks have tails as long as their bodies.
+🦈 Thresher Shark: Thresher sharks slap their tails like whips to stun fish.
+🦈 Thresher Shark: Divers in the Philippines watch thresher sharks at cleaning stations.
+🦈 Thresher Shark: Thresher sharks can leap completely out of the water.
+🦈 Lemon Shark: Lemon sharks have yellowish skin that blends with sandy seafloors.
+🦈 Lemon Shark: Lemon sharks return to the place they were born to give birth.
+🦈 Lemon Shark: Young lemon sharks live in mangroves for protection.
+🦈 Lemon Shark: Lemon sharks can rest on the seafloor while still breathing.
+🦈 Blacktip Reef Shark: Blacktip reef sharks have black tips on their fins.
+🦈 Blacktip Reef Shark: Blacktip reef sharks swim in very shallow water, sometimes with fins sticking out.
+🦈 Blacktip Reef Shark: Blacktip reef sharks are common on coral reefs of the Indian and Pacific oceans.
+🦈 Blacktip Reef Shark: Blacktip reef sharks are shy and rarely dangerous.
+🦈 Whitetip Reef Shark: Whitetip reef sharks rest in caves during the day.
+🦈 Whitetip Reef Shark: Whitetip reef sharks hunt in groups at night.
+🦈 Whitetip Reef Shark: Whitetip reef sharks can push into narrow cracks in reefs to catch fish.
+🦈 Whitetip Reef Shark: Whitetip reef sharks can breathe while resting on the seafloor.
+🦈 Nurse Shark: Nurse sharks suck prey out of holes with strong suction.
+🦈 Nurse Shark: Nurse sharks rest in piles on the seafloor during the day.
+🦈 Nurse Shark: Nurse sharks have whisker-like barbels near their mouths.
+🦈 Nurse Shark: Nurse sharks are generally gentle but can bite if bothered.
+🦈 Tawny Nurse Shark: Tawny nurse sharks suck in octopus and fish.
+🦈 Tawny Nurse Shark: Tawny nurse sharks rest in caves during the day.
+🦈 Tawny Nurse Shark: Tawny nurse sharks live on reefs of the Indian and Pacific oceans.
+🦈 Tawny Nurse Shark: Tawny nurse sharks are brown and slow-moving.
+🦈 Epaulette Shark: Epaulette sharks can "walk" on their fins across reefs and between tide pools.
+🦈 Epaulette Shark: Epaulette sharks can survive with very little oxygen for hours.
+🦈 Epaulette Shark: Epaulette sharks have big black spots on their sides that look like eyes.
+🦈 Epaulette Shark: Epaulette sharks live on Australia's Great Barrier Reef.
+🦈 Port Jackson Shark: Port Jackson sharks have spiral-shaped egg cases.
+🦈 Port Jackson Shark: Port Jackson sharks crush sea urchins with flat teeth.
+🦈 Port Jackson Shark: Port Jackson sharks have a spine in front of each back fin.
+🦈 Wobbegong: Wobbegongs have frilly lobes around their mouths that look like seaweed.
+🦈 Wobbegong: Wobbegongs lie flat on the seafloor and ambush fish.
+🦈 Wobbegong: Wobbegongs can bite and hold on very tightly.
+🦈 Wobbegong: Wobbegongs are carpet sharks.
+🦈 Bonnethead: Bonnetheads are the only sharks known to eat and digest lots of seagrass.
+🦈 Bonnethead: Bonnetheads have shovel-shaped heads.
+🦈 Bonnethead: Bonnetheads are the smallest hammerhead sharks.
+🦈 Bonnethead: A female bonnethead in a zoo gave birth without a male.
+🦈 Scalloped Hammerhead: Scalloped hammerheads gather in schools of hundreds near the Galápagos and Cocos Island.
+🦈 Scalloped Hammerhead: Scalloped hammerheads have notched edges on their heads.
+🦈 Scalloped Hammerhead: Scalloped hammerheads are critically endangered.
+🦈 Scalloped Hammerhead: Scalloped hammerheads dive deep at night to hunt squid.
+🦈 Pacific Sleeper Shark: Pacific sleeper sharks can reach about 7 meters long.
+🦈 Pacific Sleeper Shark: Pacific sleeper sharks have eaten giant squid.
+🦈 Pacific Sleeper Shark: Pacific sleeper sharks swim very slowly.
+🦈 Pacific Sleeper Shark: Pacific sleeper sharks live in cold, deep waters of the North Pacific.
+🦈 Spiny Dogfish: Spiny dogfish have pregnancies lasting about two years.
+🦈 Spiny Dogfish: Spiny dogfish have venomous spines in front of their back fins.
+🦈 Spiny Dogfish: Spiny dogfish swim in huge schools.
+🦈 Spiny Dogfish: Spiny dogfish are commonly used in British fish and chips under names like "rock salmon."
+🦈 Small-spotted Catshark: Small-spotted catsharks lay egg cases called mermaid's purses.
+🦈 Small-spotted Catshark: Small-spotted catsharks are common around Britain.
+🦈 Small-spotted Catshark: Small-spotted catsharks have cat-like eyes.
+🦈 Small-spotted Catshark: Small-spotted catsharks have rough skin once used as sandpaper.
+🦈 Swell Shark: Swell sharks swallow water to puff up and wedge themselves into rock cracks.
+🦈 Swell Shark: Swell sharks glow green under blue light.
+🦈 Swell Shark: Swell sharks lay egg cases with tendrils.
+🦈 Swell Shark: Swell sharks live in kelp forests of California.
+🦈 Bramble Shark: Bramble sharks are covered in thorn-like spikes.
+🦈 Bramble Shark: Bramble sharks live in deep water.
+🦈 Bramble Shark: Bramble sharks are rarely seen.
+🦈 Bramble Shark: Bramble sharks eat smaller sharks and fish.
+🦈 Leopard Shark: Leopard sharks gather in warm shallow waters off La Jolla, California.
+🦈 Leopard Shark: Leopard sharks have dark saddles and spots.
+🦈 Leopard Shark: Leopard sharks dig clams from mud.
+🦈 Leopard Shark: Leopard sharks are harmless to people.
+🦈 Pyjama Shark: Pyjama sharks have stripes like pajamas.
+🦈 Pyjama Shark: Pyjama sharks curl up and cover their eyes with their tails when caught.
+🦈 Pyjama Shark: Pyjama sharks live off South Africa.
+🦈 Pyjama Shark: Pyjama sharks hunt octopus.
+🦈 Sand Tiger Shark: Sand tiger shark embryos eat their siblings in the womb.
+🦈 Sand Tiger Shark: Sand tiger sharks gulp air to float in the water.
+🦈 Sand Tiger Shark: Sand tiger sharks have jagged teeth sticking out of their mouths.
+🦈 Sand Tiger Shark: Sand tiger sharks are popular in aquariums.
+🐟 Spotted Eagle Ray: Spotted eagle rays have white spots on dark backs.
+🐟 Spotted Eagle Ray: Spotted eagle rays leap out of the water.
+🐟 Spotted Eagle Ray: Spotted eagle rays crush clams with plate-like teeth.
+🐟 Spotted Eagle Ray: Spotted eagle rays have long tails with venomous spines.
+🐟 Reef Manta Ray: Reef manta rays have some of the largest brains of any fish.
+🐟 Reef Manta Ray: Reef manta rays visit cleaning stations on reefs.
+🐟 Reef Manta Ray: Reef manta rays are identified by unique belly spots.
+🐟 Reef Manta Ray: Reef manta rays can reach about 5 meters wide.
+🐟 Spinetail Devil Ray: Devil rays leap high out of the water and slap down.
+🐟 Spinetail Devil Ray: Devil rays gather in huge schools in the Gulf of California.
+🐟 Spinetail Devil Ray: Devil rays have horn-like fins on their heads.
+🐟 Spinetail Devil Ray: Devil rays filter plankton.
+🐟 Pacific Electric Ray: Pacific electric rays can produce about 45 volts.
+🐟 Pacific Electric Ray: Pacific electric rays stun fish with electric shocks.
+🐟 Pacific Electric Ray: Pacific electric rays have round bodies.
+🐟 Pacific Electric Ray: Pacific electric rays hide in sand.
+🐟 Bowmouth Guitarfish: Bowmouth guitarfish have rows of thorns on their heads.
+🐟 Bowmouth Guitarfish: Bowmouth guitarfish are critically endangered.
+🐟 Bowmouth Guitarfish: Bowmouth guitarfish look part shark and part ray.
+🐟 Bowmouth Guitarfish: Bowmouth guitarfish crush crabs with ridged teeth.
+🐟 Spotted Ratfish: Spotted ratfish are related to sharks.
+🐟 Spotted Ratfish: Spotted ratfish have big green eyes.
+🐟 Spotted Ratfish: Spotted ratfish have rat-like tails.
+🐟 Spotted Ratfish: Spotted ratfish glide using large fins.
+🐟 Atlantic Mackerel: Atlantic mackerel have no swim bladders and must keep swimming.
+🐟 Atlantic Mackerel: Atlantic mackerel have wavy stripes on their backs.
+🐟 Atlantic Mackerel: Atlantic mackerel swim in huge schools.
+🐟 Atlantic Mackerel: Atlantic mackerel are oily and rich in omega-3 fats.
+🐟 Yellowfin Tuna: Yellowfin tuna have bright yellow fins.
+🐟 Yellowfin Tuna: Yellowfin tuna can swim at up to about 75 kilometers per hour.
+🐟 Yellowfin Tuna: Yellowfin tuna often swim with dolphins.
+🐟 Yellowfin Tuna: Yellowfin tuna can reach over 180 kilograms.
+🐟 Skipjack Tuna: Skipjack tuna is the most commonly canned tuna.
+🐟 Skipjack Tuna: Skipjack tuna have stripes on their bellies.
+🐟 Skipjack Tuna: Skipjack tuna are dried and smoked to make katsuobushi in Japan.
+🐟 Skipjack Tuna: Skipjack tuna grow and reproduce quickly.
+🐟 Wahoo: Wahoo can swim at about 80 kilometers per hour.
+🐟 Wahoo: Wahoo have razor-sharp teeth.
+🐟 Wahoo: Wahoo have blue stripes on their sides.
+🐟 Wahoo: Wahoo are prized by sport fishermen.
+🐟 Mahi-mahi: Mahi-mahi means "strong-strong" in Hawaiian.
+🐟 Mahi-mahi: Male mahi-mahi have tall, square foreheads.
+🐟 Mahi-mahi: Mahi-mahi change colors quickly when caught.
+🐟 Mahi-mahi: Mahi-mahi grow fast, sometimes gaining several kilograms a month.
+🐟 Atlantic Blue Marlin: Blue marlin can weigh over 800 kilograms.
+🐟 Atlantic Blue Marlin: Blue marlin slash at schools of fish with their bills.
+🐟 Atlantic Blue Marlin: Female blue marlin are much larger than males.
+🐟 Atlantic Blue Marlin: A blue marlin was the fish in Ernest Hemingway's "The Old Man and the Sea."
+🐟 Opah: The opah was the first fish found to keep its whole body warm.
+🐟 Opah: Opah warm their blood using heat from their swimming muscles.
+🐟 Opah: Opah are round and silver with red fins.
+🐟 Opah: Opah are also called moonfish.
+🐟 Giant Trevally: Giant trevally leap out of the water to catch seabirds.
+🐟 Giant Trevally: Giant trevally can reach over 1.5 meters long.
+🐟 Giant Trevally: Giant trevally hunt in groups.
+🐟 Giant Trevally: Giant trevally are prized by fly fishermen.
+🐟 Great Barracuda: Great barracudas can swim at about 58 kilometers per hour.
+🐟 Great Barracuda: Great barracudas are attracted to shiny objects.
+🐟 Great Barracuda: Great barracudas have fang-like teeth.
+🐟 Great Barracuda: Large barracudas can carry ciguatera toxin.
+🐟 Atlantic Tarpon: Atlantic tarpon gulp air at the surface.
+🐟 Atlantic Tarpon: Atlantic tarpon have huge silver scales.
+🐟 Atlantic Tarpon: Atlantic tarpon leap out of the water when hooked.
+🐟 Atlantic Tarpon: Atlantic tarpon can live over 50 years.
+🐟 Bonefish: Bonefish feed in shallow flats with their tails sticking out of the water.
+🐟 Bonefish: Bonefish are nicknamed "gray ghosts."
+🐟 Bonefish: Bonefish are prized by fly fishermen.
+🐟 Bonefish: Bonefish have many small bones.
+🐟 Atlantic Halibut: Atlantic halibut are the largest flatfish, reaching over 2.5 meters.
+🐟 Atlantic Halibut: Young halibut swim upright, then one eye moves to the other side.
+🐟 Atlantic Halibut: Atlantic halibut can live over 50 years.
+🐟 Atlantic Halibut: Atlantic halibut are endangered from overfishing.
+🐟 European Plaice: European plaice have orange spots.
+🐟 European Plaice: European plaice lie on their left side.
+🐟 European Plaice: European plaice are common in British fish and chips.
+🐟 European Plaice: European plaice bury themselves in sand.
+🐟 Peacock Flounder: Peacock flounders have blue rings on their bodies.
+🐟 Peacock Flounder: Peacock flounders can change color in seconds.
+🐟 Peacock Flounder: Peacock flounders have eyes that move independently.
+🐟 Peacock Flounder: Peacock flounders hide in sand.
+🐟 Common Sole: Common sole is also called Dover sole.
+🐟 Common Sole: Common sole feed at night.
+🐟 Common Sole: Common soles have both eyes on their right side.
+🐟 Common Sole: Common sole is a famous dish in French cooking.
+🐟 American Shad: American shad swim up rivers to spawn.
+🐟 American Shad: American shad can hear ultrasound, which helps them avoid dolphins.
+🐟 American Shad: American shad were an important food for early Americans.
+🐟 American Shad: American shad are bony fish.
+🐟 European Anchovy: European anchovies are small, silvery fish.
+🐟 European Anchovy: European anchovies swim in huge schools.
+🐟 European Anchovy: European anchovies are salted and packed in oil.
+🐟 European Anchovy: European anchovies are fished in the Black Sea and Mediterranean.
+🐟 European Sardine: European sardines are named after Sardinia.
+🐟 European Sardine: European sardines swim in huge schools.
+🐟 European Sardine: European sardines are grilled at festivals in Lisbon.
+🐟 European Sardine: European sardines are also called pilchards.
+🐟 Capelin: Capelin roll onto beaches in Newfoundland to spawn.
+🐟 Capelin: Capelin are food for whales, seabirds, and cod.
+🐟 Capelin: Capelin roe is sold as masago in sushi.
+🐟 Capelin: Capelin are small, silver fish.
+🐟 Pacific Bluefin Tuna: Pacific bluefin tuna cross the Pacific Ocean from Japan to California.
+🐟 Pacific Bluefin Tuna: A Pacific bluefin tuna sold for about $3.1 million in Tokyo in 2019.
+🐟 Pacific Bluefin Tuna: Pacific bluefin tuna can weigh over 450 kilograms.
+🐟 Pacific Bluefin Tuna: Pacific bluefin tuna are warm-blooded.
+🐟 Humphead Parrotfish: Humphead parrotfish ram coral with their heads to break it.
+🐟 Humphead Parrotfish: Humphead parrotfish eat about 5 tons of coral a year each.
+🐟 Humphead Parrotfish: Humphead parrotfish sleep in groups.
+🐟 Humphead Parrotfish: Humphead parrotfish are the largest parrotfish.
+🐟 Yellow Tang: Yellow tangs are bright yellow.
+🐟 Yellow Tang: Yellow tangs have sharp spines on their tails.
+🐟 Yellow Tang: Most yellow tangs in aquariums came from Hawaii.
+🐟 Yellow Tang: Yellow tangs eat algae on reefs.
+🐟 Clown Triggerfish: Clown triggerfish have white spots on their bellies.
+🐟 Clown Triggerfish: Clown triggerfish lock their spines in place.
+🐟 Clown Triggerfish: Clown triggerfish have yellow lips.
+🐟 Clown Triggerfish: Clown triggerfish are aggressive.
+🐟 Picasso Triggerfish: Picasso triggerfish have patterns that look like abstract art.
+🐟 Picasso Triggerfish: Picasso triggerfish make grunting sounds.
+🐟 Picasso Triggerfish: Picasso triggerfish blow water to uncover prey.
+🐟 Copperband Butterflyfish: Copperband butterflyfish have long snouts.
+🐟 Copperband Butterflyfish: Copperband butterflyfish have a fake eyespot near their tails.
+🐟 Copperband Butterflyfish: Copperband butterflyfish eat aiptasia anemones.
+🐟 Copperband Butterflyfish: Copperband butterflyfish have orange bands.
+🐟 Emperor Angelfish: Young emperor angelfish look completely different from adults.
+🐟 Emperor Angelfish: Emperor angelfish have blue and yellow stripes as adults.
+🐟 Emperor Angelfish: Emperor angelfish make clicking sounds.
+🐟 Emperor Angelfish: Young emperor angelfish have blue and white rings.
+🐟 Queen Angelfish: Queen angelfish have a blue "crown" on their heads.
+🐟 Queen Angelfish: Queen angelfish eat sponges.
+🐟 Queen Angelfish: Young queen angelfish clean other fish.
+🐟 Queen Angelfish: Queen angelfish live on Caribbean reefs.
+🐟 Royal Gramma: Royal grammas are purple in front and yellow in back.
+🐟 Royal Gramma: Royal grammas swim upside down under ledges.
+🐟 Royal Gramma: Royal grammas live on Caribbean reefs.
+🐟 Royal Gramma: Royal grammas are popular aquarium fish.
+🐟 Banggai Cardinalfish: Male Banggai cardinalfish carry eggs and babies in their mouths.
+🐟 Banggai Cardinalfish: Banggai cardinalfish live only around Indonesia's Banggai Islands.
+🐟 Banggai Cardinalfish: Banggai cardinalfish hide among sea urchin spines.
+🐟 Banggai Cardinalfish: Banggai cardinalfish are endangered from the aquarium trade.
+🐟 Yellowhead Jawfish: Male yellowhead jawfish carry eggs in their mouths.
+🐟 Yellowhead Jawfish: Yellowhead jawfish live in burrows in sand.
+🐟 Yellowhead Jawfish: Yellowhead jawfish hover above their burrows.
+🐟 Yellowhead Jawfish: Yellowhead jawfish line their burrows with stones.
+🐟 Ribbon Eel: Ribbon eels change color and sex as they age.
+🐟 Ribbon Eel: Young ribbon eels are black, males are blue, and females are yellow.
+🐟 Ribbon Eel: Ribbon eels have flared nostrils.
+🐟 Ribbon Eel: Ribbon eels poke out of holes in sand.
+🐟 Pygmy Seahorse: Pygmy seahorses are smaller than 2 centimeters.
+🐟 Pygmy Seahorse: Pygmy seahorses match the color and bumps of sea fans.
+🐟 Pygmy Seahorse: Pygmy seahorses were discovered by accident in a sea fan collected for a museum.
+🐟 Pygmy Seahorse: Pygmy seahorses live their whole lives on one sea fan.
+🐟 Ornate Ghost Pipefish: Ornate ghost pipefish look like seahorse relatives.
+🐟 Ornate Ghost Pipefish: Ornate ghost pipefish hide among sea lilies.
+🐟 Ornate Ghost Pipefish: Female ornate ghost pipefish carry eggs in their fins.
+🐟 Ornate Ghost Pipefish: Ornate ghost pipefish swim head down.
+🐟 Razorfish: Razorfish swim head down in groups.
+🐟 Razorfish: Razorfish hide among sea urchin spines.
+🐟 Razorfish: Razorfish have thin, flat bodies.
+🐟 Razorfish: Razorfish are also called shrimpfish.
+🐟 Longhorn Cowfish: Longhorn cowfish have horn-like spines on their heads.
+🐟 Longhorn Cowfish: Longhorn cowfish have box-shaped bodies.
+🐟 Longhorn Cowfish: Longhorn cowfish blow water to uncover prey.
+🐟 Longhorn Cowfish: Longhorn cowfish release toxin when stressed.
+🐟 Porcupinefish: Porcupinefish inflate into spiky balls.
+🐟 Porcupinefish: Porcupinefish have spines that stand up when they inflate.
+🐟 Porcupinefish: Porcupinefish crush snails with beak-like teeth.
+🐟 Porcupinefish: Porcupinefish have big eyes for night hunting.
+🐟 Snake Eels: Snake eels burrow into sand tail first.
+🐟 Snake Eels: Snake eels look like sea snakes.
+🐟 Snake Eels: Snake eels have pointed tails for digging.
+🐟 Snake Eels: Snake eels hunt at night.
+🐟 Sarcastic Fringehead: Sarcastic fringeheads open their huge mouths to fight.
+🐟 Sarcastic Fringehead: Fighting sarcastic fringeheads press their mouths together.
+🐟 Sarcastic Fringehead: Sarcastic fringeheads live in shells and bottles.
+🐟 Sarcastic Fringehead: Sarcastic fringeheads are aggressive.
+🐟 Lumpsucker: Lumpsuckers have suction cups on their bellies.
+🐟 Lumpsucker: Lumpsucker roe is sold as cheap caviar.
+🐟 Lumpsucker: Male lumpsuckers guard eggs.
+🐟 Lumpsucker: Lumpsuckers are round and lumpy.
+🐟 Flashlight Fish: Flashlight fish have glowing organs under their eyes.
+🐟 Flashlight Fish: Flashlight fish blink their lights on and off.
+🐟 Flashlight Fish: Flashlight fish get their light from bacteria.
+🐟 Flashlight Fish: Flashlight fish hunt at night.
+🐟 Pinecone Fish: Pinecone fish have armored scales.
+🐟 Pinecone Fish: Pinecone fish have glowing organs on their jaws.
+🐟 Pinecone Fish: Pinecone fish get their light from bacteria.
+🐟 Pinecone Fish: Pinecone fish live in caves.
+🐟 Neon Goby: Neon gobies clean parasites off larger fish.
+🐟 Neon Goby: Neon gobies have bright blue stripes.
+🐟 Neon Goby: Neon gobies set up cleaning stations.
+🐟 Neon Goby: Neon gobies are tiny.
+🐟 Yellow Watchman Goby: Yellow watchman gobies share burrows with pistol shrimp.
+🐟 Yellow Watchman Goby: The goby watches for danger while the shrimp digs.
+🐟 Yellow Watchman Goby: Yellow watchman gobies flick their tails to warn shrimp.
+🐟 Yellow Watchman Goby: Yellow watchman gobies are yellow.
+🐟 Northern Clingfish: Northern clingfish stick to rocks with suction cups.
+🐟 Northern Clingfish: Northern clingfish can hold up to about 150 times their own weight.
+🐟 Northern Clingfish: Northern clingfish inspired suction cup designs.
+🐟 Northern Clingfish: Northern clingfish live in tide pools.
+🐟 Atlantic Midshipman: Atlantic midshipman have rows of glowing spots.
+🐟 Atlantic Midshipman: Atlantic midshipman are named for spots that resemble uniform buttons.
+🐟 Atlantic Midshipman: Atlantic midshipman bury in sand.
+🐟 Atlantic Midshipman: Atlantic midshipman hum.
+🐟 Plainfin Midshipman: Male plainfin midshipman hum to attract females.
+🐟 Plainfin Midshipman: Plainfin midshipman humming has kept houseboat owners awake in California.
+🐟 Plainfin Midshipman: Plainfin midshipman have glowing spots.
+🐟 Plainfin Midshipman: Plainfin midshipman guard eggs.
+🐟 Oyster Toadfish: Oyster toadfish make foghorn-like sounds.
+🐟 Oyster Toadfish: Oyster toadfish have flown in space.
+🐟 Oyster Toadfish: Oyster toadfish can survive in polluted water.
+🐟 Oyster Toadfish: Oyster toadfish have warty skin.
+🐟 Marine Hatchetfish: Marine hatchetfish have glowing bellies to hide their shadows.
+🐟 Marine Hatchetfish: Marine hatchetfish have tubular eyes.
+🐟 Marine Hatchetfish: Marine hatchetfish are shaped like hatchets.
+🐟 Marine Hatchetfish: Marine hatchetfish live in deep water.
+🐟 Black Swallower: Black swallowers can swallow fish twice their length.
+🐟 Black Swallower: Black swallowers have stretchy stomachs.
+🐟 Black Swallower: Black swallowers sometimes die because their prey decomposes inside them.
+🐟 Black Swallower: Black swallowers live in deep water.
+🐟 Fangtooth: Fangtooths have the largest teeth for body size of any fish.
+🐟 Fangtooth: Fangtooths have sockets in the roofs of their mouths for their long teeth.
+🐟 Fangtooth: Fangtooths live at depths up to about 5,000 meters.
+🐟 Fangtooth: Fangtooths are small.
+🐟 Stoplight Loosejaw: Stoplight loosejaws make red light that most deep-sea animals can't see.
+🐟 Stoplight Loosejaw: Stoplight loosejaws have no floor to their mouths.
+🐟 Stoplight Loosejaw: Stoplight loosejaws use chlorophyll from food to see red light.
+🐟 Stoplight Loosejaw: Stoplight loosejaws live in deep water.
+🐟 Lanternfishes: Lanternfishes are among the most numerous vertebrates on Earth.
+🐟 Lanternfishes: Lanternfishes rise to the surface at night to feed.
+🐟 Lanternfishes: Lanternfishes have glowing spots.
+🐟 Lanternfishes: Lanternfishes are food for whales, seals, and penguins.
+🐟 Tripod Fish: Tripod fish stand on the seafloor on stilt-like fins.
+🐟 Tripod Fish: Tripod fish face into the current to catch prey.
+🐟 Tripod Fish: Tripod fish live at depths up to about 4,700 meters.
+🐟 Tripod Fish: Tripod fish have tiny eyes.
+🐟 Black Dragonfish: Female black dragonfish have long chin barbels with glowing tips.
+🐟 Black Dragonfish: Baby black dragonfish have eyes on long stalks.
+🐟 Black Dragonfish: Male black dragonfish are much smaller than females.
+🐟 Black Dragonfish: Black dragonfish have fang-like teeth.
+🐟 Mariana Snailfish: Mariana snailfish live deeper than almost any other fish, over 8,000 meters.
+🐟 Mariana Snailfish: Mariana snailfish have soft, jelly-like bodies.
+🐟 Mariana Snailfish: Mariana snailfish were described in 2017.
+🐟 Mariana Snailfish: Mariana snailfish are top predators in the deep trench.
+🐟 Telescopefish: Telescopefish have tubular eyes pointing forward.
+🐟 Telescopefish: Telescopefish can swallow large prey.
+🐟 Telescopefish: Telescopefish live in deep water.
+🐟 Telescopefish: Telescopefish have long tails.
+🐟 Oscar: Oscars recognize their owners.
+🐟 Oscar: Oscars have eyespots on their tails.
+🐟 Oscar: Oscars are popular aquarium fish.
+🐟 Oscar: Oscars live in the Amazon.
+🐟 Freshwater Angelfish: Freshwater angelfish have triangle-shaped bodies.
+🐟 Freshwater Angelfish: Freshwater angelfish live in the Amazon.
+🐟 Freshwater Angelfish: Freshwater angelfish pairs guard their eggs.
+🐟 Freshwater Angelfish: Freshwater angelfish are popular pets.
+🐟 Discus: Discus parents feed babies with mucus from their skin.
+🐟 Discus: Discus are round and flat.
+🐟 Discus: Discus live in the Amazon.
+🐟 Discus: Discus are called "kings of the aquarium."
+🐟 Neon Tetra: Neon tetras have glowing blue and red stripes.
+🐟 Neon Tetra: Neon tetras swim in schools.
+🐟 Neon Tetra: Neon tetras live in blackwater streams.
+🐟 Neon Tetra: Neon tetras are among the most popular aquarium fish.
+🐟 Cardinal Tetra: Cardinal tetras have a red stripe running the full length of their bodies.
+🐟 Cardinal Tetra: Most cardinal tetras sold are wild-caught.
+🐟 Cardinal Tetra: Cardinal tetras live in the Rio Negro.
+🐟 Cardinal Tetra: Cardinal tetra fishing supports local communities.
+🐟 Zebrafish: Zebrafish can regrow their hearts.
+🐟 Zebrafish: Zebrafish embryos are see-through.
+🐟 Zebrafish: Zebrafish are used in medical research.
+🐟 Zebrafish: Zebrafish share many genes with humans.
+🐟 Clown Loach: Clown loaches have orange and black bands.
+🐟 Clown Loach: Clown loaches lie on their sides when resting.
+🐟 Clown Loach: Clown loaches make clicking sounds.
+🐟 Clown Loach: Clown loaches live in rivers of Borneo and Sumatra.
+🐟 Bristlenose Catfish: Male bristlenose catfish have bushy tentacles on their faces.
+🐟 Bristlenose Catfish: Bristlenose catfish eat algae.
+🐟 Bristlenose Catfish: Male bristlenose catfish guard eggs in caves.
+🐟 Bristlenose Catfish: Bristlenose catfish have armored bodies.
+🐟 Corydoras: Corydoras catfish can breathe air through their guts.
+🐟 Corydoras: Corydoras females hold eggs between their fins.
+🐟 Corydoras: Corydoras catfish have armored plates.
+🐟 Corydoras: Corydoras catfish dart to the surface for air.
+🐟 Candiru: Candirus are tiny catfish that feed on blood from fish gills.
+🐟 Candiru: Candirus are nearly transparent.
+🐟 Candiru: Stories of candirus swimming into humans are mostly myth.
+🐟 Candiru: Candirus live in the Amazon.
+🐟 Upside-down Catfish: Upside-down catfish swim upside down.
+🐟 Upside-down Catfish: Upside-down catfish have dark bellies, unlike most fish.
+🐟 Upside-down Catfish: Upside-down catfish feed at the water surface.
+🐟 Upside-down Catfish: Upside-down catfish live in the Congo River.
+🐟 Wels Catfish: Wels catfish can reach about 2.7 meters long.
+🐟 Wels Catfish: Wels catfish in France have learned to catch pigeons on riverbanks.
+🐟 Wels Catfish: Wels catfish have long whiskers.
+🐟 Wels Catfish: Wels catfish are invasive in Spain.
+🐟 Channel Catfish: Channel catfish have taste buds all over their bodies.
+🐟 Channel Catfish: Channel catfish are farmed in the United States.
+🐟 Channel Catfish: Channel catfish have forked tails.
+🐟 Channel Catfish: Channel catfish feed at night.
+🐟 Elephantnose Fish: Elephantnose fish have very large brains for their size.
+🐟 Elephantnose Fish: Elephantnose fish use electric fields to sense their surroundings.
+🐟 Elephantnose Fish: Elephantnose fish have trunk-like chin extensions.
+🐟 Elephantnose Fish: Elephantnose fish play with objects.
+🐟 Bichirs: Bichirs have lungs and breathe air.
+🐟 Bichirs: Bichirs have rows of small fins along their backs.
+🐟 Bichirs: Bichirs can crawl on land.
+🐟 Bichirs: Bichirs are ancient fish.
+🐟 African Butterflyfish: African butterflyfish have large fins like butterfly wings.
+🐟 African Butterflyfish: African butterflyfish can leap out of the water.
+🐟 African Butterflyfish: African butterflyfish feed at the surface.
+🐟 African Butterflyfish: African butterflyfish live in still waters.
+🐟 Northern Snakehead: Northern snakeheads can breathe air.
+🐟 Northern Snakehead: Northern snakeheads can survive out of water for days.
+🐟 Northern Snakehead: Northern snakeheads are invasive in the United States.
+🐟 Northern Snakehead: Northern snakehead parents guard their young.
+🐟 Largemouth Bass: Largemouth bass are the most popular sport fish in the United States.
+🐟 Largemouth Bass: Largemouth bass can swallow prey half their size.
+🐟 Largemouth Bass: Largemouth bass have been introduced around the world.
+🐟 Largemouth Bass: Largemouth bass ambush prey.
+🐟 Bluegill: Bluegills have a black flap on their gills.
+🐟 Bluegill: Bluegills nest in colonies.
+🐟 Bluegill: Some male bluegills sneak into nests to fertilize eggs.
+🐟 Bluegill: Bluegills are popular with young anglers.
+🐟 Yellow Perch: Yellow perch have dark stripes.
+🐟 Yellow Perch: Yellow perch lay eggs in long ribbons.
+🐟 Yellow Perch: Yellow perch are common in the Great Lakes.
+🐟 Yellow Perch: Yellow perch swim in schools.
+🐟 Walleye: Walleyes have glassy eyes that help them see in dark water.
+🐟 Walleye: Walleyes feed at dawn and dusk.
+🐟 Walleye: Walleye is the state fish of Minnesota.
+🐟 Walleye: Walleyes are popular food fish.
+🐟 Brook Trout: Brook trout are actually a type of char.
+🐟 Brook Trout: Brook trout live in cold, clean streams.
+🐟 Brook Trout: Brook trout have worm-like markings on their backs.
+🐟 Chinook Salmon: Chinook salmon are the largest Pacific salmon.
+🐟 Chinook Salmon: Chinook salmon are also called king salmon.
+🐟 Chinook Salmon: Chinook salmon are key food for southern resident orcas.
+🐟 Chinook Salmon: Chinook salmon swim thousands of kilometers up the Yukon River.
+🐟 Coho Salmon: Coho salmon are also called silver salmon.
+🐟 Coho Salmon: Coho salmon turn red when spawning.
+🐟 Coho Salmon: Coho salmon spend about a year in freshwater as young fish.
+🐟 Coho Salmon: Coho salmon leap waterfalls.
+🐟 Brown Trout: Brown trout have been introduced to every continent except Antarctica.
+🐟 Brown Trout: Sea-going brown trout are called sea trout.
+🐟 Brown Trout: Brown trout have red and black spots.
+🐟 Brown Trout: Brown trout are popular with fly fishermen.
+🐟 Grayling: Graylings have tall, sail-like back fins.
+🐟 Grayling: Graylings smell like thyme.
+🐟 Grayling: Graylings live in clean, fast rivers.
+🐟 Grayling: Graylings are called "lady of the stream."
+🐟 Common Bream: Common bream have deep, flat bodies.
+🐟 Common Bream: Common bream feed on the bottom.
+🐟 Common Bream: Common bream swim in shoals.
+🐟 Common Bream: Common bream are popular with anglers.
+🐟 Tench: Tench are nicknamed "doctor fish" from a myth that their slime heals other fish.
+🐟 Tench: Tench have small red eyes.
+🐟 Tench: Tench live in still ponds.
+🐟 Tench: Tench can survive in low-oxygen water.
+🐟 Koi: Koi were bred from carp in Japan.
+🐟 Koi: Koi can live over 50 years.
+🐟 Koi: A koi named Hanako reportedly lived about 226 years.
+🐟 Koi: Some koi sell for over a million dollars.
+🐟 Grass Carp: Grass carp eat lots of water plants.
+🐟 Grass Carp: Grass carp are used to control weeds.
+🐟 Grass Carp: Grass carp can eat up to their body weight in plants a day.
+🐟 Grass Carp: Grass carp are one of the most farmed fish in the world.
+🐟 Pacu: Pacus have human-like teeth.
+🐟 Pacu: Pacus are related to piranhas.
+🐟 Pacu: Pacus eat fruits and nuts that fall into water.
+🐟 Pacu: Pacus help spread tree seeds.
+🐟 Asian Arowana: Asian arowanas are among the most expensive aquarium fish in the world.
+🐟 Asian Arowana: Asian arowanas are believed to bring luck.
+🐟 Asian Arowana: Male Asian arowanas carry eggs in their mouths.
+🐟 Asian Arowana: Asian arowanas are nicknamed "dragon fish."
+🐟 Payara: Payara have two long fangs on their lower jaws.
+🐟 Payara: Payara have holes in their upper jaws for their fangs.
+🐟 Payara: Payara are nicknamed "vampire fish."
+🐟 Payara: Payara hunt piranhas.
+🐟 Goliath Tigerfish: Goliath tigerfish have huge teeth.
+🐟 Goliath Tigerfish: Goliath tigerfish live in the Congo River.
+🐟 Goliath Tigerfish: Goliath tigerfish can weigh over 50 kilograms.
+🐟 Goliath Tigerfish: Goliath tigerfish hunt other fish.
+🐟 Somalian Cavefish: Somalian cavefish are blind.
+🐟 Somalian Cavefish: Somalian cavefish are pink because they have no pigment.
+🐟 Somalian Cavefish: Somalian cavefish have internal clocks that run on a cycle of about 47 hours.
+🐟 Somalian Cavefish: Somalian cavefish live in underground water.
+🐟 Devils Hole Pupfish: Devils Hole pupfish live in a single water-filled cave in Nevada.
+🐟 Devils Hole Pupfish: Devils Hole pupfish have one of the smallest ranges of any vertebrate.
+🐟 Devils Hole Pupfish: Devils Hole pupfish numbers fell to 35 in 2013.
+🐟 Devils Hole Pupfish: Devils Hole pupfish live in water at about 33°C.
+🐟 Mosquitofish: Mosquitofish eat mosquito larvae.
+🐟 Mosquitofish: Mosquitofish were introduced around the world to control mosquitoes.
+🐟 Mosquitofish: Mosquitofish give birth to live young.
+🐟 Mosquitofish: Mosquitofish are invasive in many countries.
+🐟 Green Swordtail: Male green swordtails have sword-like tail extensions.
+🐟 Green Swordtail: Female green swordtails prefer males with longer swords.
+🐟 Green Swordtail: Green swordtails give birth to live young.
+🐟 Green Swordtail: Green swordtails are popular aquarium fish.
+🐟 Turquoise Killifish: Turquoise killifish live only a few months.
+🐟 Turquoise Killifish: Turquoise killifish live in temporary ponds.
+🐟 Turquoise Killifish: Turquoise killifish eggs survive dry seasons buried in mud.
+🐟 Turquoise Killifish: Turquoise killifish are studied to understand aging.
+🐟 Mummichog: Mummichogs were the first fish in space.
+🐟 Mummichog: Mummichogs can survive in polluted water.
+🐟 Mummichog: Mummichogs live in salt marshes.
+🐟 Mummichog: Mummichogs can survive out of water for hours.
+🐟 Burbot: Burbot are the only freshwater cod.
+🐟 Burbot: Burbot spawn under ice in winter.
+🐟 Burbot: Burbot twist around each other in balls when spawning.
+🐟 Burbot: Burbot have a single whisker on their chins.
+🐟 Polar Cod: Polar cod have antifreeze in their blood.
+🐟 Polar Cod: Polar cod live under sea ice.
+🐟 Polar Cod: Polar cod are key food for seals and whales.
+🐟 Antarctic Toothfish: Antarctic toothfish have antifreeze proteins in their blood.
+🐟 Antarctic Toothfish: Antarctic toothfish can reach about 2 meters long.
+🐟 Antarctic Toothfish: Antarctic toothfish are sold as "Chilean sea bass," along with Patagonian toothfish.
+🐟 Antarctic Toothfish: Antarctic toothfish are hunted by Weddell seals.

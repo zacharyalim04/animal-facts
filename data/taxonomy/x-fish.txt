@@ -1,0 +1,130 @@
+# New fish (batch x12): Name | Scientific name | rank | meaning
+Blue Shark | Prionace glauca | | Greek priōn "saw" + akē "point"; glaukos "blue-gray".
+Oceanic Whitetip Shark | Carcharhinus longimanus | | Greek karcharos "jagged" + rhinē "shark"; Latin longus "long" + manus "hand".
+Basking Shark | Cetorhinus maximus | | Greek kētos "sea monster" + rhinē "shark"; Latin maximus "largest".
+Goblin Shark | Mitsukurina owstoni | | Honors Japanese zoologist Kakichi Mitsukuri; honors collector Alan Owston.
+Frilled Shark | Chlamydoselachus anguineus | | Greek chlamys "cloak" + selachos "shark"; Latin anguineus "snake-like".
+Thresher Shark | Alopias vulpinus | | Greek alōpēx "fox"; Latin vulpinus "fox-like".
+Lemon Shark | Negaprion brevirostris | | Greek nē "not" + priōn "saw"; Latin brevis "short" + rostrum "snout".
+Blacktip Reef Shark | Carcharhinus melanopterus | | "Jagged shark"; Greek melas "black" + pteron "fin".
+Whitetip Reef Shark | Triaenodon obesus | | Greek triaina "trident" + odous "tooth"; Latin obesus "fat".
+Nurse Shark | Ginglymostoma cirratum | | Greek ginglymos "hinge" + stoma "mouth"; Latin cirratus "curly".
+Tawny Nurse Shark | Nebrius ferrugineus | | Greek nebris "fawn skin"; Latin ferrugineus "rust-colored".
+Epaulette Shark | Hemiscyllium ocellatum | | Greek hēmi "half" + skylion "dogfish"; Latin ocellatum "with eyespots".
+Port Jackson Shark | Heterodontus portusjacksoni | | Greek heteros "different" + odous "tooth"; "of Port Jackson", Sydney Harbour.
+Wobbegong | Orectolobus maculatus | | Greek orektos "stretched out" + lobos "lobe"; Latin maculatus "spotted". Wobbegong is from an Aboriginal language.
+Bonnethead | Sphyrna tiburo | | Greek sphyra "hammer"; tiburo from a Spanish word for shark.
+Scalloped Hammerhead | Sphyrna lewini | | "Hammer"; honors English naturalist John Lewin.
+Pacific Sleeper Shark | Somniosus pacificus | | Latin somniosus "sleepy"; "of the Pacific".
+Spiny Dogfish | Squalus acanthias | | Latin squalus "shark"; Greek akantha "thorn".
+Small-spotted Catshark | Scyliorhinus canicula | | Greek skylion "dogfish" + rhinē "shark"; Latin canicula "little dog".
+Swell Shark | Cephaloscyllium ventriosum | | Greek kephalē "head" + skylion "dogfish"; Latin ventriosus "big-bellied".
+Bramble Shark | Echinorhinus brucus | | Greek echinos "hedgehog" + rhinē "shark"; brucus from an old name.
+Leopard Shark | Triakis semifasciata | | Greek tri "three" + akis "point"; Latin semi "half" + fasciata "banded".
+Pyjama Shark | Poroderma africanum | | Greek poros "pore" + derma "skin"; "African".
+Sand Tiger Shark | Carcharias taurus | | Greek karcharias "shark"; Latin taurus "bull".
+Spotted Eagle Ray | Aetobatus narinari | | Greek aetos "eagle" + batis "ray"; narinari from a Tupi name.
+Reef Manta Ray | Mobula alfredi | | Mobula from a Portuguese word; honors Prince Alfred of Britain.
+Spinetail Devil Ray | Mobula mobular | | From a Portuguese word for ray.
+Pacific Electric Ray | Tetronarce californica | | Greek tetra "four" + narkē "numbness"; "Californian".
+Bowmouth Guitarfish | Rhina ancylostoma | | Greek rhinē "shark"; ankylos "curved" + stoma "mouth".
+Spotted Ratfish | Hydrolagus colliei | | Greek hydōr "water" + lagōs "hare"; honors naturalist Alexander Collie.
+Atlantic Mackerel | Scomber scombrus | | Greek skombros "mackerel".
+Yellowfin Tuna | Thunnus albacares | | Greek thynnos "tuna"; Latin albus "white" + Portuguese albacora.
+Skipjack Tuna | Katsuwonus pelamis | | From Japanese katsuo "bonito"; Greek pēlamys "young tuna".
+Wahoo | Acanthocybium solandri | | Greek akantha "thorn" + kybion "tuna"; honors Swedish botanist Daniel Solander.
+Mahi-mahi | Coryphaena hippurus | | Greek koryphē "summit" + Greek hippouros "horse-tail".
+Atlantic Blue Marlin | Makaira nigricans | | Makaira, possibly from Greek machaira "sword"; Latin nigricans "blackish".
+Opah | Lampris guttatus | | Greek lampros "shining"; Latin guttatus "spotted".
+Giant Trevally | Caranx ignobilis | | Caranx from a French word; Latin ignobilis "ignoble".
+Great Barracuda | Sphyraena barracuda | | Greek sphyraina "hammer fish"; barracuda from Spanish.
+Atlantic Tarpon | Megalops atlanticus | | Greek megas "large" + ōps "eye".
+Bonefish | Albula vulpes | | Latin albula "whitish"; vulpes "fox".
+Atlantic Halibut | Hippoglossus hippoglossus | | Greek hippos "horse" + glōssa "tongue".
+European Plaice | Pleuronectes platessa | | Greek pleura "side" + nēktēs "swimmer"; platessa from Latin for a flatfish.
+Peacock Flounder | Bothus mancus | | Greek bothos "pit"; Latin mancus "maimed".
+Common Sole | Solea solea | | Latin solea "sandal".
+American Shad | Alosa sapidissima |  | Latin alosa "shad"; sapidissima "most delicious".
+European Anchovy | Engraulis encrasicolus | | Greek engraulis, an ancient name for anchovy.
+European Sardine | Sardina pilchardus | | Named after Sardinia; pilchard from English.
+Capelin | Mallotus villosus | | Greek mallōtos "fleecy"; Latin villosus "hairy".
+Pacific Bluefin Tuna | Thunnus orientalis | | "Tuna of the east".
+Humphead Parrotfish | Bolbometopon muricatum | | Greek bolbos "bulb" + metōpon "forehead"; Latin muricatum "spiny".
+Yellow Tang | Zebrasoma flavescens | | "Zebra body"; Latin flavescens "yellowish".
+Clown Triggerfish | Balistoides conspicillum | | "Like Balistes", from Italian balestra "crossbow"; Latin conspicillum "spectacle".
+Picasso Triggerfish | Rhinecanthus aculeatus | | Greek rhinē "file" + akantha "thorn"; Latin aculeatus "prickly".
+Copperband Butterflyfish | Chelmon rostratus | | Greek chelmōn, a kind of fish; Latin rostratus "beaked".
+Emperor Angelfish | Pomacanthus imperator | | Greek pōma "lid" + akantha "thorn"; Latin imperator "emperor".
+Queen Angelfish | Holacanthus ciliaris | | Greek holos "whole" + akantha "thorn"; Latin ciliaris "with eyelashes".
+Royal Gramma | Gramma loreto | | Greek gramma "letter, line"; loreto from a place name.
+Banggai Cardinalfish | Pterapogon kauderni | | Greek pteron "fin" + Apogon; honors collector Walter Kaudern.
+Yellowhead Jawfish | Opistognathus aurifrons | | Greek opisthen "behind" + gnathos "jaw"; Latin aurum "gold" + frons "forehead".
+Ribbon Eel | Rhinomuraena quaesita | | Greek rhinē "file" + muraena "moray"; Latin quaesita "sought after".
+Pygmy Seahorse | Hippocampus bargibanti |  | Greek hippos "horse" + kampos "sea monster"; honors diver Georges Bargibant.
+Ornate Ghost Pipefish | Solenostomus paradoxus | | Greek sōlēn "pipe" + stoma "mouth"; paradoxus "strange".
+Razorfish | Aeoliscus strigatus |  | Greek aiolos "quick"; Latin strigatus "furrowed".
+Longhorn Cowfish | Lactoria cornuta | | Latin lac "milk"; cornutus "horned".
+Porcupinefish | Diodon hystrix | | Greek di "two" + odous "tooth"; hystrix "porcupine".
+Snake Eels | Ophichthus | genus | Greek ophis "snake" + ichthys "fish".
+Sarcastic Fringehead | Neoclinus blanchardi | | Greek neos "new" + Latin clinus, a blenny; honors collector Blanchard.
+Lumpsucker | Cyclopterus lumpus | | Greek kyklos "circle" + pteron "fin"; lumpus "lump".
+Flashlight Fish | Kryptophanaron alfredi |  | Greek kryptos "hidden" + phaneros "visible"; honors Alfred, a collector.
+Pinecone Fish | Monocentris japonica | | Greek monos "single" + kentron "spine"; "Japanese".
+Neon Goby | Elacatinus oceanops |  | Greek elakatē "spindle"; ōkeanos "ocean" + ōps "face".
+Yellow Watchman Goby | Cryptocentrus cinctus | | Greek kryptos "hidden" + kentron "spine"; Latin cinctus "banded".
+Northern Clingfish | Gobiesox maeandricus |  | "Goby-pike"; Greek maiandros "winding".
+Atlantic Midshipman | Porichthys plectrodon | | Greek poros "pore" + ichthys "fish"; plēktron "spur" + odous "tooth".
+Plainfin Midshipman | Porichthys notatus | | "Pore fish"; Latin notatus "marked".
+Oyster Toadfish | Opsanus tau | | Greek opsanos, a fish; the Greek letter tau.
+Marine Hatchetfish | Argyropelecus | genus | Greek argyros "silver" + pelekys "axe".
+Black Swallower | Chiasmodon niger | | Greek chiasma "cross" + odous "tooth"; Latin niger "black".
+Fangtooth | Anoplogaster cornuta | | Greek anoplos "unarmed" + gastēr "belly"; Latin cornutus "horned".
+Stoplight Loosejaw | Malacosteus niger | | Greek malakos "soft" + osteon "bone"; Latin niger "black".
+Lanternfishes | Myctophidae | family | Greek myktēr "nose" + ophis "snake".
+Tripod Fish | Bathypterois grallator | | Greek bathys "deep" + pteron "fin"; Latin grallator "stilt-walker".
+Black Dragonfish | Idiacanthus atlanticus |  | Greek idios "peculiar" + akantha "thorn"; "Atlantic".
+Mariana Snailfish | Pseudoliparis swirei |  | "False Liparis"; honors Herbert Swire, an officer on HMS Challenger.
+Telescopefish | Gigantura chuni | | Greek gigas "giant" + oura "tail"; honors German biologist Carl Chun.
+Oscar | Astronotus ocellatus | | Greek astron "star" + nōton "back"; Latin ocellatus "with eyespots".
+Freshwater Angelfish | Pterophyllum scalare | | Greek pteron "fin" + phyllon "leaf"; Latin scalaris "ladder-like".
+Discus | Symphysodon discus | | Greek symphysis "growing together" + odous "tooth"; diskos "disc".
+Neon Tetra | Paracheirodon innesi | | Greek para "beside" + cheir "hand" + odous "tooth"; honors aquarist William Innes.
+Cardinal Tetra | Paracheirodon axelrodi | | Honors American aquarist Herbert Axelrod.
+Zebrafish | Danio rerio | | Danio from a Bengali name; rerio from a local name.
+Clown Loach | Chromobotia macracanthus | | Greek chrōma "color" + botia, a loach; makros "large" + akantha "thorn".
+Bristlenose Catfish | Ancistrus | genus | Greek ankistron "fishhook".
+Corydoras | Corydoras | genus | Greek kory "helmet" + doras "skin".
+Candiru | Vandellia cirrhosa | | Honors Italian naturalist Domenico Vandelli; Latin cirrhosa "with tendrils".
+Upside-down Catfish | Synodontis nigriventris | | Greek syn "together" + odous "tooth"; Latin niger "black" + venter "belly".
+Wels Catfish | Silurus glanis | | Greek silouros, an ancient name for a catfish; glanis, Greek for catfish.
+Channel Catfish | Ictalurus punctatus | | Greek ichthys "fish" + ailouros "cat"; Latin punctatus "spotted".
+Elephantnose Fish | Gnathonemus petersii | | Greek gnathos "jaw" + nēma "thread"; honors German naturalist Wilhelm Peters.
+Bichirs | Polypterus | genus | Greek poly "many" + pteron "fin".
+African Butterflyfish | Pantodon buchholzi | | Greek pan "all" + odous "tooth"; honors German zoologist Reinhold Buchholz.
+Northern Snakehead | Channa argus |  | Channa, an old Greek name for a fish; Argus, the hundred-eyed giant.
+Largemouth Bass | Micropterus salmoides | | Greek mikros "small" + pteron "fin"; "salmon-like".
+Bluegill | Lepomis macrochirus | | Greek lepis "scale" + pōma "lid"; makros "large" + cheir "hand".
+Yellow Perch | Perca flavescens | | Greek perkē "perch"; Latin flavescens "yellowish".
+Walleye | Sander vitreus | | Sander from a German word; Latin vitreus "glassy".
+Brook Trout | Salvelinus fontinalis | | Salvelinus from a German word for char; Latin fontinalis "of springs".
+Chinook Salmon | Oncorhynchus tshawytscha | | Greek onkos "hook" + rhynchos "snout"; tshawytscha from a Kamchatka name.
+Coho Salmon | Oncorhynchus kisutch | | "Hook snout"; kisutch from a Kamchatka name.
+Brown Trout | Salmo trutta | | Latin salmo "salmon"; trutta "trout".
+Grayling | Thymallus thymallus | | Greek thymallos, from thymon "thyme", because it smells of thyme.
+Common Bream | Abramis brama | | Greek abramis, a fish; brama from German Brachse.
+Tench | Tinca tinca | | Latin tinca, the tench.
+Koi | Cyprinus rubrofuscus | | Greek kyprinos "carp"; Latin ruber "red" + fuscus "dark".
+Grass Carp | Ctenopharyngodon idella | | Greek kteis "comb" + pharynx "throat" + odous "tooth".
+Pacu | Piaractus brachypomus | | Greek piar "fat"; brachys "short" + pōma "lid".
+Asian Arowana | Scleropages formosus |  | Greek sklēros "hard" + pagēs "fixed"; Latin formosus "beautiful".
+Payara | Hydrolycus scomberoides | | Greek hydōr "water" + lykos "wolf"; "mackerel-like".
+Goliath Tigerfish | Hydrocynus goliath | | Greek hydōr "water" + kyōn "dog"; Goliath, the biblical giant.
+Somalian Cavefish | Phreatichthys andruzzii |  | Greek phrear "well" + ichthys "fish"; honors an Andruzzi.
+Devils Hole Pupfish | Cyprinodon diabolis | | Greek kyprinos "carp" + odous "tooth"; Latin diabolus "devil".
+Mosquitofish | Gambusia affinis | | Gambusia from Cuban Spanish gambusino "nothing"; Latin affinis "related".
+Green Swordtail | Xiphophorus hellerii |  | Greek xiphos "sword" + phoros "bearing"; honors Austrian collector Karl Heller.
+Turquoise Killifish | Nothobranchius furzeri |  | Greek nothos "false" + branchia "gills"; honors Richard Furzer.
+Mummichog | Fundulus heteroclitus | | Latin fundus "bottom"; Greek heteroklitos "irregular".
+Burbot | Lota lota | | From French lotte, a freshwater cod.
+Polar Cod | Boreogadus saida |  | Greek boreas "north" + gados "cod"; saida from a Russian name.
+Antarctic Toothfish | Dissostichus mawsoni | | Greek dissos "double" + stichos "row"; honors Antarctic explorer Douglas Mawson.
