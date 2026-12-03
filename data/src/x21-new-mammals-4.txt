@@ -1,0 +1,392 @@
+# category: mammals
+# Batch x21: rodents, rabbits, bats and small insect-eaters
+
+@ Chinchilla Rat | 🐀 | south-america | Peru, Bolivia, Chile, Argentina | britannica
+- Chinchilla rats have soft, chinchilla-like fur.
+- Chinchilla rats live in the Andes.
+- Chinchilla rats live in colonies.
+- Chinchilla rats eat plants.
+
+@ Mountain Viscacha | 🐇 | south-america | Peru, Bolivia, Chile, Argentina | britannica
+- Mountain viscachas look like rabbits with long tails.
+- Mountain viscachas sunbathe on rocks.
+- Mountain viscachas live in the Andes.
+- Mountain viscachas are related to chinchillas.
+
+@ Tuco-tuco | 🐭 | south-america | Argentina, Chile, Brazil, Bolivia, Peru | britannica
+- Tuco-tucos are named for their "tuc-tuc" calls.
+- Tuco-tucos dig tunnels.
+- Tuco-tucos rarely leave their burrows.
+- Tuco-tucos have big front claws.
+
+@ Rock Cavy | 🐹 | south-america | Brazil | britannica
+- Rock cavies are related to guinea pigs.
+- Rock cavies climb trees.
+- Rock cavies live in rocky areas.
+- Rock cavies are called mocó in Brazil.
+
+@ Crested Porcupine | 🦔 | africa, europe | Italy, Morocco, Ethiopia, Kenya, Tanzania | britannica
+- Crested porcupines can raise a crest of quills.
+- Crested porcupines rattle hollow tail quills to warn predators.
+- Crested porcupines live in Italy.
+- Crested porcupines run backward into attackers.
+
+@ Brush-tailed Porcupine | 🦔 | africa | Cameroon, Gabon, Congo, Uganda | britannica
+- Brush-tailed porcupines have tufts of quills on their tails.
+- Brush-tailed porcupines live in rainforests.
+- Brush-tailed porcupines rattle their tails.
+- Brush-tailed porcupines are hunted for bushmeat.
+
+@ Cape Dune Mole-rat | 🐀 | africa | South Africa | britannica
+- Cape dune mole-rats are the largest mole-rats.
+- Cape dune mole-rats dig with their teeth and claws.
+- Cape dune mole-rats drum their feet to communicate.
+- Cape dune mole-rats make mounds on farms.
+
+@ Damaraland Mole-rat | 🐀 | africa | Namibia, Botswana, Zambia, South Africa | britannica
+- Damaraland mole-rats live in colonies with one breeding queen.
+- Damaraland mole-rats dig tunnels.
+- Damaraland mole-rats are social.
+- Damaraland mole-rats eat tubers.
+
+@ Blind Mole-rat | 🐀 | europe, asia, africa | Israel, Turkey, Ukraine, Egypt | britannica
+- Blind mole-rats have eyes covered by skin.
+- Blind mole-rats resist cancer.
+- Blind mole-rats bang their heads on tunnel walls to communicate.
+- Blind mole-rats dig with their teeth.
+
+@ Gundi | 🐭 | africa | Morocco, Algeria, Tunisia, Libya | britannica
+- Gundis have combs on their feet.
+- Gundis don't drink water.
+- Gundis live in rocky deserts.
+- Gundis thump to warn others.
+
+@ Garden Dormouse | 🐭 | europe | France, Spain, Germany, Italy | britannica
+- Garden dormice have black masks.
+- Garden dormice hibernate.
+- Garden dormice have tufted tails.
+- Garden dormice are declining.
+
+@ African Dormouse | 🐭 | africa | Kenya, Tanzania, South Africa, Zambia | britannica
+- African dormice have bushy tails.
+- African dormice live in trees.
+- African dormice eat insects.
+- African dormice are kept as pets.
+
+@ Wood Mouse | 🐭 | europe, asia, africa | United Kingdom, France, Germany, Spain | nhm, britannica
+- Wood mice are among Britain's most common mammals.
+- Wood mice hop like kangaroos.
+- Wood mice store seeds.
+- Wood mice can shed their tail skin.
+
+@ Yellow-necked Mouse | 🐭 | europe | United Kingdom, France, Germany, Poland | nhm, britannica
+- Yellow-necked mice have yellow collars.
+- Yellow-necked mice climb trees.
+- Yellow-necked mice enter houses in winter.
+- Yellow-necked mice store nuts.
+
+@ Spiny Mouse | 🐭 | africa, asia | Egypt, Kenya, Israel, Saudi Arabia | britannica
+- Spiny mice have spiny fur.
+- Spiny mice can regrow skin without scars.
+- Spiny mice shed tail skin to escape.
+- Spiny mice give birth to well-developed young.
+
+@ Grasshopper Mouse | 🐭 | north-america | United States, Mexico | britannica
+- Grasshopper mice howl at night.
+- Grasshopper mice eat scorpions.
+- Grasshopper mice don't feel scorpion stings.
+- Grasshopper mice are carnivores.
+
+@ Deer Mouse | 🐭 | north-america | United States, Canada, Mexico | britannica
+- Deer mice have white bellies.
+- Deer mice can carry hantavirus.
+- Deer mice are common.
+- Deer mice store seeds.
+
+@ Cactus Mouse | 🐭 | north-america | United States, Mexico | britannica
+- Cactus mice live in deserts.
+- Cactus mice can go into torpor.
+- Cactus mice survive without drinking.
+- Cactus mice have large ears.
+
+@ Cotton Rat | 🐀 | north-america, south-america | United States, Mexico, Venezuela | britannica
+- Cotton rats breed fast.
+- Cotton rats are prey for hawks.
+- Cotton rats eat grass.
+- Cotton rats live in fields.
+
+@ Eastern Woodrat | 🐀 | north-america | United States | britannica
+- Eastern woodrats collect shiny objects.
+- Eastern woodrats are called pack rats.
+- Eastern woodrats build stick houses.
+- Eastern woodrats are declining.
+
+@ Bushy-tailed Woodrat | 🐀 | north-america | United States, Canada | nps, britannica
+- Bushy-tailed woodrats have bushy tails.
+- Bushy-tailed woodrat middens can last thousands of years.
+- Scientists use woodrat middens to study ancient climates.
+- Bushy-tailed woodrats trade sticks for shiny objects.
+
+@ Field Vole | 🐭 | europe, asia | United Kingdom, Germany, Sweden, Russia | nhm, britannica
+- Field voles are prey for owls.
+- Field voles have population booms.
+- Field voles eat grass.
+- Field voles have short tails.
+
+@ Bank Vole | 🐭 | europe, asia | United Kingdom, France, Germany, Russia | nhm, britannica
+- Bank voles have reddish fur.
+- Bank voles climb.
+- Bank voles live in woods.
+- Bank voles eat berries.
+
+@ Prairie Vole | 🐭 | north-america | United States, Canada | britannica
+- Prairie voles form pair bonds.
+- Prairie vole fathers help raise young.
+- Prairie voles are studied for love chemicals.
+- Prairie voles comfort stressed partners.
+
+@ Collared Lemming | 🐭 | polar, north-america, asia | Canada, United States, Greenland, Russia | britannica
+- Collared lemmings turn white in winter.
+- Collared lemmings grow double claws in winter.
+- Collared lemmings live in the Arctic.
+- Collared lemmings are eaten by Arctic foxes.
+
+@ Crested Rat | 🐀 | africa | Kenya, Ethiopia, Tanzania, Somalia | natgeo, britannica
+- Crested rats chew poison bark and lick it onto their fur.
+- Crested rats are poisonous.
+- Crested rats are fluffy.
+- Crested rats live in pairs.
+
+@ Bushy-tailed Cloud Rat | 🐀 | asia | Philippines | britannica
+- Bushy-tailed cloud rats live in the Philippines.
+- Bushy-tailed cloud rats were rediscovered in 2012.
+- Bushy-tailed cloud rats live in trees.
+- Bushy-tailed cloud rats have bushy tails.
+
+@ Bosavi Woolly Rat | 🐀 | oceania | Papua New Guinea | natgeo, britannica
+- Bosavi woolly rats were discovered in a volcano crater.
+- Bosavi woolly rats are about 80 centimeters long.
+- Bosavi woolly rats are not afraid of people.
+- Bosavi woolly rats are among the largest rats.
+
+@ Water Rat | 🐀 | oceania | Australia, Papua New Guinea | ausmus, britannica
+- Water rats are called rakali.
+- Water rats eat cane toads safely.
+- Water rats have waterproof fur.
+- Water rats eat fish.
+
+@ Roborovski Hamster | 🐹 | asia | Mongolia, China, Kazakhstan | britannica
+- Roborovski hamsters are the smallest hamsters.
+- Roborovski hamsters are fast.
+- Roborovski hamsters live in deserts.
+- Roborovski hamsters are popular pets.
+
+@ Fat-tailed Gerbil | 🐭 | africa | Egypt, Libya, Algeria, Tunisia | britannica
+- Fat-tailed gerbils store fat in their tails.
+- Fat-tailed gerbils live in deserts.
+- Fat-tailed gerbils eat insects.
+- Fat-tailed gerbils are calm.
+
+@ Lesser Egyptian Jerboa | 🐭 | africa, asia | Egypt, Morocco, Saudi Arabia, Israel | britannica
+- Lesser Egyptian jerboas hop on two legs.
+- Lesser Egyptian jerboas get water from food.
+- Lesser Egyptian jerboas can leap about 3 meters.
+- Lesser Egyptian jerboas live in deserts.
+
+@ Long-eared Jerboa | 🐭 | asia | Mongolia, China | natgeo, britannica
+- Long-eared jerboas have ears bigger than their heads.
+- Long-eared jerboas were first filmed in 2007.
+- Long-eared jerboas hunt insects.
+- Long-eared jerboas live in the Gobi Desert.
+
+@ Pocket Mouse | 🐭 | north-america | United States, Mexico | britannica
+- Pocket mice carry seeds in cheek pouches.
+- Pocket mice are tiny.
+- Pocket mice live in deserts.
+- Pocket mice don't drink.
+
+@ Plains Pocket Gopher | 🐭 | north-america | United States, Canada | britannica
+- Plains pocket gophers carry food in fur-lined cheek pouches.
+- Plains pocket gophers dig tunnels.
+- Plains pocket gophers make dirt mounds.
+- Plains pocket gophers eat roots.
+
+@ Mountain Beaver | 🐭 | north-america | United States, Canada | britannica
+- Mountain beavers aren't beavers.
+- Mountain beavers are the most primitive living rodents.
+- Mountain beavers need lots of water.
+- Mountain beavers dig tunnels.
+
+@ Abert's Squirrel | 🐿️ | north-america | United States, Mexico | nps, britannica
+- Abert's squirrels have tufted ears.
+- Abert's squirrels depend on ponderosa pines.
+- Abert's squirrels live in the Grand Canyon.
+- Abert's squirrels eat pine bark.
+
+@ Prevost's Squirrel | 🐿️ | asia | Malaysia, Indonesia, Thailand | britannica
+- Prevost's squirrels are black, red, and white.
+- Prevost's squirrels live in trees.
+- Prevost's squirrels eat fruit.
+- Prevost's squirrels are called tricolored squirrels.
+
+@ Japanese Dwarf Flying Squirrel | 🐿️ | asia | Japan | britannica
+- Japanese dwarf flying squirrels have huge eyes.
+- Japanese dwarf flying squirrels glide between trees.
+- Japanese dwarf flying squirrels are called momonga.
+- Japanese dwarf flying squirrels are popular online.
+
+@ Red Giant Flying Squirrel | 🐿️ | asia | India, China, Thailand, Malaysia | britannica
+- Red giant flying squirrels can glide about 75 meters.
+- Red giant flying squirrels are among the largest flying squirrels.
+- Red giant flying squirrels are red.
+- Red giant flying squirrels are active at night.
+
+@ Hoary Marmot | 🐿️ | north-america | United States, Canada | nps, britannica
+- Hoary marmots whistle warnings.
+- Hoary marmots are called whistlers.
+- Hoary marmots hibernate up to 8 months.
+- Hoary marmots live in mountains.
+
+@ Arctic Ground Squirrel | 🐿️ | polar, north-america, asia | United States, Canada, Russia | britannica
+- Arctic ground squirrels cool their bodies below freezing in hibernation.
+- Arctic ground squirrels hibernate up to 8 months.
+- Arctic ground squirrels are called sik-sik.
+- Arctic ground squirrels live in the tundra.
+
+@ Richardson's Ground Squirrel | 🐿️ | north-america | Canada, United States | britannica
+- Richardson's ground squirrels are called gophers in Canada.
+- Richardson's ground squirrels live in prairies.
+- Richardson's ground squirrels stand up to look around.
+- Richardson's ground squirrels hibernate.
+
+@ European Ground Squirrel | 🐿️ | europe | Hungary, Romania, Bulgaria, Austria | britannica
+- European ground squirrels live in grasslands.
+- European ground squirrels are endangered.
+- European ground squirrels hibernate.
+- European ground squirrels whistle warnings.
+
+@ Gunnison's Prairie Dog | 🐿️ | north-america | United States | nps, britannica
+- Gunnison's prairie dog calls describe the color of a human's clothes.
+- Gunnison's prairie dogs are prey for ferrets.
+- Gunnison's prairie dogs live in colonies.
+- Gunnison's prairie dogs hibernate.
+
+@ Utah Prairie Dog | 🐿️ | north-america | United States | nps, britannica
+- Utah prairie dogs are threatened.
+- Utah prairie dogs live only in Utah.
+- Utah prairie dogs hibernate.
+- Utah prairie dogs are the smallest prairie dogs.
+
+@ Antelope Jackrabbit | 🐇 | north-america | United States, Mexico | britannica
+- Antelope jackrabbits have huge ears.
+- Antelope jackrabbits flash their white sides.
+- Antelope jackrabbits live in deserts.
+- Antelope jackrabbits run fast.
+
+@ Mountain Hare | 🐇 | europe, asia | United Kingdom, Norway, Sweden, Russia | nhm, britannica
+- Mountain hares turn white in winter.
+- Mountain hares live in Scotland.
+- Mountain hares are also called blue hares.
+- Mountain hares are protected in Scotland.
+
+@ Pygmy Rabbit | 🐇 | north-america | United States | britannica
+- Pygmy rabbits are North America's smallest rabbits.
+- Pygmy rabbits eat sagebrush.
+- Pygmy rabbits dig burrows.
+- Pygmy rabbits are endangered in Washington.
+
+@ Amami Rabbit | 🐇 | asia | Japan | britannica
+- Amami rabbits have short ears.
+- Amami rabbits live on two islands in Japan.
+- Amami rabbits are endangered.
+- Amami rabbits call loudly.
+
+@ Sumatran Striped Rabbit | 🐇 | asia | Indonesia | britannica
+- Sumatran striped rabbits are rarely seen.
+- Sumatran striped rabbits have stripes.
+- Sumatran striped rabbits live in mountains.
+- Sumatran striped rabbits are active at night.
+
+@ Riverine Rabbit | 🐇 | africa | South Africa | britannica
+- Riverine rabbits are critically endangered.
+- Riverine rabbits live in the Karoo.
+- Riverine rabbits have dark stripes on their cheeks.
+- Riverine rabbits live near rivers.
+
+@ Hispid Hare | 🐇 | asia | India, Nepal, Bhutan | britannica
+- Hispid hares have coarse fur.
+- Hispid hares live in tall grass.
+- Hispid hares are endangered.
+- Hispid hares have short ears.
+
+@ Desert Cottontail | 🐇 | north-america | United States, Mexico | nps, britannica
+- Desert cottontails have white tails.
+- Desert cottontails eat cactus.
+- Desert cottontails can climb trees.
+- Desert cottontails live in deserts.
+
+@ Eastern Red Bat | 🦇 | north-america | United States, Canada, Mexico | britannica
+- Eastern red bats have red fur.
+- Eastern red bats roost in leaves.
+- Eastern red bats can have up to four pups.
+- Eastern red bats migrate.
+
+@ Indiana Bat | 🦇 | north-america | United States | usfws, britannica
+- Indiana bats hibernate in clusters.
+- Indiana bats are endangered.
+- Indiana bats have been hit hard by white-nose syndrome.
+- Indiana bats roost under bark.
+
+@ Hairy-legged Vampire Bat | 🦇 | south-america, north-america | Brazil, Mexico, Peru, Colombia | britannica
+- Hairy-legged vampire bats drink bird blood.
+- Hairy-legged vampire bats have hairy legs.
+- Hairy-legged vampire bats are rare.
+- Hairy-legged vampire bats roost in caves.
+
+@ Tent-making Bat | 🦇 | north-america, south-america | Mexico, Costa Rica, Brazil, Peru | britannica
+- Tent-making bats bite leaves to make tents.
+- Tent-making bats roost in groups.
+- Tent-making bats eat fruit.
+- Tent-making bats have white stripes.
+
+@ Yellow-winged Bat | 🦇 | africa | Kenya, Tanzania, Ethiopia, Senegal | britannica
+- Yellow-winged bats have yellow wings.
+- Yellow-winged bats hunt insects.
+- Yellow-winged bats roost in trees.
+- Yellow-winged bats are active by day.
+
+@ Large Flying Fox | 🦇 | asia | Malaysia, Indonesia, Philippines, Thailand | britannica
+- Large flying foxes have wingspans of about 1.5 meters.
+- Large flying foxes eat fruit.
+- Large flying foxes roost in groups.
+- Large flying foxes are hunted.
+
+@ Golden-capped Fruit Bat | 🦇 | asia | Philippines | britannica
+- Golden-capped fruit bats are among the largest bats.
+- Golden-capped fruit bats have wingspans of about 1.7 meters.
+- Golden-capped fruit bats are endangered.
+- Golden-capped fruit bats eat figs.
+
+@ Tube-nosed Fruit Bat | 🦇 | oceania, asia | Papua New Guinea, Australia, Indonesia | ausmus, britannica
+- Tube-nosed fruit bats have tube-shaped nostrils.
+- Tube-nosed fruit bats have spotted wings.
+- Tube-nosed fruit bats roost alone.
+- Tube-nosed fruit bats eat fruit.
+
+@ Disk-winged Bat | 🦇 | north-america, south-america | Costa Rica, Panama, Brazil, Colombia | britannica
+- Disk-winged bats have suction disks on wrists and feet.
+- Disk-winged bats roost in rolled leaves.
+- Disk-winged bats roost head-up.
+- Disk-winged bats are small.
+
+@ Northern Short-tailed Shrew | 🐭 | north-america | United States, Canada | britannica
+- Northern short-tailed shrews have venomous saliva.
+- Northern short-tailed shrews use echolocation.
+- Northern short-tailed shrews eat worms.
+- Northern short-tailed shrews store food.
+
+@ Lesser Hedgehog Tenrec | 🦔 | africa | Madagascar | britannica
+- Lesser hedgehog tenrecs look like hedgehogs.
+- Lesser hedgehog tenrecs hibernate.
+- Lesser hedgehog tenrecs climb.
+- Lesser hedgehog tenrecs are kept as pets.

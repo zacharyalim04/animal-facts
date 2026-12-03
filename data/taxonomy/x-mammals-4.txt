@@ -1,0 +1,66 @@
+# New mammals (batch x21): Name | Scientific name | rank | meaning
+Chinchilla Rat | Abrocoma | genus | Greek habros "soft" + kome "hair".
+Mountain Viscacha | Lagidium viscacia | | Greek lagidion "little hare".
+Tuco-tuco | Ctenomys | genus | Greek ktenos "comb" + mys "mouse".
+Rock Cavy | Kerodon rupestris | | Greek keras "horn" + odous "tooth"; Latin "of rocks".
+Crested Porcupine | Hystrix cristata | | Greek hystrix "porcupine"; Latin "crested".
+Brush-tailed Porcupine | Atherurus africanus | | Greek ather "spike" + oura "tail".
+Cape Dune Mole-rat | Bathyergus suillus | | Greek bathys "deep" + ergon "work"; Latin "pig-like".
+Damaraland Mole-rat | Fukomys damarensis | | Fuko, a local name + mys "mouse"; "of Damaraland".
+Blind Mole-rat | Spalax | genus | Greek spalax "mole".
+Gundi | Ctenodactylus gundi | | Greek ktenos "comb" + daktylos "finger"; Arabic gundi.
+Garden Dormouse | Eliomys quercinus | | Greek eleios "dormouse" + mys; Latin "of oaks".
+African Dormouse | Graphiurus | genus | Greek graphis "brush" + oura "tail".
+Wood Mouse | Apodemus sylvaticus | | Greek apo "away" + demos "people"; Latin "of woods".
+Yellow-necked Mouse | Apodemus flavicollis | | Latin flavus "yellow" + collum "neck".
+Spiny Mouse | Acomys | genus | Greek ake "point" + mys "mouse".
+Grasshopper Mouse | Onychomys | genus | Greek onyx "claw" + mys "mouse".
+Deer Mouse | Peromyscus maniculatus | | Greek pera "pouch" + myskos "little mouse"; Latin "little-handed".
+Cactus Mouse | Peromyscus eremicus | | Greek eremikos "of the desert".
+Cotton Rat | Sigmodon hispidus | | Greek sigma + odous "tooth"; Latin "bristly".
+Eastern Woodrat | Neotoma floridana | | Greek neos "new" + tomos "cutting".
+Bushy-tailed Woodrat | Neotoma cinerea | | Latin cinereus "ash-gray".
+Field Vole | Microtus agrestis | | Greek mikros "small" + ous "ear"; Latin "of fields".
+Bank Vole | Clethrionomys glareolus | | Greek kleithrion "small bar" + mys; Latin "of gravel".
+Prairie Vole | Microtus ochrogaster | | Greek ochros "yellow" + gaster "belly".
+Collared Lemming | Dicrostonyx | genus | Greek dikroos "forked" + onyx "claw".
+Crested Rat | Lophiomys imhausi | | Greek lophos "crest" + mys; honors Imhaus.
+Bushy-tailed Cloud Rat | Crateromys schadenbergi | | Greek krateros "strong" + mys; honors Schadenberg.
+Bosavi Woolly Rat | Mallomys | genus | Greek mallos "wool" + mys "mouse".
+Water Rat | Hydromys chrysogaster | | Greek hydor "water" + mys; chrysos "gold" + gaster "belly".
+Roborovski Hamster | Phodopus roborovskii | | Greek phodos "blister" + pous "foot"; honors Roborovski.
+Fat-tailed Gerbil | Pachyuromys duprasi | | Greek pachys "thick" + oura "tail" + mys.
+Lesser Egyptian Jerboa | Jaculus jaculus | | Latin jaculus "javelin".
+Long-eared Jerboa | Euchoreutes naso | | Greek eu "good" + choreutes "dancer"; Latin "nose".
+Pocket Mouse | Perognathus | genus | Greek pera "pouch" + gnathos "jaw".
+Plains Pocket Gopher | Geomys bursarius | | Greek ge "earth" + mys; Latin "pouched".
+Mountain Beaver | Aplodontia rufa | | Greek haplous "simple" + odous "tooth"; Latin "red".
+Abert's Squirrel | Sciurus aberti | | Honors James Abert.
+Prevost's Squirrel | Callosciurus prevostii | | Greek kallos "beauty" + skiouros; honors Prevost.
+Japanese Dwarf Flying Squirrel | Pteromys momonga | | Greek pteron "wing" + mys; Japanese momonga.
+Red Giant Flying Squirrel | Petaurista petaurista | | Greek petauristes "acrobat".
+Hoary Marmot | Marmota caligata | | Latin "booted".
+Arctic Ground Squirrel | Urocitellus parryii | | Greek oura "tail" + citellus; honors Parry.
+Richardson's Ground Squirrel | Urocitellus richardsonii | | Honors John Richardson.
+European Ground Squirrel | Spermophilus citellus | | Greek sperma "seed" + philos "loving".
+Gunnison's Prairie Dog | Cynomys gunnisoni | | Greek kyon "dog" + mys; honors Gunnison.
+Utah Prairie Dog | Cynomys parvidens | | Latin "small-toothed".
+Antelope Jackrabbit | Lepus alleni | | Honors J. A. Allen.
+Mountain Hare | Lepus timidus | | Latin "timid".
+Pygmy Rabbit | Brachylagus idahoensis | | Greek brachys "short" + lagos; "of Idaho".
+Amami Rabbit | Pentalagus furnessi | | Greek pente "five" + lagos; honors Furness.
+Sumatran Striped Rabbit | Nesolagus netscheri | | Greek nesos "island" + lagos; honors Netscher.
+Riverine Rabbit | Bunolagus monticularis | | Greek bounos "hill" + lagos; Latin "of mountains".
+Hispid Hare | Caprolagus hispidus | | Latin caper "goat" + lagos; "bristly".
+Desert Cottontail | Sylvilagus audubonii | | Honors Audubon.
+Eastern Red Bat | Lasiurus borealis | | Latin "northern".
+Indiana Bat | Myotis sodalis | | Latin "companion".
+Hairy-legged Vampire Bat | Diphylla ecaudata | | Greek di "two" + phyllon "leaf"; Latin "tailless".
+Tent-making Bat | Uroderma bilobatum | | Greek oura "tail" + derma "skin"; Latin "two-lobed".
+Yellow-winged Bat | Lavia frons | | Local name; Latin "forehead".
+Large Flying Fox | Pteropus vampyrus | | Greek pteron "wing" + pous "foot".
+Golden-capped Fruit Bat | Acerodon jubatus | | Greek akeros "hornless" + odous; Latin "maned".
+Tube-nosed Fruit Bat | Nyctimene | genus | Greek Nyktimene, a mythical woman turned owl.
+Disk-winged Bat | Thyroptera tricolor | | Greek thyra "door" + pteron "wing".
+Northern Short-tailed Shrew | Blarina brevicauda | | Uncertain; Latin "short-tailed".
+Lesser Hedgehog Tenrec | Echinops telfairi | | Greek echinos "hedgehog" + ops; honors Telfair.

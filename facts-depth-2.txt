@@ -209,7 +209,6 @@
 🐈 Serval: Servals have the largest ears relative to body size of any cat.
 🦡 Honey Badger: Honey badgers are related to weasels and otters.
 🐾 Rock Hyrax: Rock hyrax males sing complex songs.
-🐒 Mandrill: Mandrills are vulnerable because of hunting and forest loss.
 🐺 Ethiopian Wolf: Ethiopian wolves live in packs but usually hunt alone.
 🐺 Ethiopian Wolf: Ethiopian wolves are the only wolves found in Africa south of the Sahara.
 🦌 Bongo: Bongos' white stripes help them blend into forest light.
@@ -257,7 +256,6 @@
 🐈 Eurasian Lynx: Eurasian lynx live mostly alone.
 🐃 European Bison: European bison are taller and less shaggy than American bison.
 🦫 Eurasian Beaver: Eurasian beavers now number more than a million.
-🦫 Eurasian Beaver: Beavers have transparent eyelids that act like goggles underwater.
 🐿️ Alpine Marmot: Alpine marmots live in family groups in burrows.
 🐿️ Alpine Marmot: Alpine marmots eat grasses, herbs, and flowers.
 🐐 Alpine Ibex: Alpine ibex horns have ridges that can show their age.
@@ -301,7 +299,6 @@
 🦦 Giant Otter: Each giant otter has a unique pattern of cream-colored markings on its throat.
 🦦 Asian Small-clawed Otter: Asian small-clawed otters are the smallest otters in the world.
 🦦 Asian Small-clawed Otter: Asian small-clawed otters have short claws that don't extend past their finger pads.
-🐜 Numbat: Numbats are endangered and live mainly in Western Australia.
 🐾 Cuscuses: Cuscuses have prehensile tails with bare skin at the tip for gripping.
 🐾 Cuscuses: Cuscuses live in New Guinea, nearby islands, and northern Australia.
 🦌 Red Deer: Red deer calves are spotted at birth.
@@ -444,7 +441,6 @@
 🐒 Emperor Tamarin: Emperor tamarins have long, white mustaches.
 🦌 Huemul: The huemul appears on Chile's coat of arms.
 🦌 Marsh Deer: Marsh deer have stretchy skin between their hooves that helps them walk on soft mud.
-🦌 Marsh Deer: Marsh deer are vulnerable.
 🐁 Monito del Monte: The monito del monte is called a "living fossil" because its lineage is very old.
 🦘 Eastern Grey Kangaroo: Eastern grey kangaroos are common on golf courses in eastern Australia.
 🦘 Common Wallaroo: Wallaroos have a large black nose pad.
@@ -505,7 +501,6 @@
 🦭 Amazonian Manatee: Amazonian manatees have no fingernails on their flippers.
 🦭 Amazonian Manatee: Amazonian manatees fast during the dry season when water levels drop.
 🦭 Steller's Sea Cow: Steller's sea cows ate kelp and had no teeth.
-🦭 Northern Fur Seal: Northern fur seals spend most of their lives at sea.
 🦭 Northern Fur Seal: Male northern fur seals are about five times heavier than females.
 🦭 Cape Fur Seal: Cape fur seals breed in huge colonies along the coasts of Namibia and South Africa.
 🦭 Antarctic Fur Seal: Most Antarctic fur seals breed on South Georgia island.
@@ -526,7 +521,6 @@
 🐧 Yellow-eyed Penguin: Yellow-eyed penguins appear on New Zealand's five-dollar note.
 🐧 Humboldt Penguin: Humboldt penguins live along the coasts of Peru and Chile.
 🐧 Magellanic Penguin: Magellanic penguins return to the same burrow and partner year after year.
-🦅 Harris's Hawk: Harris's hawks sometimes stand on each other's backs, a behavior called "stacking."
 🦅 Cooper's Hawk: Cooper's hawks often hunt songbirds at backyard feeders.
 🦅 Cooper's Hawk: Cooper's hawks can fly fast through tangles of branches.
 🦅 Common Buzzard: Common buzzards often walk in fields hunting for earthworms.
@@ -580,7 +574,6 @@
 🪶 Flightless Cormorant: The flightless cormorant is the only cormorant that cannot fly.
 🪶 Flightless Cormorant: Flightless cormorants dive to catch eels and octopuses.
 🪶 Great Cormorant: Great cormorants hold their wings out to dry after diving.
-🪶 Anhinga: Anhingas swim with only their snake-like necks above water, earning the nickname "snakebird."
 🪶 Anhinga: Anhingas are sometimes called "water turkeys."
 🦆 Northern Shoveler: Northern shovelers have huge, spoon-shaped bills.
 🦆 Harlequin Duck: Male harlequin ducks have bold blue, chestnut, and white patterns.
@@ -701,7 +694,6 @@
 🐦 Giant Hummingbird: The giant hummingbird is the largest hummingbird in the world.
 🐦 Calliope Hummingbird: Calliope hummingbirds are the smallest birds in the United States and Canada.
 🐦 Pied Kingfisher: Pied kingfishers hover over water better than any other kingfisher.
-🐦 Rainbow Bee-eater: Rainbow bee-eaters nest in tunnels in sandy ground.
 🐦 Southern Carmine Bee-eater: Southern carmine bee-eaters nest in colonies of thousands in riverbanks.
 🐦 Southern Carmine Bee-eater: Southern carmine bee-eaters are bright pinkish-red.
 🐦 European Roller: European roller chicks vomit a foul-smelling orange liquid to deter predators.
@@ -806,7 +798,6 @@
 🐦 Purple Martin: Native Americans hung hollow gourds for purple martins long before Europeans arrived.
 🐦 Cliff Swallow: Cliff swallows nest in colonies under bridges and on cliffs.
 🐦 Cliff Swallow: Cliff swallows sometimes lay eggs in their neighbors' nests.
-🐦 Sand Martin: Sand martins are called bank swallows in North America.
 🐦 White Wagtail: White wagtails roost in large groups in towns, sometimes in trees in supermarket parking lots.
 🐦 Dunnock: Dunnocks are often mistaken for sparrows but are not related.
 🐦 Superb Starling: Superb starlings have shimmering blue-green backs and orange bellies.
@@ -1132,7 +1123,6 @@
 🐟 Walleye: Walleyes feed at dawn and dusk.
 🐟 Chinook Salmon: Chinook salmon are the largest Pacific salmon.
 🐟 Chinook Salmon: Chinook salmon swim thousands of kilometers up the Yukon River.
-🐟 Coho Salmon: Coho salmon leap waterfalls.
 🐟 Brown Trout: Brown trout have been introduced to every continent except Antarctica.
 🐟 Brown Trout: Brown trout have red and black spots.
 🐟 Brown Trout: Brown trout are popular with fly fishermen.
@@ -1384,7 +1374,6 @@
 🦂 Pseudoscorpions: Pseudoscorpions are tiny.
 🕷️ Red Velvet Mites: Red velvet mites are bright red.
 🕷️ Red Velvet Mites: Red velvet mites appear after rain.
-🕷️ House Dust Mites: House dust mites cause allergies.
 🕷️ House Dust Mites: House dust mites live in beds.
 🐛 Giant Desert Centipede: Giant desert centipedes eat lizards.
 🐛 Giant Desert Centipede: Giant desert centipedes have colorful bodies.
@@ -1493,7 +1482,6 @@
 🦖 Compsognathus: Compsognathus ate lizards.
 🦖 Dilophosaurus: Dilophosaurus did not spit venom or have a neck frill as shown in Jurassic Park.
 🦖 Herrerasaurus: Herrerasaurus was one of the earliest known dinosaurs.
-🦖 Herrerasaurus: Herrerasaurus was named after the goat herder who found it.
 🦕 Patagotitan: A cast of Patagotitan is displayed at the American Museum of Natural History.
 🦕 Edmontosaurus: An Edmontosaurus mummy preserved skin and a fleshy comb.
 🐊 Mosasaurus: Mosasaurus was a giant marine lizard related to monitor lizards and snakes.
@@ -1748,7 +1736,6 @@
 🐟 Longfin Batfish: Longfin batfish are flat.
 🐟 Red-lipped Batfish: Red-lipped batfish walk on fins.
 🐟 Red-lipped Batfish: Red-lipped batfish live around the Galápagos.
-🐟 Red-lipped Batfish: Red-lipped batfish have a lure on their heads.
 🐟 Sargassum Fish: Sargassum fish live in floating seaweed.
 🐟 Striated Frogfish: Striated frogfish swallow prey in milliseconds.
 🐟 Psychedelic Frogfish: Psychedelic frogfish have swirling patterns.
@@ -1933,9 +1920,7 @@
 🐍 Santa Catalina Rattlesnake: Santa Catalina rattlesnakes have no rattles.
 🐍 Black-headed Python: Black-headed pythons warm up by basking their black heads.
 🐍 Children's Python: Children's pythons are named after zoologist John Children, not kids.
-🐍 Children's Python: Children's pythons are popular pets.
 🐍 Blood Python: Blood pythons are ambush hunters.
-🐍 Kenyan Sand Boa: Kenyan sand boas bury themselves in sand.
 🐍 Kenyan Sand Boa: Kenyan sand boas are popular pets.
 🐍 Dumeril's Boa: Dumeril's boas have bold patterns.
 🐍 Round Island Boa: Round Island boas recovered after goats and rabbits were removed.
@@ -2034,3 +2019,70 @@
 🐊 Cuvier's Dwarf Caiman: Cuvier's dwarf caimans live in forests.
 🐊 West African Slender-snouted Crocodile: West African slender-snouted crocodiles have narrow snouts.
 🐊 West African Slender-snouted Crocodile: West African slender-snouted crocodiles live in forest rivers.
+🐀 Chinchilla Rat: Chinchilla rats live in colonies.
+🐇 Mountain Viscacha: Mountain viscachas look like rabbits with long tails.
+🐇 Mountain Viscacha: Mountain viscachas are related to chinchillas.
+🦔 Crested Porcupine: Crested porcupines rattle hollow tail quills to warn predators.
+🐀 Damaraland Mole-rat: Damaraland mole-rats eat tubers.
+🐀 Blind Mole-rat: Blind mole-rats dig with their teeth.
+🐭 Gundi: Gundis live in rocky deserts.
+🐭 Gundi: Gundis thump to warn others.
+🐭 Garden Dormouse: Garden dormice have black masks.
+🐭 Garden Dormouse: Garden dormice are declining.
+🐭 African Dormouse: African dormice eat insects.
+🐭 African Dormouse: African dormice are kept as pets.
+🐭 Wood Mouse: Wood mice hop like kangaroos.
+🐭 Wood Mouse: Wood mice can shed their tail skin.
+🐭 Yellow-necked Mouse: Yellow-necked mice have yellow collars.
+🐭 Spiny Mouse: Spiny mice have spiny fur.
+🐭 Spiny Mouse: Spiny mice can regrow skin without scars.
+🐭 Grasshopper Mouse: Grasshopper mice eat scorpions.
+🐀 Cotton Rat: Cotton rats breed fast.
+🐀 Cotton Rat: Cotton rats are prey for hawks.
+🐀 Cotton Rat: Cotton rats eat grass.
+🐀 Cotton Rat: Cotton rats live in fields.
+🐀 Eastern Woodrat: Eastern woodrats build stick houses.
+🐭 Field Vole: Field voles are prey for owls.
+🐭 Field Vole: Field voles have population booms.
+🐭 Prairie Vole: Prairie vole fathers help raise young.
+🐭 Collared Lemming: Collared lemmings are eaten by Arctic foxes.
+🐀 Crested Rat: Crested rats are poisonous.
+🐀 Bushy-tailed Cloud Rat: Bushy-tailed cloud rats live in the Philippines.
+🐀 Bushy-tailed Cloud Rat: Bushy-tailed cloud rats live in trees.
+🐀 Water Rat: Water rats are called rakali.
+🐀 Water Rat: Water rats have waterproof fur.
+🐭 Fat-tailed Gerbil: Fat-tailed gerbils store fat in their tails.
+🐭 Lesser Egyptian Jerboa: Lesser Egyptian jerboas live in deserts.
+🐭 Long-eared Jerboa: Long-eared jerboas hunt insects.
+🐭 Long-eared Jerboa: Long-eared jerboas live in the Gobi Desert.
+🐭 Pocket Mouse: Pocket mice live in deserts.
+🐭 Mountain Beaver: Mountain beavers dig tunnels.
+🐿️ Abert's Squirrel: Abert's squirrels depend on ponderosa pines.
+🐿️ Prevost's Squirrel: Prevost's squirrels live in trees.
+🐿️ Japanese Dwarf Flying Squirrel: Japanese dwarf flying squirrels glide between trees.
+🐿️ Japanese Dwarf Flying Squirrel: Japanese dwarf flying squirrels are called momonga.
+🐿️ Red Giant Flying Squirrel: Red giant flying squirrels are red.
+🐿️ Hoary Marmot: Hoary marmots are called whistlers.
+🐿️ Richardson's Ground Squirrel: Richardson's ground squirrels stand up to look around.
+🐇 Pygmy Rabbit: Pygmy rabbits dig burrows.
+🐇 Amami Rabbit: Amami rabbits have short ears.
+🐇 Sumatran Striped Rabbit: Sumatran striped rabbits live in mountains.
+🐇 Sumatran Striped Rabbit: Sumatran striped rabbits are active at night.
+🐇 Riverine Rabbit: Riverine rabbits have dark stripes on their cheeks.
+🐇 Hispid Hare: Hispid hares have coarse fur.
+🐇 Desert Cottontail: Desert cottontails can climb trees.
+🐇 Desert Cottontail: Desert cottontails live in deserts.
+🦇 Eastern Red Bat: Eastern red bats migrate.
+🦇 Hairy-legged Vampire Bat: Hairy-legged vampire bats are rare.
+🦇 Hairy-legged Vampire Bat: Hairy-legged vampire bats roost in caves.
+🦇 Tent-making Bat: Tent-making bats bite leaves to make tents.
+🦇 Tent-making Bat: Tent-making bats roost in groups.
+🦇 Yellow-winged Bat: Yellow-winged bats hunt insects.
+🦇 Golden-capped Fruit Bat: Golden-capped fruit bats are endangered.
+🦇 Tube-nosed Fruit Bat: Tube-nosed fruit bats have spotted wings.
+🦇 Disk-winged Bat: Disk-winged bats have suction disks on wrists and feet.
+🦇 Disk-winged Bat: Disk-winged bats roost head-up.
+🦇 Disk-winged Bat: Disk-winged bats are small.
+🐭 Northern Short-tailed Shrew: Northern short-tailed shrews have venomous saliva.
+🐭 Northern Short-tailed Shrew: Northern short-tailed shrews eat worms.
+🦔 Lesser Hedgehog Tenrec: Lesser hedgehog tenrecs are kept as pets.

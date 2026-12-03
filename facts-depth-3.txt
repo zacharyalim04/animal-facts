@@ -10,7 +10,6 @@
 🐦 Southern Cassowary: Male cassowaries raise the chicks alone.
 🥝 Kiwi: Kiwis are the only birds with nostrils at the tip of their bills.
 🥝 Kiwi: New Zealanders are nicknamed "Kiwis" after this national bird.
-🥝 Kiwi: Kiwi feathers look and feel more like hair than typical feathers.
 🦜 Kākāpō: The kākāpō is the world's heaviest parrot and cannot fly.
 🦜 Kākāpō: Every kākāpō alive has a name and is tracked by conservationists.
 🦜 Kea: The kea is the world's only alpine parrot, living in New Zealand's mountains.
@@ -74,7 +73,6 @@
 🐾 Spotted Hyena: Despite looking like dogs, hyenas are more closely related to cats and mongooses.
 🐗 Warthog: The "warts" on a warthog's face are thick pads that protect it during fights.
 🐾 Fossa: Fossas have ankles that can rotate, letting them climb down trees headfirst.
-🦌 Gerenuk: The name gerenuk comes from a Somali word meaning "giraffe-necked."
 🦌 Gerenuk: Gerenuks can get most of the water they need from the plants they eat.
 🐃 Blue Wildebeest: Over a million wildebeest travel in a giant loop each year during the Great Migration in Tanzania and Kenya.
 🦌 Springbok: Springboks "pronk," leaping straight up into the air with stiff legs and an arched back.
@@ -102,7 +100,6 @@
 🐫 Bactrian Camel: Camel humps store fat, not water.
 🦏 Sumatran Rhinoceros: Sumatran rhinos are covered in reddish-brown hair, making them the hairiest rhinos.
 🦇 Indian Flying Fox: Indian flying foxes roost in huge, noisy colonies in tall trees.
-🐃 Takin: The takin's closest relatives are sheep, not cattle.
 🐆 Clouded Leopard: Their name comes from the large, cloud-shaped markings on their fur.
 🦊 Raccoon Dog: Raccoon dogs are canines that look like raccoons but aren't related to them.
 🦊 Raccoon Dog: In Japan the raccoon dog is called the tanuki and appears in many folk tales.
@@ -165,7 +162,6 @@
 🐸 American Bullfrog: Bullfrog calls sound like a deep "jug-o-rum" and can be heard over a kilometer away.
 🪱 Caecilians: Most caecilians live underground and are rarely seen.
 🐹 Golden Hamster: Hamsters can fill their cheek pouches until their heads look twice as wide.
-🐇 Arctic Hare: Arctic hares huddle in groups to stay warm.
 🦦 North American River Otter: River otters slide down muddy and snowy banks, apparently for fun.
 🦦 Giant Otter: Giant otters live in family groups and hunt piranhas and catfish.
 🦦 Asian Small-clawed Otter: Asian small-clawed otters juggle pebbles, which may help them practice handling food.
@@ -201,6 +197,7 @@
 🦡 Honey Badger: Honey badgers eat snakes, including venomous cobras and puff adders.
 🦡 Honey Badger: Honey badgers can recover after being bitten by a venomous snake.
 🦡 Honey Badger: Honey badgers are mostly solitary.
+🐒 Mandrill: Mandrills are vulnerable because of hunting and forest loss.
 🦌 Bongo: Bongos tip their heads back when running so their horns lie along their backs.
 🐒 Gelada: Geladas make a wide range of sounds, some with rhythms similar to human speech.
 🐅 Sumatran Tiger: Sumatran tigers have the darkest coats and closest-together stripes of all tigers.
@@ -231,6 +228,7 @@
 🐾 European Mole: Moles can eat close to their body weight in food each day.
 🐃 European Bison: European bison are browsers and eat leaves and bark as well as grass.
 🐃 European Bison: European bison have been released in Romania, Germany, and the United Kingdom.
+🦫 Eurasian Beaver: Beavers have transparent eyelids that act like goggles underwater.
 🦫 Eurasian Beaver: Beavers eat bark, twigs, and water plants.
 🐐 Alpine Ibex: Male ibex fight by rearing up and clashing horns.
 🐹 Common Hamster: Wild common hamsters are critically endangered.
@@ -377,7 +375,6 @@
 🐿️ Japanese Giant Flying Squirrel: Japanese giant flying squirrels eat leaves, seeds, buds, and fruit.
 🐗 Babirusas: A babirusa's tusks can curve back and grow into its own skull if not worn down.
 🐗 Babirusas: Babirusas lick mineral-rich soil at volcanic springs.
-🐗 Babirusas: Babirusas have two-chambered stomachs, unlike other pigs.
 🐃 Lowland Anoa: Anoas are the smallest wild cattle in the world.
 🦏 Javan Rhinoceros: Javan rhinos have one horn, and females often have just a bump.
 🐒 Western Hoolock Gibbon: Hoolock gibbons are the only apes found in India.
@@ -422,7 +419,6 @@
 🦊 Crab-eating Fox: Crab-eating foxes eat crabs on muddy floodplains during the rainy season.
 🐗 Mountain Tapir: Mountain tapirs have thick, woolly coats to stay warm.
 🦔 Giant Armadillo: Giant armadillos are rarely seen because they spend most of their time underground.
-🦔 Southern Three-banded Armadillo: Three-banded armadillos run on the tips of their front claws.
 🐾 Silky Anteater: Silky anteaters live high in trees and rarely come to the ground.
 🐾 Silky Anteater: Silky anteaters stand on their back legs and hold their claws by their faces to defend themselves.
 🐾 Southern Tamandua: Southern tamanduas have black "vests" on their pale fur.
@@ -439,6 +435,7 @@
 🐒 Common Marmoset: Common marmosets take turns talking politely, waiting for each other to finish calling.
 🐒 Common Marmoset: Common marmosets gouge holes in trees to feed on gum.
 🦌 Huemul: Huemuls live in the Andes of southern Chile and Argentina.
+🦌 Marsh Deer: Marsh deer are vulnerable.
 🐀 Water Opossum: Female water opossums have a watertight pouch that seals shut when they swim.
 🐀 Water Opossum: Male water opossums also have a pouch, which protects their genitals while swimming.
 🦘 Eastern Grey Kangaroo: Eastern grey kangaroos live in large groups called mobs.
@@ -514,6 +511,7 @@
 🐧 Humboldt Penguin: Humboldt penguins dig nests into guano, piles of seabird droppings.
 🐧 Humboldt Penguin: Humboldt penguins have pink bare skin around their eyes that helps them cool off.
 🐧 Magellanic Penguin: Magellanic penguins nest in burrows dug into the ground.
+🦅 Harris's Hawk: Harris's hawks sometimes stand on each other's backs, a behavior called "stacking."
 🦅 Harris's Hawk: Harris's hawks are popular in falconry because they are calm and social.
 🦅 Northern Goshawk: Northern goshawks are fierce hunters that chase birds through dense forest.
 🦅 Northern Goshawk: Northern goshawks can chase prey on foot.
@@ -546,7 +544,6 @@
 🦉 Blakiston's Fish Owl: Blakiston's fish owls are endangered.
 🦉 Short-eared Owl: Short-eared owls are among the most widespread owls in the world.
 🦉 Short-eared Owl: Short-eared owls hunt during the day, often over open grasslands.
-🦉 Barred Owl: Barred owls catch fish by wading into shallow water.
 🪶 Little Egret: Little egrets stir up mud with their feet to flush out prey.
 🪶 Cattle Egret: Cattle egrets turn orange-buff on the head and back in breeding season.
 🪶 Black Heron: Black herons spread their wings over their heads like an umbrella while fishing.
@@ -608,7 +605,6 @@
 🪶 Great Skua: Great skuas are nicknamed "bonxies" in Shetland.
 🪶 Great Skua: Great skuas eat other seabirds, including puffins.
 🪶 Great Skua: Great skuas strike people on the head to defend their nests.
-🪶 Red Knot: Red knots depend on horseshoe crab eggs in Delaware Bay to refuel during migration.
 🪶 Sanderling: Sanderlings breed in the high Arctic.
 🪶 Pied Avocet: The pied avocet is the symbol of the RSPB.
 🪶 Black-winged Stilt: Black-winged stilts have thin, bright pink legs.
@@ -649,7 +645,6 @@
 🦚 Green Peafowl: Green peafowl have a narrow, upright crest.
 🕊️ Mourning Dove: Mourning doves can drink brackish water.
 🕊️ Victoria Crowned Pigeon: Victoria crowned pigeons have lacy blue crests with white tips.
-🕊️ Nicobar Pigeon: Nicobar pigeons have shimmering green and copper feathers.
 🦤 Dodo: Introduced rats, pigs, and monkeys that ate dodo eggs helped drive them to extinction.
 🕊️ Pink Pigeon: The pink pigeon lives only on Mauritius.
 🕊️ Eurasian Collared Dove: Eurasian collared doves have a black half-collar on the back of their necks.
@@ -681,6 +676,7 @@
 🐦 Belted Kingfisher: Belted kingfishers hover over water before diving.
 🐦 Pied Kingfisher: Pied kingfishers are black and white.
 🐦 Rainbow Bee-eater: Rainbow bee-eaters remove stingers by rubbing bees against a branch.
+🐦 Rainbow Bee-eater: Rainbow bee-eaters nest in tunnels in sandy ground.
 🐦 Rainbow Bee-eater: Rainbow bee-eaters have long, thin central tail feathers.
 🐦 Southern Carmine Bee-eater: Southern carmine bee-eaters ride on the backs of kori bustards to catch insects they flush.
 🐦 Southern Carmine Bee-eater: Southern carmine bee-eaters gather near bushfires to catch fleeing insects.
@@ -926,7 +922,6 @@
 🐸 Giant Leaf Frog: Giant leaf frogs lay eggs in leaf nests above water.
 🐸 Amazon Milk Frog: Amazon milk frogs lay eggs in water-filled tree holes.
 🐸 Amazon Milk Frog: Amazon milk frogs have blue-green mouths.
-🐸 Mutable Rain Frog: Mutable rain frogs can change their skin from smooth to spiky in minutes.
 🐸 Mutable Rain Frog: Mutable rain frogs live in cloud forests of Ecuador.
 🐸 Túngara Frog: Male túngara frogs make a "whine" followed by "chucks."
 🐸 Túngara Frog: Frog-eating bats also find túngara frogs by listening for their chucks.
@@ -1273,7 +1268,6 @@
 🪲 Sacred Scarab: Sacred scarabs roll dung balls.
 🪲 Sacred Scarab: Ancient Egyptians linked scarabs with the sun god Khepri.
 🪲 Sacred Scarab: Scarab amulets were placed in Egyptian tombs.
-🪲 Mountain Pine Beetle: Mountain pine beetles have killed huge areas of forest in western North America.
 🪲 Mountain Pine Beetle: Warmer winters help mountain pine beetles spread.
 🦗 Common Green Darner: Common green darners are one of the largest dragonflies in North America.
 🦗 Banded Demoiselle: Banded demoiselles live by slow rivers.
@@ -1486,6 +1480,7 @@
 🦖 Compsognathus: Compsognathus was a fast runner.
 🦖 Coelophysis: Coelophysis was one of the earliest dinosaurs.
 🦖 Herrerasaurus: Herrerasaurus was a meat-eater.
+🦖 Herrerasaurus: Herrerasaurus was named after the goat herder who found it.
 🦕 Edmontosaurus: Edmontosaurus was a duck-billed dinosaur.
 🐊 Elasmosaurus: Edward Drinker Cope first put Elasmosaurus's head on its tail by mistake.
 🐊 Ichthyosaurus: Mary Anning and her brother found one of the first Ichthyosaurus skeletons.
@@ -1542,7 +1537,6 @@
 🦆 Torrent Duck: Torrent ducks cling to rocks with strong claws.
 🦆 Muscovy Duck: Muscovy ducks have red, bumpy faces.
 🐦 Great Hornbill: Great hornbills have a large yellow casque on top of their bills.
-🐦 Great Hornbill: Male great hornbills feed the female and chicks through a slit.
 🐦 Rhinoceros Hornbill: Rhinoceros hornbills have a horn-like casque that curves upward.
 🐦 Rhinoceros Hornbill: Rhinoceros hornbills make honking calls.
 🐦 Wreathed Hornbill: Wreathed hornbills fly long distances to find fruit.
@@ -1612,7 +1606,6 @@
 🐟 Australian Lungfish: Australian lungfish have a single lung.
 🐟 Marbled Lungfish: Marbled lungfish can survive for years in dried mud cocoons.
 🐟 Reedfish: Reedfish have snake-like bodies.
-🐟 Reedfish: Reedfish can breathe air.
 🐟 Green Moray: Green morays live on Caribbean reefs.
 🐟 Japanese Eel: Japanese eels can't yet be bred on a large scale in captivity.
 🐟 European Conger: European congers live in shipwrecks.
@@ -1864,7 +1857,6 @@
 🦗 Cave Crickets: Cave crickets can't chirp.
 🦗 Tree Wētā: Male tree wētā have huge heads.
 🦗 Oblong-winged Katydid: Some oblong-winged katydids are pink.
-🦗 True Katydids: True katydids are green.
 🦗 Migratory Locust: Migratory locusts form swarms.
 🦗 Giant Prickly Stick Insect: Giant prickly stick insects curl their tails like scorpions.
 🦗 Giant Prickly Stick Insect: Giant prickly stick insect eggs are carried by ants.
@@ -2034,3 +2026,63 @@
 🐊 Broad-snouted Caiman: Broad-snouted caimans recovered after hunting stopped.
 🐊 Cuvier's Dwarf Caiman: Cuvier's dwarf caimans have heavy armor.
 🐊 West African Slender-snouted Crocodile: West African slender-snouted crocodiles are critically endangered.
+🐀 Chinchilla Rat: Chinchilla rats eat plants.
+🐇 Mountain Viscacha: Mountain viscachas live in the Andes.
+🐭 Tuco-tuco: Tuco-tucos dig tunnels.
+🐹 Rock Cavy: Rock cavies are related to guinea pigs.
+🐹 Rock Cavy: Rock cavies climb trees.
+🐹 Rock Cavy: Rock cavies live in rocky areas.
+🦔 Brush-tailed Porcupine: Brush-tailed porcupines have tufts of quills on their tails.
+🦔 Brush-tailed Porcupine: Brush-tailed porcupines rattle their tails.
+🐀 Blind Mole-rat: Blind mole-rats have eyes covered by skin.
+🐭 Gundi: Gundis have combs on their feet.
+🐭 African Dormouse: African dormice have bushy tails.
+🐭 Yellow-necked Mouse: Yellow-necked mice store nuts.
+🐭 Grasshopper Mouse: Grasshopper mice don't feel scorpion stings.
+🐭 Deer Mouse: Deer mice can carry hantavirus.
+🐭 Deer Mouse: Deer mice are common.
+🐭 Deer Mouse: Deer mice store seeds.
+🐀 Eastern Woodrat: Eastern woodrats are declining.
+🐭 Field Vole: Field voles eat grass.
+🐭 Field Vole: Field voles have short tails.
+🐭 Bank Vole: Bank voles live in woods.
+🐭 Bank Vole: Bank voles eat berries.
+🐭 Prairie Vole: Prairie voles comfort stressed partners.
+🐭 Collared Lemming: Collared lemmings live in the Arctic.
+🐀 Bushy-tailed Cloud Rat: Bushy-tailed cloud rats have bushy tails.
+🐀 Bosavi Woolly Rat: Bosavi woolly rats are not afraid of people.
+🐀 Bosavi Woolly Rat: Bosavi woolly rats are among the largest rats.
+🐀 Water Rat: Water rats eat cane toads safely.
+🐹 Roborovski Hamster: Roborovski hamsters are the smallest hamsters.
+🐭 Fat-tailed Gerbil: Fat-tailed gerbils are calm.
+🐭 Lesser Egyptian Jerboa: Lesser Egyptian jerboas hop on two legs.
+🐭 Pocket Mouse: Pocket mice are tiny.
+🐭 Plains Pocket Gopher: Plains pocket gophers carry food in fur-lined cheek pouches.
+🐭 Plains Pocket Gopher: Plains pocket gophers dig tunnels.
+🐭 Plains Pocket Gopher: Plains pocket gophers eat roots.
+🐿️ Abert's Squirrel: Abert's squirrels have tufted ears.
+🐿️ Red Giant Flying Squirrel: Red giant flying squirrels are among the largest flying squirrels.
+🐿️ Hoary Marmot: Hoary marmots whistle warnings.
+🐿️ Hoary Marmot: Hoary marmots live in mountains.
+🐿️ Gunnison's Prairie Dog: Gunnison's prairie dog calls describe the color of a human's clothes.
+🐿️ Gunnison's Prairie Dog: Gunnison's prairie dogs are prey for ferrets.
+🐿️ Gunnison's Prairie Dog: Gunnison's prairie dogs live in colonies.
+🐿️ Utah Prairie Dog: Utah prairie dogs live only in Utah.
+🐿️ Utah Prairie Dog: Utah prairie dogs are the smallest prairie dogs.
+🐇 Antelope Jackrabbit: Antelope jackrabbits have huge ears.
+🐇 Mountain Hare: Mountain hares are also called blue hares.
+🐇 Mountain Hare: Mountain hares are protected in Scotland.
+🐇 Amami Rabbit: Amami rabbits call loudly.
+🐇 Sumatran Striped Rabbit: Sumatran striped rabbits are rarely seen.
+🐇 Sumatran Striped Rabbit: Sumatran striped rabbits have stripes.
+🐇 Riverine Rabbit: Riverine rabbits live in the Karoo.
+🐇 Hispid Hare: Hispid hares are endangered.
+🦇 Eastern Red Bat: Eastern red bats have red fur.
+🦇 Eastern Red Bat: Eastern red bats can have up to four pups.
+🦇 Indiana Bat: Indiana bats roost under bark.
+🦇 Hairy-legged Vampire Bat: Hairy-legged vampire bats drink bird blood.
+🦇 Tent-making Bat: Tent-making bats have white stripes.
+🦇 Tube-nosed Fruit Bat: Tube-nosed fruit bats eat fruit.
+🦇 Disk-winged Bat: Disk-winged bats roost in rolled leaves.
+🐭 Northern Short-tailed Shrew: Northern short-tailed shrews store food.
+🦔 Lesser Hedgehog Tenrec: Lesser hedgehog tenrecs look like hedgehogs.

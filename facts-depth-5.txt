@@ -345,6 +345,7 @@
 🦇 Mexican Free-tailed Bat: Millions of Mexican free-tailed bats emerge from Texas's Bracken Cave on summer evenings, the largest bat colony in the world.
 🦇 Mexican Free-tailed Bat: Mexican free-tailed bats have been clocked flying at about 160 km/h, among the fastest flight speeds of any animal.
 🦇 Mexican Free-tailed Bat: The Congress Avenue Bridge in Austin, Texas, shelters up to about 1.5 million bats.
+🐇 American Pika: Pikas are related to rabbits and live on rocky mountain slopes.
 🐇 American Pika: Pikas don't hibernate; instead they gather "haypiles" of plants to eat in winter.
 🐇 American Pika: Pikas are sensitive to heat and can be harmed by temperatures as mild as about 25°C.
 🐜 Giant Anteater: A giant anteater's tongue can be about 60 centimeters long and flick up to 150 times a minute.
@@ -895,6 +896,7 @@
 🐒 Aye-aye: Aye-ayes were once thought to be rodents because of their teeth.
 🐒 Aye-aye: Aye-ayes also use their thin finger to scoop out coconut flesh and nectar.
 🐾 Fossa: Fossas can weigh up to about 10 kilograms.
+🦌 Gerenuk: Gerenuks can live without drinking water at all.
 🐃 Blue Wildebeest: Wildebeest can run at about 80 kilometers per hour.
 🦌 Springbok: Springboks can run at around 88 kilometers per hour.
 🐭 Naked Mole-rat: Naked mole-rat colonies can have up to about 300 members.
@@ -967,9 +969,11 @@
 🦊 Raccoon Dog: Raccoon dogs are good climbers and swimmers.
 🐾 Binturong: Binturongs are one of only two carnivores with fully prehensile tails; the kinkajou is the other.
 🦌 Lesser Mouse-deer: Lesser mouse-deer weigh only about 2 kilograms.
+🦡 Eurasian Badger: Badgers dig latrines near the edges of their territory to mark boundaries.
 🦔 European Hedgehog: Hedgehog numbers in rural Britain have dropped sharply since 2000.
 🐿️ Eurasian Red Squirrel: Red squirrels weigh only about 300 grams.
 🐿️ Eurasian Red Squirrel: Red squirrels don't hibernate.
+🐈 Eurasian Lynx: Eurasian lynx hunt roe deer, chamois, and hares.
 🐈 Eurasian Lynx: Eurasian lynx can weigh up to about 30 kilograms.
 🐻 Brown Bear: Brown bear cubs are born during hibernation and weigh only about 500 grams.
 🐃 European Bison: European bison can weigh up to about 900 kilograms.
@@ -1024,6 +1028,7 @@
 🐃 Musk Ox: Musk oxen can weigh up to about 400 kilograms.
 🦊 Arctic Fox: Arctic fox litters can have more than 10 pups, among the largest of any carnivore.
 🐇 Arctic Hare: Arctic hares can run at about 60 kilometers per hour.
+🐾 Ermine: Ermines can kill rabbits much larger than themselves.
 🐾 Wolverine: One wolverine climbed about 1,500 meters up a mountain in under 90 minutes.
 🐾 Wolverine: Wolverines have huge territories that can exceed 1,000 square kilometers.
 🦦 North American River Otter: River otters can dive to about 18 meters.
@@ -1125,6 +1130,7 @@
 🐿️ Indian Giant Squirrel: Indian giant squirrels can be up to about 1 meter long, including their tails.
 🐿️ Indian Giant Squirrel: Indian giant squirrels can leap about 6 meters between trees.
 🐿️ Japanese Giant Flying Squirrel: Japanese giant flying squirrels can glide about 160 meters.
+🐗 Bornean Bearded Pig: Bornean bearded pigs have bushy whiskers on their snouts.
 🐃 Tamaraw: Fewer than about 600 tamaraws remain.
 🦏 Javan Rhinoceros: There are thought to be fewer than 80 Javan rhinos left.
 🦏 Javan Rhinoceros: The last Javan rhino in Vietnam was killed by poachers in 2010.
@@ -1168,6 +1174,7 @@
 🐇 Black-tailed Jackrabbit: Black-tailed jackrabbits can run at about 60 kilometers per hour.
 🐇 Black-tailed Jackrabbit: Black-tailed jackrabbits can leap about 6 meters in one bound.
 🐀 Coypu: Coypus are large, beaver-like rodents from South America.
+🐀 Coypu: Coypus damage wetlands by eating roots, especially in Louisiana.
 🐀 Muskrat: Muskrats can stay underwater for about 15 minutes.
 🦇 Big Brown Bat: Big brown bats can live about 20 years.
 🦇 Big Brown Bat: Big brown bats can survive cold winters by hibernating.
@@ -1278,6 +1285,7 @@
 🐧 Chinstrap Penguin: Chinstrap penguins can dive about 70 meters for krill.
 🐧 Macaroni Penguin: Macaroni penguins are the most numerous penguin species, with around 6 million breeding pairs.
 🐧 Southern Rockhopper Penguin: Rockhopper penguins can jump about 1.5 meters high.
+🐧 Fiordland Penguin: Fiordland penguins swim thousands of kilometers to the Southern Ocean after breeding.
 🦅 Wedge-tailed Eagle: Wedge-tailed eagles can soar at heights of about 1,800 meters.
 🦅 White-tailed Eagle: White-tailed eagles have wingspans of up to about 2.5 meters.
 🦅 White-tailed Eagle: White-tailed eagles were wiped out in Britain and reintroduced to Scotland from 1975.
@@ -1290,6 +1298,7 @@
 🦉 Blakiston's Fish Owl: Blakiston's fish owls live in the forests of Russia's Far East and Japan's Hokkaido.
 🦉 Eastern Screech Owl: Eastern screech owls sometimes bring live blind snakes to their nests, which eat insect larvae there.
 🪶 Great Egret: In the late 1800s, egrets were killed in huge numbers for their plumes to decorate hats.
+🪶 Little Egret: Little egrets have black legs with bright yellow feet.
 🪶 Little Egret: Little egrets have spread north into Britain since the 1990s.
 🪶 Cattle Egret: Cattle egrets spread from Africa to the Americas on their own in the late 1800s.
 🪶 Scarlet Ibis: Scarlet ibises get their bright red color from pigments in the crabs and shrimp they eat.
@@ -1407,6 +1416,7 @@
 🐦 Indigo Bunting: Male indigo buntings aren't actually blue pigment; their color comes from light scattering.
 🐦 Evening Grosbeak: Evening grosbeak numbers have dropped sharply since the 1980s.
 🐦 Red Crossbill: There are several "call types" of red crossbills that may be separate species.
+🐦 American Goldfinch: The American goldfinch is the state bird of Iowa, New Jersey, and Washington.
 🐦 Hawfinch: A hawfinch's bill can exert a force of about 50 kilograms or more.
 🐦 Medium Ground Finch: During a 1977 drought, medium ground finches with bigger beaks survived better, showing evolution in action.
 🐦 Java Sparrow: Java sparrows can learn to tell apart different styles of music in experiments.
@@ -1440,6 +1450,7 @@
 🐍 Rhinoceros Viper: Rhinoceros vipers have two or three pairs of horn-like scales on their noses.
 🐍 Fer-de-lance: A female fer-de-lance can give birth to over 80 young.
 🐍 Bushmaster: The bushmaster is the longest viper in the Americas, reaching over 3 meters.
+🐍 Massasauga: The eastern massasauga lives in wetlands and is threatened.
 🐍 Massasauga: Massasaugas are small rattlesnakes, usually under 1 meter long.
 🐍 Spider-tailed Horned Viper: The spider-tailed horned viper was described as a new species in 2006.
 🐍 Burmese Python: Burmese pythons are one of the largest snakes in the world, reaching over 5 meters.
@@ -1459,6 +1470,7 @@
 🦎 Blue Iguana: Blue iguanas can live for over 60 years.
 🦎 Desert Iguana: Desert iguanas can handle body temperatures up to about 47°C.
 🦎 Western Fence Lizard: A protein in western fence lizards' blood kills the bacteria that cause Lyme disease in ticks feeding on them.
+🦎 Western Fence Lizard: Western fence lizards often bask on fences.
 🦎 Green Basilisk: Green basilisks can swim underwater for up to 30 minutes.
 🦎 Australian Water Dragon: Australian water dragons can stay underwater for up to 90 minutes.
 🦎 Chinese Water Dragon: Chinese water dragons can stay underwater for up to 25 minutes.
@@ -1476,6 +1488,7 @@
 🐢 Sulcata Tortoise: Sulcata tortoises can weigh over 100 kilograms.
 🐢 Ploughshare Tortoise: Male ploughshare tortoises use their spikes to flip rivals over.
 🐢 Yangtze Giant Softshell Turtle: Yangtze giant softshell turtles can weigh over 100 kilograms.
+🐢 Eastern Long-necked Turtle: Eastern long-necked turtles have necks almost as long as their shells.
 🐢 Mary River Turtle: Mary River turtles can breathe through organs in their rear ends.
 🐢 Mary River Turtle: Mary River turtles were sold as pets before scientists knew they were a separate species.
 🐢 Spotted Turtle: Spotted turtles are small, reaching about 12 centimeters.
@@ -1494,10 +1507,12 @@
 🐸 Pouched Frog: Pouched frogs are about 2 centimeters long.
 🐸 Archey's Frog: Archey's frog is one of the most evolutionarily distinct amphibians on Earth.
 🐸 Archey's Frog: Archey's frogs have barely changed in about 200 million years.
+🐸 Golden Mantella: Golden mantellas are bright orange poisonous frogs.
 🐸 Golden Mantella: Golden mantellas get toxins from the ants they eat.
 🐸 Indian Dancing Frogs: Fourteen new dancing frog species were described in 2014.
 🐸 Asian Common Toad: Asian common toads have poison glands behind their heads.
 🐸 Chinese Edible Frog: Chinese edible frogs are also called East Asian bullfrogs.
+🐸 Waxy Monkey Tree Frog: Waxy monkey tree frogs can survive in hot, dry forests.
 🐸 Marsupial Frog: Female marsupial frogs carry eggs in pouches on their backs.
 🐸 Marsupial Frog: Marsupial frogs live in the Andes of Ecuador.
 🐸 Marsupial Frog: Marsupial frog eggs hatch as tadpoles that the mother releases into water.
@@ -1570,6 +1585,7 @@
 🐟 Goliath Tigerfish: Goliath tigerfish can weigh over 50 kilograms.
 🐟 Somalian Cavefish: Somalian cavefish are pink because they have no pigment.
 🐟 Somalian Cavefish: Somalian cavefish have internal clocks that run on a cycle of about 47 hours.
+🐟 Devils Hole Pupfish: Devils Hole pupfish live in a single water-filled cave in Nevada.
 🐟 Devils Hole Pupfish: Devils Hole pupfish have one of the smallest ranges of any vertebrate.
 🐟 Devils Hole Pupfish: Devils Hole pupfish numbers fell to 35 in 2013.
 🐟 Devils Hole Pupfish: Devils Hole pupfish live in water at about 33°C.
@@ -1607,6 +1623,7 @@
 🦀 Ghost Crabs: Ghost crabs can run at about 4 meters per second.
 🦀 European Green Crab: European green crabs are one of the world's worst invasive species.
 🦞 European Lobster: European lobsters can live over 50 years.
+🪱 Feather Duster Worms: Feather duster worms have feathery crowns.
 🪱 Pompeii Worm: Pompeii worms live on hydrothermal vents.
 🪱 Pompeii Worm: Pompeii worms can survive temperatures up to about 80°C at their tails.
 🪱 Pompeii Worm: Pompeii worms have bacteria on their backs.
@@ -1625,6 +1642,7 @@
 ⭐ Sea Apple: Sea apples release toxins when stressed.
 🐌 Spanish Dancer: Spanish dancers can reach about 40 centimeters long.
 🐌 Sea Hares: Sea hares were used to study memory.
+🐌 Lettuce Sea Slug: Lettuce sea slugs have frilly green bodies.
 🐌 Lettuce Sea Slug: Lettuce sea slugs keep chloroplasts from algae they eat.
 🐌 Eastern Emerald Elysia: Eastern emerald elysia steal chloroplasts from algae and can photosynthesize.
 🐌 Triton's Trumpet: Triton's trumpets can reach about 50 centimeters long.
@@ -1899,6 +1917,7 @@
 🐦 Inaccessible Island Rail: Inaccessible Island rails weigh about 35 grams.
 🐦 Namaqua Sandgrouse: Namaqua sandgrouse can fly over 50 kilometers to drink.
 🦅 Swainson's Hawk: Swainson's hawks migrate about 20,000 kilometers round trip to Argentina.
+🦅 Striated Caracara: Striated caracaras are bold and curious.
 🐦 Goldcrest: Goldcrests are the smallest birds in Britain, weighing about 5–6 grams.
 🐦 Long-tailed Widowbird: Male long-tailed widowbirds have tails about 50 centimeters long.
 🐦 Long-tailed Widowbird: A famous experiment showed females prefer males with longer tails.
@@ -1966,6 +1985,7 @@
 🦋 Isabella Tiger Moth: Isabella tiger moth caterpillars are woolly bears.
 🦋 Isabella Tiger Moth: Folklore says woolly bear stripes predict winter.
 🦋 Hercules Moth: Female Hercules moths have wingspans of about 27 centimeters.
+🦋 Madagascan Sunset Moth: Madagascan sunset moths have rainbow-colored wings.
 🦋 Madagascan Sunset Moth: Madagascan sunset moth colors come from light, not pigment.
 🪲 Elephant Beetle: Elephant beetles can reach about 12 centimeters.
 🪲 Actaeon Beetle: Actaeon beetle larvae can weigh over 200 grams.
@@ -2007,6 +2027,7 @@
 🐝 European Beewolf: European beewolves keep antibiotic bacteria.
 🐝 Sawflies: Sawfly larvae look like caterpillars.
 🐝 Gall Wasps: Gall wasp larvae live inside galls.
+🐝 Fairyflies: Fairyflies lay eggs in other insects' eggs.
 🐝 Africanized Honey Bee: Africanized honey bees escaped from a Brazilian lab in 1957.
 🐜 Dracula Ants: Dracula ants have the fastest known animal movement, snapping jaws at about 320 km/h.
 🐜 Dracula Ants: Dracula ants drink the blood of their larvae.
@@ -2020,17 +2041,48 @@
 🐍 Hundred-pacer: Hundred-pacers were named from a legend that a bite victim could walk only 100 paces.
 🐍 Pygmy Rattlesnake: Pygmy rattlesnakes are under about 60 centimeters long.
 🐍 Amethystine Python: Amethystine pythons can reach about 5 meters.
+🐍 Dumeril's Boa: Dumeril's boas live in Madagascar.
+🐍 Ringneck Snake: Ringneck snakes eat salamanders.
+🐍 Smooth Green Snake: Smooth green snakes eat insects.
 🐍 Dice Snake: Dice snakes live near water.
 🦎 Short-tailed Monitor: Short-tailed monitors are about 20 centimeters long.
 🦎 Mertens' Water Monitor: Mertens' water monitors eat fish and crabs.
 🦎 Italian Wall Lizard: Italian wall lizards evolved new gut valves in 36 years on an island.
+🦎 Secret Toadhead Agama: Secret toadhead agamas live in deserts.
 🦎 Black Spiny-tailed Iguana: Black spiny-tailed iguanas are the fastest lizards, at about 35 km/h.
 🦎 Galápagos Pink Land Iguana: Galápagos pink land iguanas were described in 2009.
 🦎 Galápagos Pink Land Iguana: Fewer than about 200 Galápagos pink land iguanas remain.
 🦎 New Mexico Whiptail: New Mexico whiptails clone themselves.
 🦎 New Mexico Whiptail: New Mexico whiptails formed from two other species.
 🐢 Blanding's Turtle: Blanding's turtles can live over 80 years.
+🐢 Blanding's Turtle: Blanding's turtles seem to not age.
 🐢 Burmese Star Tortoise: Breeding programs have produced over 14,000 Burmese star tortoises.
 🐢 Spur-thighed Tortoise: Spur-thighed tortoises hibernate.
 🐢 Spur-thighed Tortoise: Spur-thighed tortoises can live over 100 years.
 🐢 Russian Tortoise: Russian tortoises were the first animals to travel around the Moon, in 1968.
+🐭 Garden Dormouse: Garden dormice hibernate.
+🐭 Grasshopper Mouse: Grasshopper mice are carnivores.
+🐭 Cactus Mouse: Cactus mice can go into torpor.
+🐀 Bushy-tailed Woodrat: Scientists use woodrat middens to study ancient climates.
+🐀 Bushy-tailed Woodrat: Bushy-tailed woodrats trade sticks for shiny objects.
+🐀 Bushy-tailed Cloud Rat: Bushy-tailed cloud rats were rediscovered in 2012.
+🐀 Bosavi Woolly Rat: Bosavi woolly rats were discovered in a volcano crater.
+🐀 Bosavi Woolly Rat: Bosavi woolly rats are about 80 centimeters long.
+🐭 Lesser Egyptian Jerboa: Lesser Egyptian jerboas can leap about 3 meters.
+🐭 Long-eared Jerboa: Long-eared jerboas were first filmed in 2007.
+🐭 Pocket Mouse: Pocket mice don't drink.
+🐭 Mountain Beaver: Mountain beavers are the most primitive living rodents.
+🐿️ Prevost's Squirrel: Prevost's squirrels eat fruit.
+🐿️ Red Giant Flying Squirrel: Red giant flying squirrels can glide about 75 meters.
+🐿️ Hoary Marmot: Hoary marmots hibernate up to 8 months.
+🐿️ Arctic Ground Squirrel: Arctic ground squirrels cool their bodies below freezing in hibernation.
+🐿️ Arctic Ground Squirrel: Arctic ground squirrels hibernate up to 8 months.
+🐿️ Richardson's Ground Squirrel: Richardson's ground squirrels hibernate.
+🐿️ European Ground Squirrel: European ground squirrels hibernate.
+🐿️ Gunnison's Prairie Dog: Gunnison's prairie dogs hibernate.
+🐿️ Utah Prairie Dog: Utah prairie dogs hibernate.
+🦇 Indiana Bat: Indiana bats hibernate in clusters.
+🦇 Large Flying Fox: Large flying foxes have wingspans of about 1.5 meters.
+🦇 Golden-capped Fruit Bat: Golden-capped fruit bats have wingspans of about 1.7 meters.
+🐭 Northern Short-tailed Shrew: Northern short-tailed shrews use echolocation.
+🦔 Lesser Hedgehog Tenrec: Lesser hedgehog tenrecs hibernate.

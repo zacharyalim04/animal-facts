@@ -10179,3 +10179,263 @@
 🐊 West African Slender-snouted Crocodile: West African slender-snouted crocodiles eat fish.
 🐊 West African Slender-snouted Crocodile: West African slender-snouted crocodiles are critically endangered.
 🐊 West African Slender-snouted Crocodile: West African slender-snouted crocodiles live in forest rivers.
+🐀 Chinchilla Rat: Chinchilla rats have soft, chinchilla-like fur.
+🐀 Chinchilla Rat: Chinchilla rats live in the Andes.
+🐀 Chinchilla Rat: Chinchilla rats live in colonies.
+🐀 Chinchilla Rat: Chinchilla rats eat plants.
+🐇 Mountain Viscacha: Mountain viscachas look like rabbits with long tails.
+🐇 Mountain Viscacha: Mountain viscachas sunbathe on rocks.
+🐇 Mountain Viscacha: Mountain viscachas live in the Andes.
+🐇 Mountain Viscacha: Mountain viscachas are related to chinchillas.
+🐭 Tuco-tuco: Tuco-tucos are named for their "tuc-tuc" calls.
+🐭 Tuco-tuco: Tuco-tucos dig tunnels.
+🐭 Tuco-tuco: Tuco-tucos rarely leave their burrows.
+🐭 Tuco-tuco: Tuco-tucos have big front claws.
+🐹 Rock Cavy: Rock cavies are related to guinea pigs.
+🐹 Rock Cavy: Rock cavies climb trees.
+🐹 Rock Cavy: Rock cavies live in rocky areas.
+🐹 Rock Cavy: Rock cavies are called mocó in Brazil.
+🦔 Crested Porcupine: Crested porcupines can raise a crest of quills.
+🦔 Crested Porcupine: Crested porcupines rattle hollow tail quills to warn predators.
+🦔 Crested Porcupine: Crested porcupines live in Italy.
+🦔 Crested Porcupine: Crested porcupines run backward into attackers.
+🦔 Brush-tailed Porcupine: Brush-tailed porcupines have tufts of quills on their tails.
+🦔 Brush-tailed Porcupine: Brush-tailed porcupines live in rainforests.
+🦔 Brush-tailed Porcupine: Brush-tailed porcupines rattle their tails.
+🦔 Brush-tailed Porcupine: Brush-tailed porcupines are hunted for bushmeat.
+🐀 Cape Dune Mole-rat: Cape dune mole-rats are the largest mole-rats.
+🐀 Cape Dune Mole-rat: Cape dune mole-rats dig with their teeth and claws.
+🐀 Cape Dune Mole-rat: Cape dune mole-rats drum their feet to communicate.
+🐀 Cape Dune Mole-rat: Cape dune mole-rats make mounds on farms.
+🐀 Damaraland Mole-rat: Damaraland mole-rats live in colonies with one breeding queen.
+🐀 Damaraland Mole-rat: Damaraland mole-rats dig tunnels.
+🐀 Damaraland Mole-rat: Damaraland mole-rats are social.
+🐀 Damaraland Mole-rat: Damaraland mole-rats eat tubers.
+🐀 Blind Mole-rat: Blind mole-rats have eyes covered by skin.
+🐀 Blind Mole-rat: Blind mole-rats resist cancer.
+🐀 Blind Mole-rat: Blind mole-rats bang their heads on tunnel walls to communicate.
+🐀 Blind Mole-rat: Blind mole-rats dig with their teeth.
+🐭 Gundi: Gundis have combs on their feet.
+🐭 Gundi: Gundis don't drink water.
+🐭 Gundi: Gundis live in rocky deserts.
+🐭 Gundi: Gundis thump to warn others.
+🐭 Garden Dormouse: Garden dormice have black masks.
+🐭 Garden Dormouse: Garden dormice hibernate.
+🐭 Garden Dormouse: Garden dormice have tufted tails.
+🐭 Garden Dormouse: Garden dormice are declining.
+🐭 African Dormouse: African dormice have bushy tails.
+🐭 African Dormouse: African dormice live in trees.
+🐭 African Dormouse: African dormice eat insects.
+🐭 African Dormouse: African dormice are kept as pets.
+🐭 Wood Mouse: Wood mice are among Britain's most common mammals.
+🐭 Wood Mouse: Wood mice hop like kangaroos.
+🐭 Wood Mouse: Wood mice store seeds.
+🐭 Wood Mouse: Wood mice can shed their tail skin.
+🐭 Yellow-necked Mouse: Yellow-necked mice have yellow collars.
+🐭 Yellow-necked Mouse: Yellow-necked mice climb trees.
+🐭 Yellow-necked Mouse: Yellow-necked mice enter houses in winter.
+🐭 Yellow-necked Mouse: Yellow-necked mice store nuts.
+🐭 Spiny Mouse: Spiny mice have spiny fur.
+🐭 Spiny Mouse: Spiny mice can regrow skin without scars.
+🐭 Spiny Mouse: Spiny mice shed tail skin to escape.
+🐭 Spiny Mouse: Spiny mice give birth to well-developed young.
+🐭 Grasshopper Mouse: Grasshopper mice howl at night.
+🐭 Grasshopper Mouse: Grasshopper mice eat scorpions.
+🐭 Grasshopper Mouse: Grasshopper mice don't feel scorpion stings.
+🐭 Grasshopper Mouse: Grasshopper mice are carnivores.
+🐭 Deer Mouse: Deer mice have white bellies.
+🐭 Deer Mouse: Deer mice can carry hantavirus.
+🐭 Deer Mouse: Deer mice are common.
+🐭 Deer Mouse: Deer mice store seeds.
+🐭 Cactus Mouse: Cactus mice live in deserts.
+🐭 Cactus Mouse: Cactus mice can go into torpor.
+🐭 Cactus Mouse: Cactus mice survive without drinking.
+🐭 Cactus Mouse: Cactus mice have large ears.
+🐀 Cotton Rat: Cotton rats breed fast.
+🐀 Cotton Rat: Cotton rats are prey for hawks.
+🐀 Cotton Rat: Cotton rats eat grass.
+🐀 Cotton Rat: Cotton rats live in fields.
+🐀 Eastern Woodrat: Eastern woodrats collect shiny objects.
+🐀 Eastern Woodrat: Eastern woodrats are called pack rats.
+🐀 Eastern Woodrat: Eastern woodrats build stick houses.
+🐀 Eastern Woodrat: Eastern woodrats are declining.
+🐀 Bushy-tailed Woodrat: Bushy-tailed woodrats have bushy tails.
+🐀 Bushy-tailed Woodrat: Bushy-tailed woodrat middens can last thousands of years.
+🐀 Bushy-tailed Woodrat: Scientists use woodrat middens to study ancient climates.
+🐀 Bushy-tailed Woodrat: Bushy-tailed woodrats trade sticks for shiny objects.
+🐭 Field Vole: Field voles are prey for owls.
+🐭 Field Vole: Field voles have population booms.
+🐭 Field Vole: Field voles eat grass.
+🐭 Field Vole: Field voles have short tails.
+🐭 Bank Vole: Bank voles have reddish fur.
+🐭 Bank Vole: Bank voles climb.
+🐭 Bank Vole: Bank voles live in woods.
+🐭 Bank Vole: Bank voles eat berries.
+🐭 Prairie Vole: Prairie voles form pair bonds.
+🐭 Prairie Vole: Prairie vole fathers help raise young.
+🐭 Prairie Vole: Prairie voles are studied for love chemicals.
+🐭 Prairie Vole: Prairie voles comfort stressed partners.
+🐭 Collared Lemming: Collared lemmings turn white in winter.
+🐭 Collared Lemming: Collared lemmings grow double claws in winter.
+🐭 Collared Lemming: Collared lemmings live in the Arctic.
+🐭 Collared Lemming: Collared lemmings are eaten by Arctic foxes.
+🐀 Crested Rat: Crested rats chew poison bark and lick it onto their fur.
+🐀 Crested Rat: Crested rats are poisonous.
+🐀 Crested Rat: Crested rats are fluffy.
+🐀 Crested Rat: Crested rats live in pairs.
+🐀 Bushy-tailed Cloud Rat: Bushy-tailed cloud rats live in the Philippines.
+🐀 Bushy-tailed Cloud Rat: Bushy-tailed cloud rats were rediscovered in 2012.
+🐀 Bushy-tailed Cloud Rat: Bushy-tailed cloud rats live in trees.
+🐀 Bushy-tailed Cloud Rat: Bushy-tailed cloud rats have bushy tails.
+🐀 Bosavi Woolly Rat: Bosavi woolly rats were discovered in a volcano crater.
+🐀 Bosavi Woolly Rat: Bosavi woolly rats are about 80 centimeters long.
+🐀 Bosavi Woolly Rat: Bosavi woolly rats are not afraid of people.
+🐀 Bosavi Woolly Rat: Bosavi woolly rats are among the largest rats.
+🐀 Water Rat: Water rats are called rakali.
+🐀 Water Rat: Water rats eat cane toads safely.
+🐀 Water Rat: Water rats have waterproof fur.
+🐀 Water Rat: Water rats eat fish.
+🐹 Roborovski Hamster: Roborovski hamsters are the smallest hamsters.
+🐹 Roborovski Hamster: Roborovski hamsters are fast.
+🐹 Roborovski Hamster: Roborovski hamsters live in deserts.
+🐹 Roborovski Hamster: Roborovski hamsters are popular pets.
+🐭 Fat-tailed Gerbil: Fat-tailed gerbils store fat in their tails.
+🐭 Fat-tailed Gerbil: Fat-tailed gerbils live in deserts.
+🐭 Fat-tailed Gerbil: Fat-tailed gerbils eat insects.
+🐭 Fat-tailed Gerbil: Fat-tailed gerbils are calm.
+🐭 Lesser Egyptian Jerboa: Lesser Egyptian jerboas hop on two legs.
+🐭 Lesser Egyptian Jerboa: Lesser Egyptian jerboas get water from food.
+🐭 Lesser Egyptian Jerboa: Lesser Egyptian jerboas can leap about 3 meters.
+🐭 Lesser Egyptian Jerboa: Lesser Egyptian jerboas live in deserts.
+🐭 Long-eared Jerboa: Long-eared jerboas have ears bigger than their heads.
+🐭 Long-eared Jerboa: Long-eared jerboas were first filmed in 2007.
+🐭 Long-eared Jerboa: Long-eared jerboas hunt insects.
+🐭 Long-eared Jerboa: Long-eared jerboas live in the Gobi Desert.
+🐭 Pocket Mouse: Pocket mice carry seeds in cheek pouches.
+🐭 Pocket Mouse: Pocket mice are tiny.
+🐭 Pocket Mouse: Pocket mice live in deserts.
+🐭 Pocket Mouse: Pocket mice don't drink.
+🐭 Plains Pocket Gopher: Plains pocket gophers carry food in fur-lined cheek pouches.
+🐭 Plains Pocket Gopher: Plains pocket gophers dig tunnels.
+🐭 Plains Pocket Gopher: Plains pocket gophers make dirt mounds.
+🐭 Plains Pocket Gopher: Plains pocket gophers eat roots.
+🐭 Mountain Beaver: Mountain beavers aren't beavers.
+🐭 Mountain Beaver: Mountain beavers are the most primitive living rodents.
+🐭 Mountain Beaver: Mountain beavers need lots of water.
+🐭 Mountain Beaver: Mountain beavers dig tunnels.
+🐿️ Abert's Squirrel: Abert's squirrels have tufted ears.
+🐿️ Abert's Squirrel: Abert's squirrels depend on ponderosa pines.
+🐿️ Abert's Squirrel: Abert's squirrels live in the Grand Canyon.
+🐿️ Abert's Squirrel: Abert's squirrels eat pine bark.
+🐿️ Prevost's Squirrel: Prevost's squirrels are black, red, and white.
+🐿️ Prevost's Squirrel: Prevost's squirrels live in trees.
+🐿️ Prevost's Squirrel: Prevost's squirrels eat fruit.
+🐿️ Prevost's Squirrel: Prevost's squirrels are called tricolored squirrels.
+🐿️ Japanese Dwarf Flying Squirrel: Japanese dwarf flying squirrels have huge eyes.
+🐿️ Japanese Dwarf Flying Squirrel: Japanese dwarf flying squirrels glide between trees.
+🐿️ Japanese Dwarf Flying Squirrel: Japanese dwarf flying squirrels are called momonga.
+🐿️ Japanese Dwarf Flying Squirrel: Japanese dwarf flying squirrels are popular online.
+🐿️ Red Giant Flying Squirrel: Red giant flying squirrels can glide about 75 meters.
+🐿️ Red Giant Flying Squirrel: Red giant flying squirrels are among the largest flying squirrels.
+🐿️ Red Giant Flying Squirrel: Red giant flying squirrels are red.
+🐿️ Red Giant Flying Squirrel: Red giant flying squirrels are active at night.
+🐿️ Hoary Marmot: Hoary marmots whistle warnings.
+🐿️ Hoary Marmot: Hoary marmots are called whistlers.
+🐿️ Hoary Marmot: Hoary marmots hibernate up to 8 months.
+🐿️ Hoary Marmot: Hoary marmots live in mountains.
+🐿️ Arctic Ground Squirrel: Arctic ground squirrels cool their bodies below freezing in hibernation.
+🐿️ Arctic Ground Squirrel: Arctic ground squirrels hibernate up to 8 months.
+🐿️ Arctic Ground Squirrel: Arctic ground squirrels are called sik-sik.
+🐿️ Arctic Ground Squirrel: Arctic ground squirrels live in the tundra.
+🐿️ Richardson's Ground Squirrel: Richardson's ground squirrels are called gophers in Canada.
+🐿️ Richardson's Ground Squirrel: Richardson's ground squirrels live in prairies.
+🐿️ Richardson's Ground Squirrel: Richardson's ground squirrels stand up to look around.
+🐿️ Richardson's Ground Squirrel: Richardson's ground squirrels hibernate.
+🐿️ European Ground Squirrel: European ground squirrels live in grasslands.
+🐿️ European Ground Squirrel: European ground squirrels are endangered.
+🐿️ European Ground Squirrel: European ground squirrels hibernate.
+🐿️ European Ground Squirrel: European ground squirrels whistle warnings.
+🐿️ Gunnison's Prairie Dog: Gunnison's prairie dog calls describe the color of a human's clothes.
+🐿️ Gunnison's Prairie Dog: Gunnison's prairie dogs are prey for ferrets.
+🐿️ Gunnison's Prairie Dog: Gunnison's prairie dogs live in colonies.
+🐿️ Gunnison's Prairie Dog: Gunnison's prairie dogs hibernate.
+🐿️ Utah Prairie Dog: Utah prairie dogs are threatened.
+🐿️ Utah Prairie Dog: Utah prairie dogs live only in Utah.
+🐿️ Utah Prairie Dog: Utah prairie dogs hibernate.
+🐿️ Utah Prairie Dog: Utah prairie dogs are the smallest prairie dogs.
+🐇 Antelope Jackrabbit: Antelope jackrabbits have huge ears.
+🐇 Antelope Jackrabbit: Antelope jackrabbits flash their white sides.
+🐇 Antelope Jackrabbit: Antelope jackrabbits live in deserts.
+🐇 Antelope Jackrabbit: Antelope jackrabbits run fast.
+🐇 Mountain Hare: Mountain hares turn white in winter.
+🐇 Mountain Hare: Mountain hares live in Scotland.
+🐇 Mountain Hare: Mountain hares are also called blue hares.
+🐇 Mountain Hare: Mountain hares are protected in Scotland.
+🐇 Pygmy Rabbit: Pygmy rabbits are North America's smallest rabbits.
+🐇 Pygmy Rabbit: Pygmy rabbits eat sagebrush.
+🐇 Pygmy Rabbit: Pygmy rabbits dig burrows.
+🐇 Pygmy Rabbit: Pygmy rabbits are endangered in Washington.
+🐇 Amami Rabbit: Amami rabbits have short ears.
+🐇 Amami Rabbit: Amami rabbits live on two islands in Japan.
+🐇 Amami Rabbit: Amami rabbits are endangered.
+🐇 Amami Rabbit: Amami rabbits call loudly.
+🐇 Sumatran Striped Rabbit: Sumatran striped rabbits are rarely seen.
+🐇 Sumatran Striped Rabbit: Sumatran striped rabbits have stripes.
+🐇 Sumatran Striped Rabbit: Sumatran striped rabbits live in mountains.
+🐇 Sumatran Striped Rabbit: Sumatran striped rabbits are active at night.
+🐇 Riverine Rabbit: Riverine rabbits are critically endangered.
+🐇 Riverine Rabbit: Riverine rabbits live in the Karoo.
+🐇 Riverine Rabbit: Riverine rabbits have dark stripes on their cheeks.
+🐇 Riverine Rabbit: Riverine rabbits live near rivers.
+🐇 Hispid Hare: Hispid hares have coarse fur.
+🐇 Hispid Hare: Hispid hares live in tall grass.
+🐇 Hispid Hare: Hispid hares are endangered.
+🐇 Hispid Hare: Hispid hares have short ears.
+🐇 Desert Cottontail: Desert cottontails have white tails.
+🐇 Desert Cottontail: Desert cottontails eat cactus.
+🐇 Desert Cottontail: Desert cottontails can climb trees.
+🐇 Desert Cottontail: Desert cottontails live in deserts.
+🦇 Eastern Red Bat: Eastern red bats have red fur.
+🦇 Eastern Red Bat: Eastern red bats roost in leaves.
+🦇 Eastern Red Bat: Eastern red bats can have up to four pups.
+🦇 Eastern Red Bat: Eastern red bats migrate.
+🦇 Indiana Bat: Indiana bats hibernate in clusters.
+🦇 Indiana Bat: Indiana bats are endangered.
+🦇 Indiana Bat: Indiana bats have been hit hard by white-nose syndrome.
+🦇 Indiana Bat: Indiana bats roost under bark.
+🦇 Hairy-legged Vampire Bat: Hairy-legged vampire bats drink bird blood.
+🦇 Hairy-legged Vampire Bat: Hairy-legged vampire bats have hairy legs.
+🦇 Hairy-legged Vampire Bat: Hairy-legged vampire bats are rare.
+🦇 Hairy-legged Vampire Bat: Hairy-legged vampire bats roost in caves.
+🦇 Tent-making Bat: Tent-making bats bite leaves to make tents.
+🦇 Tent-making Bat: Tent-making bats roost in groups.
+🦇 Tent-making Bat: Tent-making bats eat fruit.
+🦇 Tent-making Bat: Tent-making bats have white stripes.
+🦇 Yellow-winged Bat: Yellow-winged bats have yellow wings.
+🦇 Yellow-winged Bat: Yellow-winged bats hunt insects.
+🦇 Yellow-winged Bat: Yellow-winged bats roost in trees.
+🦇 Yellow-winged Bat: Yellow-winged bats are active by day.
+🦇 Large Flying Fox: Large flying foxes have wingspans of about 1.5 meters.
+🦇 Large Flying Fox: Large flying foxes eat fruit.
+🦇 Large Flying Fox: Large flying foxes roost in groups.
+🦇 Large Flying Fox: Large flying foxes are hunted.
+🦇 Golden-capped Fruit Bat: Golden-capped fruit bats are among the largest bats.
+🦇 Golden-capped Fruit Bat: Golden-capped fruit bats have wingspans of about 1.7 meters.
+🦇 Golden-capped Fruit Bat: Golden-capped fruit bats are endangered.
+🦇 Golden-capped Fruit Bat: Golden-capped fruit bats eat figs.
+🦇 Tube-nosed Fruit Bat: Tube-nosed fruit bats have tube-shaped nostrils.
+🦇 Tube-nosed Fruit Bat: Tube-nosed fruit bats have spotted wings.
+🦇 Tube-nosed Fruit Bat: Tube-nosed fruit bats roost alone.
+🦇 Tube-nosed Fruit Bat: Tube-nosed fruit bats eat fruit.
+🦇 Disk-winged Bat: Disk-winged bats have suction disks on wrists and feet.
+🦇 Disk-winged Bat: Disk-winged bats roost in rolled leaves.
+🦇 Disk-winged Bat: Disk-winged bats roost head-up.
+🦇 Disk-winged Bat: Disk-winged bats are small.
+🐭 Northern Short-tailed Shrew: Northern short-tailed shrews have venomous saliva.
+🐭 Northern Short-tailed Shrew: Northern short-tailed shrews use echolocation.
+🐭 Northern Short-tailed Shrew: Northern short-tailed shrews eat worms.
+🐭 Northern Short-tailed Shrew: Northern short-tailed shrews store food.
+🦔 Lesser Hedgehog Tenrec: Lesser hedgehog tenrecs look like hedgehogs.
+🦔 Lesser Hedgehog Tenrec: Lesser hedgehog tenrecs hibernate.
+🦔 Lesser Hedgehog Tenrec: Lesser hedgehog tenrecs climb.
+🦔 Lesser Hedgehog Tenrec: Lesser hedgehog tenrecs are kept as pets.
