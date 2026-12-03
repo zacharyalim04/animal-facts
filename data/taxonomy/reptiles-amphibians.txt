@@ -1,0 +1,115 @@
+# Name | Scientific name | rank | meaning | rename
+Komodo Dragon | Varanus komodoensis | | Varanus comes from the Arabic waral, "monitor lizard"; komodoensis "of Komodo Island".
+Green Sea Turtle | Chelonia mydas | | Greek chelōnē "tortoise"; mydos "wetness".
+Leatherback Sea Turtle | Dermochelys coriacea | | Greek derma "skin" + chelys "turtle"; Latin coriaceus "leathery".
+Loggerhead Sea Turtle | Caretta caretta | | From a French-Caribbean word, caret, for a sea turtle.
+Hawksbill Sea Turtle | Eretmochelys imbricata | | Greek eretmon "oar" + chelys "turtle"; Latin imbricata "overlapping like roof tiles".
+Galápagos Giant Tortoise | Chelonoidis niger | | Chelonoidis means "tortoise-like"; Latin niger "black".
+Aldabra Giant Tortoise | Aldabrachelys gigantea | | "Turtle of Aldabra" (an atoll in the Seychelles); Latin giganteus "gigantic".
+Alligator Snapping Turtle | Macrochelys temminckii | | Greek makros "large" + chelys "turtle"; honors Dutch zoologist Coenraad Temminck.
+Eastern Box Turtle | Terrapene carolina | | Terrapene comes from an Algonquian word for turtle; carolina "of the Carolinas".
+Leopard Tortoise | Stigmochelys pardalis | | Greek stigma "spot" + chelys "turtle"; pardalis "leopard-spotted".
+Mata Mata Turtle | Chelus fimbriata | | Greek chelys "turtle"; Latin fimbriatus "fringed", for its frilly neck.
+American Alligator | Alligator mississippiensis | | Alligator comes from Spanish el lagarto, "the lizard"; "of the Mississippi".
+Saltwater Crocodile | Crocodylus porosus | | Greek krokodeilos "pebble-worm"; Latin porosus "full of pores", for bumps on its snout.
+Nile Crocodile | Crocodylus niloticus | | "Crocodile of the Nile".
+Gharial | Gavialis gangeticus | | Gavialis is a misspelling of gharial, from the Hindi ghaṛā, "pot", for the male's snout knob; gangeticus "of the Ganges".
+American Crocodile | Crocodylus acutus | | Latin acutus "pointed", for its narrow snout.
+Green Iguana | Iguana iguana | | From the Taíno word iwana.
+Marine Iguana | Amblyrhynchus cristatus | | Greek amblys "blunt" + rhynchos "snout"; Latin cristatus "crested".
+Panther Chameleon | Furcifer pardalis | | Latin furcifer "fork-bearer", for its two-toed feet; pardalis "leopard-like". Chameleon is Greek for "ground lion".
+Nano-chameleon | Brookesia nana | | Brookesia honors English naturalist Joshua Brookes; Latin nanus "dwarf".
+Gila Monster | Heloderma suspectum | | Greek hēlos "nail head" + derma "skin", for its bead-like scales; Latin suspectum "suspected" of being venomous.
+Thorny Devil | Moloch horridus | | Moloch is an ancient god linked to child sacrifice; Latin horridus "bristly, rough".
+Frilled Lizard | Chlamydosaurus kingii | | Greek chlamys "cloak" + sauros "lizard"; honors Phillip Parker King, a naval surveyor.
+Tuatara | Sphenodon punctatus | | Greek sphēn "wedge" + odous "tooth"; Latin punctatus "spotted". Tuatara is Māori for "peaks on the back".
+Leopard Gecko | Eublepharis macularius | | Greek eu "true" + blepharon "eyelid", for its movable eyelids; Latin macularius "spotted".
+Tokay Gecko | Gekko gecko | | Gecko comes from the Malay gēkoq, which imitates its call.
+Basilisk Lizard | Basiliscus | genus | Named after the basilisk, a legendary serpent king; Greek basiliskos "little king". | Basilisk Lizards
+Texas Horned Lizard | Phrynosoma cornutum | | Greek phrynos "toad" + sōma "body"; Latin cornutum "horned".
+Flying Dragon | Draco | genus | Draco is Latin for "dragon". | Flying Dragons
+Blue-tongued Skink | Tiliqua | genus | Tiliqua comes from a Malay or Indonesian name for the lizard. | Blue-tongued Skinks
+King Cobra | Ophiophagus hannah | | Greek ophis "snake" + phagein "to eat"; hannah possibly refers to the Hamadryads, Greek tree nymphs.
+Green Anaconda | Eunectes murinus | | Greek eunēktēs "good swimmer"; Latin murinus "of mice", a puzzling name.
+Reticulated Python | Malayopython reticulatus | | "Malayan python", after Python, a giant serpent in Greek myth; Latin reticulatus "net-like", for its pattern.
+Inland Taipan | Oxyuranus microlepidotus | | Greek oxys "sharp" + ouranos "roof of the mouth", for a spike on its palate; mikros "small" + lepis "scale".
+Black Mamba | Dendroaspis polylepis | | Greek dendron "tree" + aspis "asp"; polys "many" + lepis "scale". Mamba comes from the Zulu imamba.
+Gaboon Viper | Bitis gabonica | | Bitis is of unclear origin; gabonica "of Gabon".
+Western Diamondback Rattlesnake | Crotalus atrox | | Greek krotalon "rattle, castanet"; Latin atrox "fierce".
+Garter Snake | Thamnophis sirtalis | | Greek thamnos "bush" + ophis "snake"; Latin sirtalis likely from "garter". | Common Garter Snake
+Sea Krait | Laticauda | genus | Latin latus "broad" + cauda "tail", for its paddle tail. Krait comes from Hindi. | Sea Kraits
+Paradise Tree Snake | Chrysopelea paradisi | | Greek chrysos "gold" + pelea "dove"; Latin paradisi "of paradise".
+Hognose Snake | Heterodon platirhinos | | Greek heteros "different" + odous "tooth"; platys "flat" + rhis "nose". | Eastern Hognose Snake
+Emerald Tree Boa | Corallus caninus | | Corallus is Latin for "coral"; caninus "dog-like", for its long front teeth.
+Barbados Threadsnake | Tetracheilostoma carlae | | Greek tetra "four" + cheilos "lip" + stoma "mouth"; carlae honors Carla Ann Hass, wife of the biologist who described it.
+Chinese Alligator | Alligator sinensis | | Latin sinensis "of China".
+Spectacled Caiman | Caiman crocodilus | | Caiman comes from a Carib or Taíno word; crocodilus means "crocodile".
+Bearded Dragon | Pogona vitticeps | | Greek pōgōn "beard"; Latin vitta "band" + caput "head". | Central Bearded Dragon
+Shingleback Lizard | Tiliqua rugosa | | Latin rugosus "wrinkled".
+Perentie | Varanus giganteus | | "Giant monitor". Perentie comes from an Aboriginal Australian language.
+Armadillo Girdled Lizard | Ouroborus cataphractus | | Named after the ouroboros, the ancient symbol of a serpent biting its own tail; Greek kataphraktos "armored".
+Mexican Beaded Lizard | Heloderma horridum | | "Nail-head skin"; Latin horridus "rough".
+Chuckwalla | Sauromalus ater | | Greek sauros "lizard" + homalos "flat"; Latin ater "black". Chuckwalla comes from the Cahuilla language.
+Anole | Anolis | genus | Anolis comes from a Carib word for lizard. | Anoles
+Jackson's Chameleon | Trioceros jacksonii | | Greek tri "three" + keras "horn"; honors Frederick Jackson, a British colonial governor in East Africa.
+Satanic Leaf-tailed Gecko | Uroplatus phantasticus | | Greek oura "tail" + platys "flat"; Latin phantasticus "imaginary, fantastic".
+Crested Gecko | Correlophus ciliatus | | Greek korys "helmet" + lophos "crest"; Latin ciliatus "with eyelashes", for the spiky fringes above its eyes.
+Desert Tortoise | Gopherus agassizii | | Gopherus, from "gopher", for its digging; honors Swiss-American naturalist Louis Agassiz.
+Painted Turtle | Chrysemys picta | | Greek chrysos "gold" + emys "freshwater turtle"; Latin picta "painted".
+Snapping Turtle | Chelydra serpentina | | Greek chelydros "water snake"; Latin serpentina "snake-like", for its long neck. | Common Snapping Turtle
+Pig-nosed Turtle | Carettochelys insculpta | | Caretta + Greek chelys "turtle"; Latin insculpta "engraved", for its sculpted shell.
+Fitzroy River Turtle | Rheodytes leukops | | Greek rheos "stream" + dytēs "diver"; leukos "white" + ōps "eye".
+Kemp's Ridley Sea Turtle | Lepidochelys kempii | | Greek lepis "scale" + chelys "turtle"; honors Richard Kemp, a fisherman who sent in the first specimen.
+Rough-scaled Bush Viper | Atheris hispida | | Greek athēr "spike of grain", for its keeled scales; Latin hispidus "bristly".
+Sidewinder | Crotalus cerastes | | Greek kerastēs "horned", for the horn-like scales above its eyes.
+Eastern Indigo Snake | Drymarchon couperi | | Greek drymos "forest" + archōn "ruler": "lord of the forest"; honors James Hamilton Couper, a Georgia naturalist.
+Spitting Cobra | Naja | genus | Naja comes from the Sanskrit nāga, "snake". Cobra comes from Portuguese cobra de capelo, "hooded snake". | Spitting Cobras
+Yellow-bellied Sea Snake | Hydrophis platurus | | Greek hydōr "water" + ophis "snake"; platys "flat" + oura "tail".
+Ball Python | Python regius | | Python is a serpent from Greek myth; Latin regius "royal". It is also called the royal python.
+Rubber Boa | Charina bottae | | Greek charinos "graceful"; honors Paolo Botta, an Italian explorer.
+Mugger Crocodile | Crocodylus palustris | | Latin palustris "of the marsh". Mugger comes from the Hindi magar.
+Indian Star Tortoise | Geochelone elegans | | Greek gē "earth" + chelōnē "tortoise"; Latin elegans "elegant".
+Hermann's Tortoise | Testudo hermanni | | Testudo is Latin for "tortoise"; honors French naturalist Johann Hermann.
+Sand Lizard | Lacerta agilis | | Lacerta is Latin for "lizard"; agilis "nimble".
+Slow Worm | Anguis fragilis | | Anguis is Latin for "snake"; fragilis "brittle", for its easily dropped tail.
+Grass Snake | Natrix natrix | | Natrix is Latin for "water snake", from nare, "to swim".
+Tegu | Salvator merianae | | Salvator, Latin for "savior", is an old name for monitor-like lizards; honors Maria Sibylla Merian, a pioneering naturalist and artist. | Argentine Black and White Tegu
+Galápagos Land Iguana | Conolophus | genus | Greek kōnos "cone" + lophos "crest", for the spines on its back. | Galápagos Land Iguanas
+Axolotl | Ambystoma mexicanum | | Ambystoma may come from Greek "blunt mouth"; mexicanum "of Mexico". Axolotl is Nahuatl, often translated "water dog" or "water monster".
+Poison Dart Frog | Dendrobatidae | family | Greek dendron "tree" + bates "walker": "tree-climber". | Poison Dart Frogs
+Red-eyed Tree Frog | Agalychnis callidryas | | Greek agallo "to adorn" + lychnis "lamp"; kallos "beauty" + dryas "tree nymph".
+Glass Frog | Centrolenidae | family | Greek kentron "spike" + ōlenē "arm", for a bony spur on the upper arm of some species. | Glass Frogs
+Goliath Frog | Conraua goliath | | Conraua honors German collector Gustav Conrau; Goliath was the giant of the Bible.
+Paedophryne Frog | Paedophryne amauensis | | Greek pais "child" + phrynē "toad"; amauensis "of Amau", the village where it was found.
+Wood Frog | Lithobates sylvaticus | | Greek lithos "stone" + bates "walker"; Latin sylvaticus "of the woods".
+American Bullfrog | Lithobates catesbeianus | | Honors English naturalist Mark Catesby.
+Cane Toad | Rhinella marina | | Greek rhis "nose" + Latin -ella "little"; marina "of the sea", from a mistaken belief that it lived in seawater.
+Darwin's Frog | Rhinoderma darwinii | | Greek rhis "nose" + derma "skin", for its fleshy nose tip; honors Charles Darwin, who found it.
+Surinam Toad | Pipa pipa | | Pipa comes from a Surinamese name for the toad.
+Wallace's Flying Frog | Rhacophorus nigropalmatus | | Greek rhakos "rag" + phoros "carrying", for skin flaps; Latin niger "black" + palmatus "webbed".
+African Bullfrog | Pyxicephalus adspersus | | Greek pyxis "box" + kephalē "head"; Latin adspersus "sprinkled", for its spots.
+Hairy Frog | Trichobatrachus robustus | | Greek thrix "hair" + batrachos "frog"; Latin robustus "sturdy".
+Japanese Giant Salamander | Andrias japonicus | | Greek andrias "image of a man", after a fossil once thought to be a human drowned in the biblical flood.
+Chinese Giant Salamander | Andrias davidianus | | Honors Armand David, a French missionary and naturalist.
+Hellbender | Cryptobranchus alleganiensis | | Greek kryptos "hidden" + branchia "gills"; "of the Allegheny Mountains".
+Olm | Proteus anguinus | | Proteus was a shape-shifting Greek sea god; Latin anguinus "snake-like".
+Fire Salamander | Salamandra salamandra | | From the Greek salamandra, a lizard-like creature said to live in fire.
+Eastern Newt | Notophthalmus viridescens | | Greek nōtos "back" + ophthalmos "eye", for eye-like spots; Latin viridescens "greenish".
+Caecilian | Gymnophiona | order | Greek gymnos "naked" + ophis "snake". Caecilian comes from Latin caecus, "blind". | Caecilians
+Purple Frog | Nasikabatrachus sahyadrensis | | Sanskrit nāsikā "nose" + Greek batrachos "frog"; "of the Sahyadri", the Western Ghats mountains.
+Coquí | Eleutherodactylus coqui | | Greek eleutheros "free" + daktylos "finger", for unwebbed toes; coquí imitates its call.
+Common Frog | Rana temporaria | | Rana is Latin for "frog"; Latin temporarius "seasonal".
+Common Toad | Bufo bufo | | Bufo is Latin for "toad".
+Natterjack Toad | Epidalea calamita | | Greek epi "upon" + Latin calamita "of the reeds".
+Tomato Frog | Dyscophus antongilii | | Greek dys "bad" + kōphos "deaf"; "of Antongil Bay" in Madagascar.
+Budgett's Frog | Lepidobatrachus laevis | | Greek lepis "scale" + batrachos "frog"; Latin laevis "smooth". Named in English for zoologist John Samuel Budgett.
+Pacman Frog | Ceratophrys ornata | | Greek keras "horn" + ophrys "eyebrow"; Latin ornata "decorated". | Argentine Horned Frog
+Gray Tree Frog | Dryophytes versicolor | | Greek drys "tree" + phytos "growing"; Latin versicolor "changing color".
+Spring Peeper | Pseudacris crucifer | | Greek pseudēs "false" + akris "locust"; Latin "cross-bearer", for the X on its back.
+Mossy Frog | Theloderma corticale | | Greek thēlē "nipple" + derma "skin", for its bumpy skin; Latin corticalis "bark-like". | Vietnamese Mossy Frog
+Corroboree Frog | Pseudophryne corroboree | | Greek "false toad"; a corroboree is an Aboriginal Australian ceremony with body paint like the frog's stripes. | Southern Corroboree Frog
+Fire-bellied Toad | Bombina | genus | Greek bombos "booming", for their call. | Fire-bellied Toads
+Tiger Salamander | Ambystoma tigrinum | | Latin tigrinum "tiger-like".
+Spotted Salamander | Ambystoma maculatum | | Latin maculatum "spotted".
+Mudpuppy | Necturus maculosus | | Greek nēktos "swimming" + oura "tail"; Latin maculosus "spotted".
+Texas Blind Salamander | Eurycea rathbuni | | Eurycea is named after Eurycea, a figure in Greek myth; honors American zoologist Mary Jane Rathbun.

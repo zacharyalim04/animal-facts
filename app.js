@@ -43,9 +43,45 @@ const currentTheme = () => document.documentElement.dataset.theme || "savanna";
 
 // ---------- data helpers ----------
 const fact = (i) => {
-  const [id, a, t, s] = DB.facts[i];
-  return { i, id, animal: DB.animals[a], a, t, s };
+  const [id, a, t, d, s] = DB.facts[i];
+  return { i, id, animal: DB.animals[a], a, t, d, s };
 };
+
+// ---------- depth (how niche the facts are) ----------
+const DEPTHS = [
+  { name: "Familiar", note: "Well-known animals and headline facts" },
+  { name: "Curious", note: "A step past the basics" },
+  { name: "Naturalist", note: "Specific numbers, behaviors and lesser-known species" },
+  { name: "Specialist", note: "Biology, anatomy and records" },
+  { name: "Deep cut", note: "Obscure species and very specific detail" },
+];
+let depth = Math.min(5, Math.max(1, +store.get("depth", 3) || 3));
+const depthName = (d) => DEPTHS[d - 1].name;
+// Keeps only facts at the chosen depth. If a small pool has none, widens to the nearest levels.
+function atDepth(pool) {
+  const all = pool || DB.facts.map((f, i) => i);
+  for (let w = 0; w < 5; w++) {
+    const hit = all.filter((i) => Math.abs(DB.facts[i][3] - depth) <= w);
+    if (hit.length) return hit;
+  }
+  return all;
+}
+function depthControl() {
+  const d = DEPTHS[depth - 1];
+  return `<div class="card depth">
+    <div class="depth-head"><span>How deep?</span><b id="depth-name">${esc(d.name)}</b></div>
+    <input type="range" id="depth" min="1" max="5" step="1" value="${depth}" aria-label="How specific the facts are">
+    <div class="depth-scale">${DEPTHS.map((x, k) => `<span class="${k + 1 === depth ? "on" : ""}">${k + 1}</span>`).join("")}</div>
+    <small id="depth-note">${esc(d.note)}</small>
+  </div>`;
+}
+const RANKS = { genus: "Genus", family: "Family", subfamily: "Subfamily", superfamily: "Superfamily", order: "Order", suborder: "Suborder", infraorder: "Infraorder", class: "Class", subclass: "Subclass", infraclass: "Infraclass", phylum: "Phylum", subspecies: "Subspecies" };
+// Genus, species and subspecies names are italic; higher ranks are not.
+function sciName(a) {
+  const italic = !a.rank || a.rank === "genus" || a.rank === "subspecies";
+  const n = italic ? `<i>${esc(a.sci)}</i>` : esc(a.sci);
+  return a.rank ? `${RANKS[a.rank] || a.rank} ${n}` : n;
+}
 const factsOf = (a) => DB.byAnimal[a];
 const catById = (id) => DB.categories.find((c) => c.id === id);
 const regionById = (id) => DB.regions.find((r) => r.id === id);
@@ -70,13 +106,14 @@ function laHour() {
 const gcd = (a, b) => (b ? gcd(b, a % b) : a);
 // Walks through every fact exactly once before repeating, one per day.
 function factOfDayIndex(dateStr = laDate()) {
-  const n = DB.facts.length;
+  const pool = atDepth();
+  const n = pool.length;
   const day = Math.round(Date.parse(dateStr + "T00:00:00Z") / 86400000);
   let step = 7919;
   while (gcd(step, n) !== 1) step += 2;
-  return (((day * step) % n) + 3) % n;
+  return pool[(((day * step) % n) + 3) % n];
 }
-const randomIndex = (pool) => (pool ? pool[Math.floor(Math.random() * pool.length)] : Math.floor(Math.random() * DB.facts.length));
+const randomIndex = (pool) => { const p = atDepth(pool); return p[Math.floor(Math.random() * p.length)]; };
 
 function markSeen(id) {
   if (!seen.has(id)) { seen.add(id); store.set("seen", [...seen]); }
@@ -108,12 +145,14 @@ function placeLine(a) {
 function factCard(i, { hero = false, label = "", showAnimal = true } = {}) {
   const f = fact(i);
   markSeen(f.id);
-  const btns = `<div class="actions">${saveBtn(f.id)}<button class="chip-btn" data-share="${i}">${icon("share")}Share</button></div>`;
+  const lvl = `<span class="lvl" title="Depth ${f.d} of 5: ${esc(depthName(f.d))}">${"●".repeat(f.d)}<span>${"●".repeat(5 - f.d)}</span></span>`;
+  const btns = `<div class="actions">${saveBtn(f.id)}<button class="chip-btn" data-share="${i}">${icon("share")}Share</button>${lvl}</div>`;
   const cat = catById(f.animal.cat);
   if (hero) {
     return `<section class="card hero fade">
       <div class="label">${esc(label)}</div>
       <a class="name" href="#/animal/${f.animal.id}">${esc(f.animal.name)}</a>
+      <div class="sci">${sciName(f.animal)}</div>
       <div class="meta">${esc(cat.name)} · ${esc(placeLine(f.animal))}</div>
       <p class="text">${esc(f.t)}</p>
       <div class="src">${sourceLine(f)}</div>
@@ -124,7 +163,7 @@ function factCard(i, { hero = false, label = "", showAnimal = true } = {}) {
     ${showAnimal ? `<div class="head">
       <span class="stamp" aria-hidden="true">${f.animal.emoji}</span>
       <div><a class="name" href="#/animal/${f.animal.id}">${esc(f.animal.name)}</a>
-      <div class="meta">${esc(cat.name)}</div></div>
+      <div class="meta"><span class="sci">${sciName(f.animal)}</span></div></div>
     </div>` : ""}
     <p class="text">${esc(f.t)}</p>
     <div class="src">${sourceLine(f)}</div>
@@ -136,7 +175,7 @@ function animalRow(ai) {
   const a = DB.animals[ai];
   return `<a class="row" href="#/animal/${a.id}">
     <span class="stamp" aria-hidden="true">${a.emoji}</span>
-    <span class="info"><b>${esc(a.name)}</b><small>${plural(factsOf(ai).length, "fact")} · ${esc(a.countries.slice(0, 3).join(", "))}${a.countries.length > 3 ? "…" : ""}</small></span>
+    <span class="info"><b>${esc(a.name)}</b><small><span class="sci">${sciName(a)}</span> · ${plural(factsOf(ai).length, "fact")}</small></span>
     <span class="chev">${icon("chev")}</span></a>`;
 }
 
@@ -196,7 +235,8 @@ const views = {
       title: "Wild Facts",
       html: `
       <div class="greet"><h2>${g}</h2><p>${date}</p></div>
-      ${factCard(factOfDayIndex(), { hero: true, label: "Fact of the day" })}
+      ${depthControl()}
+      <div id="fotd">${factCard(factOfDayIndex(), { hero: true, label: "Fact of the day" })}</div>
       <button class="primary" data-random>${icon("shuffle")}Another fact</button>
       <div id="random-slot"></div>
       ${install}
@@ -294,6 +334,8 @@ const views = {
       <section class="card hero animal-hero fade">
         <div class="label">${esc(c.name)} · ${plural(factsOf(ai).length, "fact")}</div>
         <h2>${esc(a.name)}</h2>
+        <div class="sci big">${sciName(a)}</div>
+        <p class="ety"><b>Name meaning.</b> ${esc(a.ety)}</p>
         <div class="pills">
           <a class="pill" href="#/cat/${c.id}">${esc(c.name)}</a>
           ${a.regions.map((r) => `<a class="pill" href="#/region/${r}">${esc(regionById(r).name)}</a>`).join("")}
@@ -331,7 +373,7 @@ const views = {
   },
 
   settings() {
-    const url = new URL("facts.txt", location.href).href;
+    const url = new URL(`facts-depth-${depth}.txt`, location.href).href;
     const cur = currentTheme();
     return {
       title: "Settings",
@@ -347,9 +389,14 @@ const views = {
           </button>`).join("")}</div>
       </section>
       <section class="card guide">
+        <h3>Fact depth</h3>
+        <p class="muted" style="margin:0 0 4px">Sets how specific the facts are: Fact of the Day, random facts and notifications. Level 1 is the most familiar, level 5 the most niche.</p>
+        ${depthControl()}
+      </section>
+      <section class="card guide">
         <h3>Daily facts at 8am, 2pm and 8pm</h3>
         <div class="times"><div>8:00<small>morning</small></div><div>2:00<small>afternoon</small></div><div>8:00<small>evening</small></div></div>
-        <p class="muted">Web apps on iPhone can't schedule their own notifications, so this uses Apple's <b>Shortcuts</b> app. It takes about three minutes to set up, then you'll get a random fact from all ${DB.facts.length.toLocaleString()} three times a day.</p>
+        <p class="muted">Web apps on iPhone can't schedule their own notifications, so this uses Apple's <b>Shortcuts</b> app. It takes about three minutes to set up, then you'll get a random fact three times a day. The address below matches your depth setting (<b id="depth-inline">${esc(depthName(depth))}</b>), so set the depth first. To change depth later, paste the new address into the shortcut.</p>
       </section>
       <section class="card guide">
         <h3>Step 1: Build the shortcut</h3>
@@ -409,7 +456,7 @@ function renderSearch(q) {
   const terms = q.split(/\s+/);
   const animalHits = DB.animals.map((a, i) => i).filter((i) => {
     const a = DB.animals[i];
-    const hay = (a.name + " " + a.countries.join(" ")).toLowerCase();
+    const hay = (a.name + " " + a.sci + " " + a.countries.join(" ")).toLowerCase();
     return terms.every((t) => hay.includes(t));
   });
   const factHits = DB.facts.map((f, i) => i).filter((i) => {
@@ -491,6 +538,31 @@ async function copy(text) {
     ta.value = text; document.body.appendChild(ta); ta.select(); document.execCommand("copy"); ta.remove();
   }
 }
+
+// Depth slider: the label updates while dragging; the setting saves when released.
+document.addEventListener("input", (e) => {
+  if (e.target.id !== "depth") return;
+  const d = DEPTHS[e.target.value - 1];
+  document.querySelectorAll("#depth-name").forEach((el) => (el.textContent = d.name));
+  document.querySelectorAll("#depth-note").forEach((el) => (el.textContent = d.note));
+  e.target.parentElement.querySelectorAll(".depth-scale span").forEach((el, k) => el.classList.toggle("on", k + 1 === +e.target.value));
+});
+document.addEventListener("change", (e) => {
+  if (e.target.id !== "depth") return;
+  depth = +e.target.value;
+  store.set("depth", depth);
+  const box = document.getElementById("fotd");
+  if (box) {
+    box.innerHTML = factCard(factOfDayIndex(), { hero: true, label: "Fact of the day" });
+    const slot = document.getElementById("random-slot");
+    if (slot) slot.innerHTML = "";
+  } else {
+    const y = window.scrollY;
+    route();
+    window.scrollTo(0, y);
+  }
+  toast(`Depth: ${depthName(depth)}`);
+});
 
 // ---------- boot ----------
 (async function boot() {

@@ -24,7 +24,7 @@ Open that link in **Safari** → tap **Share** → **Add to Home Screen**. Open 
 
 ## Notifications at 8am, 2pm and 8pm
 
-Open the app and tap 🔔. It walks you through a 3-minute setup in Apple's Shortcuts app (one shortcut plus three Time of Day automations). Each notification is a random fact pulled from `facts.txt`.
+Open the app and tap 🔔. It walks you through a 3-minute setup in Apple's Shortcuts app (one shortcut plus three Time of Day automations). Each notification is a random fact pulled from `facts-depth-N.txt`, where N (1 to 5) matches the depth slider in the app. `facts.txt` holds every fact if you want all levels mixed.
 
 ## Adding or editing facts
 
@@ -36,5 +36,7 @@ Facts live in plain text files in `data/src/`:
 - A fact about pandas.
 - A fact credited to a specific source. [natgeo]
 ```
+
+Every animal also needs a line in `data/taxonomy/*.txt` (`Name | Scientific name | rank (blank = species) | what the name means | optional new display name`); the build stops if one is missing.
 
 Then run `node build.mjs` to regenerate `data/facts.json` and `facts.txt`, and push. The build also checks for duplicate facts, unknown sources and typos in region names. Phones pick up the new facts the next time they open the app online.

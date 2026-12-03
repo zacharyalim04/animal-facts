@@ -1,0 +1,179 @@
+# Name | Scientific name | rank | meaning | rename
+Emperor Penguin | Aptenodytes forsteri | | Greek aptēn "featherless, unable to fly" + dytēs "diver"; forsteri honors Johann Reinhold Forster, naturalist on Captain Cook's second voyage.
+King Penguin | Aptenodytes patagonicus | | "Wingless diver" + patagonicus "of Patagonia".
+Adélie Penguin | Pygoscelis adeliae | | Greek pygē "rump" + skelos "leg", for legs set far back; named for Adèle, wife of French explorer Jules Dumont d'Urville.
+Gentoo Penguin | Pygoscelis papua | | "Rump-legged"; papua was a mistake, as it was wrongly thought to come from New Guinea.
+Little Penguin | Eudyptula minor | | Greek eu "good" + dyptēs "diver", "little good diver"; Latin minor "smaller".
+African Penguin | Spheniscus demersus | | Greek sphēn "wedge", for its wedge-shaped flippers; Latin demersus "plunging".
+Galápagos Penguin | Spheniscus mendiculus | | Latin mendiculus "little beggar".
+Bald Eagle | Haliaeetus leucocephalus | | Greek hals "sea" + aetos "eagle"; leukos "white" + kephalē "head".
+Golden Eagle | Aquila chrysaetos | | Aquila is Latin for "eagle"; Greek chrysos "gold" + aetos "eagle".
+Harpy Eagle | Harpia harpyja | | Named after the Harpies, winged monsters of Greek myth.
+Philippine Eagle | Pithecophaga jefferyi | | Greek pithēkos "monkey" + phagein "to eat"; jefferyi honors Jeffery Whitehead, father of the collector John Whitehead.
+Peregrine Falcon | Falco peregrinus | | Falco is Latin for "falcon", from falx "sickle", for its curved talons; peregrinus "wanderer".
+Snowy Owl | Bubo scandiacus | | Bubo is Latin for "horned owl"; scandiacus "of Scandinavia".
+Great Horned Owl | Bubo virginianus | | "Owl of Virginia".
+Barn Owl | Tyto alba | | Greek tytō "owl"; Latin alba "white".
+Burrowing Owl | Athene cunicularia | | Athene was the Greek goddess whose symbol was the owl; Latin cunicularius "miner, burrower".
+Common Ostrich | Struthio camelus | | Greek strouthos "sparrow" (an ostrich was a "big sparrow"); kamēlos "camel", for its long neck and desert life.
+Emu | Dromaius novaehollandiae | | Greek dromaios "racer"; novaehollandiae "of New Holland", an old name for Australia.
+Southern Cassowary | Casuarius casuarius | | From the Malay name kasuari.
+Kiwi | Apteryx | genus | Greek a "without" + pteryx "wing". Kiwi is a Māori name that imitates the male's call. | Kiwi
+Kākāpō | Strigops habroptilus | | Greek strix "owl" + ōps "face"; habros "soft" + ptilon "feather". Kākāpō is Māori for "night parrot".
+Kea | Nestor notabilis | | Nestor was a wise old king in Greek myth; Latin notabilis "remarkable". Kea is the Māori name, from its call.
+Scarlet Macaw | Ara macao | | Ara comes from a Tupi name; macao is an older form of "macaw".
+African Grey Parrot | Psittacus erithacus | | Psittacus is Latin for "parrot"; erithacus is Greek for a bird that could imitate speech.
+Sulphur-crested Cockatoo | Cacatua galerita | | Cacatua comes from the Malay kakatua; Latin galerita "wearing a cap".
+Rainbow Lorikeet | Trichoglossus moluccanus | | Greek thrix "hair" + glōssa "tongue", for its brush tongue; moluccanus "of the Moluccas".
+Budgerigar | Melopsittacus undulatus | | Greek melos "song" + psittakos "parrot"; Latin undulatus "wavy", for its pattern.
+Laughing Kookaburra | Dacelo novaeguineae | | Dacelo is an anagram of Alcedo, the kingfisher genus; novaeguineae "of New Guinea", a labeling mistake.
+Superb Lyrebird | Menura novaehollandiae | | Greek mēnē "moon" + oura "tail", for crescent marks on its tail feathers.
+Satin Bowerbird | Ptilonorhynchus violaceus | | Greek ptilon "feather" + rhynchos "bill", for feathered nostrils; Latin violaceus "violet".
+Greater Bird-of-Paradise | Paradisaea apoda | | Latin "of paradise"; Greek apous "footless", because traded skins arrived without feet.
+American Flamingo | Phoenicopterus ruber | | Greek phoinix "crimson" + pteron "wing"; Latin ruber "red".
+Lesser Flamingo | Phoeniconaias minor | | Greek phoinix "crimson" + naias "water nymph".
+Ruby-throated Hummingbird | Archilochus colubris | | Archilochus was an ancient Greek poet; colubris may come from a Caribbean name for hummingbirds.
+Bee Hummingbird | Mellisuga helenae | | Latin mel "honey" + sugere "to suck"; helenae honors Helen Booth, who brought specimens to science.
+Atlantic Puffin | Fratercula arctica | | Medieval Latin fratercula "little brother, friar", perhaps for its black-and-white "robes" or because it seems to pray as it lifts off.
+Wandering Albatross | Diomedea exulans | | Named after Diomedes, a Greek hero whose companions turned into birds; Latin exulans "exile, wanderer".
+Laysan Albatross | Phoebastria immutabilis | | Greek phoibastria "prophetess"; Latin immutabilis "unchanging", for its plumage.
+Arctic Tern | Sterna paradisaea | | Sterna from Old English stearn, "tern"; Latin paradisaea "of paradise".
+Bar-tailed Godwit | Limosa lapponica | | Latin limosus "muddy"; lapponica "of Lapland".
+Common Swift | Apus apus | | Greek apous "footless", from an old belief that swifts had no feet because they rarely land.
+Common Raven | Corvus corax | | Corvus is Latin for "raven"; korax is Greek for "raven".
+American Crow | Corvus brachyrhynchos | | Greek brachys "short" + rhynchos "bill".
+New Caledonian Crow | Corvus moneduloides | | "Jackdaw-like", from Coloeus monedula, the jackdaw.
+Eurasian Magpie | Pica pica | | Pica is Latin for "magpie".
+Australian Magpie | Gymnorhina tibicen | | Greek gymnos "bare" + rhis "nose"; Latin tibicen "flute player", for its fluting song.
+Northern Cardinal | Cardinalis cardinalis | | Named for the red robes of Catholic cardinals.
+Blue Jay | Cyanocitta cristata | | Greek kyanos "blue" + kitta "jay"; Latin cristata "crested".
+American Robin | Turdus migratorius | | Turdus is Latin for "thrush"; migratorius "migratory".
+European Robin | Erithacus rubecula | | erithakos is Greek for a robin-like bird; Latin rubecula "little red one".
+Common Kingfisher | Alcedo atthis | | Alcedo is Latin for "kingfisher"; Atthis was a woman of ancient Lesbos mentioned by the poet Sappho.
+Shoebill | Balaeniceps rex | | Latin balaena "whale" + caput "head"; rex "king": "whale-headed king".
+Secretary Bird | Sagittarius serpentarius | | Latin "archer" and "snake-handler". Its head plumes were said to look like quill pens behind a clerk's ear.
+Lilac-breasted Roller | Coracias caudatus | | Greek korakias "raven-like"; Latin caudatus "tailed", for its long tail streamers.
+Hornbill | Bucerotidae | family | From Bucerus, Greek bous "ox" + keras "horn", for the casque. | Hornbills
+Hoatzin | Opisthocomus hoazin | | Greek opisthokomos "long hair behind", for its crest; hoazin comes from the Nahuatl uatzin.
+Resplendent Quetzal | Pharomachrus mocinno | | Greek pharos "mantle" + makros "long"; mocinno honors Spanish naturalist José Mariano Mociño. Quetzal is Nahuatl, from quetzalli, "tail feather".
+Keel-billed Toucan | Ramphastos sulfuratus | | Greek rhamphēstēs "big-beaked one"; Latin sulfuratus "sulfur-colored", for its yellow chest. Toucan comes from the Tupi tucana.
+Andean Condor | Vultur gryphus | | Vultur is Latin for "vulture"; gryphus means "griffin". Condor comes from the Quechua kuntur.
+California Condor | Gymnogyps californianus | | Greek gymnos "naked" + gyps "vulture", for its bare head.
+Great Blue Heron | Ardea herodias | | Ardea is Latin for "heron"; herodias is Greek for "heron".
+Wild Turkey | Meleagris gallopavo | | Meleagris is Greek for "guineafowl"; Latin gallus "rooster" + pavo "peacock".
+Mallard | Anas platyrhynchos | | Anas is Latin for "duck"; Greek platys "flat" + rhynchos "bill".
+Mandarin Duck | Aix galericulata | | aix is Greek for a waterbird; Latin galericulata "wearing a little cap".
+Canada Goose | Branta canadensis | | Branta comes from Old Norse brandgás, "burnt goose", for its dark color.
+Mute Swan | Cygnus olor | | Cygnus is Latin for "swan"; olor is another Latin word for "swan".
+Whooping Crane | Grus americana | | Grus is Latin for "crane".
+Red-crowned Crane | Grus japonensis | | "Crane of Japan".
+Indian Peafowl | Pavo cristatus | | Pavo is Latin for "peacock"; cristatus "crested".
+Woodpecker | Picidae | family | From Picus, a Roman king turned into a woodpecker in myth. | Woodpeckers
+Acorn Woodpecker | Melanerpes formicivorus | | Greek melas "black" + herpēs "creeper"; Latin formica "ant" + vorare "to eat".
+Black-capped Chickadee | Poecile atricapillus | | Greek poikilos "multicolored"; Latin ater "black" + capillus "hair".
+Greater Rhea | Rhea americana | | Rhea was a Titan, mother of the Greek gods.
+Blue-footed Booby | Sula nebouxii | | sula is Norse for "gannet"; nebouxii honors French surgeon Adolphe-Simon Neboux. Booby comes from Spanish bobo, "fool".
+Magnificent Frigatebird | Fregata magnificens | | Named after the fast warships called frigates; Latin magnificens "splendid".
+Northern Gannet | Morus bassanus | | Greek mōros "foolish", for its tameness at nests; bassanus refers to Bass Rock in Scotland.
+Hoopoe | Upupa epops | | Both the Latin upupa and Greek epops imitate its "oop-oop" call.
+Hyacinth Macaw | Anodorhynchus hyacinthinus | | Greek anodōn "toothless" + rhynchos "bill"; Latin hyacinthinus "hyacinth-blue".
+Common Loon | Gavia immer | | gavia is Latin for a seabird; immer comes from a Scandinavian name for the bird.
+Killdeer | Charadrius vociferus | | Charadrius is Greek for a yellowish bird; Latin vociferus "loud-voiced". Killdeer imitates its call.
+Greater Roadrunner | Geococcyx californianus | | Greek gē "earth" + kokkyx "cuckoo": "ground cuckoo".
+Northern Mockingbird | Mimus polyglottos | | Latin mimus "mimic"; Greek polyglōttos "many-tongued".
+Superb Fairywren | Malurus cyaneus | | Greek malakos "soft" + oura "tail"; kyaneos "dark blue".
+Common Cuckoo | Cuculus canorus | | Cuculus imitates its call; Latin canorus "melodious".
+Japanese Tit | Parus minor | | Parus is Latin for "tit"; minor "smaller".
+Snowy Sheathbill | Chionis albus | | Greek chiōn "snow"; Latin albus "white".
+Marabou Stork | Leptoptilos crumenifer | | Greek leptos "thin" + ptilon "feather"; Latin crumena "purse" + ferre "to carry", for its throat pouch.
+Inca Tern | Larosterna inca | | Larus (gull) + Sterna (tern); inca for the Inca Empire.
+Great Tit | Parus major | | Latin "larger tit".
+Chicken | Gallus gallus domesticus | subspecies | Gallus is Latin for "rooster"; domesticus "of the house". It is a domesticated red junglefowl.
+Rock Pigeon | Columba livia | | Columba is Latin for "dove"; livia "bluish-gray".
+House Sparrow | Passer domesticus | | Passer is Latin for "sparrow"; domesticus "of the house".
+European Starling | Sturnus vulgaris | | Sturnus is Latin for "starling"; vulgaris "common".
+Barn Swallow | Hirundo rustica | | Hirundo is Latin for "swallow"; rustica "of the countryside".
+Ruby-crowned Kinglet | Corthylio calendula | | Corthylio comes from a Greek word for a small bird; calendula means "little glow", for its red crown.
+Osprey | Pandion haliaetus | | Pandion was a king of Athens in Greek myth; Greek hals "sea" + aetos "eagle".
+Red-tailed Hawk | Buteo jamaicensis | | Buteo is Latin for a kind of hawk; jamaicensis "of Jamaica", where it was first described.
+Kestrel | Falco tinnunculus | | Latin tinnunculus "little bell-ringer", for its shrill call. | Common Kestrel
+Turkey Vulture | Cathartes aura | | Greek kathartēs "purifier", for cleaning up carcasses; aura from a Latinized Native name.
+Lammergeier | Gypaetus barbatus | | Greek gyps "vulture" + aetos "eagle"; Latin barbatus "bearded". Lammergeier is German for "lamb vulture".
+Ruppell's Vulture | Gyps rueppelli | | gyps is Greek for "vulture"; rueppelli honors German explorer Eduard Rüppell.
+Bar-headed Goose | Anser indicus | | Anser is Latin for "goose"; indicus "of India".
+Emperor Goose | Anser canagicus | | canagicus refers to Kanaga Island in the Aleutians.
+Great Crested Grebe | Podiceps cristatus | | Latin podex "rump" + pes "foot", for legs set far back; cristatus "crested".
+Tufted Puffin | Fratercula cirrhata | | "Little friar" + Latin cirrhatus "curled", for its tufts.
+Common Murre | Uria aalge | | ouria is Greek for a waterbird; aalge comes from a Danish name.
+Sword-billed Hummingbird | Ensifera ensifera | | Latin ensis "sword" + ferre "to carry": "sword-bearer".
+Anna's Hummingbird | Calypte anna | | Greek kalyptē "covered", for its iridescent hood; anna honors Anna Masséna, Duchess of Rivoli.
+Rufous Hummingbird | Selasphorus rufus | | Greek selas "light, flame" + phoros "carrying"; Latin rufus "red".
+Hamerkop | Scopus umbretta | | Greek skopos "watcher"; Latin umbretta "shade-colored". Hamerkop is Afrikaans for "hammer head".
+Sociable Weaver | Philetairus socius | | Greek philetairos "fond of companions"; Latin socius "companion".
+Village Weaver | Ploceus cucullatus | | Greek plokeus "weaver"; Latin cucullatus "hooded".
+Greater Honeyguide | Indicator indicator | | Latin indicator "one who points out", for leading people to bees' nests.
+Oilbird | Steatornis caripensis | | Greek stear "fat" + ornis "bird"; caripensis refers to Caripe, Venezuela. Its fatty chicks were once boiled down for oil.
+Common Potoo | Nyctibius griseus | | Greek nyktibios "night-feeding"; Latin griseus "gray". Potoo imitates its call.
+Tawny Frogmouth | Podargus strigoides | | Greek podargos "gout-footed", for its weak feet; strigoides "owl-like".
+Kori Bustard | Ardeotis kori | | Greek ardea "heron" + ōtis "bustard"; kori comes from a Tswana name.
+African Fish Eagle | Haliaeetus vocifer | | "Sea eagle"; Latin vocifer "loud-voiced".
+Southern Ground Hornbill | Bucorvus leadbeateri | | Latin bucus "ox" + corvus "raven"; leadbeateri honors English naturalist Benjamin Leadbeater.
+Wood Duck | Aix sponsa | | Latin sponsa "bride", for the male's showy "wedding" plumage.
+Common Eider | Somateria mollissima | | Greek sōma "body" + erion "wool", for its down; Latin mollissima "softest".
+Steamer Duck | Tachyeres | genus | Greek tachys "fast" + eretēs "rower", for paddling across water with its wings. | Steamer Ducks
+Takahē | Porphyrio hochstetteri | | Greek porphyrion "purple bird"; hochstetteri honors German geologist Ferdinand von Hochstetter.
+Kererū | Hemiphaga novaeseelandiae | | Greek hēmi "half" + phagein "to eat"; novaeseelandiae "of New Zealand".
+European Bee-eater | Merops apiaster | | merops is Greek for "bee-eater"; Latin apis "bee".
+Nightingale | Luscinia megarhynchos | | Luscinia is Latin for "nightingale"; Greek megas "large" + rhynchos "bill". | Common Nightingale
+Tūī | Prosthemadera novaeseelandiae | | Greek prosthema "appendage" + dera "neck", for its white throat tufts.
+Sunbird | Nectariniidae | family | From nectar, the drink of the Greek gods. | Sunbirds
+Gouldian Finch | Chloebia gouldiae | | Greek chloē "green shoot"; gouldiae honors Elizabeth Gould, the artist wife of ornithologist John Gould.
+Zebra Finch | Taeniopygia guttata | | Greek tainia "band" + pygē "rump"; Latin guttata "spotted".
+Green Pheasant | Phasianus versicolor | | Phasianus comes from the Phasis River in Georgia; Latin versicolor "changing color".
+Indian Roller | Coracias benghalensis | | "Raven-like bird of Bengal".
+Great Indian Bustard | Ardeotis nigriceps | | Latin niger "black" + caput "head", for its black crown.
+Sarus Crane | Antigone antigone | | Antigone was a Trojan princess in Greek myth who was turned into a stork. Sarus comes from Sanskrit.
+Steller's Sea Eagle | Haliaeetus pelagicus | | Greek pelagikos "of the open sea"; named in English for naturalist Georg Steller.
+Crested Ibis | Nipponia nippon | | Nippon is the Japanese name for Japan.
+Grey Crowned Crane | Balearica regulorum | | Balearica "of the Balearic Islands", a mistaken link; Latin regulus "little king", for its golden crown.
+Bateleur | Terathopius ecaudatus | | Greek teras "marvel" + ōps "face"; Latin ecaudatus "tailless". Bateleur is French for "tightrope walker".
+Red-billed Quelea | Quelea quelea | | From a West African name for the bird.
+Bald Ibis | Geronticus eremita | | Greek gerōn "old man", for its bald head; Latin eremita "hermit". | Northern Bald Ibis
+Spix's Macaw | Cyanopsitta spixii | | Greek kyanos "blue" + psittakos "parrot"; spixii honors German naturalist Johann Baptist von Spix.
+Rufous Hornero | Furnarius rufus | | Latin furnus "oven", for its oven-shaped nest; rufus "red". Hornero is Spanish for "baker".
+Cock-of-the-rock | Rupicola peruvianus | | Latin rupes "rock" + colere "to live in"; peruvianus "of Peru". | Andean Cock-of-the-rock
+Capercaillie | Tetrao urogallus | | tetrao is Latin for a game bird; Latin urus "wild ox" + gallus "rooster". Capercaillie is Scottish Gaelic for "horse of the woods".
+White Stork | Ciconia ciconia | | Ciconia is Latin for "stork".
+Red Kite | Milvus milvus | | Milvus is Latin for "kite".
+Gyrfalcon | Falco rusticolus | | Latin rusticolus "country-dweller".
+Ptarmigan | Lagopus muta | | Greek lagōs "hare" + pous "foot", for feathered feet; Latin mutus "silent". | Rock Ptarmigan
+Snow Petrel | Pagodroma nivea | | Greek pagos "ice" + dromos "runner"; Latin niveus "snowy".
+Little Auk | Alle alle | | Alle comes from a Sámi name imitating the bird's call.
+Blue Whale | Balaenoptera musculus | | Latin balaena "whale" + Greek pteron "fin"; musculus "muscle" or "little mouse", likely a joke by Linnaeus.
+Humpback Whale | Megaptera novaeangliae | | Greek megas "big" + pteron "wing", for its huge flippers; novaeangliae "of New England".
+Orca | Orcinus orca | | Latin orca, an ancient name for a kind of whale; Orcinus means "of the underworld".
+Sperm Whale | Physeter macrocephalus | | Greek physētēr "blower", for its spout; makros "large" + kephalē "head".
+Bottlenose Dolphin | Tursiops truncatus | | Latin tursio "dolphin" + Greek ōps "face"; truncatus "cut off", for a worn-toothed specimen.
+Narwhal | Monodon monoceros | | Greek monos "one" + odōn "tooth"; monokerōs "one-horned".
+Beluga Whale | Delphinapterus leucas | | Greek delphis "dolphin" + a "without" + pteron "fin", for its missing dorsal fin; leukos "white". Beluga comes from Russian belyy, "white".
+Gray Whale | Eschrichtius robustus | | Honors Danish zoologist Daniel Eschricht; Latin robustus "strong".
+Bowhead Whale | Balaena mysticetus | | Latin balaena "whale"; Greek mystax "mustache" + kētos "whale", for its baleen.
+Fin Whale | Balaenoptera physalus | | Greek physalos "a kind of whale", from physa "bellows".
+Minke Whale | Balaenoptera acutorostrata | | Latin acutus "sharp" + rostrum "snout". Minke is said to come from a Norwegian whaler named Meincke.
+Vaquita | Phocoena sinus | | phōkaina is Greek for "porpoise"; Latin sinus "bay", for the Gulf of California. Vaquita is Spanish for "little cow".
+Amazon River Dolphin | Inia geoffrensis | | Inia comes from a Bolivian Guarayo name; geoffrensis honors French naturalist Étienne Geoffroy Saint-Hilaire.
+Spinner Dolphin | Stenella longirostris | | Greek stenos "narrow"; Latin longus "long" + rostrum "beak".
+Harbor Porpoise | Phocoena phocoena | | From the Greek phōkaina, "porpoise".
+Sea Otter | Enhydra lutris | | Greek enhydris "otter, in the water"; lutris is Latin for "otter".
+West Indian Manatee | Trichechus manatus | | Greek thrix "hair" + echō "to have", for its whiskers; manatí comes from the Taíno language.
+Dugong | Dugong dugon | | From the Malay duyung, "lady of the sea".
+Walrus | Odobenus rosmarus | | Greek odous "tooth" + bainō "to walk": "tooth-walker"; rosmarus from a Norse name for the animal.
+California Sea Lion | Zalophus californianus | | Greek za "intensive" + lophos "crest", for males' bony head crest.
+Steller Sea Lion | Eumetopias jubatus | | Greek eu "well" + metōpias "broad forehead"; Latin jubatus "maned".
+Harbor Seal | Phoca vitulina | | Phoca is Latin for "seal"; vitulina "like a calf".
+Northern Elephant Seal | Mirounga angustirostris | | Mirounga comes from an Aboriginal Australian name; Latin angustus "narrow" + rostrum "snout".
+Leopard Seal | Hydrurga leptonyx | | Greek hydōr "water" + ergon "worker"; leptos "slender" + onyx "claw".
+Weddell Seal | Leptonychotes weddellii | | Greek "slender claws"; weddellii honors British sealer James Weddell.
+Harp Seal | Pagophilus groenlandicus | | Greek pagos "ice" + philos "loving"; groenlandicus "of Greenland".
+Polar Bear | Ursus maritimus | | Latin "sea bear".
+Hawaiian Monk Seal | Neomonachus schauinslandi | | Greek neos "new" + monachos "monk"; honors German zoologist Hugo Schauinsland.

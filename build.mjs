@@ -69,6 +69,22 @@ const REGIONS = {
 };
 
 const slug = (s) => s.toLowerCase().normalize("NFKD").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+
+// ---- Scientific names (data/taxonomy/*.txt) ----
+// Line format: Name in fact files | Scientific name | rank (blank = species) | what the name means | new display name (optional)
+const TAX = new Map();
+for (const file of readdirSync("data/taxonomy").filter((f) => f.endsWith(".txt")).sort()) {
+  readFileSync(`data/taxonomy/${file}`, "utf8").split("\n").forEach((raw, i) => {
+    const line = raw.trim();
+    if (!line || line.startsWith("#")) return;
+    const [name, sci, rank, ety, rename] = line.split("|").map((x) => (x ?? "").trim());
+    if (!name || !sci || !ety) { console.error(`taxonomy/${file}:${i + 1} incomplete`); process.exit(1); }
+    const key = slug(name);
+    if (TAX.has(key)) { console.error(`taxonomy/${file}:${i + 1} duplicate ${name}`); process.exit(1); }
+    TAX.set(key, { sci, rank: rank || "", ety, rename: rename || "" });
+  });
+}
+const displayName = (n) => TAX.get(slug(n))?.rename || n;
 const errors = [];
 const animals = [];
 const facts = [];
@@ -91,7 +107,7 @@ for (const file of readdirSync("data/src").filter((f) => f.endsWith(".txt")).sor
     if (line.startsWith("#")) return;
     if (line.startsWith("@+")) {
       // "@+ Name" adds more facts to an animal defined earlier.
-      const id = slug(line.slice(2).trim());
+      const id = slug(displayName(line.slice(2).trim()));
       cur = animals.find((a) => a.id === id);
       if (!cur) errors.push(`${where} unknown animal to extend ${id}`);
       return;
@@ -99,7 +115,10 @@ for (const file of readdirSync("data/src").filter((f) => f.endsWith(".txt")).sor
     if (line.startsWith("@")) {
       const parts = line.slice(1).split("|").map((p) => p.trim());
       if (parts.length !== 5) { errors.push(`${where} bad header`); return; }
-      const [name, emoji, regs, countries, srcs] = parts;
+      const [rawName, emoji, regs, countries, srcs] = parts;
+      const tax = TAX.get(slug(rawName));
+      if (!tax) errors.push(`${where} no scientific name for ${rawName}`);
+      const name = displayName(rawName);
       let id = slug(name);
       if (seenAnimal.has(id)) errors.push(`${where} duplicate animal ${name}`);
       seenAnimal.add(id);
@@ -107,7 +126,7 @@ for (const file of readdirSync("data/src").filter((f) => f.endsWith(".txt")).sor
       regions.forEach((r) => REGIONS[r] || errors.push(`${where} unknown region ${r}`));
       const src = srcs.split(",").map((s) => s.trim()).filter(Boolean);
       src.forEach((s) => SOURCES[s] || errors.push(`${where} unknown source ${s}`));
-      cur = { id, name, emoji, cat, regions, countries: countries.split(",").map((s) => s.trim()).filter(Boolean), src };
+      cur = { id, name, emoji, cat, sci: tax?.sci || "", rank: tax?.rank || "", ety: tax?.ety || "", regions, countries: countries.split(",").map((s) => s.trim()).filter(Boolean), src };
       animals.push(cur);
       return;
     }
@@ -140,19 +159,54 @@ if (errors.length) {
   process.exit(1);
 }
 
+// ---- Depth: 1 (familiar) to 5 (deep cut) ----
+// Scored from how well-known the animal is and how specific the fact is,
+// then split into five equal-sized bands.
+const FAMOUS = new Set(`African Elephant,Asian Elephant,Giraffe,Lion,Cheetah,Leopard,Hippopotamus,Plains Zebra,White Rhinoceros,Black Rhinoceros,
+Western Lowland Gorilla,Mountain Gorilla,Chimpanzee,Meerkat,Ring-tailed Lemur,Giant Panda,Red Panda,Bengal Tiger,Snow Leopard,Bornean Orangutan,
+Gray Wolf,Brown Bear,Grizzly Bear,American Black Bear,Red Fox,European Hedgehog,Moose,Reindeer,Raccoon,North American Beaver,American Bison,
+Brown-throated Sloth,Capybara,Llama,Alpaca,Jaguar,Red Kangaroo,Koala,Platypus,Tasmanian Devil,Common Wombat,Polar Bear,Blue Whale,Humpback Whale,
+Orca,Bottlenose Dolphin,Sea Otter,Walrus,California Sea Lion,Narwhal,Domestic Dog,Domestic Cat,Horse,Cow,Domestic Pig,Sheep,Goat,Rabbit,Chicken,
+Emperor Penguin,Bald Eagle,Common Ostrich,American Flamingo,Ruby-throated Hummingbird,Atlantic Puffin,Barn Owl,Snowy Owl,Peregrine Falcon,
+Indian Peafowl,Mallard,Common Raven,Komodo Dragon,Green Sea Turtle,American Alligator,Saltwater Crocodile,Panther Chameleon,King Cobra,
+Green Anaconda,Galápagos Giant Tortoise,Axolotl,Poison Dart Frog,Red-eyed Tree Frog,Great White Shark,Whale Shark,Clownfish,Seahorse,
+Giant Pacific Octopus,Giant Squid,Moon Jellyfish,Sea Star,Coral,Honeybee,Monarch Butterfly,Ladybug,Firefly,Ant,Dragonfly,Praying Mantis,
+Tarantula,Scorpion,Squirrel,Eastern Gray Squirrel,Hamster,Guinea Pig,Pufferfish,Manta Ray,Hammerhead Shark,Lobster,American Lobster`
+  .split(",").map((x) => x.trim()));
+const TECH = /\b(species|subspecies|genus|protein|receptor|vertebra|neuron|chloroplast|parthenogen|neoteny|keratin|echolocat|bacteria|pigment|toxin|tetrodotoxin|metabol|hydrothermal|ultraviolet|electric field|magnetic|organ|gland|enzyme|antifreeze|plankton|krill|larva|molt|torpor|hibernat|incisor|ossicone|proboscis|melon|baleen|syrinx|crop milk|radula|polyp|photosynth|bioluminescen|biofluorescen|marsupial|monotreme|rodent|crustacean|arthropod|mollusk|cephalopod|amphibian|primate|carnivore|clone|DNA|genome|study|studies|researchers|scientists|experiment|described|discovered|rediscovered|census|survey|record)/gi;
+function depthScore(f, a, nFacts) {
+  let s = FAMOUS.has(a.name) ? 0 : nFacts <= 2 ? 2.2 : 1.2;
+  if (/\d/.test(f.t)) s += 0.8;
+  if (/\b(1[5-9]\d\d|20\d\d)\b/.test(f.t)) s += 1;
+  s += Math.min(2, (f.t.match(TECH) || []).length) * 0.7;
+  if (f.t.length > 120) s += 0.4;
+  return s;
+}
+const counts = animals.map((a, i) => facts.filter((f) => f.a === i).length);
+const ranked = facts
+  .map((f, i) => ({ i, score: depthScore(f, animals[f.a], counts[f.a]), tie: f.id }))
+  .sort((x, y) => x.score - y.score || x.tie.localeCompare(y.tie));
+ranked.forEach((r, rank) => { facts[r.i].d = 1 + Math.floor((rank * 5) / ranked.length); });
+
 const out = {
   version: createHash("sha1").update(JSON.stringify([animals, facts])).digest("hex").slice(0, 8),
   sources: Object.fromEntries(Object.entries(SOURCES).map(([k, [name, domain]]) => [k, { name, domain }])),
   categories: Object.entries(CATEGORIES).map(([id, [name, emoji, color]]) => ({ id, name, emoji, color })),
   regions: Object.entries(REGIONS).map(([id, [name, emoji]]) => ({ id, name, emoji })),
   animals,
-  facts: facts.map((f) => (f.s ? [f.id, f.a, f.t, f.s] : [f.id, f.a, f.t])),
+  facts: facts.map((f) => (f.s ? [f.id, f.a, f.t, f.d, f.s] : [f.id, f.a, f.t, f.d])),
 };
 writeFileSync("data/facts.json", JSON.stringify(out));
 writeFileSync(
   "facts.txt",
   facts.map((f) => `${animals[f.a].emoji} ${animals[f.a].name}: ${f.t}`).join("\n") + "\n",
 );
+for (let d = 1; d <= 5; d++) {
+  writeFileSync(
+    `facts-depth-${d}.txt`,
+    facts.filter((f) => f.d === d).map((f) => `${animals[f.a].emoji} ${animals[f.a].name}: ${f.t}`).join("\n") + "\n",
+  );
+}
 // Bump the service worker cache name so phones pick up new facts.
 const sw = readFileSync("sw.js", "utf8").replace(/const VERSION = ".*?";/, `const VERSION = "${out.version}";`);
 writeFileSync("sw.js", sw);
@@ -161,3 +215,4 @@ const byCat = {};
 animals.forEach((a, i) => { byCat[a.cat] = (byCat[a.cat] || 0) + facts.filter((f) => f.a === i).length; });
 console.log(`${animals.length} animals, ${facts.length} facts, version ${out.version}`);
 console.log(byCat);
+for (let d = 1; d <= 5; d++) console.log(`depth ${d}:`, facts.filter((f) => f.d === d).length);

@@ -12,7 +12,7 @@ const rep = (a, b) => { if (!js.includes(a)) throw new Error("missing: " + a); j
 rep('const hash = location.hash.replace(/^#\\/?/, "") || "today";', "const hash = PV.cur;");
 rep('$back.addEventListener("click", () => (history.length > 1 ? history.back() : (location.hash = "#/today")));', '$back.addEventListener("click", () => PV.back());');
 rep('window.addEventListener("hashchange", route);', "");
-rep('const url = new URL("facts.txt", location.href).href;', 'const url = "https://YOUR-USERNAME.github.io/animal-facts/facts.txt";');
+rep('const url = new URL(`facts-depth-${depth}.txt`, location.href).href;', 'const url = `https://YOUR-USERNAME.github.io/animal-facts/facts-depth-${depth}.txt`;');
 rep('if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});', "");
 rep('"use strict";', `"use strict";
 // Preview build: in-page navigation.

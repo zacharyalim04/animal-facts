@@ -1,0 +1,85 @@
+# Name | Scientific name | rank | meaning | rename
+Honeybee | Apis mellifera | | Apis is Latin for "bee"; mel "honey" + ferre "to carry". | Western Honeybee
+Bumblebee | Bombus | genus | Greek bombos "buzzing, booming". | Bumblebees
+Monarch Butterfly | Danaus plexippus | | Danaus was a king in Greek myth, and Plexippus one of his nephews.
+Painted Lady Butterfly | Vanessa cardui | | Vanessa is a name made up by Jonathan Swift; Latin carduus "thistle", a favorite food plant.
+Blue Morpho Butterfly | Morpho menelaus | | Morpho, "shapely one", an epithet of the Greek goddess Aphrodite; Menelaus was the king of Sparta in the Iliad.
+Atlas Moth | Attacus atlas | | Attacus may come from a Greek word for a locust; Atlas was the Titan who held up the sky.
+Luna Moth | Actias luna | | Greek aktios "coastal"; Luna was the Roman moon goddess.
+Hawk Moth | Sphingidae | family | Named after the Sphinx, because the caterpillars rear up in a sphinx-like pose. | Hawk Moths
+Leafcutter Ant | Atta | genus | Atta may come from a Latin word for "one who walks on tiptoe". | Leafcutter Ants
+Army Ant | Eciton burchellii | | Greek ekitōn, roughly "one that comes out"; honors English explorer William Burchell. | Eciton Army Ant
+Weaver Ant | Oecophylla smaragdina | | Greek oikos "house" + phyllon "leaf"; Latin smaragdinus "emerald green".
+Bullet Ant | Paraponera clavata | | Greek para "near" + Ponera, another ant genus; Latin clavatus "club-shaped".
+Fire Ant | Solenopsis invicta | | Greek sōlēn "pipe" + opsis "appearance"; Latin invicta "unconquered". | Red Imported Fire Ant
+Dung Beetle | Scarabaeinae | subfamily | From scarabaeus, Latin for "beetle". The scarab was sacred in ancient Egypt. | Dung Beetles
+Hercules Beetle | Dynastes hercules | | Greek dynastēs "ruler"; Hercules was the strongman of Greek myth.
+Firefly | Lampyridae | family | Greek lampyris "glow-worm", from lampein "to shine". | Fireflies
+Ladybug | Coccinella septempunctata | | Latin coccineus "scarlet"; septem "seven" + punctata "spotted". | Seven-spot Ladybird
+Bombardier Beetle | Brachinus | genus | Greek brachys "short", for its short wing covers. | Bombardier Beetles
+Goliath Beetle | Goliathus | genus | Named after Goliath, the giant of the Bible. | Goliath Beetles
+Rhinoceros Beetle | Trypoxylus dichotomus | | Greek trypē "hole" + xylon "wood"; dichotomos "cut in two", for its forked horn. | Japanese Rhinoceros Beetle
+Stag Beetle | Lucanus cervus | | Lucanus is possibly from Lucania, a region of Italy; Latin cervus "deer". | European Stag Beetle
+Dragonfly | Anisoptera | infraorder | Greek anisos "unequal" + pteron "wing": their hind wings are broader than the front ones. | Dragonflies
+Praying Mantis | Mantis religiosa | | Greek mantis "prophet"; Latin religiosa "pious", for its praying pose. | European Mantis
+Orchid Mantis | Hymenopus coronatus | | Greek hymēn "membrane" + pous "foot", for its petal-like legs; Latin coronatus "crowned".
+Stick Insect | Phasmatodea | order | Greek phasma "phantom, apparition". | Stick Insects
+Desert Locust | Schistocerca gregaria | | Greek schistos "split" + kerkos "tail"; Latin gregarius "living in flocks".
+Periodical Cicada | Magicicada | genus | "Magic cicada". Cicada is the Latin word for the insect. | Periodical Cicadas
+Cricket | Gryllidae | family | Gryllus is Latin for "cricket". | Crickets
+Water Strider | Gerridae | family | From Gerris, a Greek name for a small fish. | Water Striders
+Termite | Isoptera | infraorder | Greek isos "equal" + pteron "wing", for their matching wing pairs. | Termites
+Mosquito | Culicidae | family | Culex is Latin for "gnat". Mosquito is Spanish for "little fly". | Mosquitoes
+Housefly | Musca domestica | | Musca is Latin for "fly"; domestica "of the house".
+Cockroach | Blattodea | order | Blatta is Latin for an insect that shuns the light. | Cockroaches
+Glasswing Butterfly | Greta oto | | Greta was likely just a name its describer liked; oto is of unknown meaning.
+Silkworm | Bombyx mori | | Greek bombyx "silkworm"; Latin morus "mulberry", the tree it eats.
+Tardigrade | Tardigrada | phylum | Latin tardus "slow" + gradi "to step": "slow walkers". | Tardigrades
+Goliath Birdeater | Theraphosa blondi | | Greek thēr "beast" + phōs "light"; honors a Mr. Blond, who collected early specimens.
+Jumping Spider | Salticidae | family | Latin saltare "to jump, to dance". | Jumping Spiders
+Diving Bell Spider | Argyroneta aquatica | | Greek argyros "silver" + Latin nere "to spin": "silver spinner"; aquatica "of the water".
+Darwin's Bark Spider | Caerostris darwini | | Caerostris is of uncertain meaning; named for the 150th anniversary of Darwin's On the Origin of Species.
+Orb-weaver Spider | Araneidae | family | Aranea is Latin for "spider" and "web". | Orb-weaver Spiders
+Black Widow | Latrodectus mactans | | Greek latris "maid" + dēktēs "biter"; Latin mactans "killing". | Southern Black Widow
+Sydney Funnel-web Spider | Atrax robustus | | Atrax may come from Latin ater "black"; robustus "strong".
+Social Spider | Stegodyphus | genus | Greek stegos "roof" + dyphos, of uncertain meaning. | Social Velvet Spiders
+Scorpion | Scorpiones | order | From the Greek skorpios, "scorpion". | Scorpions
+Emperor Scorpion | Pandinus imperator | | Pandinus is of uncertain meaning; Latin imperator "emperor".
+Giant African Millipede | Archispirostreptus gigas | | Greek archi "first, chief" + speira "coil" + streptos "twisted"; gigas "giant".
+Earthworm | Lumbricus terrestris | | Lumbricus is Latin for "worm"; terrestris "of the earth". | Common Earthworm
+Snail | Gastropoda | class | Greek gastēr "stomach" + pous "foot", because they seem to crawl on their bellies. | Snails
+Northern Giant Hornet | Vespa mandarinia | | Vespa is Latin for "wasp"; mandarinia, for the yellow robes of Chinese mandarins.
+Wasp | Polistes | genus | Greek polistēs "city builder", for their paper nests. | Paper Wasps
+Carpenter Bee | Xylocopa | genus | Greek xylon "wood" + koptein "to cut". | Carpenter Bees
+Mason Bee | Osmia | genus | Greek osmē "smell", for a scent some species give off. | Mason Bees
+Caterpillar | Lepidoptera | order | Greek lepis "scale" + pteron "wing", for the scaled wings of butterflies and moths. Caterpillar may come from Old French for "hairy cat". | Caterpillars
+Swallowtail Butterfly | Papilionidae | family | Papilio is Latin for "butterfly". | Swallowtail Butterflies
+Queen Alexandra's Birdwing | Ornithoptera alexandrae | | Greek ornis "bird" + pteron "wing"; honors Queen Alexandra of the United Kingdom.
+Owl Butterfly | Caligo | genus | Latin caligo "darkness, mist". | Owl Butterflies
+Peppered Moth | Biston betularia | | Biston is of Greek origin and uncertain meaning; Latin betula "birch".
+Bogong Moth | Agrotis infusa | | Greek agrotēs "of the fields"; Latin infusa "poured in". Bogong comes from Dhudhuroa, an Aboriginal Australian language.
+Jewel Beetle | Buprestidae | family | Greek bouprēstis "ox-burster", a beetle said to make cattle swell up if they ate it. | Jewel Beetles
+Titan Beetle | Titanus giganteus | | Named after the Titans of Greek myth; Latin giganteus "gigantic".
+Diving Beetle | Dytiscidae | family | Greek dytikos "able to dive". | Diving Beetles
+Glowworm | Arachnocampa luminosa | | Greek arachnē "spider" + kampē "caterpillar", for its spider-like silk; Latin luminosa "full of light". | New Zealand Glowworm
+Ant | Formicidae | family | Formica is Latin for "ant". | Ants
+Honeypot Ant | Myrmecocystus | genus | Greek myrmēx "ant" + kystis "bladder", for workers whose abdomens swell like barrels. | Honeypot Ants
+Trap-jaw Ant | Odontomachus | genus | Greek odous "tooth" + machē "battle". | Trap-jaw Ants
+Grasshopper | Caelifera | suborder | Latin caelum "chisel" + ferre "to carry", for the female's short, chisel-like egg-laying tube. | Grasshoppers
+Katydid | Tettigoniidae | family | Greek tettigonion "little cicada". Katydid imitates the call ("Katy did, Katy didn't"). | Katydids
+Leaf Insect | Phylliidae | family | Greek phyllon "leaf". | Leaf Insects
+Assassin Bug | Reduviidae | family | Latin reduvia "hangnail". | Assassin Bugs
+Treehopper | Membracidae | family | Greek membrax, a kind of cicada. | Treehoppers
+Antlion | Myrmeleontidae | family | Greek myrmēx "ant" + leōn "lion". | Antlions
+Mayfly | Ephemeroptera | order | Greek ephēmeros "lasting a day" + pteron "wing". | Mayflies
+Tarantula | Theraphosidae | family | Greek thēr "beast" + phōs "light". Tarantula comes from Taranto, a city in Italy. | Tarantulas
+Peacock Spider | Maratus volans | | Maratus is of uncertain origin; Latin volans "flying", from an old mistaken idea that it glided on its flaps.
+Trapdoor Spider | Ctenizidae | family | Greek ktenizein "to comb", for the comb-like spines they dig with. | Trapdoor Spiders
+Spitting Spider | Scytodes thoracica | | Greek skytōdēs "leathery"; thōrax "chest".
+Golden Silk Orb-weaver | Trichonephila clavipes | | Greek thrix "hair" + nēn "spin" + philos "loving"; Latin clava "club" + pes "foot", for tufted legs.
+Wolf Spider | Lycosidae | family | Greek lykos "wolf". | Wolf Spiders
+Camel Spider | Solifugae | order | Latin sol "sun" + fugere "to flee": "those that flee the sun". | Camel Spiders
+Velvet Worm | Onychophora | phylum | Greek onyx "claw" + pherein "to carry". | Velvet Worms
+Centipede | Chilopoda | class | Greek cheilos "lip" + pous "foot", for the venom claws by its mouth. Centipede is Latin for "hundred feet". | Centipedes
+Pill Bug | Armadillidium vulgare | | "Little armadillo"; Latin vulgare "common". | Common Pill Bug
+Leech | Hirudinea | subclass | Hirudo is Latin for "leech". | Leeches

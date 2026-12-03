@@ -1,0 +1,148 @@
+# Name | Scientific name | rank | meaning | rename
+Great White Shark | Carcharodon carcharias | | Greek karcharos "jagged" + odous "tooth".
+Whale Shark | Rhincodon typus | | Greek rhinē "rasp, file" + odous "tooth"; Latin typus "type".
+Hammerhead Shark | Sphyrna mokarran | | Greek sphyra "hammer"; mokarran comes from an Arabic name. | Great Hammerhead
+Greenland Shark | Somniosus microcephalus | | Latin somnus "sleep", for its sluggishness; Greek mikros "small" + kephalē "head".
+Tiger Shark | Galeocerdo cuvier | | Greek galeos "shark" + kerdō "fox"; honors French naturalist Georges Cuvier.
+Shortfin Mako Shark | Isurus oxyrinchus | | Greek isos "equal" + oura "tail"; oxys "sharp" + rhynchos "snout". Mako is a Māori word.
+Bull Shark | Carcharhinus leucas | | Greek karcharos "jagged" + rhinē "shark"; leukos "white".
+Zebra Shark | Stegostoma tigrinum | | Greek stegos "covered" + stoma "mouth"; Latin tigrinum "tiger-striped", from its striped young.
+Cookiecutter Shark | Isistius brasiliensis | | Isis was an Egyptian goddess of light, for its glowing belly; "of Brazil".
+Megamouth Shark | Megachasma pelagios | | Greek megas "great" + chasma "chasm, yawning mouth"; pelagios "of the open sea".
+Manta Ray | Mobula birostris | | Mobula is of uncertain origin; Latin bi "two" + rostrum "beak", for its head fins. Manta is Spanish for "blanket". | Giant Oceanic Manta Ray
+Stingray | Myliobatiformes | order | Greek mylē "mill" + batis "ray", for their grinding teeth. | Stingrays
+Sawfish | Pristidae | family | Greek pristēs "sawyer". | Sawfishes
+Clownfish | Amphiprion ocellaris | | Greek amphi "on both sides" + priōn "saw"; Latin ocellaris "with little eyes", for its eye-like spots. | Ocellaris Clownfish
+Ocean Sunfish | Mola mola | | Mola is Latin for "millstone", for its round, gray body.
+Seahorse | Hippocampus | genus | Greek hippos "horse" + kampos "sea monster". | Seahorses
+Leafy Seadragon | Phycodurus eques | | Greek phykos "seaweed" + doura "spear"; Latin eques "horseman".
+Atlantic Salmon | Salmo salar | | Salmo is Latin for "salmon"; salar likely from salire, "to leap".
+Sockeye Salmon | Oncorhynchus nerka | | Greek onkos "hook" + rhynchos "snout", for spawning males' hooked jaws; nerka comes from a Russian name.
+Swordfish | Xiphias gladius | | Greek xiphos "sword"; Latin gladius "sword".
+Sailfish | Istiophorus platypterus | | Greek histion "sail" + phoros "carrying"; platys "flat" + pteron "fin". | Indo-Pacific Sailfish
+Atlantic Bluefin Tuna | Thunnus thynnus | | From the Greek thynnos, "tuna", likely from thyno, "to dart".
+Pufferfish | Tetraodontidae | family | Greek tetra "four" + odous "tooth", for four big teeth fused into a beak. | Pufferfish
+Anglerfish | Lophiiformes | order | Greek lophos "crest", for the "fishing rod" on its head. | Anglerfish
+Barreleye Fish | Macropinna microstoma | | Greek makros "large" + Latin pinna "fin"; mikros "small" + stoma "mouth".
+Blobfish | Psychrolutes marcidus | | Greek psychros "cold" + loutēs "bather"; Latin marcidus "withered, flabby".
+Flying Fish | Exocoetidae | family | Greek exōkoitos "sleeping outside", from a legend that they came ashore to sleep. | Flying Fish
+Electric Eel | Electrophorus electricus | | Greek ēlektron "amber" (the root of "electric") + phoros "carrying".
+Red-bellied Piranha | Pygocentrus nattereri | | Greek pygē "rump" + kentron "spine"; honors Austrian naturalist Johann Natterer.
+Arapaima | Arapaima gigas | | From a Tupi name; Greek gigas "giant".
+Mekong Giant Catfish | Pangasianodon gigas | | Pangasius (from a Bengali name) + Greek a "without" + odous "tooth": the adults lose their teeth.
+Giant Freshwater Stingray | Urogymnus polylepis | | Greek oura "tail" + gymnos "naked"; polys "many" + lepis "scale".
+Lungfish | Dipnoi | subclass | Greek di "two" + pnoē "breathing": they breathe with gills and lungs. | Lungfish
+Coelacanth | Latimeria chalumnae | | Honors Marjorie Courtenay-Latimer, the museum curator who spotted one in 1938; "of the Chalumna River". Coelacanth is Greek for "hollow spine". | West Indian Ocean Coelacanth
+Archerfish | Toxotes | genus | Greek toxotēs "archer". | Archerfish
+Mudskipper | Oxudercinae | subfamily | Greek oxys "sharp" + derkesthai "to see", for their keen eyes. | Mudskippers
+Parrotfish | Scaridae | family | Greek skaros, an ancient name for a parrotfish. | Parrotfish
+Mandarinfish | Synchiropus splendidus | | Greek syn "together" + cheir "hand" + pous "foot"; Latin splendidus "brilliant".
+Lionfish | Pterois volitans | | Greek pteron "wing, feather", for its fan of fins; Latin volitans "fluttering". | Red Lionfish
+Stonefish | Synanceia verrucosa | | Greek synanchē "sore throat"; Latin verrucosa "warty". | Reef Stonefish
+Moray Eel | Muraenidae | family | From the Greek myraina, an ancient name for the moray. | Moray Eels
+Goldfish | Carassius auratus | | Carassius from a Germanic name for a carp; Latin auratus "gilded".
+Siamese Fighting Fish | Betta splendens | | Betta, from the Malay ikan bettah; Latin splendens "shining".
+Atlantic Cod | Gadus morhua | | Greek gados, a kind of fish; morhua from an old French name for cod.
+Oarfish | Regalecus glesne | | Latin regalis "royal" + allec "herring": "king of herrings"; Glesne is the Norwegian farm where it was first described. | Giant Oarfish
+Wolf Eel | Anarrhichthys ocellatus | | Greek anarrhichasthai "to clamber up" + ichthys "fish"; Latin ocellatus "with eye-spots".
+Four-eyed Fish | Anableps anableps | | Greek anablepō "to look up".
+Pygmy Goby | Pandaka pygmaea | | Pandaka comes from a Filipino name; Greek pygmaios "dwarf".
+Giant Pacific Octopus | Enteroctopus dofleini | | Greek enteron "gut" + oktō "eight" + pous "foot"; honors German zoologist Franz Doflein.
+Mimic Octopus | Thaumoctopus mimicus | | Greek thauma "wonder" + octopus; Latin mimicus "imitating".
+Blue-ringed Octopus | Hapalochlaena | genus | Greek hapalos "soft" + chlaina "cloak". | Blue-ringed Octopuses
+Veined Octopus | Amphioctopus marginatus | | Greek amphi "around" + octopus; Latin marginatus "bordered". It is also called the coconut octopus.
+Dumbo Octopus | Grimpoteuthis | genus | Grimpo- possibly from French grimper "to climb" + Greek teuthis "squid". | Dumbo Octopuses
+Giant Squid | Architeuthis dux | | Greek archi "chief" + teuthis "squid"; Latin dux "leader".
+Colossal Squid | Mesonychoteuthis hamiltoni | | Greek mesos "middle" + onyx "claw" + teuthis "squid", for hooks on its arms; honors Edgar Hamilton, who first collected it.
+Vampire Squid | Vampyroteuthis infernalis | | "Vampire squid from hell", the literal meaning of its Latin name.
+Cuttlefish | Sepia officinalis | | Greek sēpia "cuttlefish", the source of the brown ink color; Latin officinalis "used by apothecaries". | Common Cuttlefish
+Chambered Nautilus | Nautilus pompilius | | Greek nautilos "sailor"; pompilos "pilot fish".
+Mantis Shrimp | Stomatopoda | order | Greek stoma "mouth" + pous "foot". | Mantis Shrimp
+Pistol Shrimp | Alpheidae | family | Named after Alpheus, a river god of Greek myth. | Pistol Shrimp
+Coconut Crab | Birgus latro | | Birgus is of uncertain origin; Latin latro "robber", for stealing coconuts and shiny objects.
+Christmas Island Red Crab | Gecarcoidea natalis | | Greek gē "earth" + karkinos "crab"; Latin natalis "of Christmas".
+Japanese Spider Crab | Macrocheira kaempferi | | Greek makros "long" + cheir "hand"; honors German naturalist Engelbert Kaempfer.
+Atlantic Horseshoe Crab | Limulus polyphemus | | Latin limus "sidelong"; Polyphemus was the one-eyed giant in the Odyssey.
+Hermit Crab | Paguroidea | superfamily | Greek pagouros, a kind of crab. | Hermit Crabs
+American Lobster | Homarus americanus | | From homard, the French word for "lobster".
+Antarctic Krill | Euphausia superba | | Greek eu "well" + phausi "shining", for its light organs; Latin superba "splendid".
+Box Jellyfish | Chironex fleckeri | | Greek cheir "hand" + Latin nex "death": "hand of death"; honors Australian toxicologist Hugo Flecker. | Australian Box Jellyfish
+Lion's Mane Jellyfish | Cyanea capillata | | Greek kyaneos "dark blue"; Latin capillata "hairy".
+Immortal Jellyfish | Turritopsis dohrnii | | Latin turris "tower" + Greek opsis "appearance"; honors German zoologist Anton Dohrn.
+Moon Jellyfish | Aurelia aurita | | Latin aureus "golden"; auritus "eared", for the rounded lobes around its mouth.
+Portuguese Man o' War | Physalia physalis | | Greek physallis "bladder, bubble".
+Comb Jelly | Ctenophora | phylum | Greek kteis "comb" + pherein "to carry", for its rows of comb-like cilia. | Comb Jellies
+Coral | Anthozoa | class | Greek anthos "flower" + zōa "animals": "flower animals". | Corals
+Sea Anemone | Actiniaria | order | Greek aktis "ray". Anemone is Greek for "wind flower". | Sea Anemones
+Sea Star | Asteroidea | class | Greek astēr "star" + eidos "form". | Sea Stars
+Crown-of-thorns Starfish | Acanthaster planci | | Greek akantha "thorn" + astēr "star"; honors Italian naturalist Giovanni Bianchi, who wrote as Janus Plancus.
+Sea Urchin | Echinoidea | class | Greek echinos "hedgehog". | Sea Urchins
+Sea Cucumber | Holothuroidea | class | Greek holothourion, Aristotle's name for a sea creature. | Sea Cucumbers
+Sea Pig | Scotoplanes | genus | Greek skotos "darkness" + planēs "wanderer". | Sea Pigs
+Giant Clam | Tridacna gigas | | Greek tri "three" + daknein "to bite": an ancient oyster said to need three bites; gigas "giant".
+Nudibranch | Nudibranchia | order | Latin nudus "naked" + Greek branchia "gills", for their exposed gills. | Nudibranchs
+Sea Butterfly | Thecosomata | order | Greek thēkē "case" + sōma "body", for their shells. | Sea Butterflies
+Leaf Sheep | Costasiella kuroshimae | | Honors Italian zoologist Oronzio Costa; "of Kuroshima", the Japanese island where it was found.
+Sponge | Porifera | phylum | Latin porus "pore" + ferre "to carry": "pore-bearers". | Sponges
+Giant Tube Worm | Riftia pachyptila | | Named for the rift zones of deep-sea vents; Greek pachys "thick" + ptilon "feather", for its red plume.
+Bobbit Worm | Eunice aphroditois | | Eunice was a sea nymph in Greek myth; Aphrodite was the Greek goddess of love.
+Pyrosome | Pyrosoma | genus | Greek pyr "fire" + sōma "body", for their glow. | Pyrosomes
+Siphonophore | Siphonophorae | order | Greek siphōn "tube" + pherein "to carry". | Siphonophores
+Blue Tang | Paracanthurus hepatus | | Greek para "beside" + akantha "spine" + oura "tail", for its tail spine; hēpar "liver", for an old name.
+Moorish Idol | Zanclus cornutus | | Greek zanklon "sickle"; Latin cornutus "horned".
+Humuhumunukunukuāpuaʻa | Rhinecanthus rectangulus | | Greek rhinē "file" + akantha "thorn"; Latin rectangulus "right-angled", for its markings. Its Hawaiian name means roughly "triggerfish with a snout like a pig". | Reef Triggerfish
+Napoleon Wrasse | Cheilinus undulatus | | Greek cheilos "lip"; Latin undulatus "wavy". It is also called the humphead wrasse.
+Cleaner Wrasse | Labroides dimidiatus | | "Wrasse-like" (Labrus is Latin for a wrasse); Latin dimidiatus "halved", for its two-toned body. | Bluestreak Cleaner Wrasse
+Giant Grouper | Epinephelus lanceolatus | | Greek epinephelos "clouded", for its mottled skin; Latin lanceolatus "spear-shaped".
+Garden Eel | Heteroconger | genus | Greek heteros "different" + conger, the conger eel. | Garden Eels
+Frogfish | Antennariidae | family | Latin antenna, for the lure on its head. | Frogfish
+Pacific Viperfish | Chauliodus macouni | | Greek chauliodous "with protruding teeth"; honors Canadian naturalist John Macoun.
+Gulper Eel | Eurypharynx pelecanoides | | Greek eurys "wide" + pharynx "throat"; "pelican-like".
+Atlantic Wolffish | Anarhichas lupus | | Greek "climber"; Latin lupus "wolf".
+Antarctic Icefish | Channichthyidae | family | Greek channē, a kind of fish + ichthys "fish". | Antarctic Icefish
+Weedy Seadragon | Phyllopteryx taeniolatus | | Greek phyllon "leaf" + pteryx "fin"; Latin taeniolatus "with small ribbons".
+Pipefish | Syngnathinae | subfamily | Greek syn "together" + gnathos "jaw", for their fused, tube-like jaws. | Pipefish
+Boxfish | Ostraciidae | family | Greek ostrakon "shell". | Boxfish
+Remora | Echeneidae | family | Greek echeneis "ship-holder"; remora is Latin for "delay". Both come from the myth that they could slow ships. | Remoras
+Rainbow Trout | Oncorhynchus mykiss | | "Hook snout"; mykiss comes from a Kamchatkan name.
+Northern Pike | Esox lucius | | esox is Latin for a large fish; Latin lucius "pike".
+Common Carp | Cyprinus carpio | | Greek kyprinos "carp", perhaps tied to Cyprus; carpio from Late Latin "carp".
+Blind Cave Fish | Astyanax mexicanus | | Astyanax was the son of the Trojan hero Hector; "of Mexico". | Mexican Tetra
+Lamprey | Petromyzontiformes | order | Greek petra "rock" + myzō "to suck", for clinging to stones. | Lampreys
+Hagfish | Myxinidae | family | Greek myxa "slime". | Hagfish
+Sturgeon | Acipenseridae | family | Acipenser is the Latin name for the sturgeon. | Sturgeons
+Paddlefish | Polyodon spathula | | Greek polys "many" + odous "tooth"; Latin spathula "little spatula". | American Paddlefish
+Alligator Gar | Atractosteus spatula | | Greek atraktos "spindle" + osteon "bone"; Latin spatula, for its broad snout.
+Gourami | Osphronemidae | family | Greek osphrainomai "to smell". Gourami comes from Malay. | Gouramis
+Guppy | Poecilia reticulata | | Greek poikilos "multicolored"; Latin reticulata "netted". Named in English for Robert Guppy, who sent specimens to London.
+Tilapia | Oreochromis niloticus | | Greek oros "mountain" + chromis, a kind of fish; "of the Nile". | Nile Tilapia
+Blue Dragon Sea Slug | Glaucus atlanticus | | Greek glaukos "blue-gray"; "of the Atlantic".
+Peacock Mantis Shrimp | Odontodactylus scyllarus | | Greek odous "tooth" + daktylos "finger"; Skylla was a sea monster in Greek myth.
+Cleaner Shrimp | Lysmata amboinensis | | Lysmata is of uncertain meaning; "of Ambon", an island in Indonesia. | Pacific Cleaner Shrimp
+Fiddler Crab | Ocypodidae | family | Greek ōkys "swift" + pous "foot". | Fiddler Crabs
+Yeti Crab | Kiwa hirsuta | | Kiwa is a guardian of the sea in Polynesian myth; Latin hirsuta "hairy".
+Decorator Crab | Majoidea | superfamily | From Maja, a Greek goddess. | Decorator Crabs
+Pom-pom Crab | Lybia tessellata | | Lybia is of uncertain meaning; Latin tessellata "checkered". It is also called the boxer crab.
+Spiny Lobster | Panulirus argus | | Panulirus is an anagram of Palinurus, Aeneas's helmsman in Roman myth; Argus was the many-eyed giant of Greek myth. | Caribbean Spiny Lobster
+Barnacle | Cirripedia | infraclass | Latin cirrus "curl" + pes "foot", for their feathery feeding legs. | Barnacles
+Brittle Star | Ophiuroidea | class | Greek ophis "snake" + oura "tail", for their snaking arms. | Brittle Stars
+Sand Dollar | Clypeasteroida | order | Latin clypeus "round shield" + Greek astēr "star". | Sand Dollars
+Christmas Tree Worm | Spirobranchus giganteus | | Greek speira "coil" + branchia "gills"; Latin giganteus "large".
+Sea Angel | Gymnosomata | order | Greek gymnos "naked" + sōma "body": they have no shell. | Sea Angels
+Conch | Aliger gigas | | Latin aliger "winged", for its flared lip; gigas "giant". | Queen Conch
+Cone Snail | Conidae | family | Latin conus "cone". | Cone Snails
+Scallop | Pectinidae | family | Latin pecten "comb", for the ridges on the shell. | Scallops
+Oyster | Ostreidae | family | Greek ostreon "oyster", from osteon "bone", for its hard shell. | Oysters
+Flamingo Tongue Snail | Cyphoma gibbosum | | Greek kyphōma "hump"; Latin gibbosum "humped".
+Sea Spider | Pycnogonida | class | Greek pyknos "thick" + gony "knee". | Sea Spiders
+By-the-wind Sailor | Velella velella | | Latin "little sail".
+Salp | Salpidae | family | From the Greek salpē, a kind of fish. | Salps
+Arctic Char | Salvelinus alpinus | | Salvelinus comes from an old German name for char; Latin alpinus "of the Alps".
+Ayu | Plecoglossus altivelis | | Greek plekō "to fold" + glōssa "tongue"; Latin altus "high" + velum "sail", for its tall back fin. Ayu is the Japanese name.
+Nile Perch | Lates niloticus | | Lates, an ancient Egyptian name for the fish; "of the Nile".
+Tigerfish | Hydrocynus vittatus | | Greek hydōr "water" + kyōn "dog"; Latin vittatus "striped".
+Arowana | Osteoglossum bicirrhosum | | Greek osteon "bone" + glōssa "tongue"; Latin bi "two" + cirrus "barbel". Arowana comes from a Tupi name. | Silver Arowana
+Murray Cod | Maccullochella peelii | | Honors Australian ichthyologist Allan McCulloch; "of the Peel River".
+Barramundi | Lates calcarifer | | Latin calcar "spur" + ferre "to carry". Barramundi comes from an Aboriginal Australian language and means "large-scaled river fish".
+Atlantic Herring | Clupea harengus | | Clupea is Latin for a small river fish; harengus is Medieval Latin for "herring".
+European Eel | Anguilla anguilla | | Anguilla is Latin for "eel", from anguis, "snake".
