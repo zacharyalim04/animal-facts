@@ -47,6 +47,7 @@
 🐦 Hoatzin: Hoatzin chicks have claws on their wings to help them climb trees.
 🐦 Hoatzin: Hoatzins digest leaves by fermenting them, which gives them a bad smell and the nickname "stinkbird."
 🐦 Keel-billed Toucan: A toucan's colorful bill is light because it's made of keratin with a spongy inside.
+🐦 Keel-billed Toucan: The keel-billed toucan is the national bird of Belize.
 🦅 Andean Condor: The Andean condor is one of the heaviest flying birds, with a wingspan over 3 meters.
 🦅 Andean Condor: An Andean condor was recorded flying over 170 kilometers without flapping its wings.
 🦅 California Condor: In 1987 there were only 27 California condors left, and all were taken into captivity to save them.
@@ -107,6 +108,7 @@
 🐜 Weaver Ant: Weaver ants form chains with their bodies to pull leaves together.
 🐜 Bullet Ant: The bullet ant's sting is often ranked as the most painful insect sting in the world.
 🐜 Red Imported Fire Ant: Fire ants can link together to form floating rafts that survive floods.
+🪲 Dung Beetles: Some dung beetles can roll balls of dung many times their own weight.
 🪲 Dung Beetles: One species of dung beetle can pull over 1,000 times its own body weight.
 🪲 Hercules Beetle: The Hercules beetle is one of the longest beetles in the world, up to about 17 centimeters including its horn.
 🪲 Hercules Beetle: Hercules beetles can lift many times their own body weight.
@@ -319,6 +321,8 @@
 🐻 Sun Bear: A sun bear's tongue can be over 20 centimeters long, perfect for licking honey and insects out of trees.
 🐫 Bactrian Camel: A thirsty camel can drink over 100 liters of water in about 10 to 15 minutes.
 🦏 Sumatran Rhinoceros: The Sumatran rhino is the smallest living rhino and the only Asian rhino with two horns.
+🦇 Indian Flying Fox: Flying foxes are bats that eat fruit and nectar, not insects.
+🦇 Indian Flying Fox: Fruit bats help spread seeds and pollinate many plants, including some we eat.
 🐃 Yak: Wild yaks live on the Tibetan Plateau at elevations above 4,000 meters.
 🦊 Raccoon Dog: Raccoon dogs are the only canines known to hibernate during cold winters.
 🐿️ Siberian Chipmunk: Siberian chipmunks hibernate through winter and wake up to snack on stored food.
@@ -545,10 +549,12 @@
 🐦 Barn Swallow: Barn swallows from Britain fly about 10,000 kilometers to South Africa for the winter.
 🐦 Barn Swallow: Barn swallows catch insects in flight and even drink by skimming the water.
 🐦 Ruby-crowned Kinglet: Ruby-crowned kinglets weigh about as much as two pennies but survive cold northern winters.
+🦅 Osprey: Ospreys dive feet-first into the water to catch fish.
 🦅 Red-tailed Hawk: The screaming hawk call heard in movies is usually a red-tailed hawk, even when shown on an eagle.
 🦅 Red-tailed Hawk: Red-tailed hawks are the most common hawks in North America.
 🦅 Common Kestrel: Kestrels can hover in one spot while scanning the ground for mice.
 🦅 Common Kestrel: Kestrels can see ultraviolet light, which helps them spot vole urine trails.
+🦅 Lammergeier: The bearded vulture, or lammergeier, eats mostly bones.
 🦅 Ruppell's Vulture: A Rüppell's vulture once collided with an airplane at about 11,300 meters, the highest-flying bird recorded.
 🪿 Bar-headed Goose: Bar-headed geese fly over the Himalayas during migration, at altitudes above 7,000 meters.
 🪿 Emperor Goose: Emperor geese spend most of their lives in Alaska and Russia's Bering Sea coast.
@@ -916,6 +922,7 @@
 🐈 Serval: Servals eat mainly rodents, but also birds, frogs, and insects.
 🐈 Serval: Servals can weigh up to about 18 kilograms.
 🦡 Honey Badger: Honey badgers have a smelly gland they can use to defend themselves, like skunks.
+🦡 Honey Badger: Captive honey badgers have become famous for escaping enclosures.
 🐾 Rock Hyrax: Rock hyraxes live in colonies of up to about 50 animals.
 🐾 Rock Hyrax: Hyraceum built up over thousands of years has been used by scientists to study past climates.
 🐒 Mandrill: Mandrill males can weigh around 30 kilograms, about three times as much as females.
@@ -1016,6 +1023,7 @@
 🐒 Golden Lion Tamarin: Golden lion tamarin numbers have grown to over 4,000 thanks to reintroduction and forest corridors.
 🐒 Common Squirrel Monkey: Squirrel monkeys live in groups of up to about 500 monkeys.
 🐒 Pygmy Marmoset: Pygmy marmosets can turn their heads 180 degrees.
+🐒 Pygmy Marmoset: Pygmy marmosets use high-pitched calls, some too high for humans to hear.
 🐾 Kinkajou: Kinkajous have tongues about 13 centimeters long for licking nectar and honey.
 🐆 Ocelot: Only around 100 ocelots remain in the United States, all in southern Texas.
 🐆 Ocelot: Ocelots eat rodents, rabbits, birds, fish, and reptiles.
@@ -1121,6 +1129,7 @@
 🐏 Argali: Male argali horns can weigh over 20 kilograms.
 🐏 Argali: Argali horns can be about 1.9 meters long when measured along the curve.
 🐏 Argali: The Marco Polo sheep is a subspecies of argali famous for its huge spiraling horns.
+🐐 Himalayan Tahr: Himalayan tahrs were introduced to New Zealand and South Africa.
 🦌 Tibetan Antelope: Tibetan antelope numbers fell to around 70,000 in the 1990s but have since recovered to around 300,000.
 🦌 Tibetan Antelope: Tibetan antelopes live at elevations up to 5,500 meters.
 🦊 Tibetan Fox: Tibetan foxes live at elevations up to about 5,300 meters.
@@ -1202,6 +1211,7 @@
 🐀 Pacarana: Pacaranas are the only living member of their rodent family.
 🐒 Northern Muriqui: Northern muriquis are critically endangered, with fewer than 1,000 left.
 🐒 White-faced Saki: White-faced sakis can leap about 10 meters between trees.
+🐒 Cotton-top Tamarin: Cotton-top tamarins are critically endangered.
 🐒 Cotton-top Tamarin: Cotton-top tamarins have more than 30 different calls.
 🦌 Huemul: Huemuls are endangered, with only about 1,500 left.
 🐁 Monito del Monte: The monito del monte is a tiny marsupial closely related to Australian marsupials.
@@ -1271,6 +1281,7 @@
 🐋 Cuvier's Beaked Whale: Cuvier's beaked whales hold the record for the deepest dive by a mammal, nearly 3,000 meters.
 🐋 Cuvier's Beaked Whale: Cuvier's beaked whales hold the record for the longest dive by a mammal, about 3 hours and 42 minutes.
 🐋 Pilot Whales: Short-finned pilot whales off the Canary Islands sprint after squid at depth, earning the nickname "cheetahs of the deep."
+🐬 Risso's Dolphin: Risso's dolphins have only a few pairs of teeth, all in their lower jaws.
 🐬 Short-beaked Common Dolphin: Common dolphins can swim at over 60 kilometers per hour in short bursts.
 🐬 Hector's Dolphin: Māui dolphins, a subspecies of Hector's dolphin, number only about 50.
 🐬 Ganges River Dolphin: Ganges river dolphins are almost blind and find their way by echolocation.
@@ -1342,6 +1353,7 @@
 🪶 Long-billed Curlew: A female long-billed curlew's bill can be about 20 centimeters long.
 🪶 Piping Plover: Two piping plovers named Monty and Rose became famous for nesting in Chicago in 2019.
 🐦 Greater Prairie-Chicken: The extinct heath hen was an eastern subspecies of the greater prairie-chicken.
+🐦 Common Pheasant: Male common pheasants have red face wattles and long tails.
 🐦 Himalayan Monal: Himalayan monals live at elevations of about 2,100 to 4,500 meters.
 🐓 Red Junglefowl: Chickens were first domesticated from red junglefowl in Southeast Asia, perhaps around 3,500 years ago.
 🐦 Helmeted Guineafowl: Helmeted guineafowl have a bony casque on top of their heads.
@@ -1414,6 +1426,8 @@
 🐦 Eastern Bluebird: Eastern bluebirds aren't actually blue pigment; their color comes from how feathers scatter light.
 🐦 Song Thrush: Song thrush numbers have fallen in Britain since the 1970s.
 🐦 Northern Wheatear: Some northern wheatears weighing only 25 grams migrate about 30,000 kilometers a year.
+🐦 Warbling White-eye: Warbling white-eyes feed on nectar from plum and cherry blossoms.
+🐦 Common Reed Warbler: Reed warblers migrate to West Africa in winter.
 🐦 Kirtland's Warbler: Kirtland's warblers fell to about 167 singing males in 1974 and 1987.
 🐦 Kirtland's Warbler: Kirtland's warblers recovered to over 2,000 pairs and were removed from the endangered list in 2019.
 🐦 Blackpoll Warbler: Blackpoll warblers can fly about 2,500 kilometers without stopping.
@@ -1428,6 +1442,7 @@
 🐦 Medium Ground Finch: During a 1977 drought, medium ground finches with bigger beaks survived better, showing evolution in action.
 🐦 Java Sparrow: Java sparrows can learn to tell apart different styles of music in experiments.
 🐦 Bobolink: Bobolinks migrate about 20,000 kilometers round trip to South America.
+🐦 Baltimore Oriole: The Baltimore oriole is the state bird of Maryland.
 🐦 Brown-headed Cowbird: A female brown-headed cowbird can lay over 40 eggs in a season.
 🐦 Brown-headed Cowbird: Cowbird eggs have been found in the nests of over 220 species.
 🐦 Montezuma Oropendola: Montezuma oropendolas weave hanging nests up to about 1.8 meters long.
@@ -1494,6 +1509,7 @@
 🐢 Gopher Tortoise: Gopher tortoise burrows shelter over 350 other species.
 🐢 Sulcata Tortoise: Sulcata tortoises can weigh over 100 kilograms.
 🐢 Ploughshare Tortoise: Male ploughshare tortoises use their spikes to flip rivals over.
+🐢 Chinese Softshell Turtle: Chinese softshell turtles are farmed for food in Asia.
 🐢 Yangtze Giant Softshell Turtle: Yangtze giant softshell turtles can weigh over 100 kilograms.
 🐢 Eastern Long-necked Turtle: Eastern long-necked turtles have necks almost as long as their shells.
 🐢 Mary River Turtle: Mary River turtles can breathe through organs in their rear ends.
@@ -1552,6 +1568,7 @@
 🦈 Goblin Shark: Goblin sharks belong to a family that's about 125 million years old.
 🦈 Frilled Shark: Frilled sharks have about 300 needle-like teeth in rows of three-pointed teeth.
 🦈 Pacific Sleeper Shark: Pacific sleeper sharks can reach about 7 meters long.
+🦈 Swell Shark: Swell sharks live in kelp forests of California.
 🐟 Reef Manta Ray: Reef manta rays can reach about 5 meters wide.
 🐟 Spinetail Devil Ray: Devil rays filter plankton.
 🐟 Pacific Electric Ray: Pacific electric rays can produce about 45 volts.
@@ -1577,7 +1594,9 @@
 🐟 Flashlight Fish: Flashlight fish get their light from bacteria.
 🐟 Pinecone Fish: Pinecone fish have glowing organs on their jaws.
 🐟 Pinecone Fish: Pinecone fish get their light from bacteria.
+🐟 Neon Goby: Neon gobies clean parasites off larger fish.
 🐟 Northern Clingfish: Northern clingfish can hold up to about 150 times their own weight.
+🐟 Fangtooth: Fangtooths have sockets in the roofs of their mouths for their long teeth.
 🐟 Fangtooth: Fangtooths live at depths up to about 5,000 meters.
 🐟 Lanternfishes: Lanternfishes are among the most numerous vertebrates on Earth.
 🐟 Tripod Fish: Tripod fish live at depths up to about 4,700 meters.
@@ -1585,6 +1604,7 @@
 🐟 Mariana Snailfish: Mariana snailfish live deeper than almost any other fish, over 8,000 meters.
 🐟 Mariana Snailfish: Mariana snailfish were described in 2017.
 🐟 Wels Catfish: Wels catfish can reach about 2.7 meters long.
+🐟 Channel Catfish: Channel catfish feed at night.
 🐟 Elephantnose Fish: Elephantnose fish use electric fields to sense their surroundings.
 🐟 Common Bream: Common bream have deep, flat bodies.
 🐟 Koi: Koi can live over 50 years.
@@ -1615,6 +1635,7 @@
 🦑 Hawaiian Bobtail Squid: Hawaiian bobtail squid release most of their bacteria each morning.
 🦑 Glass Squids: Some glass squids have light organs around their eyes.
 🦑 Bigfin Squids: Bigfin squids can reach about 8 meters long.
+🦑 Giant Cuttlefish: Male giant cuttlefish pretend to be females to sneak past rivals.
 🦑 Ram's Horn Squid: Ram's horn squid have light organs.
 🦐 Sexy Shrimp: Sexy shrimp are tiny, about 1.5 centimeters long.
 🦐 Sexy Shrimp: Sexy shrimp have orange and white patterns.
@@ -1639,6 +1660,7 @@
 🪱 Acorn Worms: Acorn worms are distant relatives of vertebrates.
 🪼 Mauve Stinger: Mauve stingers wiped out a salmon farm in Northern Ireland in 2007.
 🪼 Crystal Jelly: Green fluorescent protein from crystal jellies won a Nobel Prize in 2008.
+🪼 Golden Jellyfish: Golden jellyfish have algae inside them.
 🪸 Sea Pens: Sea pens are colonies of polyps.
 🪸 Sea Fans: Sea fans can reach about 2 meters wide.
 🪸 Zoanthids: Zoanthids are colorful polyps.
@@ -1687,6 +1709,7 @@
 🦋 Poodle Moths: The exact species of the famous Venezuelan poodle moth is still uncertain.
 🪲 Tiger Beetles: Australian tiger beetles can run about 2.5 meters per second.
 🪲 Tiger Beetles: Tiger beetle larvae ambush prey from burrows.
+🪲 Colorado Potato Beetle: Colorado potato beetles resist many pesticides.
 🪲 Japanese Beetle: Japanese beetles arrived in the United States in 1916.
 🪲 Japanese Beetle: Japanese beetles eat over 300 kinds of plants.
 🪲 Cockchafer: In 1320, cockchafers were put on trial in Avignon, France.
@@ -1696,6 +1719,7 @@
 🪲 Rove Beetles: Some rove beetles release toxins that burn skin.
 🪲 Golden Tortoise Beetle: Golden tortoise beetle larvae cover themselves with their own droppings.
 🪲 Emerald Ash Borer: Emerald ash borer larvae tunnel under bark.
+🪲 Emerald Ash Borer: Emerald ash borers arrived from Asia.
 🦗 Wandering Glider: Wandering gliders make the longest migration of any insect, about 18,000 kilometers across the Indian Ocean.
 🦗 Helicopter Damselflies: Helicopter damselflies have wingspans up to about 19 centimeters.
 🦗 Chinese Mantis: Chinese mantises were introduced to the United States in 1896.
@@ -1731,6 +1755,7 @@
 🕷️ Redback Spider: Redback antivenom was developed in 1956.
 🕷️ Huntsman Spiders: Giant huntsman spiders have leg spans of about 30 centimeters.
 🕷️ Golden Wheel Spider: Golden wheel spiders roll at about 44 turns per second.
+🦂 Deathstalker: Deathstalkers live in deserts.
 🕷️ Ticks: Ticks can swell up to 100 times.
 🐛 Giant Desert Centipede: Giant desert centipedes can reach about 20 centimeters.
 🐛 House Centipede: House centipedes have 15 pairs of long legs.
@@ -1805,6 +1830,7 @@
 🐒 Yunnan Snub-nosed Monkey: Yunnan snub-nosed monkeys live higher than any other primate except humans.
 🐒 Javan Slow Loris: Javan slow lorises lick venom from glands on their arms.
 🐒 Kipunji: The kipunji was discovered in 2003.
+🐒 Kipunji: Kipunjis make a honk-bark call.
 🐒 Kipunji: The kipunji was the first new monkey genus found in Africa in over 80 years.
 🐒 Panamanian White-faced Capuchin: Panamanian white-faced capuchins were used as organ grinder monkeys.
 🐒 Bearded Capuchin: Bearded capuchins have used stone tools for at least 3,000 years.
@@ -1938,6 +1964,7 @@
 🐦 Kauaʻi ʻŌʻō: The last male Kauaʻi ʻŌʻō was recorded singing for a mate that never came.
 🐦 Kauaʻi ʻŌʻō: The Kauaʻi ʻŌʻō was last heard in 1987.
 🐦 Twelve-wired Bird-of-paradise: Male twelve-wired birds-of-paradise have 12 wire-like feathers.
+🐦 Scarlet Robin: Scarlet robins pounce on insects.
 🦜 Major Mitchell's Cockatoo: Major Mitchell's cockatoos can live over 80 years.
 🐧 Erect-crested Penguin: Erect-crested penguins are endangered.
 🐟 Smalltooth Sawfish: Smalltooth sawfish were the first marine fish listed as endangered in the United States, in 2003.
@@ -1952,6 +1979,7 @@
 🐟 Laced Moray: Laced morays can reach about 3 meters long.
 🐟 Green Moray: Green morays can reach about 2.5 meters long.
 🐟 European Conger: European congers can reach about 3 meters long.
+🐟 European Conger: European congers spawn once and die.
 🐟 Pacific Hagfish: A truck carrying hagfish spilled on an Oregon highway in 2017.
 🐟 Dorab Wolf-herring: Dorab wolf-herrings can reach about 1 meter long.
 🐟 Black Ghost Knifefish: Black ghost knifefish sense with weak electric fields.
@@ -1975,6 +2003,7 @@
 🐟 Muskellunge: Muskellunge are called "fish of 10,000 casts."
 🐟 Muskellunge: Muskellunge can reach about 1.8 meters long.
 🐟 Zander: Zander hunt at dusk.
+🐟 European Bullhead: Male bullheads guard eggs.
 🐟 Baikal Oilfish: Baikal oilfish are about 40% fat.
 🐟 Atlantic Menhaden: Atlantic menhaden filter plankton.
 🐟 Pacific Sardine: The Pacific sardine collapse in the 1950s closed Cannery Row.
@@ -1987,6 +2016,8 @@
 🐟 Pennant Bannerfish: Pennant bannerfish eat plankton.
 🐟 Blue-green Chromis: Blue-green chromis eat plankton.
 🐟 Spotted Mandarin: Spotted mandarins eat tiny crustaceans.
+🐟 Yellowfin Goatfish: Yellowfin goatfish school.
+🐟 Red-lipped Batfish: Red-lipped batfish have bright red lips.
 🐟 Psychedelic Frogfish: Psychedelic frogfish were described in 2009.
 🐟 Triplefins: New Zealand has many triplefin species.
 🐟 Ocean Pout: Ocean pouts have antifreeze proteins.
@@ -2040,6 +2071,7 @@
 🪲 Magnetic Termites: Magnetic termites live in Litchfield National Park.
 🪲 Magnetic Termites: Magnetic termite mounds look like tombstones.
 🪲 Fungus-growing Termites: Fungus-growing termites inspired building designs.
+🐝 Black-and-yellow Mud Dauber: Mud daubers rarely sting.
 🐝 European Beewolf: European beewolves keep antibiotic bacteria.
 🐝 Sawflies: Sawfly larvae look like caterpillars.
 🐝 Gall Wasps: Gall wasp larvae live inside galls.
@@ -2069,6 +2101,7 @@
 🦎 Black Spiny-tailed Iguana: Black spiny-tailed iguanas are the fastest lizards, at about 35 km/h.
 🦎 Galápagos Pink Land Iguana: Galápagos pink land iguanas were described in 2009.
 🦎 Galápagos Pink Land Iguana: Fewer than about 200 Galápagos pink land iguanas remain.
+🦎 Regal Horned Lizard: Regal horned lizards have crowns of horns.
 🦎 New Mexico Whiptail: New Mexico whiptails clone themselves.
 🦎 New Mexico Whiptail: New Mexico whiptails formed from two other species.
 🐢 Blanding's Turtle: Blanding's turtles can live over 80 years.
@@ -2111,3 +2144,13 @@
 🪸 Mushroom Coral: Mushroom corals are single polyps.
 🪸 Black Coral: Black corals can live over 4,000 years.
 🌸 Giant Green Anemone: Giant green anemones can live over 80 years.
+🐦 Wallcreeper: Wallcreepers flash red wings.
+🐦 Sedge Warbler: Sedge warblers improvise songs.
+🐦 Marsh Warbler: Marsh warblers mimic about 200 bird species.
+🐦 Cetti's Warbler: Cetti's warblers have 10 tail feathers.
+🐦 Cetti's Warbler: Cetti's warblers colonized Britain in the 1970s.
+🐦 Bushtit: Bushtits weigh about 5 grams.
+🐦 Marsh Wren: Marsh wrens destroy other birds' eggs.
+🐦 Common Redpoll: Common redpolls survive -50°C.
+🐦 House Finch: House finches were released in New York in 1940.
+🐦 Western Meadowlark: Western meadowlarks have yellow chests.

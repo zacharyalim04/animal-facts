@@ -308,6 +308,7 @@
 🐻 Sun Bear: Sun bears have a golden or white patch on their chest, and every bear's is different.
 🐻 Sloth Bear: Mother sloth bears carry their cubs on their backs.
 🐫 Bactrian Camel: Bactrian camels have two humps, while dromedary camels have one.
+🐫 Bactrian Camel: Wild Bactrian camels can survive by drinking salty water that other animals cannot.
 🐾 Malayan Tapir: A tapir's short trunk is formed from its nose and upper lip.
 🐕 Dhole: Dholes are excellent jumpers and swimmers.
 🐾 Binturong: Binturongs are sometimes called bearcats, but they're neither bears nor cats.
@@ -998,6 +999,7 @@
 🐻 Brown Bear: The brown bear is the national animal of Finland.
 🐻 Brown Bear: Brown bears live in parts of Spain, Italy, Romania, and Slovakia.
 🐻 Brown Bear: Brown bears have long claws, up to about 10 centimeters, that are good for digging.
+🐃 European Bison: European bison are taller and less shaggy than American bison.
 🐿️ Alpine Marmot: Alpine marmots sunbathe on rocks.
 🦌 Reindeer: Reindeer have been herded by people for thousands of years.
 🦌 Reindeer: The Sámi people of northern Scandinavia have herded reindeer for generations.
@@ -1221,6 +1223,7 @@
 🐇 Eastern Cottontail: Eastern cottontails zigzag when they run to escape predators.
 🐇 Eastern Cottontail: Eastern cottontail mothers visit their nests only at dawn and dusk to avoid attracting predators.
 🐀 Coypu: Coypus have bright orange front teeth.
+🦇 Pallid Bat: Pallid bats are the state bat of California.
 🐈 Jaguarundi: Jaguarundis are most closely related to cougars.
 🐈 Geoffroy's Cat: Geoffroy's cats sometimes stand upright on their back legs to look around.
 🐈 Geoffroy's Cat: Geoffroy's cats are good swimmers and catch fish.
@@ -1264,6 +1267,7 @@
 🐬 Orca: Orcas can swim at about 55 kilometers per hour.
 🐬 Orca: Orcas have been seen hunting great white sharks off South Africa.
 🐬 Orca: Orcas have about 40 to 56 large, interlocking teeth.
+🐋 Sperm Whale: Sperm whales are the largest toothed predators on Earth.
 🐋 Sperm Whale: A sperm whale's clicks are among the loudest sounds made by any animal.
 🐬 Bottlenose Dolphin: Bottlenose dolphins in Laguna, Brazil, help fishermen by driving fish toward their nets.
 🐬 Bottlenose Dolphin: Bottlenose dolphins can swim at about 30 kilometers per hour.
@@ -1380,6 +1384,7 @@
 🐦 Golden Pheasant: Despite their bright colors, golden pheasants are hard to spot in the wild.
 🐦 Great Argus: Male great arguses clear "dance floors" on the forest floor to display.
 🐦 Vulturine Guineafowl: Vulturine guineafowl have bare blue heads like a vulture's.
+🐦 Common Quail: Common quails are the only European gamebirds that migrate long distances.
 🐦 Common Quail: Common quails make a "wet-my-lips" call.
 🕊️ Victoria Crowned Pigeon: Victoria crowned pigeons are among the largest pigeons in the world.
 🕊️ Victoria Crowned Pigeon: Victoria crowned pigeons live on the forest floor of New Guinea.
@@ -1415,6 +1420,7 @@
 🐦 Red-capped Manakin: Male red-capped manakins do a sliding "moonwalk" dance backward along a branch.
 🐦 Red-capped Manakin: Male red-capped manakins display at leks to attract females.
 🐦 Club-winged Manakin: Club-winged manakins live in cloud forests of Colombia and Ecuador.
+🐦 White Bellbird: Male white bellbirds have a long, black wattle hanging from their bills.
 🐦 Screaming Piha: The screaming piha's call sounds like "pee-pee-yo."
 🐦 Scissor-tailed Flycatcher: Scissor-tailed flycatchers have extremely long, forked tails.
 🐦 Willie Wagtail: Some Aboriginal Australian groups saw the willie wagtail as a bird that gossips and tells secrets.
@@ -1762,6 +1768,7 @@
 🦇 Spectral Bat: Spectral bats are the largest carnivorous bats in the Americas.
 🦇 Mexican Long-tongued Bat: Mexican long-tongued bats live in caves.
 🦇 Spotted Bat: Spotted bats roost on cliffs.
+🦇 Seba's Short-tailed Bat: Seba's short-tailed bats eat fruit.
 🦇 Seba's Short-tailed Bat: Seba's short-tailed bats are very common.
 🦇 Northern Ghost Bat: Northern ghost bats are white.
 🦇 Northern Ghost Bat: Northern ghost bats are rare.
@@ -1873,6 +1880,7 @@
 🐟 Boeseman's Rainbowfish: Boeseman's rainbowfish are endangered.
 🐟 Giant Barb: Giant barbs live in the Mekong River.
 🐟 Huchen: Huchens are endangered.
+🐟 Lake Trout: Lake trout are actually char.
 🐟 Cutthroat Trout: Cutthroat trout live in mountain streams.
 🐟 Cutthroat Trout: Cutthroat trout are state fish of several western states.
 🐟 Snailfishes: Snailfishes have jelly-like bodies.
@@ -2112,3 +2120,37 @@
 🪸 Black Coral: Black corals are used in jewelry.
 🌸 Bubble-tip Anemone: Bubble-tip anemones have bubble tips.
 🌸 Giant Green Anemone: Giant green anemones eat mussels.
+🐦 Wattled Starling: Wattled starlings nest in colonies.
+🐦 Bali Myna: Bali mynas are Bali's official animal.
+🐦 Wallcreeper: Wallcreepers climb cliffs.
+🐦 Eurasian Nuthatch: Eurasian nuthatches wedge nuts in bark to crack them.
+🐦 Eurasian Nuthatch: Eurasian nuthatches have black eye stripes.
+🐦 Willow Warbler: Willow warblers look like chiffchaffs.
+🐦 Sedge Warbler: Sedge warblers live in reedbeds.
+🐦 Marsh Warbler: Marsh warblers live in tall plants.
+🐦 Cetti's Warbler: Cetti's warblers have explosive songs.
+🐦 Bushtit: Bushtits huddle at night.
+🐦 Verdin: Verdins build spiky nests.
+🐦 Verdin: Verdins build roosting nests too.
+🐦 American Dipper: American dippers bob up and down.
+🐦 American Dipper: American dippers have extra eyelids.
+🐦 Mistle Thrush: Mistle thrushes guard berry bushes in winter.
+🐦 Ring Ouzel: Ring ouzels are called mountain blackbirds.
+🐦 Western Bluebird: Western bluebirds have blue and orange feathers.
+🐦 Western Bluebird: Western bluebirds nest in tree holes.
+🐦 Townsend's Solitaire: Townsend's solitaires sing in winter.
+🐦 Common Redstart: Common redstarts shiver their red tails.
+🐦 Black Redstart: Black redstarts nest on buildings.
+🐦 Whinchat: Whinchats perch on stems.
+🐦 Lark Bunting: Lark buntings live in prairies.
+🐦 Yellowhammer: Yellowhammers sing "a little bit of bread and no cheese."
+🐦 Yellowhammer: Yellowhammers live on farms.
+🐦 Rose-breasted Grosbeak: Rose-breasted grosbeaks sing like robins.
+🐦 Eurasian Siskin: Eurasian siskins eat alder seeds.
+🐦 Eurasian Siskin: Eurasian siskins hang upside down.
+🐦 Common Linnet: Linnets were named after flax seed.
+🐦 House Finch: House finches spread across eastern North America.
+🐦 Summer Tanager: Summer tanagers migrate.
+🐦 Red-legged Honeycreeper: Male red-legged honeycreepers are blue.
+🐦 Bananaquit: Bananaquits drink sugar water.
+🐦 Blackburnian Warbler: Blackburnian warblers have orange throats.

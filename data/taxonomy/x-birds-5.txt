@@ -1,0 +1,54 @@
+# New birds (batch x23): Name | Scientific name | rank | meaning
+Wattled Starling | Creatophora cinerea | | Greek kreas "flesh" + phoros; Latin "ash-gray".
+Bali Myna | Leucopsar rothschildi | | Greek leukos "white" + psar "starling"; honors Rothschild.
+Phainopepla | Phainopepla nitens | | Greek phaeinos "shining" + peplos "robe"; Latin "shining".
+Wallcreeper | Tichodroma muraria | | Greek teichos "wall" + dromos "runner"; Latin "of walls".
+Eurasian Nuthatch | Sitta europaea | | Greek sitte, a woodpecker-like bird.
+Brown Creeper | Certhia americana | | Greek kerthios, a small bird.
+Willow Warbler | Phylloscopus trochilus | | Greek trochilos, a small bird.
+Sedge Warbler | Acrocephalus schoenobaenus | | Greek akros "top" + kephale; "reed-walker".
+Marsh Warbler | Acrocephalus palustris | | Latin "of marshes".
+Cetti's Warbler | Cettia cetti | | Honors Francesco Cetti.
+Bushtit | Psaltriparus minimus | | Greek psaltria "harpist" + parus; Latin "smallest".
+Verdin | Auriparus flaviceps | | Latin aurum "gold" + parus; "yellow-headed".
+Cactus Wren | Campylorhynchus brunneicapillus | | Greek kampylos "curved" + rhynchos; "brown-capped".
+Marsh Wren | Cistothorus palustris | | Greek kistos "shrub" + thouros; "of marshes".
+American Dipper | Cinclus mexicanus | | Greek kinklos, a tail-wagging bird.
+Veery | Catharus fuscescens | | Latin "darkish".
+Mistle Thrush | Turdus viscivorus | | Latin "mistletoe-eating".
+Redwing | Turdus iliacus | | Latin "of the flanks".
+Ring Ouzel | Turdus torquatus | | Latin "collared".
+Western Bluebird | Sialia mexicana | | "of Mexico".
+Townsend's Solitaire | Myadestes townsendi | | Greek myia "fly" + edestes "eater"; honors Townsend.
+Common Redstart | Phoenicurus phoenicurus | | Greek phoinix "red" + oura "tail".
+Black Redstart | Phoenicurus ochruros | | Greek ochros "pale yellow" + oura.
+European Stonechat | Saxicola rubicola | | Latin saxum "rock" + colere "dwell"; "bramble-dweller".
+Whinchat | Saxicola rubetra | | Greek "a small bird".
+Song Sparrow | Melospiza melodia | | Greek melos "song" + spiza "finch".
+Eastern Towhee | Pipilo erythrophthalmus | | Latin pipilo "chirp"; Greek "red-eyed".
+Lark Bunting | Calamospiza melanocorys | | Greek kalamos "reed" + spiza; "black lark".
+Yellowhammer | Emberiza citrinella | | German emmerling "bunting"; Latin "lemon-yellow".
+Reed Bunting | Emberiza schoeniclus | | Greek schoinos "reed".
+Ortolan Bunting | Emberiza hortulana | | Latin "of gardens".
+Lazuli Bunting | Passerina amoena | | Latin "lovely".
+Rose-breasted Grosbeak | Pheucticus ludovicianus | | Greek pheuktikos "shy".
+Brambling | Fringilla montifringilla | | "mountain finch".
+European Greenfinch | Chloris chloris | | Greek chloris "greenfinch".
+Eurasian Siskin | Spinus spinus | | Greek spinos.
+Common Linnet | Linaria cannabina | | Latin linum "flax"; "of hemp".
+Common Redpoll | Acanthis flammea | | Greek akanthis "thistle bird"; Latin "flame-colored".
+Pine Grosbeak | Pinicola enucleator | | Latin "pine-dweller"; "one who shells".
+House Finch | Haemorhous mexicanus | | Greek haima "blood" + orrhos "rump".
+Red Bishop | Euplectes orix | | Greek eu "well" + plektes "weaver".
+Western Meadowlark | Sturnella neglecta | | Latin "overlooked".
+Great-tailed Grackle | Quiscalus mexicanus | | "of Mexico".
+Yellow-headed Blackbird | Xanthocephalus xanthocephalus | | Greek "yellow-headed".
+Summer Tanager | Piranga rubra | | Latin "red".
+Western Tanager | Piranga ludoviciana | | "of Louisiana".
+Green Honeycreeper | Chlorophanes spiza | | Greek chloros "green" + phanes "showing".
+Red-legged Honeycreeper | Cyanerpes cyaneus | | Greek kyanos "blue" + herpes "creeper".
+Bananaquit | Coereba flaveola | | Tupi; Latin "yellowish".
+Common Yellowthroat | Geothlypis trichas | | Greek ge "earth" + thlypis, a bird.
+Blackburnian Warbler | Setophaga fusca | | Latin "dark".
+Black-and-white Warbler | Mniotilta varia | | Greek mnion "moss" + tillo "pluck"; Latin "varied".
+Ovenbird | Seiurus aurocapilla | | Greek seio "shake" + oura; Latin "gold-capped".
