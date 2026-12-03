@@ -1,0 +1,671 @@
+# category: mammals
+# Batch x04: new mammal species from Africa, Asia and Europe
+
+@ African Forest Elephant | 🐘 | africa | Gabon, Republic of the Congo, Cameroon, Central African Republic, Democratic Republic of the Congo | wwf, natgeo, awf
+- African forest elephants were recognized as a separate species from savanna elephants in 2021 by the IUCN.
+- Forest elephants are smaller than savanna elephants and have rounder ears.
+- Forest elephants' tusks are straighter and point downward, helping them move through dense forest.
+- Forest elephants eat lots of fruit and spread the seeds of many rainforest trees.
+- Forest elephants are critically endangered, mostly because of ivory poaching.
+- Gabon is home to more than half of the world's remaining forest elephants.
+- Forest elephants gather in forest clearings called bais to dig for minerals in the soil.
+- Forest elephant herds are usually smaller than savanna elephant herds, often just a mother and her young.
+- Forest elephants help forests store more carbon by thinning out small trees and favoring big ones.
+
+@ Sable Antelope | 🦌 | africa | Zimbabwe, Zambia, Tanzania, Mozambique, Angola, Botswana | awf, britannica
+- Male sable antelopes have huge, backward-curving horns that can grow over 1.5 meters long.
+- Male sable antelopes turn glossy black as they mature, while females stay chestnut brown.
+- Sable antelopes have been known to fight off lions with their sharp horns.
+- The giant sable of Angola is so rare it is a national symbol there.
+- Sable antelopes live in herds of about 10 to 30 females and young led by one bull.
+- Sable antelopes graze in wooded savannas near water.
+
+@ Roan Antelope | 🦌 | africa | Zambia, Tanzania, Angola, Zimbabwe, Botswana, Nigeria | awf, britannica
+- Roan antelopes are among the largest antelopes in Africa.
+- Roan antelopes have black-and-white face masks and tufted ears.
+- Both male and female roan antelopes have curved horns.
+- Roan antelopes need tall grass and avoid areas that are heavily grazed.
+- Roan antelope calves hide in tall grass for their first weeks of life.
+
+@ Gemsbok | 🦌 | africa | Namibia, Botswana, South Africa | britannica, awf
+- Gemsboks can go weeks without drinking water.
+- Gemsboks can let their body temperature rise above 45°C on hot days without harm.
+- A network of blood vessels cools a gemsbok's blood before it reaches the brain.
+- Gemsboks' long, straight horns can be over a meter long and are used to fight off predators.
+- Gemsboks dig for roots and tubers to get water.
+- The gemsbok appears on the coat of arms of Namibia.
+- Gemsboks were introduced to New Mexico in the 1960s and 70s and now live wild there.
+
+@ Scimitar-horned Oryx | 🦌 | africa | Chad, Niger | zsl, si, sdzoo
+- The scimitar-horned oryx was declared extinct in the wild in 2000.
+- Scimitar-horned oryxes bred in zoos have been released in Chad since 2016.
+- Hundreds of scimitar-horned oryxes now roam wild again in Chad's Ouadi Rimé-Ouadi Achim reserve.
+- Scimitar-horned oryxes have long, backward-curving horns shaped like a scimitar sword.
+- Scimitar-horned oryxes can survive without water for months, getting moisture from plants.
+- Some historians think oryxes seen from the side, with one horn hiding the other, inspired the unicorn legend.
+
+@ Addax | 🦌 | africa | Niger, Chad | zsl, britannica
+- The addax is one of the most endangered antelopes, with fewer than 100 thought to remain in the wild.
+- Addaxes have wide, flat hooves that help them walk on soft sand.
+- Addaxes can go almost indefinitely without drinking, getting water from plants.
+- Addaxes have twisted, spiral horns.
+- Addaxes' coats turn almost white in summer to reflect sunlight.
+- Addaxes live in the Sahara, one of the harshest places on Earth.
+
+@ Common Waterbuck | 🦌 | africa | Kenya, Tanzania, Uganda, Zambia, South Africa | awf, britannica
+- Waterbucks have a white ring on their rumps, like a target.
+- Waterbucks' skin produces a greasy, musky substance that may repel predators.
+- Waterbucks often escape predators by running into water.
+- Only male waterbucks have horns.
+- Waterbucks need to drink often and stay close to water.
+
+@ Nyala | 🦌 | africa | South Africa, Mozambique, Zimbabwe, Malawi | britannica, awf
+- Male and female nyala look so different they were once thought to be separate species.
+- Male nyalas are dark gray with shaggy manes and spiral horns, while females are chestnut with white stripes.
+- Nyalas often follow baboons and monkeys to eat the leaves and fruit they drop.
+- Nyalas live in thick bush near water.
+- Male nyalas show off by raising their white crests and walking slowly around each other.
+
+@ Lesser Kudu | 🦌 | africa | Kenya, Tanzania, Ethiopia, Somalia | britannica, awf
+- Lesser kudus have 11 to 15 thin white stripes on their sides.
+- Male lesser kudus have spiral horns with about two and a half twists.
+- Lesser kudus are very shy and freeze or flee at the slightest sign of danger.
+- Lesser kudus can leap over 2 meters high.
+- Lesser kudus can live without drinking water, getting moisture from leaves.
+
+@ Steenbok | 🦌 | africa | South Africa, Namibia, Botswana, Kenya, Tanzania | britannica
+- Steenboks are small antelopes, standing about 50 centimeters tall.
+- Steenboks bury their droppings, unusual for an antelope.
+- Steenboks lie flat on the ground to hide when danger is near.
+- Steenboks have huge ears with dark lines inside them.
+- Steenboks rarely need to drink water.
+
+@ Royal Antelope | 🦌 | africa | Ghana, Liberia, Sierra Leone, Ivory Coast, Guinea | britannica, zsl
+- The royal antelope is the smallest antelope in the world, about 25 centimeters tall at the shoulder.
+- Royal antelopes weigh only about 2 to 3 kilograms.
+- Royal antelopes can leap about 2.5 meters in one bound.
+- Royal antelopes are so shy they are rarely seen in the wild.
+- In West African folklore, the royal antelope is called the "king of the hares."
+
+@ Zebra Duiker | 🦌 | africa | Liberia, Sierra Leone, Ivory Coast, Guinea | britannica, zsl
+- Zebra duikers have bold dark stripes across their backs.
+- Zebra duikers have very thick skulls, which they may use to crack hard fruit.
+- Zebra duikers live in the rainforests of West Africa.
+- Zebra duikers are vulnerable because of hunting and forest loss.
+
+@ Topi | 🦌 | africa | Kenya, Tanzania, Uganda | awf, britannica
+- Topis often stand on termite mounds as lookouts.
+- Topis have glossy reddish coats with dark patches on their legs and faces.
+- Topis can run at about 70 kilometers per hour.
+- Topi bulls sometimes fake alarm snorts to stop females from leaving their territory.
+
+@ Red Hartebeest | 🦌 | africa | South Africa, Namibia, Botswana | britannica, awf
+- Hartebeests have long faces and horns shaped like brackets.
+- Hartebeests can run at about 70 kilometers per hour.
+- Hartebeests have sloping backs because their shoulders are higher than their hips.
+- Hartebeests can go without drinking for long periods in dry areas.
+
+@ Dama Gazelle | 🦌 | africa | Chad, Niger, Mali | zsl, sdzoo
+- The dama gazelle is the largest gazelle.
+- Dama gazelles are critically endangered, with only a few hundred left in the wild.
+- Dama gazelles have long legs and necks for reaching leaves.
+- Dama gazelles live on the edges of the Sahara.
+
+@ Barbary Sheep | 🐑 | africa | Morocco, Algeria, Libya, Egypt, Chad | britannica
+- Barbary sheep are also called aoudads.
+- Barbary sheep have long fringes of hair on their throats, chests, and front legs.
+- Barbary sheep can survive without drinking, getting water from plants and dew.
+- Barbary sheep were introduced to Texas, New Mexico, and Spain.
+- Barbary sheep are expert climbers of rocky desert mountains.
+
+@ Mountain Zebra | 🦓 | africa | South Africa, Namibia, Angola | britannica, awf
+- Mountain zebras have a small flap of skin on their throats called a dewlap.
+- Mountain zebras' stripes don't continue onto their bellies.
+- Mountain zebras have hard, pointed hooves for climbing rocky slopes.
+- The Cape mountain zebra fell to fewer than 100 animals in the 1950s but has recovered to thousands.
+- Mountain zebras dig for water in dry riverbeds.
+
+@ African Wild Ass | 🫏 | africa | Ethiopia, Eritrea | zsl, britannica
+- The African wild ass is the wild ancestor of the domestic donkey.
+- African wild asses are critically endangered, with fewer than about 600 left.
+- Somali wild asses have zebra-like stripes on their legs.
+- African wild asses can lose up to 30 percent of their body water and recover quickly by drinking.
+- African wild asses live in rocky deserts in the Horn of Africa.
+
+@ Striped Hyena | 🐺 | africa, asia | Kenya, Ethiopia, India, Iran, Morocco | britannica, natgeo
+- Striped hyenas raise a mane along their backs to look much bigger when threatened.
+- Striped hyenas mostly scavenge and eat fruit and insects.
+- Striped hyenas are mostly silent compared with spotted hyenas.
+- Striped hyenas live from North and East Africa across the Middle East to India.
+- Striped hyenas sometimes share dens with wolves in Israel's Negev Desert.
+
+@ Black-backed Jackal | 🐕 | africa | South Africa, Namibia, Botswana, Kenya, Tanzania | britannica, awf
+- Black-backed jackals have a dark, silver-flecked saddle along their backs.
+- Black-backed jackals usually mate for life.
+- Older jackal pups often stay to help raise their younger siblings.
+- Black-backed jackals eat rodents, insects, fruit, and carrion.
+- Black-backed jackals on Namibia's Skeleton Coast hunt seal pups.
+
+@ African Golden Wolf | 🐺 | africa | Egypt, Morocco, Algeria, Senegal, Ethiopia | britannica, natgeo
+- The African golden wolf was long thought to be a jackal until DNA studies in 2015 showed it was a separate species.
+- African golden wolves are found across North and East Africa.
+- African golden wolves eat rodents, insects, birds, and fruit.
+- The Egyptian god Anubis may have been based on the African golden wolf.
+
+@ African Civet | 🐾 | africa | Nigeria, Kenya, Tanzania, Zambia, South Africa | britannica
+- African civets produce a strong-smelling musk called civetone, once used in perfumes.
+- African civets are not cats; they belong to a family called viverrids.
+- African civets have a black mask and banded legs.
+- African civets use shared latrines called civetries.
+- African civets can eat poisonous millipedes and toxic fruits.
+
+@ Common Genet | 🐾 | africa, europe | Spain, Portugal, France, Morocco, South Africa | britannica
+- Common genets have long, ringed tails and spotted coats.
+- Common genets can squeeze through any gap their heads fit through.
+- Common genets have been seen riding on the backs of buffalo and rhinos at night, possibly to hunt insects.
+- Common genets were probably brought to Europe by people centuries ago.
+- Common genets are mostly nocturnal and expert climbers.
+
+@ Banded Mongoose | 🐾 | africa | Kenya, Tanzania, Uganda, Zambia, South Africa | britannica, awf
+- Banded mongooses live in groups of about 20 to 40.
+- Most females in a banded mongoose group give birth on the same night.
+- Banded mongoose pups each get a personal adult "escort" who feeds and protects them.
+- Banded mongooses smash hard eggs and millipedes by throwing them against rocks.
+- Banded mongooses mob predators together, sometimes forming a writhing mass that looks like one large animal.
+
+@ Dwarf Mongoose | 🐾 | africa | Kenya, Tanzania, Ethiopia, Somalia, South Africa | britannica
+- Dwarf mongooses are the smallest carnivores in Africa.
+- Dwarf mongooses often live in termite mounds.
+- Dwarf mongooses team up with hornbills, which warn them of predators while catching insects they disturb.
+- Dwarf mongooses live in groups led by a dominant pair.
+
+@ Zorilla | 🦨 | africa | Kenya, Tanzania, South Africa, Namibia, Ethiopia | britannica
+- Zorillas look like skunks and also spray a foul-smelling liquid.
+- Zorillas are sometimes called striped polecats.
+- Zorillas play dead when attacked.
+- Zorillas are among the smelliest animals in Africa.
+
+@ Cape Porcupine | 🦔 | africa | South Africa, Kenya, Tanzania, Namibia, Uganda | britannica
+- Cape porcupines are the largest porcupines in the world.
+- Cape porcupine quills can be up to about 50 centimeters long.
+- Cape porcupines rattle hollow quills on their tails as a warning.
+- Cape porcupines run backward into predators to stab them with their quills.
+- Cape porcupines gnaw on bones to get minerals and sharpen their teeth.
+- Cape porcupines usually mate for life.
+
+@ Springhare | 🐇 | africa | South Africa, Namibia, Botswana, Kenya, Tanzania | britannica
+- Springhares hop on their back legs like small kangaroos.
+- Springhares are rodents, not hares.
+- Springhares can leap about 2 meters in a single bound.
+- Springhares' eyes reflect light very brightly at night.
+- Springhares dig burrows and plug the entrances with soil.
+
+@ Giant Pouched Rat | 🐀 | africa | Tanzania, Kenya, Nigeria, Mozambique, Cameroon | smag, natgeo
+- Trained giant pouched rats sniff out landmines in countries such as Mozambique, Cambodia, and Angola.
+- The rats are light enough that they don't set off the mines.
+- A landmine rat named Magawa received a gold medal for bravery in 2020 after finding over 100 mines and explosives.
+- Trained giant pouched rats can also detect tuberculosis in samples of human spit.
+- Giant pouched rats store food in cheek pouches like hamsters.
+- Giant pouched rats can grow to about 90 centimeters long, including the tail.
+
+@ Four-toed Elephant Shrew | 🐀 | africa | Kenya, Tanzania, Mozambique, Zambia | britannica
+- Elephant shrews, also called sengis, are more closely related to elephants than to true shrews.
+- Elephant shrews clear trails through leaf litter and run along them at high speed.
+- Elephant shrews have long, flexible noses that they use to sniff out insects.
+- Four-toed elephant shrews have only four toes on their back feet.
+
+@ Golden-rumped Sengi | 🐀 | africa | Kenya | britannica
+- The golden-rumped sengi lives only in coastal forests of Kenya.
+- The golden patch on a sengi's rump has thick skin that may protect it from predator bites.
+- Golden-rumped sengis build nests of leaves on the forest floor.
+- Golden-rumped sengis are endangered.
+
+@ Red River Hog | 🐗 | africa | Cameroon, Gabon, Nigeria, Republic of the Congo, Democratic Republic of the Congo | britannica, sdzoo
+- Red river hogs have bright orange coats and tufted ears.
+- Red river hogs have a white stripe running along their backs.
+- Red river hogs often follow monkeys to eat fruit they drop.
+- Red river hogs can be good swimmers.
+
+@ Giant Forest Hog | 🐗 | africa | Democratic Republic of the Congo, Cameroon, Kenya, Ethiopia, Liberia | britannica
+- The giant forest hog is the largest wild pig in the world, weighing up to about 275 kilograms.
+- Giant forest hogs were not described by Western scientists until 1904.
+- Giant forest hogs eat mostly grass and leaves.
+- Giant forest hogs have big swollen cheek pads below their eyes.
+
+@ Water Chevrotain | 🦌 | africa | Liberia, Ivory Coast, Ghana, Cameroon, Gabon | britannica
+- Water chevrotains are small, deer-like animals with white spots and stripes.
+- Water chevrotains dive underwater and stay submerged to escape predators.
+- Water chevrotains are one of the most primitive living hoofed animals.
+- Male water chevrotains have small, tusk-like canine teeth instead of antlers.
+
+@ Red Ruffed Lemur | 🐒 | africa | Madagascar | sdzoo, zsl
+- Red ruffed lemurs live only on the Masoala Peninsula of Madagascar.
+- Red ruffed lemurs are critically endangered.
+- Red ruffed lemurs build nests for their babies, unusual for primates.
+- Red ruffed lemurs make loud, roaring calls to communicate across the forest.
+- Red ruffed lemurs are important seed spreaders and pollinators.
+
+@ Black-and-white Ruffed Lemur | 🐒 | africa | Madagascar | sdzoo, zsl
+- Black-and-white ruffed lemurs are among the largest lemurs.
+- Black-and-white ruffed lemurs pollinate the traveler's palm while feeding on its nectar.
+- Black-and-white ruffed lemurs usually give birth to twins or triplets.
+- Black-and-white ruffed lemurs are critically endangered.
+
+@ Drill | 🐒 | africa | Nigeria, Cameroon, Equatorial Guinea | zsl, britannica
+- Drills are close relatives of mandrills but have black faces.
+- Drills are among Africa's most endangered primates.
+- Drills live on Bioko Island and in a small area of Nigeria and Cameroon.
+- Male drills have bright red lower lips and colorful rumps.
+
+@ Olive Baboon | 🐒 | africa | Kenya, Tanzania, Uganda, Ethiopia, Nigeria | britannica, awf
+- Olive baboons live in troops of up to about 150 animals.
+- Olive baboons are the most widespread baboon species.
+- Male olive baboons often form friendships with females and help care for their infants.
+- Olive baboons eat grass, fruit, roots, insects, and sometimes small animals.
+- Olive baboons have greenish-gray fur that looks olive from a distance.
+
+@ Chacma Baboon | 🐒 | africa | South Africa, Namibia, Botswana, Zimbabwe, Zambia | britannica
+- Chacma baboons are the largest baboons.
+- Some chacma baboons on the Cape Peninsula of South Africa forage on beaches for shellfish.
+- Chacma baboons on the Cape Peninsula are known for raiding cars and homes for food.
+- Chacma baboons can survive in deserts by digging for water.
+
+@ De Brazza's Monkey | 🐒 | africa | Democratic Republic of the Congo, Cameroon, Gabon, Kenya, Uganda | britannica, sdzoo
+- De Brazza's monkeys have white beards and an orange crescent on their foreheads.
+- De Brazza's monkeys freeze motionless for hours to avoid predators.
+- De Brazza's monkeys usually live near rivers and swamps.
+- De Brazza's monkeys store food in cheek pouches.
+
+@ Grauer's Gorilla | 🦍 | africa | Democratic Republic of the Congo | wwf, natgeo
+- Grauer's gorillas, or eastern lowland gorillas, are the largest gorillas.
+- Grauer's gorillas live only in the eastern Democratic Republic of the Congo.
+- Grauer's gorilla numbers have fallen sharply because of mining, hunting, and conflict.
+- Grauer's gorillas eat mostly plants, but also ants and fruit.
+
+@ Cross River Gorilla | 🦍 | africa | Nigeria, Cameroon | wwf, zsl
+- The Cross River gorilla is the rarest gorilla, with only about 250 to 300 left.
+- Cross River gorillas live in hilly forests along the Nigeria-Cameroon border.
+- Cross River gorillas sometimes throw sticks and grass at people who come near.
+- Cross River gorillas are very hard to see and are often studied through camera traps.
+
+@ Zanzibar Red Colobus | 🐒 | africa | Tanzania | britannica, wwf
+- Zanzibar red colobus monkeys live only on the island of Zanzibar.
+- Zanzibar red colobus monkeys eat charcoal, which may help them digest leaves with toxins.
+- Zanzibar red colobus monkeys have no thumbs, just a small bump.
+- Zanzibar red colobus monkeys are endangered.
+
+@ Straw-colored Fruit Bat | 🦇 | africa | Zambia, Ghana, Nigeria, Kenya, Tanzania | smag, britannica
+- About 10 million straw-colored fruit bats gather in Zambia's Kasanka National Park every year.
+- The Kasanka gathering is thought to be the largest mammal migration in the world by biomass.
+- Straw-colored fruit bats can fly thousands of kilometers.
+- Straw-colored fruit bats spread seeds that help regrow African forests.
+
+@ Hammer-headed Bat | 🦇 | africa | Cameroon, Gabon, Democratic Republic of the Congo, Uganda | britannica
+- Hammer-headed bats are the largest bats in Africa.
+- Male hammer-headed bats have huge heads and lips to make loud honking calls.
+- Male hammer-headed bats gather in groups called leks and honk to attract females.
+- Female hammer-headed bats choose mates by listening to their calls.
+
+@ Egyptian Fruit Bat | 🦇 | africa, asia | Egypt, Israel, Kenya, South Africa, Turkey | smag, britannica
+- Egyptian fruit bats are among the few fruit bats that use echolocation.
+- Egyptian fruit bats make echolocation clicks with their tongues.
+- Egyptian fruit bats argue with each other in roosts, and researchers can tell what they are arguing about from their calls.
+- Egyptian fruit bats can navigate using mental maps over 20 kilometers.
+
+@ Gaur | 🐂 | asia | India, Nepal, Myanmar, Thailand, Malaysia | britannica, wwf
+- The gaur is the largest wild cattle species in the world.
+- Gaur bulls can weigh over 1,000 kilograms.
+- Gaurs have white or yellowish "stockings" on their lower legs.
+- Gaurs are sometimes called Indian bison.
+- Only tigers and saltwater crocodiles regularly hunt adult gaur.
+
+@ Banteng | 🐂 | asia | Indonesia, Thailand, Cambodia, Malaysia | britannica, wwf
+- Bantengs have white "stockings" and a white patch on their rumps.
+- Male bantengs turn dark brown or black, while females stay reddish.
+- Bantengs were domesticated in Indonesia as Bali cattle.
+- A herd of feral bantengs lives in northern Australia, descended from animals brought in the 1800s.
+- Wild bantengs are endangered.
+
+@ Wild Water Buffalo | 🐃 | asia | India, Nepal, Bhutan, Thailand | britannica, wwf
+- Wild water buffaloes have the widest horns of any living bovid, spanning up to about 2 meters.
+- Wild water buffaloes are endangered, with only a few thousand left.
+- Wild water buffaloes spend much of their time wallowing in mud and water.
+- Domestic water buffaloes are descended from wild water buffaloes.
+- Water buffalo milk is used to make mozzarella cheese.
+
+@ Sambar Deer | 🦌 | asia | India, Sri Lanka, Thailand, Malaysia, Indonesia | britannica
+- Sambar deer are among the largest deer in Asia.
+- Sambar deer are a favorite prey of tigers.
+- Sambar deer stamp their feet and make a loud honking alarm call called a "bell."
+- Sambar deer often stand in water to escape predators.
+- Sambar deer were introduced to Australia and New Zealand.
+
+@ Chital | 🦌 | asia | India, Nepal, Sri Lanka, Bangladesh | britannica
+- Chital, or spotted deer, keep their white spots throughout their lives.
+- Chital often follow langur monkeys, eating fruit they drop and listening for their alarm calls.
+- Chital are the most common deer in India's forests.
+- Chital give a high-pitched alarm bark when they see a predator.
+
+@ Barasingha | 🦌 | asia | India, Nepal | britannica, wwf
+- The name barasingha means "twelve-tined" for the many points on the male's antlers.
+- Barasingha are also called swamp deer.
+- Barasingha in Kanha National Park recovered from about 66 animals in 1970 to over 1,000.
+- Barasingha eat mostly grasses and water plants.
+
+@ Reeves's Muntjac | 🦌 | asia, europe | China, Taiwan, United Kingdom | nhm, britannica
+- Muntjacs are also called barking deer because of their loud, dog-like barks.
+- Male muntjacs have short antlers and long tusk-like canine teeth.
+- Reeves's muntjacs escaped from Woburn Abbey in England in the early 1900s and spread across the country.
+- The Indian muntjac has the lowest chromosome number of any mammal, with only six or seven chromosomes.
+- Muntjacs are among the oldest known deer.
+
+@ Chinese Water Deer | 🦌 | asia, europe | China, Korea, United Kingdom | nhm, britannica
+- Chinese water deer have no antlers.
+- Male Chinese water deer have long, fang-like tusks that earned them the nickname "vampire deer."
+- Chinese water deer can have up to six fawns at a time, more than any other deer.
+- England is home to a significant share of the world's Chinese water deer.
+- Chinese water deer are good swimmers.
+
+@ Père David's Deer | 🦌 | asia | China | zsl, britannica
+- Père David's deer went extinct in the wild in China and survived only in captivity.
+- The last herd was kept in the Imperial Hunting Park near Beijing, and most were lost in floods and the Boxer Rebellion.
+- The Duke of Bedford gathered the last Père David's deer at Woburn Abbey in England, saving the species.
+- Père David's deer were reintroduced to China in the 1980s.
+- Père David's deer have wide hooves and love water.
+- The Chinese name for Père David's deer, sibuxiang, means "like none of the four."
+
+@ Siberian Musk Deer | 🦌 | asia | Russia, Mongolia, China, Korea | britannica
+- Male musk deer have long, fang-like upper canines instead of antlers.
+- Male musk deer produce musk, which has been used in perfumes for centuries.
+- Musk deer are hunted heavily for their musk glands.
+- Musk deer are not true deer; they belong to their own family.
+- Musk deer can climb trees with sloping trunks.
+
+@ Saola | 🦌 | asia | Vietnam, Laos | wwf, natgeo
+- The saola was discovered by scientists in 1992 in Vietnam.
+- The saola is nicknamed the "Asian unicorn" because it is so rarely seen.
+- No scientist has ever seen a saola in the wild.
+- Saolas have two long, nearly straight horns.
+- Saolas are critically endangered, mostly because of wire snares.
+- Saolas have large scent glands on their faces.
+
+@ Kiang | 🫏 | asia | China, India, Nepal | britannica
+- The kiang is the largest wild ass.
+- Kiangs live on the Tibetan Plateau at elevations up to about 5,300 meters.
+- Kiangs gather in herds of hundreds in winter.
+- Kiangs have a reddish-brown coat that turns darker and thicker in winter.
+
+@ Przewalski's Horse | 🐎 | asia | Mongolia, China, Kazakhstan | si, zsl, natgeo
+- Przewalski's horse is the only truly wild horse species alive today.
+- Przewalski's horses went extinct in the wild in the 1960s.
+- All living Przewalski's horses descend from about 12 to 15 animals.
+- Przewalski's horses were reintroduced to Mongolia in the 1990s.
+- Przewalski's horses have 66 chromosomes, two more than domestic horses.
+- Przewalski's horses have short, upright manes and no forelock.
+- Mongolians call Przewalski's horse "takhi," meaning "spirit."
+- A wild herd of Przewalski's horses lives in the Chernobyl Exclusion Zone.
+
+@ Argali | 🐏 | asia | Mongolia, China, Kazakhstan, Kyrgyzstan, Tajikistan | britannica
+- Argali are the largest wild sheep in the world.
+- Male argali horns can weigh over 20 kilograms.
+- Argali horns can be about 1.9 meters long when measured along the curve.
+- The Marco Polo sheep is a subspecies of argali famous for its huge spiraling horns.
+- Argali live in high mountains and grasslands of Central Asia.
+
+@ Himalayan Tahr | 🐐 | asia | Nepal, India, Bhutan | britannica
+- Himalayan tahrs are wild goats with thick, shaggy manes.
+- Himalayan tahrs can climb steep cliffs with ease.
+- Himalayan tahrs were introduced to New Zealand and South Africa.
+- Himalayan tahrs have rubbery hooves that grip smooth rocks.
+
+@ Tibetan Antelope | 🦌 | asia | China, India | wwf, britannica
+- Tibetan antelopes, or chiru, have one of the finest wools in the world, called shahtoosh.
+- Shahtoosh shawls are banned because several chiru are killed to make one.
+- Tibetan antelope numbers fell to around 70,000 in the 1990s but have since recovered to around 300,000.
+- Female Tibetan antelopes migrate hundreds of kilometers to give birth.
+- Tibetan antelopes live at elevations up to 5,500 meters.
+
+@ Tibetan Fox | 🦊 | asia | China, Nepal, India | britannica
+- Tibetan foxes have strangely square-shaped faces.
+- Tibetan foxes mainly hunt pikas.
+- Tibetan foxes sometimes follow brown bears to catch pikas the bears dig out.
+- Tibetan foxes live at elevations up to about 5,300 meters.
+
+@ Corsac Fox | 🦊 | asia, europe | Kazakhstan, Mongolia, Russia, China | britannica
+- Corsac foxes live in the steppes and semi-deserts of Central Asia.
+- Corsac foxes are more social than most foxes and sometimes share dens.
+- Corsac foxes can go long periods without drinking.
+- Corsac foxes are good climbers.
+
+@ Marbled Cat | 🐈 | asia | Malaysia, Indonesia, Thailand, India, Nepal | britannica
+- Marbled cats have long, bushy tails, sometimes as long as their bodies.
+- Marbled cats look a bit like small clouded leopards.
+- Marbled cats are excellent climbers.
+- Marbled cats are rarely seen and very little is known about them.
+
+@ Asian Golden Cat | 🐈 | asia | India, Thailand, Malaysia, Indonesia, Nepal | britannica
+- Asian golden cats come in many colors, from golden to gray to black to spotted.
+- Asian golden cats are about twice the size of a house cat.
+- In parts of Thailand, the Asian golden cat is called the "fire cat."
+- Asian golden cats hunt rodents, birds, and small deer.
+
+@ Leopard Cat | 🐈 | asia | India, China, Indonesia, Japan, Philippines | britannica
+- Leopard cats are about the size of house cats and have spotted coats.
+- The leopard cat is the most widespread small wild cat in Asia.
+- Leopard cats are good swimmers.
+- The Bengal cat breed came from crossing leopard cats with domestic cats.
+- The Tsushima leopard cat lives only on Japan's Tsushima Island.
+
+@ Flat-headed Cat | 🐈 | asia | Malaysia, Indonesia, Thailand, Brunei | britannica
+- Flat-headed cats hunt fish and frogs and have partly webbed feet.
+- Flat-headed cats have sharp back teeth that help grip slippery fish.
+- Flat-headed cats are endangered.
+- Flat-headed cats weigh only about 1.5 to 2.5 kilograms.
+
+@ Jungle Cat | 🐈 | asia, africa | India, Egypt, Iran, Sri Lanka, Thailand | britannica
+- Jungle cats often live in reeds and wetlands, not jungles.
+- Jungle cats were mummified in ancient Egypt.
+- Jungle cats have short black tufts on their ears.
+- Jungle cats can jump into the air to catch birds.
+
+@ Asian Palm Civet | 🐾 | asia | India, Indonesia, Philippines, Vietnam, Malaysia | britannica
+- Asian palm civets eat coffee cherries, and the beans from their droppings are sold as kopi luwak.
+- Many civets are kept in cages for kopi luwak, which animal welfare groups oppose.
+- Asian palm civets often live in roofs and attics in towns.
+- Asian palm civets are also called toddy cats because they drink palm sap.
+
+@ Yellow-throated Marten | 🐾 | asia | India, China, Thailand, Russia, Malaysia | britannica
+- Yellow-throated martens hunt in groups, which is unusual for martens.
+- Yellow-throated martens can kill young deer.
+- Yellow-throated martens eat honey and nectar.
+- Yellow-throated martens are one of the largest martens.
+
+@ Hog Badger | 🦡 | asia | India, China, Thailand, Vietnam, Myanmar | britannica
+- Hog badgers have long, pig-like snouts for rooting in soil.
+- Hog badgers have white throats and striped faces.
+- Hog badgers dig for worms, insects, and roots.
+
+@ Smooth-coated Otter | 🦦 | asia | India, Malaysia, Singapore, Thailand, Iraq | britannica, natgeo
+- Smooth-coated otters live in family groups that hunt fish together.
+- Smooth-coated otter families have become famous in Singapore, where they live in the city.
+- Smooth-coated otters have short, sleek fur.
+- In parts of Bangladesh, fishermen train smooth-coated otters to drive fish into nets.
+
+@ Sunda Colugo | 🦇 | asia | Malaysia, Indonesia, Thailand, Singapore | britannica, natgeo
+- Colugos can glide over 100 meters between trees.
+- Colugos have a gliding membrane that stretches from their necks to the tips of their tails.
+- Colugos are also called flying lemurs, but they are not lemurs and they don't fly.
+- Colugos are among the closest living relatives of primates.
+- Colugo mothers carry their babies in a pouch made by folding their tail membrane.
+
+@ Common Treeshrew | 🐿️ | asia | Malaysia, Indonesia, Thailand, Singapore | britannica
+- Treeshrews are not true shrews and have their own mammal order.
+- Treeshrews are close relatives of primates.
+- A close relative, the pen-tailed treeshrew, drinks fermented palm nectar every night without getting drunk.
+- Treeshrew mothers visit their babies only once every two days to feed them.
+
+@ Moonrat | 🐀 | asia | Malaysia, Indonesia, Thailand, Brunei | britannica
+- Moonrats are related to hedgehogs but have no spines.
+- Moonrats give off a strong smell like rotting onions or garlic.
+- The moonrat is one of the largest insectivores alive.
+- Moonrats are mostly nocturnal.
+
+@ Indian Giant Squirrel | 🐿️ | asia | India | britannica, natgeo
+- Indian giant squirrels can be up to about 1 meter long, including their tails.
+- Indian giant squirrels have colorful fur in maroon, orange, cream, and black.
+- Indian giant squirrels can leap about 6 meters between trees.
+- Indian giant squirrels build large nests that look like big balls of leaves.
+
+@ Japanese Giant Flying Squirrel | 🐿️ | asia | Japan | britannica
+- Japanese giant flying squirrels can glide about 160 meters.
+- Japanese giant flying squirrels are found only in Japan.
+- Japanese giant flying squirrels nest in tree holes, including at shrines and temples.
+- Japanese giant flying squirrels eat leaves, seeds, buds, and fruit.
+
+@ Babirusa | 🐗 | asia | Indonesia | zsl, britannica
+- Male babirusas have upper tusks that grow up through the top of their snouts.
+- A babirusa's tusks can curve back and grow into its own skull if not worn down.
+- Babirusas live only on Sulawesi and nearby Indonesian islands.
+- Babirusas lick mineral-rich soil at volcanic springs.
+- Babirusas have two-chambered stomachs, unlike other pigs.
+
+@ Bornean Bearded Pig | 🐗 | asia | Malaysia, Indonesia, Brunei | britannica
+- Bornean bearded pigs have bushy whiskers on their snouts.
+- Bornean bearded pigs migrate long distances to follow fruiting trees.
+- Bornean bearded pigs often follow gibbons and macaques to eat fruit they drop.
+- Bornean bearded pigs are vulnerable.
+
+@ Lowland Anoa | 🐃 | asia | Indonesia | britannica, zsl
+- Anoas are the smallest wild cattle in the world.
+- Anoas live only on the Indonesian island of Sulawesi.
+- Anoas are about the size of a large goat.
+- Anoas are endangered.
+
+@ Tamaraw | 🐃 | asia | Philippines | wwf, britannica
+- The tamaraw lives only on the Philippine island of Mindoro.
+- Fewer than about 600 tamaraws remain.
+- Tamaraws have V-shaped horns that grow straight back.
+- Tamaraws are critically endangered.
+
+@ Javan Rhinoceros | 🦏 | asia | Indonesia | wwf, natgeo
+- The Javan rhino is one of the rarest large mammals on Earth.
+- All remaining Javan rhinos live in Ujung Kulon National Park on Java.
+- There are thought to be fewer than 80 Javan rhinos left.
+- Javan rhinos have one horn, and females often have just a bump.
+- The last Javan rhino in Vietnam was killed by poachers in 2010.
+
+@ Western Hoolock Gibbon | 🐒 | asia | India, Bangladesh, Myanmar | britannica
+- Hoolock gibbons are the only apes found in India.
+- Male hoolock gibbons are black, while females are golden brown.
+- Hoolock gibbons sing duets that can be heard over a kilometer away.
+- Hoolock gibbons swing through trees using only their arms, called brachiation.
+
+@ Red-shanked Douc | 🐒 | asia | Vietnam, Laos, Cambodia | britannica
+- Red-shanked doucs are often called "costumed apes" because of their colorful coats.
+- Red-shanked doucs have red legs, white forearms, gray bodies, and golden faces.
+- Red-shanked doucs eat mostly leaves.
+- Red-shanked doucs are critically endangered.
+
+@ Rhesus Macaque | 🐒 | asia | India, China, Nepal, Pakistan, Afghanistan | britannica
+- A rhesus macaque named Albert II became the first primate in space in 1949.
+- The Rh factor in human blood types is named after rhesus macaques.
+- Rhesus macaques live in more habitats than any primate except humans.
+- A colony of rhesus macaques lives on Cayo Santiago island in Puerto Rico and has been studied since 1938.
+
+@ Crab-eating Macaque | 🐒 | asia | Indonesia, Malaysia, Thailand, Philippines, Vietnam | britannica
+- Crab-eating macaques eat crabs, but also fruit, seeds, and insects.
+- Some crab-eating macaques in Thailand use stones to crack open shellfish.
+- Crab-eating macaques at Uluwatu Temple in Bali steal items from tourists and trade them back for food.
+- Crab-eating macaques are excellent swimmers.
+
+@ Celebes Crested Macaque | 🐒 | asia | Indonesia | britannica, zsl
+- Celebes crested macaques have black fur and a spiky crest on their heads.
+- A Celebes crested macaque named Naruto took a famous "monkey selfie" with a photographer's camera in 2011.
+- Celebes crested macaques are critically endangered.
+- Celebes crested macaques live on the island of Sulawesi.
+
+@ Gobi Bear | 🐻 | asia | Mongolia | natgeo, britannica
+- The Gobi bear is the only bear that lives entirely in a desert.
+- There are only about 50 Gobi bears left.
+- Gobi bears eat mostly roots, berries, and wild rhubarb.
+- Gobi bears depend on rare desert springs for water.
+
+@ Pyrenean Desman | 🐀 | europe | Spain, France, Portugal, Andorra | britannica
+- Pyrenean desmans have long, flexible, trumpet-shaped snouts.
+- Pyrenean desmans are aquatic relatives of moles.
+- Pyrenean desmans use their snouts as snorkels.
+- Pyrenean desmans hunt insect larvae in fast mountain streams.
+- Pyrenean desmans are endangered.
+
+@ European Mink | 🦦 | europe | Romania, Russia, Spain, France, Estonia | britannica
+- The European mink is one of the most endangered mammals in Europe.
+- European minks have a white patch on both lips, unlike American minks.
+- Escaped American minks have pushed out European minks in many areas.
+- European minks live along rivers and streams.
+
+@ European Polecat | 🦦 | europe | United Kingdom, France, Germany, Poland, Spain | nhm, britannica
+- Domestic ferrets descend from the European polecat.
+- European polecats have a dark mask across their faces.
+- European polecats store live frogs and toads in their dens, paralyzed by a bite.
+- European polecats were hunted nearly to extinction in Britain but have recovered.
+
+@ European Wildcat | 🐈 | europe | Scotland, Germany, France, Spain, Italy | nhm, britannica
+- European wildcats look like large tabby cats with thick, blunt, black-ringed tails.
+- Scottish wildcats are critically endangered, mostly because of interbreeding with domestic cats.
+- Wildcats bred in captivity have been released in the Scottish Highlands since 2023.
+- European wildcats are very difficult to tame.
+
+@ Roe Deer | 🦌 | europe, asia | United Kingdom, France, Germany, Poland, Sweden | nhm, bbc
+- Roe deer are among the most common deer in Europe.
+- Roe deer can delay the development of their embryo for months, the only hoofed mammal known to do this.
+- Roe deer bark like dogs when alarmed.
+- Roe deer have a white rump patch that flares when they are frightened.
+- Roe deer fawns are often left alone hidden in grass while their mothers feed.
+
+@ Mouflon | 🐏 | europe, asia | Cyprus, Corsica, Sardinia, Iran, Turkey | britannica
+- Mouflons are thought to be among the ancestors of domestic sheep.
+- Male mouflons have thick, curling horns.
+- The Cyprian mouflon is a national symbol of Cyprus.
+- Mouflons were introduced to many parts of Europe for hunting.
+
+@ Edible Dormouse | 🐁 | europe | Italy, Slovenia, Croatia, Germany, France | britannica, nhm
+- Edible dormice hibernate for up to about seven months a year.
+- The ancient Romans kept edible dormice in special jars and fattened them as a delicacy.
+- Edible dormice were introduced to England in 1902 by Walter Rothschild.
+- Edible dormice can drop part of their tails to escape predators.
+
+@ Harvest Mouse | 🐁 | europe, asia | United Kingdom, Germany, Poland, Russia, Japan | nhm, bbc
+- Harvest mice weigh only about 6 grams.
+- Harvest mice weave ball-shaped nests out of living grass stems.
+- Harvest mice have prehensile tails that help them climb grass stalks.
+- Harvest mice are among the smallest rodents in Europe.
+
+@ Water Vole | 🐁 | europe | United Kingdom, France, Germany, Poland | nhm, bbc
+- Water voles in Britain have declined by over 90 percent, partly because of escaped American minks.
+- Water voles inspired the character Ratty in the book "The Wind in the Willows."
+- Water voles dig burrows in riverbanks.
+- Water voles eat grasses and plants growing beside the water.
+
+@ Common Pipistrelle | 🦇 | europe | United Kingdom, France, Germany, Spain, Italy | nhm, bbc
+- Common pipistrelles weigh only about 5 grams.
+- A single common pipistrelle can eat over 3,000 tiny insects in a night.
+- Common pipistrelles are the most common bats in Britain.
+- Common and soprano pipistrelles look almost identical but call at different frequencies.
+
+@ Greater Horseshoe Bat | 🦇 | europe, asia, africa | United Kingdom, France, Spain, Japan, Morocco | nhm, bbc
+- Greater horseshoe bats have horseshoe-shaped flaps of skin around their noses.
+- Horseshoe bats send echolocation calls out through their noses.
+- Greater horseshoe bats wrap their wings around themselves while hanging upside down.
+- Greater horseshoe bats can live 30 years.
+
+@ Brown Long-eared Bat | 🦇 | europe | United Kingdom, France, Germany, Sweden | nhm, bbc
+- Brown long-eared bats have ears almost as long as their bodies.
+- Brown long-eared bats fold their ears under their wings when resting.
+- Brown long-eared bats can pick insects off leaves, a technique called gleaning.
+- Brown long-eared bats whisper their echolocation calls.
+
+@ Golden Jackal | 🐕 | europe, asia | India, Hungary, Serbia, Turkey, Iran | britannica
+- Golden jackals have been spreading north and west across Europe in recent decades.
+- Golden jackals have reached countries including Estonia, Denmark, and the Netherlands.
+- Golden jackals howl together in chorus at night.
+- Golden jackals usually mate for life.

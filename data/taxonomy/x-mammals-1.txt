@@ -1,0 +1,103 @@
+# New mammals (batch x04): Name | Scientific name | rank | meaning | rename
+African Forest Elephant | Loxodonta cyclotis | | Greek loxos "slanting" + odous "tooth"; kyklos "circle" + ous "ear", for its rounder ears.
+Sable Antelope | Hippotragus niger | | Greek hippos "horse" + tragos "goat"; Latin niger "black".
+Roan Antelope | Hippotragus equinus | | "Horse-goat"; Latin equinus "horse-like".
+Gemsbok | Oryx gazella | | Greek oryx, a pickaxe or a sharp-horned antelope; gazella from the Arabic ghazal, "gazelle". Gemsbok is Afrikaans for "chamois buck".
+Scimitar-horned Oryx | Oryx dammah | | Oryx, "pickaxe"; dammah is thought to come from an Arabic name for a desert animal.
+Addax | Addax nasomaculatus | | Addax comes from an ancient North African name; Latin nasus "nose" + maculatus "spotted", for its white facial patch.
+Common Waterbuck | Kobus ellipsiprymnus | | Kobus from a local African name; Greek ellipsis "ellipse" + prymnos "rump", for the white ring on its rear.
+Nyala | Tragelaphus angasii | | Greek tragos "goat" + elaphos "deer"; honors George French Angas, an English naturalist and painter.
+Lesser Kudu | Tragelaphus imberbis | | "Goat-deer"; Latin imberbis "beardless".
+Steenbok | Raphicerus campestris | | Greek rhaphis "needle" + keras "horn"; Latin campestris "of the plains". Steenbok is Afrikaans for "stone buck".
+Royal Antelope | Neotragus pygmaeus | | Greek neos "new" + tragos "goat"; pygmaios "dwarf".
+Zebra Duiker | Cephalophus zebra | | Greek kephalē "head" + lophos "crest"; zebra for its stripes. Duiker is Afrikaans for "diver", for how it dives into bushes.
+Topi | Damaliscus lunatus jimela | subspecies | Greek damalis "young cow"; Latin lunatus "crescent-shaped", for its horns.
+Red Hartebeest | Alcelaphus buselaphus caama | subspecies | Greek alkē "elk" + elaphos "deer"; bous "ox" + elaphos "deer". Hartebeest is Afrikaans for "deer beast".
+Dama Gazelle | Nanger dama | | Nanger comes from a West African name; Latin dama "deer, gazelle".
+Barbary Sheep | Ammotragus lervia | | Greek ammos "sand" + tragos "goat"; lervia from a North African name for the animal.
+Mountain Zebra | Equus zebra | | Equus is Latin for "horse"; zebra may come from an old Portuguese or Spanish word for a wild ass.
+African Wild Ass | Equus africanus | | "African horse". The ancestor of the domestic donkey.
+Striped Hyena | Hyaena hyaena | | From the Greek hyaina, from hys "pig", perhaps for its bristly mane.
+Black-backed Jackal | Lupulella mesomelas | | Latin lupulus "little wolf"; Greek mesos "middle" + melas "black", for the dark saddle on its back.
+African Golden Wolf | Canis lupaster | | Canis is Latin for "dog"; lupaster "wolf-like".
+African Civet | Civettictis civetta | | From the Arabic zabād, the source of the word "civet"; Greek iktis "weasel".
+Common Genet | Genetta genetta | | Genetta comes from an old French or Arabic name for the animal.
+Banded Mongoose | Mungos mungo | | From mangūs, the Marathi and Telugu name for a mongoose.
+Dwarf Mongoose | Helogale parvula | | Greek helos "marsh" + galē "weasel"; Latin parvulus "very small".
+Zorilla | Ictonyx striatus | | Greek iktis "weasel" + onyx "claw"; Latin striatus "striped". Zorilla is Spanish for "little fox".
+Cape Porcupine | Hystrix africaeaustralis | | Greek hystrix "porcupine", from hys "pig" + thrix "hair"; "of southern Africa".
+Springhare | Pedetes capensis | | Greek pēdētēs "leaper"; capensis "of the Cape".
+Giant Pouched Rat | Cricetomys gambianus | | Greek kriketos "hamster" + mys "mouse"; "of Gambia".
+Four-toed Elephant Shrew | Petrodromus tetradactylus | | Greek petra "rock" + dromos "runner"; tetra "four" + daktylos "finger".
+Golden-rumped Sengi | Rhynchocyon chrysopygus | | Greek rhynchos "snout" + kyōn "dog"; chrysos "gold" + pygē "rump".
+Red River Hog | Potamochoerus porcus | | Greek potamos "river" + choiros "pig"; Latin porcus "pig".
+Giant Forest Hog | Hylochoerus meinertzhageni | | Greek hylē "forest" + choiros "pig"; honors British officer Richard Meinertzhagen.
+Water Chevrotain | Hyemoschus aquaticus | | Greek hys "pig" + moschos "musk deer"; Latin aquaticus "of the water". Chevrotain is French for "little goat".
+Red Ruffed Lemur | Varecia rubra | | Varecia from varika, a Malagasy name for lemurs; Latin ruber "red".
+Black-and-white Ruffed Lemur | Varecia variegata | | Latin variegata "of varied colors".
+Drill | Mandrillus leucophaeus | | "Man-drill", an old name for a large ape; Greek leukos "white" + phaios "gray".
+Olive Baboon | Papio anubis | | Papio from the French papion, "baboon"; Anubis was the dog-headed Egyptian god.
+Chacma Baboon | Papio ursinus | | Latin ursinus "bear-like". Chacma comes from the Khoekhoe name for the baboon.
+De Brazza's Monkey | Cercopithecus neglectus | | Greek kerkos "tail" + pithēkos "ape"; Latin neglectus "overlooked". Named in English after explorer Pierre Savorgnan de Brazza.
+Grauer's Gorilla | Gorilla beringei graueri | subspecies | Gorilla from a Greek account of hairy people in West Africa; honors German officer Robert von Beringe and Austrian explorer Rudolf Grauer.
+Cross River Gorilla | Gorilla gorilla diehli | subspecies | Honors Hans Diehl, a German official who collected specimens.
+Zanzibar Red Colobus | Piliocolobus kirkii | | Latin pilus "hair" + Greek kolobos "docked, mutilated", for its stub thumbs; honors John Kirk, a Scottish doctor and explorer.
+Straw-colored Fruit Bat | Eidolon helvum | | Greek eidōlon "phantom"; Latin helvus "yellowish".
+Hammer-headed Bat | Hypsignathus monstrosus | | Greek hypsi "high" + gnathos "jaw"; Latin monstrosus "monstrous".
+Egyptian Fruit Bat | Rousettus aegyptiacus | | Rousettus from the French rousette, "reddish"; "of Egypt".
+Gaur | Bos gaurus | | Bos is Latin for "ox"; gaurus from the Sanskrit gaura.
+Banteng | Bos javanicus | | "Ox of Java". Banteng is the Javanese and Malay name.
+Wild Water Buffalo | Bubalus arnee | | Greek boubalos, a kind of antelope or wild ox; arnee from the Hindi arnā.
+Sambar Deer | Rusa unicolor | | Rusa is the Malay word for "deer"; Latin unicolor "one color".
+Chital | Axis axis | | Axis was a name used by the Roman writer Pliny for an Indian animal. Chital comes from a Sanskrit word for "spotted".
+Barasingha | Rucervus duvaucelii | | Rusa + Latin cervus "deer"; honors French naturalist Alfred Duvaucel. Barasingha is Hindi for "twelve-tined".
+Reeves's Muntjac | Muntiacus reevesi | | From the Sundanese name for the animal, mencek; honors John Reeves, an English naturalist in China.
+Chinese Water Deer | Hydropotes inermis | | Greek hydōr "water" + potēs "drinker"; Latin inermis "unarmed", because it has no antlers.
+Père David's Deer | Elaphurus davidianus | | Greek elaphos "deer" + oura "tail"; honors French missionary Armand David.
+Siberian Musk Deer | Moschus moschiferus | | Moschus "musk", from Persian mushk; Latin "musk-bearing".
+Saola | Pseudoryx nghetinhensis | | Greek "false oryx"; "of Nghệ Tĩnh", the Vietnamese provinces where it was found.
+Kiang | Equus kiang | | "Horse"; kiang is the Tibetan name for the animal.
+Przewalski's Horse | Equus ferus przewalskii | subspecies | Latin ferus "wild"; honors Russian explorer Nikolai Przhevalsky.
+Argali | Ovis ammon | | Ovis is Latin for "sheep"; Ammon was an Egyptian god often shown with ram's horns. Argali is the Mongolian name.
+Himalayan Tahr | Hemitragus jemlahicus | | Greek hēmi "half" + tragos "goat"; "of Jumla", a district in Nepal.
+Tibetan Antelope | Pantholops hodgsonii | | Greek pan "all" + Antholops, an old antelope name; honors Brian Hodgson, a British naturalist in Nepal. It is also called the chiru.
+Tibetan Fox | Vulpes ferrilata | | Vulpes is Latin for "fox"; ferrilata may mean "iron-sided".
+Corsac Fox | Vulpes corsac | | Corsac comes from the Turkic and Kazakh name karsak.
+Marbled Cat | Pardofelis marmorata | | Greek pardos "leopard" + Latin felis "cat"; marmorata "marbled".
+Asian Golden Cat | Catopuma temminckii | | Greek "cat" + puma; honors Dutch zoologist Coenraad Temminck.
+Leopard Cat | Prionailurus bengalensis | | Greek priōn "saw" + ailouros "cat"; "of Bengal".
+Flat-headed Cat | Prionailurus planiceps | | Latin planus "flat" + caput "head".
+Jungle Cat | Felis chaus | | Felis is Latin for "cat"; chaus is an ancient name for a wild cat.
+Asian Palm Civet | Paradoxurus hermaphroditus | | Greek paradoxos "strange" + oura "tail"; hermaphroditus, because its scent glands were mistaken for both sexes' organs.
+Yellow-throated Marten | Martes flavigula | | Martes is Latin for "marten"; flavus "yellow" + gula "throat".
+Hog Badger | Arctonyx collaris | | Greek arktos "bear" + onyx "claw"; Latin collaris "of the collar".
+Smooth-coated Otter | Lutrogale perspicillata | | Latin lutra "otter" + Greek galē "weasel"; perspicillata "spectacled".
+Sunda Colugo | Galeopterus variegatus | | Greek galē "weasel" + pteron "wing"; Latin variegatus "variegated".
+Common Treeshrew | Tupaia glis | | Tupaia from the Malay tupai, "squirrel"; Latin glis "dormouse".
+Moonrat | Echinosorex gymnura | | Greek echinos "hedgehog" + Latin sorex "shrew"; gymnos "naked" + oura "tail".
+Indian Giant Squirrel | Ratufa indica | | Ratufa may come from a local name; indica "of India".
+Japanese Giant Flying Squirrel | Petaurista leucogenys | | Greek petauristēs "acrobat"; leukos "white" + genys "cheek".
+Babirusa | Babyrousa | genus | From the Malay babi "pig" + rusa "deer": "pig-deer". | Babirusas
+Bornean Bearded Pig | Sus barbatus | | Sus is Latin for "pig"; barbatus "bearded".
+Lowland Anoa | Bubalus depressicornis | | "Buffalo"; Latin depressus "flattened" + cornu "horn".
+Tamaraw | Bubalus mindorensis | | "Buffalo of Mindoro", the Philippine island where it lives.
+Javan Rhinoceros | Rhinoceros sondaicus | | Greek rhis "nose" + keras "horn"; sondaicus "of the Sunda Islands".
+Western Hoolock Gibbon | Hoolock hoolock | | From an Assamese name that imitates its call.
+Red-shanked Douc | Pygathrix nemaeus | | Greek pygē "rump" + thrix "hair"; nemaeus may refer to forest groves. Douc comes from a Vietnamese name.
+Rhesus Macaque | Macaca mulatta | | Macaca from a Bantu word via Portuguese; Latin mulatta, likely for its tawny color.
+Crab-eating Macaque | Macaca fascicularis | | Latin fascicularis "with small bands".
+Celebes Crested Macaque | Macaca nigra | | Latin nigra "black". Celebes is the old name of Sulawesi.
+Gobi Bear | Ursus arctos gobiensis | subspecies | Ursus is Latin for "bear"; Greek arktos "bear"; "of the Gobi".
+Pyrenean Desman | Galemys pyrenaicus | | Greek galē "weasel" + mys "mouse"; "of the Pyrenees". Desman comes from a Swedish word for musk.
+European Mink | Mustela lutreola | | Mustela is Latin for "weasel"; lutreola "little otter".
+European Polecat | Mustela putorius | | Latin putor "stench".
+European Wildcat | Felis silvestris | | "Cat of the woods".
+Roe Deer | Capreolus capreolus | | Latin capreolus "little goat".
+Mouflon | Ovis gmelini | | "Sheep"; honors German naturalist Samuel Gottlieb Gmelin.
+Edible Dormouse | Glis glis | | Glis is Latin for "dormouse". Romans fattened and ate them.
+Harvest Mouse | Micromys minutus | | Greek mikros "small" + mys "mouse"; Latin minutus "tiny". | Eurasian Harvest Mouse
+Water Vole | Arvicola amphibius | | Latin arvum "field" + colere "to dwell"; amphibius "living both on land and in water". | European Water Vole
+Common Pipistrelle | Pipistrellus pipistrellus | | From the Italian pipistrello, "bat", from Latin vespertilio, "evening creature".
+Greater Horseshoe Bat | Rhinolophus ferrumequinum | | Greek rhis "nose" + lophos "crest"; Latin ferrum "iron" + equinum "of a horse": "horseshoe".
+Brown Long-eared Bat | Plecotus auritus | | Greek plekos "twisted" + ous "ear"; Latin auritus "long-eared".
+Golden Jackal | Canis aureus | | "Golden dog".

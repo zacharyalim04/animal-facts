@@ -18,11 +18,9 @@
 🦜 Kea: Keas have a "laugh" call that can make other keas start playing.
 🦜 Scarlet Macaw: Scarlet macaws can live 40 to 50 years or more.
 🦜 African Grey Parrot: A famous African grey named Alex learned over 100 words and could identify colors and shapes.
-🦜 Budgerigar: Wild budgerigars fly around the Australian outback in flocks that can number in the thousands.
 🐦 Laughing Kookaburra: The laughing kookaburra's call sounds like loud human laughter.
 🐦 Superb Lyrebird: The superb lyrebird appears on the back of Australia's 10-cent coin.
 🐦 Greater Bird-of-Paradise: The superb bird-of-paradise turns into a black oval with a blue "smiley face" during its display.
-🦩 Lesser Flamingo: Lesser flamingos breed mainly at Lake Natron in Tanzania, a lake so salty and caustic few predators go there.
 🐦 Bee Hummingbird: The bee hummingbird of Cuba is the smallest bird in the world, about 5 to 6 centimeters long.
 🐦 Bee Hummingbird: A bee hummingbird weighs less than a dime.
 🐦 Wandering Albatross: The wandering albatross has the longest wingspan of any living bird, up to about 3.5 meters.
@@ -43,34 +41,24 @@
 🐦 Blue-footed Booby: Male blue-footed boobies show off their bright blue feet in a strutting courtship dance.
 🐦 Blue-footed Booby: Blue-footed boobies dive into the ocean from heights of up to about 24 meters.
 🐦 Magnificent Frigatebird: Frigatebirds often steal food from other seabirds in mid-air.
-🐦 Hoopoe: The hoopoe is the national bird of Israel.
 🐦 Common Loon: Loons have solid bones, unlike most birds, which helps them dive.
-🐦 Common Loon: Loons can dive about 60 meters deep.
-🐦 Killdeer: Killdeer fake a broken wing to lure predators away from their nests.
 🐦 Greater Roadrunner: Roadrunners can run about 30 km/h.
 🐦 Greater Roadrunner: Roadrunners are fast enough to catch and eat rattlesnakes.
-🐦 Snowy Sheathbill: The snowy sheathbill is the only bird in Antarctica without webbed feet.
 🐝 Bumblebees: Bumblebees can "buzz pollinate," vibrating flowers to shake loose pollen, which helps tomatoes grow.
 🦋 Atlas Moth: Atlas moths have one of the largest wing areas of any insect, spanning up to about 25 centimeters.
 🦋 Atlas Moth: Adult atlas moths have no mouths and live only about a week.
 🦋 Hawk Moths: Some hawk moths can fly over 50 km/h, among the fastest insects.
 🦋 Hawk Moths: The death's-head hawk moth can squeak by forcing air through its mouth.
 🐜 Leafcutter Ants: Leafcutter ants can carry leaf pieces many times their own body weight.
-🐜 Eciton Army Ant: Army ants don't build permanent nests; they link their bodies together to form a living shelter called a bivouac.
-🐜 Weaver Ant: Weaver ants form chains with their bodies to pull leaves together.
 🪲 Dung Beetles: Some dung beetles can roll balls of dung many times their own weight.
-🪲 Bombardier Beetles: Bombardier beetles can aim their hot spray in almost any direction.
-🪲 Japanese Rhinoceros Beetle: Rhinoceros beetles are among the strongest animals for their size.
 🦗 Stick Insects: Some stick insects can reproduce without males.
 🦗 Stick Insects: One of the longest insects known is a stick insect from China over 60 centimeters long.
-🦗 Desert Locust: Desert locust swarms can include billions of insects and cover hundreds of square kilometers.
 🦗 Periodical Cicadas: Periodical cicadas spend 13 or 17 years underground before emerging all at once.
 🦗 Periodical Cicadas: Cicadas are among the loudest insects, reaching over 100 decibels.
 🐜 Termites: Some termite mounds in Africa can be over 9 meters tall.
 🐜 Termites: Magnetic termites in Australia build flat mounds aligned north to south.
 🕷️ Jumping Spiders: Jumping spiders can leap many times their body length.
 🕷️ Jumping Spiders: One jumping spider species, Bagheera kiplingi, eats mostly plants.
-🕷️ Diving Bell Spider: The diving bell spider lives underwater in a bubble of air held in a silk web.
 🐛 Giant African Millipede: Giant African millipedes can grow about 30 centimeters long.
 🐛 Giant African Millipede: An Australian millipede was found with 1,306 legs, the first known to truly have over a thousand.
 🪱 Common Earthworm: Earthworms breathe through their skin.
@@ -79,7 +67,6 @@
 🦈 Greenland Shark: Greenland sharks swim extremely slowly, around 1 km/h.
 🦈 Greenland Shark: Greenland sharks don't reach adulthood until they're about 150 years old.
 🐟 Ocean Sunfish: The ocean sunfish is the heaviest bony fish, weighing up to about 2,300 kilograms.
-🐟 Atlantic Bluefin Tuna: Bluefin tuna can weigh over 600 kilograms.
 🐡 Pufferfish: Many pufferfish contain tetrodotoxin, a toxin far more powerful than cyanide.
 🐟 Anglerfish: The glow on an anglerfish's lure comes from bacteria living inside it.
 🐟 Anglerfish: In some anglerfish species, tiny males fuse permanently to the much larger females.
@@ -87,32 +74,26 @@
 🐟 Electric Eel: Electric eels can produce shocks of up to about 860 volts.
 🐟 Electric Eel: Electric eels aren't true eels; they're a kind of knifefish.
 🐟 Electric Eel: Some electric eels hunt in groups, which scientists once thought they never did.
+🐟 Red-bellied Piranha: Piranhas make barking sounds when threatened.
 🐟 Red-bellied Piranha: Many piranha species eat mostly plants, seeds, and insects.
 🐟 Arapaima: Arapaima are among the largest freshwater fish in the world, reaching about 3 meters.
 🐟 Arapaima: Arapaima breathe air and must surface every 10 to 20 minutes.
 🐟 West Indian Ocean Coelacanth: Coelacanths can live about 100 years.
 🐟 Mudskippers: Mudskippers skip and jump across mudflats using their fins.
 🐠 Parrotfish: Some parrotfish wrap themselves in a mucus "sleeping bag" at night.
-🐠 Mandarinfish: Mandarinfish are covered in smelly mucus instead of scales.
-🐟 Goldfish: Goldfish were first bred from wild carp in China over a thousand years ago.
 🐙 Giant Pacific Octopus: The giant Pacific octopus is the largest octopus species, with arms spanning up to about 6 meters.
-🐙 Blue-ringed Octopuses: Blue-ringed octopuses are small enough to fit in your hand but carry a powerful venom.
 🦑 Giant Squid: The first images of a live giant squid in the wild were taken in 2004, and the first video in 2012.
 🦑 Colossal Squid: The colossal squid is the heaviest invertebrate on Earth, weighing up to about 500 kilograms.
 🦑 Common Cuttlefish: Giant Australian cuttlefish gather in huge numbers each winter in South Australia to breed.
 🐚 Chambered Nautilus: Nautiluses can have around 90 tentacles, which have no suckers.
 🦐 Mantis Shrimp: A mantis shrimp's strike creates bubbles that collapse with a flash of light and heat.
-🦀 Christmas Island Red Crab: Christmas Island builds bridges and tunnels to help red crabs cross roads during migration.
 🦀 Atlantic Horseshoe Crab: Horseshoe crabs have blue blood used to test medicines for bacterial contamination.
 🦀 Atlantic Horseshoe Crab: Horseshoe crabs have been around for over 400 million years.
-🦀 Atlantic Horseshoe Crab: Horseshoe crabs have 10 eyes.
 🦐 Antarctic Krill: Krill swarms can be so dense they turn the ocean red or pink.
 🦐 Antarctic Krill: Krill are a main food for whales, penguins, and seals in Antarctica.
 🪼 Australian Box Jellyfish: Box jellyfish have 24 eyes.
 🪼 Australian Box Jellyfish: Unlike many jellyfish, box jellyfish can actively swim at several km/h.
 🪸 Corals: Coral reefs cover less than 1 percent of the ocean floor but support about 25 percent of marine species.
-⭐ Crown-of-thorns Starfish: Crown-of-thorns starfish eat coral and can damage large parts of reefs during outbreaks.
-🐌 Nudibranchs: Some nudibranchs eat stinging cells from jellyfish and use them for their own defense.
 🪱 Giant Tube Worm: Giant tube worms live by deep-sea hydrothermal vents and have no mouth or stomach.
 🪱 Giant Tube Worm: Bacteria inside giant tube worms turn chemicals from the vents into food.
 🪱 Giant Tube Worm: Giant tube worms can grow over 2 meters long.
@@ -249,7 +230,6 @@
 🐬 Vaquita: Vaquitas are the smallest porpoises, about 1.5 meters long.
 🐬 Amazon River Dolphin: Botos can bend their necks and swim through flooded forests, weaving between trees.
 🐬 Amazon River Dolphin: Botos are the largest river dolphins in the world.
-🐬 Spinner Dolphin: Spinner dolphins leap out of the water and spin up to about seven times in one jump.
 🐾 West Indian Manatee: Manatees are sometimes called sea cows, and their closest relatives are elephants.
 🐾 West Indian Manatee: Manatees can't survive in water colder than about 20°C for long periods.
 🐾 Dugong: Dugongs can live around 70 years.
@@ -268,21 +248,16 @@
 🐢 Hawksbill Sea Turtle: Hawksbill sea turtles help keep coral reefs healthy by eating sponges that compete with corals.
 🐢 Hawksbill Sea Turtle: Hawksbills have been found to glow under blue light, a phenomenon called biofluorescence.
 🐢 Galápagos Giant Tortoise: Lonesome George was the last known Pinta Island tortoise and died in 2012.
-🐢 Alligator Snapping Turtle: Alligator snapping turtles lure fish with a pink, worm-like flap on their tongues.
-🐢 Eastern Box Turtle: Box turtles have a hinged lower shell that lets them close up completely.
 🦎 Green Iguana: Iguanas can drop from trees 12 meters high and land unhurt.
 🦎 Green Iguana: Green iguanas can stay underwater for up to about 30 minutes.
 🦎 Marine Iguana: Marine iguanas sneeze out extra salt from glands near their noses.
 🦎 Gila Monster: The Gila monster is one of the few venomous lizards in the world.
 🦎 Thorny Devil: Thorny devils can drink water through grooves in their skin that channel water to their mouths.
+🦎 Tuatara: Tuatara look like lizards but belong to an ancient group of reptiles that lived alongside dinosaurs.
 🦎 Tuatara: Tuatara can live over 100 years.
-🦎 Leopard Gecko: Leopard geckos store fat in their thick tails.
 🦎 Tokay Gecko: Tokay geckos are named after their loud "to-kay" call.
-🦎 Basilisk Lizards: Basilisk lizards can run across water on their back legs, earning them the nickname "Jesus Christ lizard."
 🐍 Western Diamondback Rattlesnake: A rattlesnake's rattle is made of keratin segments, and a new one is added each time it sheds.
 🐍 Western Diamondback Rattlesnake: Rattlesnakes are born without a working rattle; they have just a "button."
-🐍 Sea Kraits: Sea kraits have flattened, paddle-like tails for swimming.
-🐍 Eastern Hognose Snake: Hognose snakes puff up and hiss like cobras before resorting to playing dead.
 🐸 Glass Frogs: Glass frogs have see-through bellies that show their hearts and other organs.
 🐸 Glass Frogs: Sleeping glass frogs hide most of their red blood cells in their liver to become even more transparent.
 🐸 Wood Frog: Sugar in a wood frog's cells acts like antifreeze to protect them.
@@ -295,76 +270,34 @@
 🦎 Olm: Olms are blind cave salamanders that can live over 100 years.
 🦎 Olm: In Slovenia, people once believed olms were baby dragons.
 🪱 Caecilians: Caecilians are legless amphibians that look like big earthworms.
-🐸 Purple Frog: The purple frog of India spends most of the year underground, coming up only for a few weeks to breed.
 🐶 Domestic Dog: Dogs can have up to about 300 million scent receptors, compared with about 6 million in humans.
 🫏 Donkey: Donkeys were domesticated in Africa about 7,000 years ago.
 🫏 Donkey: A donkey's loud bray can be heard over 3 kilometers away.
 🦌 White-tailed Deer: A male deer's antlers can grow up to about 2.5 centimeters a day in summer.
 🦌 Elk: Elk antlers can weigh about 18 kilograms for a pair.
 🦌 Pudús: The pudú is one of the smallest deer in the world, standing only about 35 to 45 centimeters tall.
+🐃 Musk Ox: Musk ox underwool, called qiviut, is about eight times warmer than sheep's wool.
 🦊 Arctic Fox: Arctic foxes can survive temperatures as low as -50°C.
 🦊 Arctic Fox: One young Arctic fox walked about 4,400 kilometers from Svalbard, Norway, to Canada in 76 days.
 🐇 Arctic Hare: Arctic hares can hop on their hind legs like kangaroos.
 🦦 Giant Otter: Giant otters can grow up to about 1.8 meters long, the longest of all otters.
 🦦 Giant Otter: Giant otters are very vocal, with at least 22 different sounds.
-🐈 Fishing Cat: The fishing cat is the state animal of West Bengal, India.
-🐈 Sand Cat: Sand cats have thick fur on the soles of their feet to protect them from hot sand.
-🐒 Lar Gibbon: Gibbons are the fastest and most agile of all tree-dwelling mammals.
-🐒 Bald Uakari: Bald uakaris have bright red faces, and the redder the face, the healthier the monkey.
-🦔 Tenrecs: The streaked tenrec can rub its quills together to make sounds.
 🐾 Star-nosed Mole: The star-nosed mole has 22 fleshy tentacles on its nose packed with touch sensors.
 🐾 Star-nosed Mole: The star-nosed mole is one of the fastest-eating mammals, eating an item in about a quarter of a second.
 🐭 Shrews: The Etruscan shrew is one of the smallest mammals by weight, about 2 grams.
-🐭 Mongolian Gerbil: Mongolian gerbils thump their back feet to warn others of danger.
-🐇 Bandicoots: Bandicoots dig small cone-shaped holes in lawns while hunting insects.
-🦘 Wallabies: Wallabies are smaller relatives of kangaroos.
-🐿️ Greater Glider: Greater gliders eat only eucalyptus leaves, like koalas.
 🐕 Dingo: Dingoes have lived in Australia for at least 3,500 years.
 🐔 Chicken: Protein studies found chickens are among the closest living relatives of Tyrannosaurus rex.
 🐦 Rock Pigeon: Homing pigeons can find their way home from over 1,000 kilometers away.
 🐦 Rock Pigeon: Pigeons carried important messages during both World Wars, and some received medals.
 🐦 Rock Pigeon: Pigeons can recognize themselves in videos and tell different human faces apart.
 🐦 Rock Pigeon: Pigeons make "crop milk" to feed their chicks, a rare ability among birds.
-🐦 Ruby-crowned Kinglet: Ruby-crowned kinglets weigh about as much as two pennies but survive cold northern winters.
 🦅 Osprey: Ospreys dive feet-first into the water to catch fish.
 🦅 Osprey: Ospreys can close their nostrils when diving.
-🦅 Common Kestrel: Kestrels can hover in one spot while scanning the ground for mice.
 🦅 Lammergeier: The bearded vulture, or lammergeier, eats mostly bones.
 🦅 Lammergeier: Bearded vultures drop bones from great heights to smash them on rocks.
-🐦 Common Murre: Murre chicks leap off cliffs before they can fly and are raised at sea by their fathers.
-🐦 Tawny Frogmouth: Tawny frogmouths are often mistaken for owls but are related to nightjars.
-🐦 Tawny Frogmouth: Tawny frogmouths freeze and point their beaks up to look like broken branches.
-🐦 Kori Bustard: The kori bustard may be the heaviest bird capable of flight.
-🦆 Steamer Ducks: Flightless steamer ducks "run" across the water by flapping their wings like paddles.
-🦎 Jackson's Chameleon: Male Jackson's chameleons have three horns like a tiny triceratops.
-🦎 Satanic Leaf-tailed Gecko: The satanic leaf-tailed gecko has a tail that looks exactly like a dead, chewed leaf.
-🐢 Desert Tortoise: Desert tortoises can store water in their bladders for months.
-🐢 Painted Turtle: Painted turtle hatchlings can survive being partly frozen in their nest over winter.
-🐢 Pig-nosed Turtle: Pig-nosed turtles have flipper-like legs, like sea turtles, but live in fresh water.
-🐍 Rough-scaled Bush Viper: Bush vipers have keeled, spiky scales that make them look like tiny dragons.
-🐍 Yellow-bellied Sea Snake: The yellow-bellied sea snake spends its entire life at sea and can't move well on land.
-🦎 Spotted Salamander: Algae live inside spotted salamander eggs and even inside the cells of embryos.
-🐠 Moorish Idol: Moorish idols have a long, trailing fin and were once believed to bring good luck.
-🐉 Weedy Seadragon: Weedy seadragons are the marine emblem of the Australian state of Victoria.
-🐟 Lampreys: Lampreys have no jaws, just a round sucker mouth full of teeth.
-🐟 Nile Tilapia: Some tilapia mothers carry their eggs and babies in their mouths for protection.
-🦋 Peppered Moth: Peppered moths in England turned darker during the Industrial Revolution to blend in with sooty trees.
-🦗 Grasshoppers: Grasshoppers "sing" by rubbing their back legs against their wings.
-🐞 Treehoppers: Treehoppers have helmets shaped like thorns, ants, or even tiny sculptures.
-🦋 Mayflies: Mayfly swarms can be so big that they show up on weather radar.
-🕷️ Golden Silk Orb-weaver: Golden silk orb-weavers spin webs that shine gold in the sunlight.
-🕷️ Camel Spiders: Camel spiders aren't true spiders and have huge jaws that can be a third of their body length.
 🦎 Axolotl: Scientists study axolotls to learn how to help humans heal wounds and injuries.
-🦌 Mongolian Gazelle: Mongolian gazelles gather in herds of tens of thousands on the steppe.
-🦌 Sitatunga: Sitatungas hide from danger by submerging in water with only their noses showing.
-🐒 Galagos: Bushbabies are named for their cries, which sound like a human baby.
 🐈 Iberian Lynx: Iberian lynx eat mostly rabbits.
 🐿️ Groundhog: Groundhogs are marmots and hibernate for months each winter.
-🐭 Plains Viscacha: Plains viscachas pile sticks, bones, and other objects on their burrow entrances.
-🐦 Red-billed Quelea: The red-billed quelea is thought to be the most numerous wild bird on Earth, with over a billion birds.
-🐦 Northern Bald Ibis: Northern bald ibises are critically endangered, with most wild birds living in Morocco.
-🐦 White Stork: About a quarter of the world's white storks breed in Poland.
-🐟 Ayu: In Japan, people use trained cormorants to catch ayu fish in a tradition called ukai.
 🦒 Giraffe: Scientists now recognize four species of giraffe based on genetic studies, though not everyone agrees.
 🐆 Cheetah: Cheetahs were reintroduced to India in 2022, more than 70 years after they disappeared there.
 🦛 Pygmy Hippopotamus: A pygmy hippo stands only about 75 to 100 centimeters tall at the shoulder.
@@ -390,12 +323,10 @@
 🐕 African Wild Dog: Wild dogs regurgitate food for pups and for adults that stayed behind at the den.
 🐕 African Wild Dog: African wild dogs need huge territories, sometimes over 1,000 square kilometers.
 🦓 Okapi: Okapis live only in the Ituri rainforest and nearby forests of the Democratic Republic of the Congo.
-🦓 Okapi: Okapis eat over 100 kinds of plants, including some that are poisonous to humans.
 🦓 Okapi: Okapis eat clay and burnt charcoal, which may help with minerals and neutralizing plant toxins.
 🦓 Okapi: Male okapis have short ossicones, like giraffes.
 🦓 Okapi: Okapis have scent glands on their feet that leave a sticky substance to mark territory.
 🐾 Aardvark: An aardvark's tongue can be about 30 centimeters long.
-🐾 Aardvark: Aardvarks can travel more than 10 kilometers a night searching for food.
 🐗 Warthog: Warthogs can run at around 48 kilometers per hour.
 🐗 Warthog: Warthogs let banded mongooses pick ticks off their bodies.
 🐗 Warthog: Warthog groups are called sounders.
@@ -447,6 +378,7 @@
 🐒 Mandrill: Mandrill hordes in Gabon have been counted at more than 800 animals.
 🐺 Ethiopian Wolf: There are only around 500 Ethiopian wolves left in the wild.
 🐺 Ethiopian Wolf: Ethiopian wolves have reddish coats and white throats.
+🐒 Gelada: Geladas live only in the highlands of Ethiopia.
 🐒 Gelada: Geladas use their fingers to pluck grass blades and dig roots.
 🐒 Gelada: Gelada herds can include more than 1,000 monkeys at once.
 🐼 Red Panda: Some scientists split red pandas into two species: the Himalayan and the Chinese red panda.
@@ -490,13 +422,11 @@
 🐃 Yak: Wild yaks are much larger than domestic yaks, and males can weigh over 1,000 kilograms.
 🐃 Yak: Yaks can survive temperatures as low as -40°C.
 🐃 Yak: Yaks can't handle heat well and become uncomfortable above about 15°C.
-🐃 Takin: Takins can weigh up to about 350 kilograms.
 🐃 Takin: Takins migrate up mountains in summer and down to lower valleys in winter.
 🐃 Takin: Takins live in herds that can number up to about 100 in summer.
 🐆 Clouded Leopard: Clouded leopards have short legs and large paws for climbing.
 🐆 Clouded Leopard: Clouded leopards use their long tails for balance in the trees.
 🐆 Clouded Leopard: The Sunda clouded leopard of Borneo and Sumatra is a separate species.
-🐕 Dhole: Dhole packs can have more than 30 members.
 🦊 Raccoon Dog: Raccoon dogs were introduced to Europe from Asia in the 1900s for the fur trade.
 🦊 Raccoon Dog: Raccoon dogs eat almost anything, including fruit, frogs, and rodents.
 🦊 Raccoon Dog: Raccoon dogs are good climbers and swimmers.
@@ -540,7 +470,6 @@
 🦔 North American Porcupine: North American porcupines have about 30,000 quills.
 🦔 North American Porcupine: Porcupines are the second-largest rodents in North America after beavers.
 🦌 Pronghorn: Some pronghorns migrate about 240 kilometers between Grand Teton National Park and the Green River Basin in Wyoming.
-🐺 Coyote: Coyotes can run at about 65 kilometers per hour.
 🐺 Coyote: Coyotes in the eastern US often carry some wolf DNA.
 🐺 Coyote: Coyotes eat rodents, rabbits, fruit, insects, and carrion.
 🐆 Mountain Lion: Mountain lions live from Canada to the southern tip of South America.
@@ -562,7 +491,6 @@
 🐇 American Pika: Pikas don't hibernate.
 🐜 Giant Anteater: Giant anteaters have no teeth.
 🐜 Giant Anteater: Giant anteaters have a body temperature of about 33°C, one of the lowest among mammals.
-🦙 Vicuña: Vicuñas live at elevations of about 3,500 to 5,000 meters in the Andes.
 🦙 Vicuña: Vicuñas were nearly hunted to extinction, with only around 6,000 left by the 1960s.
 🦙 Vicuña: Vicuña numbers have recovered to more than 400,000.
 🐒 Golden Lion Tamarin: Golden lion tamarins nearly went extinct, with only about 200 left in the 1970s.
@@ -580,7 +508,6 @@
 🦌 White-tailed Deer: White-tailed deer can run at about 55 kilometers per hour.
 🦌 White-tailed Deer: White-tailed deer can jump about 3 meters high.
 🦌 Elk: Elk are one of the largest deer species.
-🐃 Musk Ox: Musk oxen were reintroduced to Alaska from Greenland in the 1930s.
 🐃 Musk Ox: Musk oxen can weigh up to about 400 kilograms.
 🐭 Norway Lemming: Lemming populations boom and crash every few years.
 🐇 Arctic Hare: Arctic hares can run at about 60 kilometers per hour.
@@ -619,3 +546,169 @@
 🦌 Pudús: Pudús are only about 35 to 45 centimeters tall at the shoulder.
 🦌 Pudús: Pudús live in temperate rainforests of Chile and Argentina.
 🐜 Giant Anteater: Giant anteaters have a sense of smell about 40 times stronger than a human's.
+🐘 African Forest Elephant: Forest elephants' tusks are straighter and point downward, helping them move through dense forest.
+🐘 African Forest Elephant: Forest elephants are critically endangered, mostly because of ivory poaching.
+🐘 African Forest Elephant: Forest elephants help forests store more carbon by thinning out small trees and favoring big ones.
+🦌 Sable Antelope: Male sable antelopes have huge, backward-curving horns that can grow over 1.5 meters long.
+🦌 Sable Antelope: Sable antelopes live in herds of about 10 to 30 females and young led by one bull.
+🦌 Roan Antelope: Roan antelope calves hide in tall grass for their first weeks of life.
+🦌 Gemsbok: Gemsboks can let their body temperature rise above 45°C on hot days without harm.
+🦌 Gemsbok: The gemsbok appears on the coat of arms of Namibia.
+🦌 Gemsbok: Gemsboks were introduced to New Mexico in the 1960s and 70s and now live wild there.
+🦌 Addax: The addax is one of the most endangered antelopes, with fewer than 100 thought to remain in the wild.
+🦌 Addax: Addaxes have twisted, spiral horns.
+🦌 Addax: Addaxes' coats turn almost white in summer to reflect sunlight.
+🦌 Common Waterbuck: Waterbucks have a white ring on their rumps, like a target.
+🦌 Nyala: Male and female nyala look so different they were once thought to be separate species.
+🦌 Nyala: Male nyalas are dark gray with shaggy manes and spiral horns, while females are chestnut with white stripes.
+🦌 Nyala: Nyalas live in thick bush near water.
+🦌 Lesser Kudu: Lesser kudus have 11 to 15 thin white stripes on their sides.
+🦌 Lesser Kudu: Lesser kudus can leap over 2 meters high.
+🦌 Steenbok: Steenboks are small antelopes, standing about 50 centimeters tall.
+🦌 Steenbok: Steenboks rarely need to drink water.
+🦌 Royal Antelope: The royal antelope is the smallest antelope in the world, about 25 centimeters tall at the shoulder.
+🦌 Royal Antelope: Royal antelopes weigh only about 2 to 3 kilograms.
+🦌 Royal Antelope: Royal antelopes can leap about 2.5 meters in one bound.
+🦌 Zebra Duiker: Zebra duikers live in the rainforests of West Africa.
+🦌 Zebra Duiker: Zebra duikers are vulnerable because of hunting and forest loss.
+🦌 Topi: Topis can run at about 70 kilometers per hour.
+🦌 Red Hartebeest: Hartebeests can run at about 70 kilometers per hour.
+🦓 Mountain Zebra: The Cape mountain zebra fell to fewer than 100 animals in the 1950s but has recovered to thousands.
+🫏 African Wild Ass: The African wild ass is the wild ancestor of the domestic donkey.
+🫏 African Wild Ass: African wild asses are critically endangered, with fewer than about 600 left.
+🫏 African Wild Ass: African wild asses can lose up to 30 percent of their body water and recover quickly by drinking.
+🐺 Striped Hyena: Striped hyenas sometimes share dens with wolves in Israel's Negev Desert.
+🐕 Black-backed Jackal: Black-backed jackals have a dark, silver-flecked saddle along their backs.
+🐕 Black-backed Jackal: Black-backed jackals eat rodents, insects, fruit, and carrion.
+🐺 African Golden Wolf: African golden wolves eat rodents, insects, birds, and fruit.
+🐾 African Civet: African civets produce a strong-smelling musk called civetone, once used in perfumes.
+🐾 Common Genet: Common genets can squeeze through any gap their heads fit through.
+🐾 Common Genet: Common genets were probably brought to Europe by people centuries ago.
+🐾 Common Genet: Common genets are mostly nocturnal and expert climbers.
+🐾 Banded Mongoose: Banded mongooses live in groups of about 20 to 40.
+🐾 Banded Mongoose: Most females in a banded mongoose group give birth on the same night.
+🐾 Banded Mongoose: Banded mongoose pups each get a personal adult "escort" who feeds and protects them.
+🐾 Banded Mongoose: Banded mongooses smash hard eggs and millipedes by throwing them against rocks.
+🐾 Dwarf Mongoose: Dwarf mongooses are the smallest carnivores in Africa.
+🦨 Zorilla: Zorillas play dead when attacked.
+🦔 Cape Porcupine: Cape porcupines are the largest porcupines in the world.
+🦔 Cape Porcupine: Cape porcupine quills can be up to about 50 centimeters long.
+🦔 Cape Porcupine: Cape porcupines rattle hollow quills on their tails as a warning.
+🐇 Springhare: Springhares are rodents, not hares.
+🐇 Springhare: Springhares can leap about 2 meters in a single bound.
+🐀 Giant Pouched Rat: Giant pouched rats store food in cheek pouches like hamsters.
+🐀 Giant Pouched Rat: Giant pouched rats can grow to about 90 centimeters long, including the tail.
+🐀 Four-toed Elephant Shrew: Elephant shrews, also called sengis, are more closely related to elephants than to true shrews.
+🐀 Four-toed Elephant Shrew: Four-toed elephant shrews have only four toes on their back feet.
+🐀 Golden-rumped Sengi: Golden-rumped sengis build nests of leaves on the forest floor.
+🐀 Golden-rumped Sengi: Golden-rumped sengis are endangered.
+🐗 Giant Forest Hog: The giant forest hog is the largest wild pig in the world, weighing up to about 275 kilograms.
+🦌 Water Chevrotain: Male water chevrotains have small, tusk-like canine teeth instead of antlers.
+🐒 Red Ruffed Lemur: Red ruffed lemurs build nests for their babies, unusual for primates.
+🐒 Black-and-white Ruffed Lemur: Black-and-white ruffed lemurs are critically endangered.
+🐒 Drill: Drills are close relatives of mandrills but have black faces.
+🐒 Drill: Drills are among Africa's most endangered primates.
+🐒 Olive Baboon: Olive baboons live in troops of up to about 150 animals.
+🐒 Olive Baboon: Olive baboons are the most widespread baboon species.
+🐒 Olive Baboon: Olive baboons have greenish-gray fur that looks olive from a distance.
+🐒 Chacma Baboon: Chacma baboons can survive in deserts by digging for water.
+🦍 Grauer's Gorilla: Grauer's gorilla numbers have fallen sharply because of mining, hunting, and conflict.
+🦍 Cross River Gorilla: The Cross River gorilla is the rarest gorilla, with only about 250 to 300 left.
+🦍 Cross River Gorilla: Cross River gorillas live in hilly forests along the Nigeria-Cameroon border.
+🐒 Zanzibar Red Colobus: Zanzibar red colobus monkeys eat charcoal, which may help them digest leaves with toxins.
+🐒 Zanzibar Red Colobus: Zanzibar red colobus monkeys have no thumbs, just a small bump.
+🐒 Zanzibar Red Colobus: Zanzibar red colobus monkeys are endangered.
+🦇 Straw-colored Fruit Bat: About 10 million straw-colored fruit bats gather in Zambia's Kasanka National Park every year.
+🦇 Straw-colored Fruit Bat: Straw-colored fruit bats can fly thousands of kilometers.
+🦇 Hammer-headed Bat: Male hammer-headed bats gather in groups called leks and honk to attract females.
+🦇 Hammer-headed Bat: Female hammer-headed bats choose mates by listening to their calls.
+🦇 Egyptian Fruit Bat: Egyptian fruit bats are among the few fruit bats that use echolocation.
+🦇 Egyptian Fruit Bat: Egyptian fruit bats make echolocation clicks with their tongues.
+🦇 Egyptian Fruit Bat: Egyptian fruit bats can navigate using mental maps over 20 kilometers.
+🐂 Gaur: The gaur is the largest wild cattle species in the world.
+🐂 Gaur: Gaur bulls can weigh over 1,000 kilograms.
+🐂 Gaur: Only tigers and saltwater crocodiles regularly hunt adult gaur.
+🐂 Banteng: Male bantengs turn dark brown or black, while females stay reddish.
+🐂 Banteng: A herd of feral bantengs lives in northern Australia, descended from animals brought in the 1800s.
+🐃 Wild Water Buffalo: Wild water buffaloes have the widest horns of any living bovid, spanning up to about 2 meters.
+🐃 Wild Water Buffalo: Wild water buffaloes are endangered, with only a few thousand left.
+🦌 Sambar Deer: Sambar deer often stand in water to escape predators.
+🦌 Barasingha: The name barasingha means "twelve-tined" for the many points on the male's antlers.
+🦌 Reeves's Muntjac: Reeves's muntjacs escaped from Woburn Abbey in England in the early 1900s and spread across the country.
+🦌 Père David's Deer: The Duke of Bedford gathered the last Père David's deer at Woburn Abbey in England, saving the species.
+🦌 Père David's Deer: Père David's deer were reintroduced to China in the 1980s.
+🦌 Siberian Musk Deer: Musk deer are hunted heavily for their musk glands.
+🦌 Saola: Saolas have large scent glands on their faces.
+🫏 Kiang: Kiangs live on the Tibetan Plateau at elevations up to about 5,300 meters.
+🫏 Kiang: Kiangs have a reddish-brown coat that turns darker and thicker in winter.
+🐎 Przewalski's Horse: Przewalski's horse is the only truly wild horse species alive today.
+🐎 Przewalski's Horse: Przewalski's horses went extinct in the wild in the 1960s.
+🐎 Przewalski's Horse: All living Przewalski's horses descend from about 12 to 15 animals.
+🐎 Przewalski's Horse: Przewalski's horses were reintroduced to Mongolia in the 1990s.
+🐎 Przewalski's Horse: Przewalski's horses have 66 chromosomes, two more than domestic horses.
+🐎 Przewalski's Horse: Przewalski's horses have short, upright manes and no forelock.
+🐏 Argali: Argali are the largest wild sheep in the world.
+🐏 Argali: Male argali horns can weigh over 20 kilograms.
+🐏 Argali: Argali horns can be about 1.9 meters long when measured along the curve.
+🐏 Argali: The Marco Polo sheep is a subspecies of argali famous for its huge spiraling horns.
+🐏 Argali: Argali live in high mountains and grasslands of Central Asia.
+🐐 Himalayan Tahr: Himalayan tahrs were introduced to New Zealand and South Africa.
+🦌 Tibetan Antelope: Tibetan antelope numbers fell to around 70,000 in the 1990s but have since recovered to around 300,000.
+🦌 Tibetan Antelope: Tibetan antelopes live at elevations up to 5,500 meters.
+🦊 Tibetan Fox: Tibetan foxes live at elevations up to about 5,300 meters.
+🐈 Marbled Cat: Marbled cats have long, bushy tails, sometimes as long as their bodies.
+🐈 Marbled Cat: Marbled cats are excellent climbers.
+🐈 Asian Golden Cat: Asian golden cats hunt rodents, birds, and small deer.
+🐈 Flat-headed Cat: Flat-headed cats weigh only about 1.5 to 2.5 kilograms.
+🐾 Asian Palm Civet: Asian palm civets eat coffee cherries, and the beans from their droppings are sold as kopi luwak.
+🦡 Hog Badger: Hog badgers have long, pig-like snouts for rooting in soil.
+🦦 Smooth-coated Otter: Smooth-coated otters live in family groups that hunt fish together.
+🦦 Smooth-coated Otter: Smooth-coated otter families have become famous in Singapore, where they live in the city.
+🦇 Sunda Colugo: Colugos can glide over 100 meters between trees.
+🦇 Sunda Colugo: Colugos are also called flying lemurs, but they are not lemurs and they don't fly.
+🦇 Sunda Colugo: Colugos are among the closest living relatives of primates.
+🐿️ Common Treeshrew: Treeshrews are not true shrews and have their own mammal order.
+🐿️ Common Treeshrew: Treeshrews are close relatives of primates.
+🐿️ Indian Giant Squirrel: Indian giant squirrels can be up to about 1 meter long, including their tails.
+🐿️ Indian Giant Squirrel: Indian giant squirrels have colorful fur in maroon, orange, cream, and black.
+🐿️ Indian Giant Squirrel: Indian giant squirrels can leap about 6 meters between trees.
+🐿️ Japanese Giant Flying Squirrel: Japanese giant flying squirrels can glide about 160 meters.
+🐿️ Japanese Giant Flying Squirrel: Japanese giant flying squirrels are found only in Japan.
+🐗 Babirusas: Male babirusas have upper tusks that grow up through the top of their snouts.
+🐗 Bornean Bearded Pig: Bornean bearded pigs have bushy whiskers on their snouts.
+🐗 Bornean Bearded Pig: Bornean bearded pigs are vulnerable.
+🐃 Lowland Anoa: Anoas live only on the Indonesian island of Sulawesi.
+🐃 Tamaraw: Fewer than about 600 tamaraws remain.
+🦏 Javan Rhinoceros: There are thought to be fewer than 80 Javan rhinos left.
+🐒 Western Hoolock Gibbon: Male hoolock gibbons are black, while females are golden brown.
+🐒 Western Hoolock Gibbon: Hoolock gibbons sing duets that can be heard over a kilometer away.
+🐒 Red-shanked Douc: Red-shanked doucs are often called "costumed apes" because of their colorful coats.
+🐒 Rhesus Macaque: Rhesus macaques live in more habitats than any primate except humans.
+🐒 Crab-eating Macaque: Crab-eating macaques eat crabs, but also fruit, seeds, and insects.
+🐒 Crab-eating Macaque: Crab-eating macaques are excellent swimmers.
+🐻 Gobi Bear: Gobi bears depend on rare desert springs for water.
+🐀 Pyrenean Desman: Pyrenean desmans are aquatic relatives of moles.
+🐀 Pyrenean Desman: Pyrenean desmans hunt insect larvae in fast mountain streams.
+🦦 European Polecat: European polecats have a dark mask across their faces.
+🐈 European Wildcat: European wildcats look like large tabby cats with thick, blunt, black-ringed tails.
+🦌 Roe Deer: Roe deer bark like dogs when alarmed.
+🦌 Roe Deer: Roe deer have a white rump patch that flares when they are frightened.
+🐏 Mouflon: The Cyprian mouflon is a national symbol of Cyprus.
+🐏 Mouflon: Mouflons were introduced to many parts of Europe for hunting.
+🐁 Edible Dormouse: Edible dormice hibernate for up to about seven months a year.
+🐁 Edible Dormouse: The ancient Romans kept edible dormice in special jars and fattened them as a delicacy.
+🐁 Edible Dormouse: Edible dormice can drop part of their tails to escape predators.
+🐁 Eurasian Harvest Mouse: Harvest mice weigh only about 6 grams.
+🐁 Eurasian Harvest Mouse: Harvest mice weave ball-shaped nests out of living grass stems.
+🐁 Eurasian Harvest Mouse: Harvest mice have prehensile tails that help them climb grass stalks.
+🐁 Eurasian Harvest Mouse: Harvest mice are among the smallest rodents in Europe.
+🐁 European Water Vole: Water voles in Britain have declined by over 90 percent, partly because of escaped American minks.
+🐁 European Water Vole: Water voles inspired the character Ratty in the book "The Wind in the Willows."
+🐁 European Water Vole: Water voles dig burrows in riverbanks.
+🐁 European Water Vole: Water voles eat grasses and plants growing beside the water.
+🦇 Common Pipistrelle: Common pipistrelles weigh only about 5 grams.
+🦇 Common Pipistrelle: A single common pipistrelle can eat over 3,000 tiny insects in a night.
+🦇 Greater Horseshoe Bat: Horseshoe bats send echolocation calls out through their noses.
+🦇 Greater Horseshoe Bat: Greater horseshoe bats wrap their wings around themselves while hanging upside down.
+🦇 Greater Horseshoe Bat: Greater horseshoe bats can live 30 years.
+🦇 Brown Long-eared Bat: Brown long-eared bats whisper their echolocation calls.
