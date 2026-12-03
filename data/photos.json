@@ -1,0 +1,50 @@
+{
+"axolotl": {
+"by": "(c) fbarry591, some rights reserved (CC BY-NC)",
+"lic": "cc-by-nc",
+"src": "https://www.inaturalist.org/photos/225927301",
+"taxon": "Ambystoma mexicanum"
+},
+"common-octopus": {
+"by": "(c) Kaila Wheatley Kornblum, some rights reserved (CC BY-NC), uploaded by Kaila Wheatley Kornblum",
+"lic": "cc-by-nc",
+"src": "https://www.inaturalist.org/photos/177557549",
+"taxon": "Octopus vulgaris"
+},
+"great-white-shark": {
+"by": "(c) Ken Bondy, some rights reserved (CC BY-NC-SA)",
+"lic": "cc-by-nc-sa",
+"src": "https://www.inaturalist.org/photos/145303",
+"taxon": "Carcharodon carcharias"
+},
+"green-sea-turtle": {
+"by": "(c) MARC MARTIN SOLA, some rights reserved (CC BY-NC), uploaded by MARC MARTIN SOLA",
+"lic": "cc-by-nc",
+"src": "https://www.inaturalist.org/photos/197457958",
+"taxon": "Chelonia mydas"
+},
+"monarch-butterfly": {
+"by": "(c) Alejandro Lopez, some rights reserved (CC BY-NC-SA), uploaded by Alejandro Lopez",
+"lic": "cc-by-nc-sa",
+"src": "https://www.inaturalist.org/photos/227923335",
+"taxon": "Danaus plexippus"
+},
+"okapi": {
+"by": "(c) Ralf Bürglin, some rights reserved (CC BY-NC), uploaded by Ralf Bürglin",
+"lic": "cc-by-nc",
+"src": "https://www.inaturalist.org/photos/265065738",
+"taxon": "Okapia johnstoni"
+},
+"red-panda": {
+"by": "(c) pfaucher, some rights reserved (CC BY-NC), uploaded by pfaucher",
+"lic": "cc-by-nc",
+"src": "https://www.inaturalist.org/photos/26989188",
+"taxon": "Ailurus fulgens"
+},
+"snowy-owl": {
+"by": "(c) Patrick Randall, some rights reserved (CC BY-NC-SA)",
+"lic": "cc-by-nc-sa",
+"src": "https://www.inaturalist.org/photos/150549757",
+"taxon": "Bubo scandiacus"
+}
+}

@@ -188,6 +188,16 @@ const ranked = facts
   .sort((x, y) => x.score - y.score || x.tie.localeCompare(y.tie));
 ranked.forEach((r, rank) => { facts[r.i].d = 1 + Math.floor((rank * 5) / ranked.length); });
 
+// Photos (fetched by tools/fetch-photos.py): ph = [photographer, licence, iNaturalist photo id].
+let photos = {};
+try { photos = JSON.parse(readFileSync("data/photos.json", "utf8")); } catch {}
+for (const a of animals) {
+  const p = photos[a.id];
+  if (!p) continue;
+  const by = (p.by.match(/^\(c\)\s*(.*?),\s*(some|no) rights/) || [, p.by.split(",")[0]])[1].trim();
+  a.ph = [by, p.lic.toUpperCase().replace(/^CC-/, "CC ").replace("CC0", "CC0"), Number(p.src.split("/").pop())];
+}
+
 const out = {
   version: createHash("sha1").update(JSON.stringify([animals, facts])).digest("hex").slice(0, 8),
   sources: Object.fromEntries(Object.entries(SOURCES).map(([k, [name, domain]]) => [k, { name, domain }])),

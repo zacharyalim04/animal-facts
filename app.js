@@ -142,31 +142,41 @@ function placeLine(a) {
 }
 
 // ---------- components ----------
+function photoCredit(a) {
+  return a.ph ? ` · <a href="https://www.inaturalist.org/photos/${a.ph[2]}" target="_blank" rel="noopener">Photo: ${esc(a.ph[0])}, ${esc(a.ph[1])}</a>` : "";
+}
+function photo(a) {
+  return a.ph ? `<img class="ph" src="images/a/${a.id}.webp" alt="${esc(a.name)}" loading="lazy" decoding="async" width="88" height="88">` : "";
+}
+
 function factCard(i, { hero = false, label = "", showAnimal = true } = {}) {
   const f = fact(i);
   markSeen(f.id);
+  const a = f.animal;
   const lvl = `<span class="lvl" title="Depth ${f.d} of 5: ${esc(depthName(f.d))}">${"●".repeat(f.d)}<span>${"●".repeat(5 - f.d)}</span></span>`;
   const btns = `<div class="actions">${saveBtn(f.id)}<button class="chip-btn" data-share="${i}">${icon("share")}Share</button>${lvl}</div>`;
-  const cat = catById(f.animal.cat);
+  const cat = catById(a.cat);
   if (hero) {
-    return `<section class="card hero fade">
+    return `<section class="card hero fade${a.ph ? " with-ph" : ""}">
+      ${photo(a)}
       <div class="label">${esc(label)}</div>
-      <a class="name" href="#/animal/${f.animal.id}">${esc(f.animal.name)}</a>
-      <div class="sci">${sciName(f.animal)}</div>
-      <div class="meta">${esc(cat.name)} · ${esc(placeLine(f.animal))}</div>
+      <a class="name" href="#/animal/${a.id}">${esc(a.name)}</a>
+      <div class="sci">${sciName(a)}</div>
+      <div class="meta">${esc(cat.name)} · ${esc(placeLine(a))}</div>
       <p class="text">${esc(f.t)}</p>
-      <div class="src">${sourceLine(f)}</div>
+      <div class="src">${sourceLine(f)}${photoCredit(a)}</div>
       ${btns}
     </section>`;
   }
-  return `<article class="card fact">
+  return `<article class="card fact${a.ph ? " with-ph" : ""}">
+    ${photo(a)}
     ${showAnimal ? `<div class="head">
-      <span class="stamp" aria-hidden="true">${f.animal.emoji}</span>
-      <div><a class="name" href="#/animal/${f.animal.id}">${esc(f.animal.name)}</a>
-      <div class="meta"><span class="sci">${sciName(f.animal)}</span></div></div>
+      <span class="stamp" aria-hidden="true">${a.emoji}</span>
+      <div class="who"><a class="name" href="#/animal/${a.id}">${esc(a.name)}</a>
+      <span class="sci">${sciName(a)}</span></div>
     </div>` : ""}
     <p class="text">${esc(f.t)}</p>
-    <div class="src">${sourceLine(f)}</div>
+    <div class="src">${sourceLine(f)}${photoCredit(a)}</div>
     ${btns}
   </article>`;
 }

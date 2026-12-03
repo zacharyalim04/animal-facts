@@ -134,10 +134,23 @@ main { max-width: 640px; margin: 0 auto; padding: 8px 16px 28px; }
   width: 46px; height: 46px; border-radius: 50%; display: grid; place-items: center; flex: none;
   background: var(--soft); font-size: 24px;
 }
-.fact .head { display: flex; align-items: center; gap: 12px; }
-.fact .name { font-family: var(--serif); font-size: 19px; font-weight: 600; text-decoration: none; }
-.fact .meta { font-size: 13px; color: var(--muted); }
-.fact .text { font-size: 17px; line-height: 1.55; margin: 12px 0 10px; }
+/* Compact fact tile: small emoji + name line, fact text, photo on the right. */
+.fact { padding: 12px 12px 10px 14px; margin-bottom: 10px; display: flow-root; }
+.fact .head { display: flex; align-items: center; gap: 8px; min-width: 0; }
+.fact .head .stamp { width: 30px; height: 30px; font-size: 17px; }
+.fact .who { min-width: 0; line-height: 1.2; }
+.fact .name { font-family: var(--serif); font-size: 17px; font-weight: 600; text-decoration: none; display: block; }
+.fact .who .sci { display: block; font-size: 12.5px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.fact .text { font-size: 15.5px; line-height: 1.45; margin: 6px 0 6px; }
+.fact .src { font-size: 11.5px; line-height: 1.35; }
+.fact .actions { margin-top: 8px; gap: 6px; clear: both; }
+.fact .chip-btn { min-height: 32px; padding: 5px 11px; font-size: 13px; }
+.fact .chip-btn .icon { width: 15px; height: 15px; }
+.ph {
+  float: right; width: 88px; height: 88px; margin: 0 0 6px 12px; border-radius: 12px;
+  object-fit: cover; background: var(--soft); box-shadow: 0 0 0 1px color-mix(in srgb, var(--ink) 8%, transparent);
+}
+.hero .ph { width: 104px; height: 104px; border-radius: 16px; margin: 0 0 8px 14px; position: relative; z-index: 1; }
 .src { font-size: 12.5px; color: var(--muted); }
 .src a { color: var(--muted); text-underline-offset: 2px; }
 .actions { display: flex; gap: 8px; margin-top: 12px; flex-wrap: wrap; }
