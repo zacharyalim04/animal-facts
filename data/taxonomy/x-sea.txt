@@ -1,0 +1,100 @@
+# New sea creatures (batch x13): Name | Scientific name | rank | meaning
+Common Octopus | Octopus vulgaris | | Greek oktō "eight" + pous "foot"; Latin vulgaris "common".
+Coconut Octopus | Amphioctopus marginatus | | Greek amphi "both" + octopus; Latin marginatus "edged".
+Wunderpus | Wunderpus photogenicus | | German wunder "wonder" + octopus; "photogenic".
+Glass Octopus | Vitreledonella richardi | | Latin vitreus "glassy" + Eledone, an octopus genus; honors a Richard.
+Blanket Octopuses | Tremoctopus | genus | Latin tremo "to tremble" + octopus.
+Argonaut | Argonauta argo | | Greek "sailor of the Argo", the ship of Jason's heroes.
+Lesser Pacific Striped Octopus | Octopus chierchiae |  | "Eight-foot"; honors Italian naturalist Gaetano Chierchia.
+Seven-arm Octopus | Haliphron atlanticus | | Greek hals "sea" + phrēn "mind"; "Atlantic".
+Humboldt Squid | Dosidicus gigas | | Greek dosis "giving" + dikē "justice"; gigas "giant".
+Firefly Squid | Watasenia scintillans | | Honors Japanese zoologist Shozaburo Watase; Latin scintillans "sparkling".
+Bigfin Reef Squid | Sepioteuthis lessoniana | | Greek sēpia "cuttlefish" + teuthis "squid"; honors René Lesson.
+Hawaiian Bobtail Squid | Euprymna scolopes | | Greek eu "good" + prymnē "stern"; skolops "stake".
+Glass Squids | Cranchiidae | family | Honors English naturalist John Cranch.
+Bigfin Squids | Magnapinna | genus | Latin magnus "large" + pinna "fin".
+Flamboyant Cuttlefish | Ascarosepion pfefferi | | Greek askaros "leaping" + sēpia; honors German zoologist Georg Pfeffer.
+Giant Cuttlefish | Ascarosepion apama | | Apama from a Sanskrit name.
+Striped Pyjama Squid | Sepioloidea lineolata | | "Like Sepiola"; Latin lineolata "lined".
+Ram's Horn Squid | Spirula spirula | | Latin spirula "little spiral".
+Banded Coral Shrimp | Stenopus hispidus |  | Greek stenos "narrow" + pous "foot"; Latin hispidus "bristly".
+Harlequin Shrimp | Hymenocera picta | | Greek hymēn "membrane" + keras "horn"; Latin pictus "painted".
+Skeleton Shrimps | Caprellidae | family | Latin capra "goat", for their goat-like look.
+Peppermint Shrimp | Lysmata wurdemanni | | Lysmata from Greek; honors naturalist Gustavus Würdemann.
+Sexy Shrimp | Thor amboinensis | | Thor, the Norse god; "of Ambon".
+Skunk Cleaner Shrimp | Lysmata amboinensis |  | "Of Ambon".
+Northern Krill | Meganyctiphanes norvegica | | Greek megas "great" + nyx "night" + phainein "to shine"; "Norwegian".
+Supergiant Amphipod | Alicella gigantea |  | Honors Princess Alice of Monaco; Latin giganteus "giant".
+Giant Isopod | Bathynomus giganteus | | Greek bathys "deep" + nomos "dweller"; Latin giganteus "giant".
+Tongue-eating Louse | Cymothoa exigua | | Greek kyma "wave" + thoos "swift"; Latin exiguus "small".
+Copepods | Copepoda | subclass | Greek kōpē "oar" + pous "foot".
+Atlantic Blue Crab | Callinectes sapidus |  | Greek kalos "beautiful" + nēktēs "swimmer"; Latin sapidus "tasty".
+Dungeness Crab | Metacarcinus magister | | Greek meta "after" + karkinos "crab"; Latin magister "master".
+Red King Crab | Paralithodes camtschaticus | | Greek para "near" + lithos "stone"; "of Kamchatka".
+Snow Crab | Chionoecetes opilio | | Greek chiōn "snow" + oikētēs "inhabitant"; Latin opilio "shepherd".
+Sally Lightfoot Crab | Grapsus grapsus | | Greek grapsaios "crab".
+Ghost Crabs | Ocypode | genus | Greek ōkys "swift" + pous "foot".
+Boxer Crab | Lybia tessellata | | Lybia, from a place name; Latin tessellata "checkered".
+European Green Crab | Carcinus maenas |  | Greek karkinos "crab"; maenas "frenzied", after the Maenads.
+Porcelain Crabs | Porcellanidae | family | Italian porcellana "porcelain".
+Pea Crab | Pinnotheres pisum | | Greek pinna "pen shell" + tērein "to guard"; Latin pisum "pea".
+Halloween Crab | Gecarcinus quadratus |  | Greek gē "earth" + karkinos "crab"; Latin quadratus "square".
+Slipper Lobsters | Scyllaridae | family | Greek Skylla, a sea monster.
+European Lobster | Homarus gammarus | | Greek kammaros, a lobster.
+Squat Lobsters | Munida | genus | Munida, a coined name.
+Reef Lobsters | Enoplometopus | genus | Greek enoplos "armed" + metōpon "forehead".
+Bearded Fireworm | Hermodice carunculata |  | Hermes + Dike; Latin caruncula "small piece of flesh".
+Feather Duster Worms | Sabellastarte | genus | Latin sabulum "sand" + Greek astēr "star".
+Pompeii Worm | Alvinella pompejana | | Named after the submarine Alvin; "of Pompeii".
+Bone-eating Worms | Osedax | genus | Latin os "bone" + edax "devouring".
+Lugworm | Arenicola marina | | Latin arena "sand" + colere "to inhabit"; marina "of the sea".
+Sea Mouse | Aphrodita aculeata | | Aphrodite, Greek goddess of love; Latin aculeata "prickly".
+Acorn Worms | Enteropneusta | class | Greek enteron "gut" + pneuma "breath".
+Upside-down Jellyfish | Cassiopea | genus | Cassiopeia, a queen in Greek myth.
+Fried Egg Jellyfish | Cotylorhiza tuberculata | | Greek kotylē "cup" + rhiza "root"; Latin tuberculata "knobby".
+Atolla Jellyfish | Atolla wyvillei | | Named for an atoll shape; honors Scottish naturalist Charles Wyville Thomson.
+Pacific Sea Nettle | Chrysaora fuscescens | | Chrysaor, a son of Medusa; Latin fuscescens "darkish".
+Irukandji Jellyfish | Carukia barnesi | | Carukia from a coined name; honors Australian doctor Jack Barnes.
+Mauve Stinger | Pelagia noctiluca | | Greek pelagos "sea"; Latin nox "night" + lucere "to shine".
+Cannonball Jellyfish | Stomolophus meleagris | | Greek stoma "mouth" + lophos "crest"; meleagris "guineafowl".
+Crystal Jelly | Aequorea victoria | | Latin aequoreus "of the sea"; "Victoria".
+Golden Jellyfish | Mastigias papua etpisoni | subspecies | Greek mastix "whip"; "of Papua".
+Staghorn Coral | Acropora cervicornis | | Greek akros "top" + poros "pore"; Latin cervus "deer" + cornu "horn".
+Grooved Brain Coral | Diploria labyrinthiformis |  | Greek diploos "double"; "labyrinth-shaped".
+Sea Pens | Pennatulacea | order | Latin penna "feather".
+Sea Fans | Gorgonia | genus | Named after the Gorgons.
+Tube Anemones | Ceriantharia | subclass | Greek kēros "wax" + anthos "flower".
+Zoanthids | Zoantharia | order | Greek zōon "animal" + anthos "flower".
+Sea Lilies | Crinoidea | class | Greek krinon "lily".
+Basket Stars | Gorgonocephalidae | family | Greek Gorgōn + kephalē "head".
+Sunflower Sea Star | Pycnopodia helianthoides | | Greek pyknos "dense" + pous "foot"; hēlios "sun" + anthos "flower".
+Pacific Blood Star | Henricia leviuscula | | Honors a Henri; Latin leviuscula "somewhat smooth".
+Cushion Stars | Culcita | genus | Latin culcita "cushion".
+Purple Sea Urchin | Strongylocentrotus purpuratus | | Greek strongylos "round" + kentron "spine"; Latin purpuratus "purple".
+Slate Pencil Urchin | Heterocentrotus mamillatus | | Greek heteros "different" + kentron "spine"; Latin mamillatus "nippled".
+Fire Urchin | Asthenosoma varium | | Greek asthenēs "weak" + sōma "body"; Latin varius "variegated".
+Flower Urchin | Toxopneustes pileolus | | Greek toxon "bow" + pneustēs "breather"; Latin pileolus "little cap".
+Sea Apple | Pseudocolochirus violaceus | | "False Colochirus"; Latin violaceus "violet".
+Spanish Dancer | Hexabranchus sanguineus | | Greek hex "six" + branchia "gills"; Latin sanguineus "bloody".
+Sea Hares | Aplysia | genus | Greek aplysia "dirtiness".
+Sea Lemons | Doris | genus | Doris, a sea nymph of Greek myth.
+Lettuce Sea Slug | Elysia crispata | | Elysium, the Greek afterlife paradise; Latin crispata "curled".
+Eastern Emerald Elysia | Elysia chlorotica |  | "Elysium"; Greek chlōros "green".
+Abalones | Haliotis | genus | Greek hals "sea" + ous "ear".
+Chitons | Polyplacophora | class | Greek poly "many" + plax "plate" + phoros "bearing".
+Triton's Trumpet | Charonia tritonis |  | Charon, ferryman of the dead; Triton, sea god.
+Scaly-foot Snail | Chrysomallon squamiferum | | Greek chrysos "gold" + mallos "wool"; Latin squama "scale" + ferre "to bear".
+Violet Sea Snail | Janthina janthina | | Greek ianthinos "violet".
+Geoduck | Panopea generosa | | Panopea, a sea nymph; Latin generosa "noble".
+Shipworm | Teredo navalis | | Greek terēdōn "borer"; Latin navalis "of ships".
+Blue Mussel | Mytilus edulis | | Greek mytilos "mussel"; Latin edulis "edible".
+Ocean Quahog | Arctica islandica | | "Arctic"; "of Iceland".
+Noble Pen Shell | Pinna nobilis |  | Latin pinna "feather"; nobilis "noble".
+Venus's Flower Basket | Euplectella aspergillum |  | Greek eu "good" + plektos "plaited"; Latin aspergillum "holy water sprinkler".
+Giant Barrel Sponge | Xestospongia muta |  | Greek xestos "polished" + spongia "sponge"; Latin mutus "silent".
+Sea Squirts | Ascidiacea | class | Greek askidion "little bag".
+Lancelets | Leptocardii | class | Greek leptos "thin" + kardia "heart".
+Bryozoans | Bryozoa | phylum | Greek bryon "moss" + zōa "animals".
+Arrow Worms | Chaetognatha | phylum | Greek chaitē "hair" + gnathos "jaw".
+Ribbon Worms | Nemertea | phylum | Nemertes, a sea nymph.
+Giant Siphonophore | Praya dubia | | Praya from a Portuguese word for beach; Latin dubius "doubtful".
