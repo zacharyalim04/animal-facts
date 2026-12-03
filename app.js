@@ -265,6 +265,85 @@ function updateStreak() {
   return s.n;
 }
 
+// ---------- news ----------
+// Headlines come from data/news.json, refreshed every 3 hours by a GitHub workflow.
+// Read straight from the repo first (fresh even before the site republishes), then the
+// site's copy, then the last copy saved on this phone (offline).
+const NEWS_RAW = "https://raw.githubusercontent.com/zacharyalim04/animal-facts/main/data/news.json";
+const WEEK_MS = 7 * 24 * 3600 * 1000;
+let NEWS = null;
+async function loadNews() {
+  if (NEWS) return NEWS;
+  let data = null;
+  for (const url of [`${NEWS_RAW}?t=${Date.now() / 6e5 | 0}`, "data/news.json"]) {
+    try {
+      const r = await fetch(url, { cache: "no-cache", signal: AbortSignal.timeout(6000) });
+      if (r.ok) { data = await r.json(); break; }
+    } catch {}
+  }
+  const saved = store.get("news", null);
+  if (data && (!saved || Date.parse(data.updated || 0) >= Date.parse(saved.updated || 0))) store.set("news", data);
+  else data = saved || { updated: null, items: [] };
+  const now = Date.now();
+  NEWS = {
+    updated: data.updated,
+    items: (data.items || []).filter((x) => now - Date.parse(x.d) < WEEK_MS).sort((a, b) => Date.parse(b.d) - Date.parse(a.d)),
+  };
+  setTimeout(() => { NEWS = null; }, 10 * 60 * 1000); // look again after 10 minutes
+  return NEWS;
+}
+function newsDate(iso) {
+  const d = new Date(iso);
+  const mins = Math.round((Date.now() - d) / 60000);
+  const day = d.toLocaleDateString(undefined, { weekday: "short", month: "short", day: "numeric" });
+  const ago = mins < 60 ? `${Math.max(1, mins)}m ago` : mins < 1440 ? `${Math.round(mins / 60)}h ago` : `${Math.round(mins / 1440)}d ago`;
+  return `${day} · ${ago}`;
+}
+function newsRow(x, { full = false } = {}) {
+  const a = x.a ? DB.animals.find((y) => y.id === x.a) : null;
+  const thumb = x.img
+    ? `<img src="${esc(x.img)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'nt-blank',textContent:'${a ? a.emoji : "📰"}'}))">`
+    : a?.ph ? `<img src="images/a/${a.id}.webp" alt="" loading="lazy">` : `<span class="nt-blank">${a ? a.emoji : "📰"}</span>`;
+  return `<article class="news-row${full ? " full" : ""}">
+    <a class="nr-link" href="${esc(x.u)}" target="_blank" rel="noopener">
+      <span class="nt">${thumb}</span>
+      <span class="nb"><b>${esc(x.t)}</b>
+        ${full && x.s ? `<span class="ns">${esc(x.s)}</span>` : ""}
+        <small><span class="nsrc">${esc(x.src)}</span> · <time datetime="${esc(x.d)}">${newsDate(x.d)}</time></small></span>
+    </a>
+    ${full && a ? `<a class="pill na" href="#/animal/${a.id}">${a.emoji} ${esc(a.name)} facts</a>` : ""}
+  </article>`;
+}
+function updatedLine(n) {
+  return n.updated ? `Updated ${newsDate(n.updated).split(" · ")[1]}` : "";
+}
+
+async function fillTodayNews() {
+  const box = document.getElementById("today-news");
+  if (!box) return;
+  const n = await loadNews();
+  if (!document.body.contains(box)) return;
+  box.innerHTML = n.items.length
+    ? n.items.slice(0, 40).map((x) => newsRow(x)).join("") + `<a class="news-more" href="#/news">See all ${n.items.length} stories</a>`
+    : `<p class="muted nr-empty">No animal news from the past week yet. Check back soon.</p>`;
+  const up = document.getElementById("today-news-updated");
+  if (up) up.textContent = updatedLine(n);
+}
+async function fillNewsPage(src) {
+  const box = document.getElementById("news-list");
+  if (!box) return;
+  const n = await loadNews();
+  if (!document.body.contains(box)) return;
+  const sources = [...new Set(n.items.map((x) => x.src))].sort();
+  const list = src ? n.items.filter((x) => x.src === src) : n.items;
+  document.getElementById("news-sub").textContent =
+    `${n.items.length.toLocaleString()} ${n.items.length === 1 ? "story" : "stories"} from the past week, newest first${n.updated ? " · " + updatedLine(n) : ""}`;
+  document.getElementById("news-chips").innerHTML = [`<a class="chip${src ? "" : " on"}" href="#/news">All</a>`,
+    ...sources.map((s) => `<a class="chip${s === src ? " on" : ""}" href="#/news/${enc(s)}">${esc(s)}</a>`)].join("");
+  box.innerHTML = list.length ? list.map((x) => newsRow(x, { full: true })).join("")
+    : `<div class="empty"><h3>No stories yet</h3>Animal news from the past week shows up here, refreshed every few hours.</div>`;
+}
+
 const views = {
   today() {
     const [g, date] = greeting();
@@ -281,6 +360,10 @@ const views = {
       <div id="fotd">${factCard(factOfDayIndex(), { hero: true, label: "Fact of the day" })}</div>
       <button class="primary" data-random>${icon("shuffle")}Another fact</button>
       <div id="random-slot"></div>
+      <section class="card news-card">
+        <div class="news-head"><h3>Animal news</h3><small id="today-news-updated"></small><a href="#/news">See all</a></div>
+        <div class="news-scroll" id="today-news"><p class="muted nr-empty">Loading the latest stories…</p></div>
+      </section>
       ${install}
       <div class="stats">
         <div class="card stat"><b>${DB.facts.length.toLocaleString()}</b><span>facts</span></div>
@@ -293,6 +376,19 @@ const views = {
       <div class="chips">${DB.regions.map((r) => `<a class="chip" href="#/region/${r.id}">${esc(r.name)}</a>`).join("")}</div>
       <a class="card row" href="#/settings"><span class="stamp" style="filter:none">${icon("bell")}</span><span class="info"><b>Daily facts at 8am, 2pm and 8pm</b><small>Notifications, themes and more</small></span><span class="chev">${icon("chev")}</span></a>
       `,
+      after: fillTodayNews,
+    };
+  },
+
+  news(src) {
+    src = src ? decodeURIComponent(src) : "";
+    return {
+      title: "News",
+      html: `<div class="greet"><h2>Animal news</h2><p id="news-sub">Loading the latest stories…</p></div>
+        <div class="chips news-chips" id="news-chips"></div>
+        <div id="news-list"></div>
+        <p class="muted news-note">Headlines and links from Mongabay, The Guardian, BBC News, ScienceDaily, Phys.org, Smithsonian, Live Science, New Scientist and NPR. Tap a story to read it on the outlet's site.</p>`,
+      after: () => fillNewsPage(src),
     };
   },
 

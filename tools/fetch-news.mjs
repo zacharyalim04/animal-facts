@@ -30,7 +30,7 @@ if (process.env.NEWS_TEST_FEED) FEEDS.splice(0, FEEDS.length, { src: "Test", url
 // ---------- animal vocabulary ----------
 const db = JSON.parse(readFileSync("data/facts.json", "utf8"));
 const animals = Array.isArray(db.animals) ? db.animals : Object.values(db.animals);
-const GENERIC = /\b(animals?|wildlife|species|mammals?|birds?|reptiles?|amphibians?|insects?|fish(es)?|marine life|predators?|prey|zoo|endangered|extinct|fossils?|dinosaurs?|poach\w*|conservation|biodiversity|habitat|migrat\w*|nest\w*|hatch\w*|breed\w*)\b/i;
+const GENERIC = /\b(animals?|wildlife|species|mammals?|birds?|reptiles?|amphibians?|insects?|fish(es)?|marine life|predators?|prey|zoo|endangered species|extinct|poach\w*|biodiversity|habitat loss)\b/i;
 // Animal names that are also common words, or too vague, to count on their own.
 const SKIP = new Set(["sole", "ling", "chub", "asp", "permit", "drum", "dace", "roach", "rudd", "ruffe", "tench", "bream",
   "pollock", "whiting", "hake", "smelt", "gar", "skate", "ray", "seal", "kite", "swift", "crane", "jay", "robin",
@@ -42,22 +42,29 @@ for (const a of animals) {
   if (full.length >= 4 && !SKIP.has(full)) names.push([full, a.id]);
 }
 names.sort((x, y) => y[0].length - x[0].length); // longest first, so "snow leopard" beats "leopard"
-const WORDS = new Set();
-for (const a of animals) {
-  const last = a.name.toLowerCase().split(/[\s-]+/).pop().replace(/s$/, "");
-  if (last.length >= 3 && !SKIP.has(last)) WORDS.add(last);
-}
-["whale", "dolphin", "shark", "elephant", "tiger", "lion", "bear", "wolf", "bee", "butterfly", "frog", "turtle", "coral", "octopus",
-  "penguin", "gorilla", "chimpanzee", "orangutan", "rhino", "giraffe", "koala", "otter", "owl", "eagle", "parrot", "snake", "spider",
-  "ant", "beetle", "moth", "salmon", "crab", "lizard", "crocodile", "deer", "fox", "monkey", "ape", "primate", "rodent", "squirrel",
-  "hedgehog", "bird", "songbird", "seabird", "dog", "cat", "horse", "cattle", "pig", "mosquito", "worm", "jellyfish", "squid", "eel"]
-  .forEach((w) => WORDS.add(w));
-
-const wordRe = new RegExp(`\\b(${[...WORDS].map((w) => w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("|")})(e?s)?\\b`, "i");
+// Hand-picked animal words, safe in any headline.
+const CURATED = ["whale", "dolphin", "porpoise", "shark", "elephant", "tiger", "lion", "leopard", "cheetah", "bear", "wolf", "wolves",
+  "bee", "wasp", "butterfly", "butterflies", "frog", "toad", "salamander", "newt", "turtle", "tortoise", "coral", "octopus",
+  "octopuses", "squid", "penguin", "gorilla", "chimpanzee", "chimp", "bonobo", "orangutan", "rhino", "rhinoceros", "giraffe",
+  "zebra", "hippo", "koala", "kangaroo", "wallaby", "wallabies", "otter", "owl", "eagle", "hawk", "falcon", "vulture", "parrot",
+  "songbird", "seabird", "bird", "snake", "python", "viper", "lizard", "gecko", "iguana", "crocodile", "alligator", "spider",
+  "scorpion", "ant", "beetle", "moth", "insect", "salmon", "trout", "tuna", "cod", "crab", "lobster", "shrimp", "krill", "jellyfish",
+  "deer", "moose", "elk", "reindeer", "caribou", "bison", "fox", "foxes", "monkey", "ape", "primate", "lemur", "rodent", "squirrel",
+  "mouse", "mice", "rat", "hedgehog", "porcupine", "bat", "badger", "beaver", "seal", "walrus", "manatee", "dugong", "panda",
+  "sloth", "armadillo", "pangolin", "hyena", "jaguar", "puma", "cougar", "lynx", "starling", "sparrow", "pigeon", "crow", "raven",
+  "albatross", "flamingo", "pelican", "heron", "stork", "crane", "swan", "goose", "geese", "duck", "hummingbird", "woodpecker",
+  "dinosaur", "tyrannosaur", "pterosaur", "mammoth", "mosquito", "worm", "eel", "stingray", "seahorse", "clownfish",
+  "orca", "narwhal", "camel", "llama", "horse", "donkey", "dog", "cat", "cattle", "cow", "pig", "sheep", "goat", "chicken", "poultry"];
+const plainRe = (list) => new RegExp(`\\b(${list.map((w) => w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("|")})(e?s)?\\b`, "i");
+// Strict: hand-picked words plus full animal names (for general science feeds).
+const strictRe = plainRe([...CURATED, ...names.map(([n]) => n)]);
+// Loose: also the last word of every animal name (for wildlife-only feeds).
+const lastWords = animals.map((a) => a.name.toLowerCase().split(/[\s-]+/).pop().replace(/s$/, "")).filter((w) => w.length >= 3 && !SKIP.has(w));
+const looseRe = plainRe([...CURATED, ...lastWords]);
 
 function aboutAnimals(title, summary, focus) {
-  if (wordRe.test(title) || GENERIC.test(title)) return true;
-  return focus && (wordRe.test(summary) || GENERIC.test(summary));
+  if (strictRe.test(title) || GENERIC.test(title)) return true;
+  return focus && (looseRe.test(title) || looseRe.test(summary) || GENERIC.test(summary));
 }
 function matchAnimal(title) {
   const t = title.toLowerCase();
@@ -127,7 +134,8 @@ for (const feed of FEEDS) {
 // keep the past week, newest first, and cap each outlet so no single one dominates.
 const key = (x) => x.t.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
 const seen = new Set();
-const merged = [...fresh, ...old]
+const focusOf = Object.fromEntries(FEEDS.map((f) => [f.src, f.focus]));
+const merged = [...fresh, ...old.filter((x) => x.src in focusOf && aboutAnimals(x.t, x.s, focusOf[x.src]))]
   .filter((x) => now - Date.parse(x.d) < WEEK && Date.parse(x.d) <= now + 3600e3)
   .sort((a, b) => Date.parse(b.d) - Date.parse(a.d))
   .filter((x) => { const k = key(x); const u = x.u.split("?")[0]; if (seen.has(k) || seen.has(u)) return false; seen.add(k); seen.add(u); return true; });
