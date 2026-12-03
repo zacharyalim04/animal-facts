@@ -16,7 +16,7 @@ CREDITS = os.path.join(ROOT, "data", "photos.json")
 UA = "AnimalFactsImageFetcher/1.0"
 # Licences that allow reuse with credit in a free, non-commercial app.
 # No-derivatives licences are skipped because the photos are cropped and resized.
-OK = {"cc0", "cc-by", "cc-by-sa", "cc-by-nc", "cc-by-nc-sa"}
+OK = {"cc0", "pd", "cc-by", "cc-by-sa", "cc-by-nc", "cc-by-nc-sa"}
 SIZE = 200  # px, square; shown at about 84px so it stays sharp on Retina screens
 
 def get(url):
@@ -47,24 +47,28 @@ def pick_photo(taxon):
             return ph
     return None
 
-def find_taxon(animal):
-    sci = animal["sci"]
-    q = urllib.parse.quote(sci)
-    res = api(f"taxa?q={q}&per_page=10&is_active=true")["results"]
-    exact = [t for t in res if t["name"].lower() == sci.lower()]
-    if exact:
-        return exact[0]
-    # Fall back to the common name (handles synonyms and renamed species).
-    q = urllib.parse.quote(animal["name"])
-    res = api(f"taxa?q={q}&per_page=5&is_active=true")["results"]
-    return res[0] if res else None
+def find_taxon(animal, name=None):
+    """Exact match on the scientific name (or a synonym of it), then on the common name.
+    Never takes a loose fuzzy match, so a wrong animal is never shown."""
+    for term in ([name] if name else [animal["sci"], animal["name"]]):
+        res = api(f"taxa/autocomplete?q={urllib.parse.quote(term)}&per_page=10")["results"]
+        for t in res:
+            if term.lower() in (t["name"].lower(), (t.get("matched_term") or "").lower()):
+                return t
+    return None
 
 def main():
     d = json.load(open(os.path.join(ROOT, "data", "facts.json")))
     animals = d["animals"] if isinstance(d["animals"], list) else list(d["animals"].values())
     by_id = {a["id"]: a for a in animals}
     credits = json.load(open(CREDITS)) if os.path.exists(CREDITS) else {}
-    ids = [a["id"] for a in animals] if sys.argv[1:] == ["--all"] else sys.argv[1:]
+    args = sys.argv[1:]
+    retry = "--retry-missing" in args
+    if retry:
+        ids = [a["id"] for a in animals if credits.get(a["id"], "x") is None]
+        for i in ids: credits.pop(i)
+    else:
+        ids = [a["id"] for a in animals] if args == ["--all"] else args
     os.makedirs(OUT_DIR, exist_ok=True)
     done = 0
     for n, aid in enumerate(ids):

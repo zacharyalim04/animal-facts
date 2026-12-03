@@ -40,3 +40,11 @@ Facts live in plain text files in `data/src/`:
 Every animal also needs a line in `data/taxonomy/*.txt` (`Name | Scientific name | rank (blank = species) | what the name means | optional new display name`); the build stops if one is missing.
 
 Then run `node build.mjs` to regenerate `data/facts.json` and `facts.txt`, and push. The build also checks for duplicate facts, unknown sources and typos in region names. Phones pick up the new facts the next time they open the app online.
+
+## Photos
+
+Each animal's photo comes from [iNaturalist](https://www.inaturalist.org) under an open licence
+(CC0, public domain, CC BY, CC BY-SA, CC BY-NC or CC BY-NC-SA). The photographer and licence show under each fact,
+linked to the original photo. Credits live in `data/photos.json`; the small WebP files are in `images/a/`.
+To add photos for new animals, run `python3 tools/fetch-photos.py --all` (it skips animals that already have one),
+then `node build.mjs`.
