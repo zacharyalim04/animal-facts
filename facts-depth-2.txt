@@ -11,7 +11,6 @@
 🦉 Snowy Owl: Snowy owls hunt during the day in the Arctic summer when the sun never sets.
 🦉 Snowy Owl: A snowy owl can eat more than 1,600 lemmings in a year.
 🦉 Snowy Owl: Male snowy owls get whiter as they age, while females keep more dark markings.
-🦉 Great Horned Owl: Great horned owls are one of the few animals that regularly eat skunks.
 🦉 Burrowing Owl: Burrowing owls sometimes collect animal dung around their burrows to attract beetles to eat.
 🐦 Common Ostrich: Ostriches lay the biggest eggs of any living bird, each weighing about 1.4 kilograms.
 🐦 Common Ostrich: Ostriches can sprint at about 70 km/h, the fastest of any bird on land.
@@ -20,7 +19,6 @@
 🐦 Southern Cassowary: The helmet on a cassowary's head is called a casque.
 🐦 Southern Cassowary: Cassowaries are important seed spreaders for rainforest trees.
 🦜 Kākāpō: Kākāpō are nocturnal and have a sweet, musty smell.
-🦜 Kākāpō: Male kākāpō make deep "booming" calls that can travel several kilometers.
 🐦 Laughing Kookaburra: Kookaburras are giant kingfishers, but they rarely eat fish.
 🐦 Greater Bird-of-Paradise: Early European traders received bird-of-paradise skins without feet, which led to the myth they never landed.
 🦩 American Flamingo: Flamingos are pink because of pigments in the algae and shrimp they eat.
@@ -28,6 +26,7 @@
 🦩 American Flamingo: The bend in a flamingo's leg that looks like a backward knee is actually its ankle.
 🐦 Ruby-throated Hummingbird: Ruby-throated hummingbirds fly nonstop across the Gulf of Mexico during migration.
 🐦 Ruby-throated Hummingbird: Hummingbirds can beat their wings over 50 times per second.
+🐦 Ruby-throated Hummingbird: Hummingbirds are the only birds that can fly backward.
 🐦 Ruby-throated Hummingbird: A hummingbird's heart can beat over 1,200 times a minute.
 🐦 Ruby-throated Hummingbird: Hummingbirds can go into a deep sleep called torpor to save energy at night.
 🐦 Atlantic Puffin: Puffins flap their wings up to about 400 times a minute.
@@ -35,11 +34,9 @@
 🐦 Atlantic Puffin: Iceland is home to the largest Atlantic puffin colonies in the world.
 🐦 Arctic Tern: Arctic terns see more daylight than any other animal because they chase summer at both poles.
 🐦‍⬛ Common Raven: Ravens can solve complex puzzles and plan for the future.
-🐦 Australian Magpie: Australian magpies have one of the most complex songs of any bird.
 🐦 Blue Jay: Blue jays can imitate the calls of hawks.
 🐦 European Robin: Both male and female European robins sing, even in winter.
 🐦 Secretary Bird: Secretary birds hunt snakes by stomping on them with powerful kicks.
-🐦 Hornbills: The casque on top of a hornbill's bill is often hollow and may amplify its calls.
 🦆 Mallard: Ducklings follow the first moving thing they see after hatching, a behavior called imprinting.
 🦢 Mute Swan: In the UK, the monarch holds a traditional claim to unmarked mute swans on open water.
 🦚 Indian Peafowl: A peacock's train can have about 200 feathers with eye spots.
@@ -67,7 +64,6 @@
 🦗 European Mantis: Praying mantises can turn their heads about 180 degrees.
 🦗 European Mantis: Mantises are the only insects known to see in 3D like humans.
 🦗 Crickets: You can estimate the temperature by counting cricket chirps.
-🦗 Crickets: Crickets "hear" with ears on their front legs.
 🐜 Termites: Termite queens can live for decades and lay thousands of eggs a day.
 🐻 Tardigrades: Tardigrades, or water bears, can survive freezing, boiling, radiation, and the vacuum of space.
 🕷️ Goliath Birdeater: The Goliath birdeater is the world's largest spider by mass, about the size of a dinner plate.
@@ -138,11 +134,11 @@
 🦍 Western Lowland Gorilla: Adult male gorillas are called silverbacks because of the silver hair that develops on their backs.
 🦍 Western Lowland Gorilla: Gorillas mostly eat plants, including leaves, stems, and fruit.
 🦍 Western Lowland Gorilla: Gorillas beat their chests to communicate, and the sound can carry long distances through the forest.
+🦍 Mountain Gorilla: Mountain gorillas have thicker, longer fur than other gorillas to stay warm in the cold mountains.
 🦍 Mountain Gorilla: Mountain gorilla numbers have grown thanks to conservation, from fewer than 300 in the 1980s to over 1,000 today.
 🦍 Mountain Gorilla: Each gorilla has a unique nose print that researchers use to tell individuals apart.
 🐒 Chimpanzee: Chimpanzees can live over 50 years in the wild.
 🐒 Bonobo: Bonobos often walk upright on two legs, more than other great apes.
-🐾 Spotted Hyena: Hyena clans are ruled by females, which are larger than the males.
 🐾 Meerkat: Meerkats take turns standing guard, watching for predators while the others forage.
 🐾 Meerkat: Meerkats eat scorpions and have some resistance to their venom.
 🐕 African Wild Dog: African wild dogs have only four toes on each foot, unlike most dogs with five on the front feet.
@@ -156,15 +152,11 @@
 🐒 Aye-aye: After finding a grub, the aye-aye gnaws a hole in the wood and fishes it out with its special finger.
 🐾 Fossa: The fossa is Madagascar's largest native predator.
 🐾 Fossa: Fossas mainly hunt lemurs and can chase them through the trees.
-🐾 Fossa: Though it looks like a small cougar, the fossa is related to mongooses.
 🐃 Blue Wildebeest: Most wildebeest calves are born within a few weeks of each other, which helps more of them survive predators.
 🐭 Naked Mole-rat: Naked mole-rats can move backward through their tunnels as fast as they move forward.
 🦊 Fennec Fox: Fennec foxes have furry feet that protect them from hot sand.
-🦊 Fennec Fox: Fennec foxes can go a long time without drinking, getting water from their food.
 🐾 Pangolins: Pangolins are the only mammals covered in scales.
-🐾 Pangolins: A pangolin's tongue can be longer than its body and is anchored near its pelvis.
 🐾 Pangolins: Pangolins are believed to be among the most heavily trafficked mammals in the world.
-🦊 Bat-eared Fox: Bat-eared foxes mostly eat termites and other insects, which they find by listening.
 🐈 Serval: Servals have the longest legs relative to body size of any cat.
 🐒 Mandrill: Dominant male mandrills have the brightest red and blue faces.
 🐒 Gelada: Geladas have a bright red patch of bare skin on their chests, sometimes called the "bleeding heart."
@@ -176,6 +168,7 @@
 🐼 Red Panda: Red pandas can lower their metabolism to save energy, similar to a sloth.
 🐅 Bengal Tiger: A tiger's roar can be heard up to about 3 kilometers away.
 🐅 Bengal Tiger: India is home to the majority of the world's wild tigers.
+🐅 Bengal Tiger: Tigers are mostly solitary and hunt alone, usually at dawn or dusk.
 🐆 Snow Leopard: Snow leopards can leap about six times their own body length, up to roughly 9 to 15 meters.
 🐆 Snow Leopard: Snow leopards live in high mountains of Central and South Asia, often above 3,000 meters.
 🐘 Asian Elephant: About 60 percent of the world's Asian elephants live in India.
@@ -183,18 +176,14 @@
 🦧 Bornean Orangutan: Orangutan mothers stay with their young for about seven to eight years, one of the longest childhoods in the animal world.
 🦧 Bornean Orangutan: An orangutan's arm span can reach about 2 meters, much longer than its height.
 🦧 Bornean Orangutan: A wild orangutan in Sumatra was seen treating a face wound with a chewed-up medicinal plant.
-🦧 Sumatran Orangutan: Sumatran orangutans use sticks as tools to get seeds out of tough fruit.
 🐒 Japanese Macaque: A group of Japanese macaques famously learned to wash sweet potatoes in the sea.
 🐒 Slow Lorises: Slow lorises move slowly and quietly to sneak up on insects at night.
 🐻 Sun Bear: Sun bears have a golden or white patch on their chest, and every bear's is different.
-🐻 Sloth Bear: Sloth bears are missing two upper front teeth, which helps them slurp up insects.
 🐻 Sloth Bear: Mother sloth bears carry their cubs on their backs.
 🐫 Bactrian Camel: Bactrian camels have two humps, while dromedary camels have one.
 🐫 Bactrian Camel: Wild Bactrian camels can survive by drinking salty water that other animals cannot.
-🦏 Sumatran Rhinoceros: The Sumatran rhino is the closest living relative of the extinct woolly rhino.
 🐾 Malayan Tapir: A tapir's short trunk is formed from its nose and upper lip.
 🦌 Saiga Antelope: Saiga numbers in Kazakhstan have rebounded dramatically after nearly disappearing.
-🐃 Takin: The takin is the national animal of Bhutan.
 🐕 Dhole: Dholes are excellent jumpers and swimmers.
 🐾 Binturong: Binturongs are sometimes called bearcats, but they're neither bears nor cats.
 🦊 Red Fox: Red foxes have the widest range of any wild carnivore on Earth.
@@ -226,17 +215,15 @@
 🫎 Moose: A bull moose's antlers can spread about 1.8 meters across and weigh over 20 kilograms.
 🦝 Raccoon: The black mask around a raccoon's eyes may help reduce glare.
 🐾 Virginia Opossum: When frightened, opossums may "play dead," sometimes for hours.
-🐾 Virginia Opossum: Opossums rarely get rabies, possibly because of their low body temperature.
 🦔 North American Porcupine: Porcupines can't shoot their quills, but the quills detach easily when touched.
 🦌 Pronghorn: Pronghorns can keep up high speeds for long distances, better than cheetahs.
 🐺 Coyote: Coyotes and badgers sometimes hunt together, with one chasing prey above ground and the other below.
-🐆 Mountain Lion: Mountain lions purr like house cats but can't roar.
+🐇 Snowshoe Hare: Snowshoe hares change from brown in summer to white in winter for camouflage.
 🐿️ Eastern Gray Squirrel: Gray squirrels may bury thousands of nuts each fall and find many of them later by memory and smell.
-🦇 Little Brown Bat: Bats are the only mammals capable of true flight.
+🐿️ Eastern Chipmunk: Chipmunks store food in underground burrows to eat during winter.
 🦥 Brown-throated Sloth: Sloths come down from the trees only about once a week to go to the bathroom.
 🦥 Brown-throated Sloth: Sloths can hold their breath for up to about 40 minutes underwater by slowing their heart rate.
 🦥 Brown-throated Sloth: Three-toed sloths can turn their heads about 270 degrees.
-🐜 Giant Anteater: Anteaters have no teeth.
 🐜 Giant Anteater: Giant anteaters walk on their knuckles to protect their long front claws.
 🦙 Llama: Llamas can be used as guard animals to protect sheep from coyotes.
 🦙 Llama: Llamas hum to communicate with each other.
@@ -270,13 +257,12 @@
 🐬 Orca: Female orcas can live into their 80s or longer.
 🐬 Orca: Orcas are found in every ocean on Earth.
 🐬 Orca: An orca's tall dorsal fin can be up to about 1.8 meters tall in males.
-🐋 Sperm Whale: Sperm whales communicate with patterns of clicks called codas.
 🐬 Bottlenose Dolphin: Some bottlenose dolphins in Australia wear sea sponges on their beaks to protect them while foraging.
 🐬 Bottlenose Dolphin: Dolphins use echolocation to find food and navigate.
 🐬 Bottlenose Dolphin: Dolphins can remember the signature whistles of other dolphins for over 20 years.
+🦄 Narwhal: A narwhal's "horn" is actually a long tooth that grows through its upper lip.
 🦄 Narwhal: A narwhal's tusk can grow up to about 3 meters long.
 🦄 Narwhal: Narwhals can dive over 1,500 meters deep.
-🐋 Beluga Whale: Beluga calves are born gray and slowly turn white as they grow up.
 🐋 Beluga Whale: Each summer, thousands of belugas gather in Canada's Hudson Bay.
 🐋 Gray Whale: Gray whales feed by scooping up mud from the seafloor and filtering out tiny animals.
 🐬 Vaquita: Vaquitas live only in the northern Gulf of California in Mexico.
@@ -312,10 +298,8 @@
 🐊 Saltwater Crocodile: Saltwater crocodiles can travel long distances at sea by riding ocean currents.
 🐊 Nile Crocodile: Nile crocodiles can hold their breath for over an hour.
 🐊 Gharial: Gharials are critically endangered, with most surviving in a few rivers in India and Nepal.
-🦎 Marine Iguana: Marine iguanas are the only lizards that swim and forage in the ocean.
 🦎 Marine Iguana: Marine iguanas can shrink their body length during food shortages and grow back later.
 🦎 Panther Chameleon: About half of the world's chameleon species live in Madagascar.
-🦎 Gila Monster: Gila monsters store fat in their tails and can go months without eating.
 🦎 Thorny Devil: Thorny devils have a fake head, a knob on their neck they show predators while hiding the real one.
 🦎 Thorny Devil: Thorny devils eat thousands of ants in a single meal.
 🦎 Tokay Gecko: Geckos lick their eyes to keep them clean because they can't blink.
@@ -328,6 +312,54 @@
 🦎 Axolotl: The name axolotl comes from the Aztec language Nahuatl and is linked to the god Xolotl.
 🐸 Poison Dart Frogs: Indigenous Emberá people have used poison frog toxins on blowgun darts for hunting.
 🐸 Wood Frog: A frozen wood frog's heart stops beating, and it doesn't breathe until it thaws.
+🐶 Domestic Dog: Dogs were domesticated from wolves at least 15,000 years ago.
+🐶 Domestic Dog: Dogs evolved a special eyebrow muscle that lets them make "puppy dog eyes" at people.
+🐱 Domestic Cat: Cats were first domesticated in the Near East around 10,000 years ago, probably to control mice.
+🐱 Domestic Cat: Cats can rotate their ears about 180 degrees.
+🐄 Cow: Cows spend up to about eight hours a day chewing their cud.
+🐷 Domestic Pig: Pigs are considered among the smartest domestic animals and can learn to play simple video games.
+🐷 Domestic Pig: Pigs roll in mud to cool off because they have very few sweat glands.
+🐑 Sheep: Sheep can recognize the faces of at least 50 other sheep and remember them for years.
+🐑 Sheep: A sheep named Shrek in New Zealand hid in caves for six years and grew a 27-kilogram fleece.
+🐐 Goat: Goats were among the first animals domesticated, about 10,000 years ago.
+🐇 European Rabbit: Rabbits can see nearly 360 degrees around them.
+🐹 Guinea Pig: Happy guinea pigs jump in the air, a behavior called popcorning.
+🦌 White-tailed Deer: White-tailed deer raise their white tails like a flag to warn others of danger.
+🦌 Elk: Male elk "bugle" with a loud, high-pitched call in the fall.
+🐃 Musk Ox: Musk oxen form a circle with their horns facing out to protect calves from wolves.
+🐃 Musk Ox: Musk oxen lived alongside woolly mammoths during the Ice Age.
+🐭 Norway Lemming: Lemmings stay active all winter in tunnels under the snow.
+🐾 Wolverine: Wolverines are the largest land-dwelling members of the weasel family.
+🦦 North American River Otter: River otters can stay underwater for up to about eight minutes.
+🦇 Common Vampire Bat: Vampire bats share blood meals with roost-mates who didn't find food.
+🐭 Shrews: Some shrews must eat every few hours or they starve.
+🐭 Shrews: Some shrews shrink their skulls and brains in winter to save energy, then regrow them in spring.
+🐔 Chicken: Chickens can recognize over 100 different faces of other chickens.
+🐦 European Starling: Huge flocks of starlings swirl together in amazing shapes called murmurations.
+🦅 Turkey Vulture: Turkey vultures find dead animals by smell, which is rare among birds.
+🐦 Common Ostrich: Ostriches use their wings like rudders to change direction while running.
+🐦 Atlantic Puffin: Puffins can dive about 60 meters deep, using their wings to "fly" underwater.
+🐦 Atlantic Puffin: Puffins have spines on the roof of their mouths that help them hold onto fish.
+🐧 Emperor Penguin: Emperor penguin chicks are covered in fluffy gray down and stand on their parents' feet to keep warm.
+🦉 Snowy Owl: Snowy owls are among the heaviest owls in North America.
+🦎 Komodo Dragon: Komodo dragons can run up to about 20 km/h in short bursts.
+🦎 Axolotl: Axolotls come in several colors in captivity, including pink, gold, and black.
+🐜 Ants: There are estimated to be about 20 quadrillion ants on Earth.
+🕷️ Tarantulas: Female tarantulas can live over 30 years.
+🕷️ Tarantulas: Tarantulas can regrow lost legs when they molt.
+🐼 Giant Panda: Giant pandas don't hibernate; they move to lower, warmer areas in winter.
+🐼 Giant Panda: Pandas have black-and-white fur that may help them hide in both snowy and shady forests.
+🐼 Red Panda: Red pandas are crepuscular, most active at dawn and dusk.
+🐨 Koala: Koalas hug trees to cool off on hot days.
+🦁 Lion: Lions can eat up to about 40 kilograms of meat at a time.
+🐅 Bengal Tiger: Tigers can eat over 30 kilograms of meat in one sitting.
+🐺 Gray Wolf: A wolf pack's territory can cover over 1,000 square kilometers.
+🐬 Bottlenose Dolphin: A dolphin's skin replaces its outer layer about every two hours.
+🐙 Giant Pacific Octopus: Octopuses can recognize individual humans.
+🦈 Great White Shark: Great white sharks can sense the tiny electric fields made by other animals' muscles.
+🦛 Hippopotamus: Hippos can open their mouths about 150 degrees wide.
+🐹 Capybara: Capybaras are social and live in groups of about 10 to 20.
+🦥 Brown-throated Sloth: Sloths are about three times faster in water than on land.
 🐘 African Savanna Elephant: African savanna elephants are the largest of the three living elephant species.
 🐘 African Savanna Elephant: An elephant can drink around 200 liters of water in a day.
 🐘 African Savanna Elephant: During musth, a fluid called temporin streams from glands between a male elephant's eyes and ears.
@@ -397,7 +429,6 @@
 🐒 Chimpanzee: Male chimpanzees stay in the community they were born in, while females usually move to another one.
 🐒 Chimpanzee: Chimpanzees laugh when they play, making a panting sound.
 🐒 Bonobo: Bonobos share food with strangers more readily than chimpanzees do.
-🐒 Bonobo: A bonobo named Kanzi learned to communicate using a keyboard of symbols.
 🐒 Bonobo: Bonobos eat mostly fruit, along with leaves, seeds, and some small animals.
 🐾 Spotted Hyena: Hyena droppings are often white because of all the calcium from bones.
 🐾 Spotted Hyena: A cub's rank in the clan is inherited from its mother.
@@ -416,7 +447,6 @@
 🐒 Ring-tailed Lemur: Lemurs have a "toothcomb" of narrow lower front teeth that they use to groom fur.
 🐒 Aye-aye: In some parts of Madagascar, aye-ayes are seen as an omen of bad luck, and some are killed on sight.
 🐒 Aye-aye: Aye-ayes have a small extra digit, called a pseudothumb, on each wrist.
-🐾 Fossa: Female fossas go through a temporary stage when they look like males.
 🦊 Fennec Fox: Fennec foxes are nocturnal to avoid the desert heat.
 🦊 Fennec Fox: The fennec fox is the national animal of Algeria.
 🐾 Pangolins: Pangolin babies ride on their mothers' tails.
@@ -430,7 +460,6 @@
 🐈 Caracal: Caracals are mostly nocturnal.
 🐈 Caracal: Caracals have been seen living on the edges of Cape Town in South Africa.
 🐈 Serval: Servals have the largest ears relative to body size of any cat.
-🐺 Ethiopian Wolf: Ethiopian wolves live in packs but usually hunt alone.
 🐺 Ethiopian Wolf: Rabies spread by domestic dogs is a major threat to Ethiopian wolves.
 🐺 Ethiopian Wolf: Ethiopian wolves are the only wolves found in Africa south of the Sahara.
 🦌 Bongo: Bongos' white stripes help them blend into forest light.
@@ -448,7 +477,6 @@
 🐅 Bengal Tiger: Tigers can leap up to about 10 meters horizontally.
 🐅 Amur Tiger: Amur tigers have paler coats with fewer stripes than tigers farther south.
 🐅 Amur Tiger: Amur tigers hunt red deer and wild boar.
-🐅 Amur Tiger: Amur tigers have been seen returning to parts of northeastern China.
 🐅 Sumatran Tiger: Sumatran tigers are the last surviving island tigers; the Javan and Bali tigers are extinct.
 🐆 Snow Leopard: Snow leopards live in 12 countries across Central and South Asia.
 🐘 Asian Elephant: Asian elephants are endangered, with roughly 40,000 to 50,000 left in the wild.
@@ -462,7 +490,6 @@
 🐻 Sloth Bear: Sloth bears have shaggy black coats and a white or cream "V" on their chests.
 🦏 Indian Rhinoceros: Indian rhinos are also called greater one-horned rhinos.
 🐾 Malayan Tapir: Tapirs use their snouts like snorkels when swimming.
-🦇 Indian Flying Fox: Some Indian flying fox colonies have thousands of bats.
 🦌 Saiga Antelope: Saiga antelopes are critically endangered in some areas and recovering in others.
 🦌 Saiga Antelope: Male saigas have amber-colored horns that are prized in traditional medicine, which drives poaching.
 🐃 Yak: Yaks are used to carry loads in the Himalayas.
@@ -491,7 +518,6 @@
 🐻 Brown Bear: The brown bear is the national animal of Finland.
 🐻 Brown Bear: Brown bears have long claws, up to about 10 centimeters, that are good for digging.
 🐃 European Bison: European bison are taller and less shaggy than American bison.
-🦫 Eurasian Beaver: Eurasian beavers now number more than a million.
 🐿️ Alpine Marmot: Alpine marmots eat grasses, herbs, and flowers.
 🐿️ Alpine Marmot: Alpine marmots sunbathe on rocks.
 🦌 Reindeer: Reindeer can run at about 80 kilometers per hour.
@@ -500,52 +526,96 @@
 🐒 Barbary Macaque: Gibraltar's macaques are thought to have been brought there by people.
 🐒 Barbary Macaque: Male Barbary macaques carry infants to make peace with other males.
 🐾 Pine Marten: Pine martens have a creamy yellow patch, called a bib, on their throats.
-🐾 Pine Marten: Pine martens eat small mammals, birds, eggs, and fruit.
 🐾 Pine Marten: Pine martens are mostly nocturnal.
 🦦 Eurasian Otter: Eurasian otter numbers have recovered in Britain since harmful pesticides were banned.
-🐶 Domestic Dog: Dogs were domesticated from wolves at least 15,000 years ago.
-🐶 Domestic Dog: Dogs evolved a special eyebrow muscle that lets them make "puppy dog eyes" at people.
-🐱 Domestic Cat: Cats were first domesticated in the Near East around 10,000 years ago, probably to control mice.
-🐱 Domestic Cat: Cats can rotate their ears about 180 degrees.
-🐄 Cow: Cows spend up to about eight hours a day chewing their cud.
-🐷 Domestic Pig: Pigs are considered among the smartest domestic animals and can learn to play simple video games.
-🐷 Domestic Pig: Pigs roll in mud to cool off because they have very few sweat glands.
-🐑 Sheep: Sheep can recognize the faces of at least 50 other sheep and remember them for years.
-🐑 Sheep: A sheep named Shrek in New Zealand hid in caves for six years and grew a 27-kilogram fleece.
-🐐 Goat: Goats were among the first animals domesticated, about 10,000 years ago.
-🐇 European Rabbit: Rabbits can see nearly 360 degrees around them.
-🐹 Guinea Pig: Happy guinea pigs jump in the air, a behavior called popcorning.
-🦌 White-tailed Deer: White-tailed deer raise their white tails like a flag to warn others of danger.
-🐃 Musk Ox: Musk oxen form a circle with their horns facing out to protect calves from wolves.
-🐃 Musk Ox: Musk oxen lived alongside woolly mammoths during the Ice Age.
-🐾 Wolverine: Wolverines are the largest land-dwelling members of the weasel family.
-🦇 Common Vampire Bat: Vampire bats share blood meals with roost-mates who didn't find food.
-🦇 Common Vampire Bat: Vampire bat saliva contains a compound that stops blood from clotting.
-🐭 Shrews: Some shrews must eat every few hours or they starve.
-🐭 Shrews: Some shrews shrink their skulls and brains in winter to save energy, then regrow them in spring.
-🐔 Chicken: Chickens can recognize over 100 different faces of other chickens.
-🐦 European Starling: Huge flocks of starlings swirl together in amazing shapes called murmurations.
-🦅 Turkey Vulture: Turkey vultures find dead animals by smell, which is rare among birds.
-🐦 Common Ostrich: Ostriches use their wings like rudders to change direction while running.
-🐦 Atlantic Puffin: Puffins can dive about 60 meters deep, using their wings to "fly" underwater.
-🐦 Atlantic Puffin: Puffins have spines on the roof of their mouths that help them hold onto fish.
-🦉 Snowy Owl: Snowy owls are among the heaviest owls in North America.
-🦎 Komodo Dragon: Komodo dragons can run up to about 20 km/h in short bursts.
-🦎 Axolotl: Axolotls come in several colors in captivity, including pink, gold, and black.
-🐜 Ants: There are estimated to be about 20 quadrillion ants on Earth.
-🕷️ Tarantulas: Female tarantulas can live over 30 years.
-🕷️ Tarantulas: Tarantulas can regrow lost legs when they molt.
-🐼 Giant Panda: Giant pandas don't hibernate; they move to lower, warmer areas in winter.
-🐼 Giant Panda: Pandas have black-and-white fur that may help them hide in both snowy and shady forests.
-🐼 Red Panda: Red pandas are crepuscular, most active at dawn and dusk.
-🐨 Koala: Koalas hug trees to cool off on hot days.
-🦁 Lion: Lions can eat up to about 40 kilograms of meat at a time.
-🐅 Bengal Tiger: Tigers can eat over 30 kilograms of meat in one sitting.
-🐺 Gray Wolf: A wolf pack's territory can cover over 1,000 square kilometers.
-🐬 Bottlenose Dolphin: A dolphin's skin replaces its outer layer about every two hours.
-🐙 Giant Pacific Octopus: Octopuses can recognize individual humans.
-🦈 Great White Shark: Great white sharks can sense the tiny electric fields made by other animals' muscles.
-🦛 Hippopotamus: Hippos can open their mouths about 150 degrees wide.
-🐹 Capybara: Capybaras are social and live in groups of about 10 to 20.
-🦥 Brown-throated Sloth: Sloths are about three times faster in water than on land.
-🐿️ Groundhog: Groundhogs are good swimmers and climbers.
+🦬 American Bison: A male American bison can weigh up to about 900 kilograms.
+🦬 American Bison: Tens of millions of bison once roamed North America before hunting nearly wiped them out in the 1800s.
+🦬 American Bison: By the late 1880s, only a few hundred wild bison were left.
+🦬 American Bison: Bison can run at about 55 kilometers per hour.
+🦬 American Bison: Bison calves are reddish-orange at birth and are nicknamed "red dogs."
+🐻 American Black Bear: Black bear cubs are born in winter dens while their mothers hibernate.
+🐻 American Black Bear: Black bears can run at around 50 kilometers per hour.
+🐻 Grizzly Bear: Grizzly bears dig dens on steep slopes for hibernation.
+🐻 Grizzly Bear: Grizzly bears can live over 25 years.
+🦫 North American Beaver: Beaver teeth have hard orange enamel on the front and softer dentine behind, keeping them sharp as they wear.
+🦫 North American Beaver: Beaver fur trading helped drive the European exploration of North America.
+🦫 North American Beaver: Beavers can chew through a small tree in just a few minutes.
+🦫 North American Beaver: Beavers comb their fur with a split claw on their back feet.
+🫎 Moose: Moose can run at about 55 kilometers per hour.
+🫎 Moose: A moose can eat over 30 kilograms of plants a day in summer.
+🦝 Raccoon: Raccoons often "wash" their food, which may actually help them feel it better.
+🦝 Raccoon: Raccoons eat fruit, nuts, insects, frogs, eggs, and garbage.
+🦝 Raccoon: Raccoon babies are called kits.
+🦝 Raccoon: Raccoons can run at about 25 kilometers per hour.
+🦨 Striped Skunk: Skunks can spray around five or six times before running out.
+🦌 Pronghorn: Pronghorns can flare white rump hairs to warn others of danger.
+🐆 Mountain Lion: Mountain lions can't roar, but they purr, hiss, and make screaming calls.
+🐆 Mountain Lion: Mountain lions hunt mainly deer.
+🐈 Bobcat: Bobcats have black ear tufts and a ruff of fur on their cheeks.
+🐈 Canada Lynx: Canada lynx have long black ear tufts.
+🐇 Snowshoe Hare: As snow seasons shorten, some white hares end up standing out against bare ground.
+🐿️ Black-tailed Prairie Dog: Black-footed ferrets depend almost entirely on prairie dogs for food.
+🐿️ Eastern Gray Squirrel: Gray squirrels can rotate their back ankles 180 degrees to run headfirst down trees.
+🐿️ Eastern Chipmunk: Eastern chipmunks make a "chip-chip" alarm call.
+🐿️ Eastern Chipmunk: Eastern chipmunks wake up every few days during winter to eat stored food.
+🐆 Jaguar: The Pantanal in Brazil has one of the highest densities of jaguars.
+🐜 Giant Anteater: Giant anteaters only feed for about a minute at each ant nest so they don't destroy it.
+🐹 Capybara: Capybaras can weigh up to about 65 kilograms.
+🐹 Capybara: Capybaras have slightly webbed feet.
+🐹 Capybara: Capybaras live in groups of about 10 to 20.
+🦙 Llama: Llamas hum to communicate.
+🦙 Llama: Llamas use shared dung piles.
+🦙 Alpaca: Alpacas come in about 22 natural colors.
+🐻 Spectacled Bear: Spectacled bears eat mostly plants, including bromeliads and fruit.
+🐒 Golden Lion Tamarin: Golden lion tamarins eat fruit, insects, and small lizards.
+🐒 Howler Monkeys: Howler monkeys rest for most of the day to save energy.
+🐒 Common Squirrel Monkey: Squirrel monkeys eat fruit and insects.
+🐒 Common Squirrel Monkey: Squirrel monkeys rub urine on their feet to leave scent trails.
+🐾 Kinkajou: Kinkajous are nocturnal.
+🐾 Kinkajou: Kinkajous are important pollinators of some rainforest plants.
+🐆 Ocelot: Ocelots are about twice the size of a house cat.
+🐆 Ocelot: Ocelots live from southern Texas to northern Argentina.
+🐾 South American Tapir: South American tapirs help spread seeds of many rainforest plants.
+🐾 South American Tapir: Tapirs eat fruit, leaves, and water plants.
+🐾 Nine-banded Armadillo: Nine-banded armadillos can't actually roll into a ball.
+🐾 Nine-banded Armadillo: Armadillos jump straight up when startled.
+🐾 Nine-banded Armadillo: Armadillos have poor eyesight but a good sense of smell.
+🦌 White-tailed Deer: White-tailed deer raise their tails to flash a white warning when alarmed.
+🐃 Musk Ox: Musk oxen have the longest hair of any wild North American mammal.
+🐃 Musk Ox: Male musk oxen smell musky during the mating season.
+🐾 Ermine: Ermine fur was used to trim royal robes.
+🐾 Wolverine: Wolverine fur resists frost, so it was used to line parka hoods.
+🦘 Red Kangaroo: Red kangaroos are the largest marsupials alive today.
+🦘 Red Kangaroo: Male red kangaroos can stand about 1.8 meters tall.
+🦘 Red Kangaroo: Red kangaroos can reach speeds of about 55 kilometers per hour.
+🦘 Red Kangaroo: Red kangaroos can leap about 8 meters in one bound.
+🦘 Red Kangaroo: Female kangaroos can pause the development of an embryo until conditions improve.
+🦘 Red Kangaroo: A baby kangaroo is called a joey.
+🦘 Red Kangaroo: Kangaroos lick their forearms to cool off.
+🐾 Common Wombat: Wombats can run at about 40 kilometers per hour.
+🐾 Common Wombat: Wombat burrows can be over 30 meters long.
+😈 Tasmanian Devil: A contagious facial cancer has killed most Tasmanian devils since the 1990s.
+😈 Tasmanian Devil: Tasmanian devils screech and growl loudly when feeding together.
+🐿️ Sugar Glider: Sugar gliders have a thin membrane of skin called a patagium.
+🐇 Greater Bilby: Bilbies don't need to drink water.
+🐜 Numbat: Numbats are endangered and live mainly in Western Australia.
+🐶 Domestic Dog: Some dogs can learn the names of hundreds of objects.
+🐶 Domestic Dog: The Greyhound can reach about 70 kilometers per hour.
+🐱 Domestic Cat: Cats spend about 70 percent of their lives sleeping.
+🐱 Domestic Cat: A cat's nose print is unique.
+🐱 Domestic Cat: Cats walk on their toes.
+🐴 Horse: A horse's age can be estimated by looking at its teeth.
+🐴 Horse: Horses have nearly 360-degree vision, with blind spots directly in front and behind.
+🐴 Horse: Horses were domesticated on the steppes about 5,500 years ago.
+🐴 Horse: Przewalski's horse is the only truly wild horse species still alive.
+🐴 Horse: A horse's hooves are made of keratin and grow continuously.
+🫏 Donkey: A mule is the offspring of a male donkey and a female horse.
+🐄 Cow: A dairy cow can produce over 25 liters of milk a day.
+🐄 Cow: Cows have nearly 360-degree vision.
+🐑 Sheep: Sheep were among the first domesticated animals, around 10,000 years ago.
+🐑 Sheep: A single sheep's fleece can weigh about 4 to 5 kilograms.
+🐐 Goat: Goats can have accents; their bleats change depending on their social group.
+🐐 Goat: Goats are curious and will taste almost anything, but they are picky eaters.
+🐇 European Rabbit: European rabbits are the ancestors of all domestic rabbits.
+🐇 European Rabbit: Rabbits eat some of their own droppings to digest food twice.
+🐹 Golden Hamster: Golden hamsters live alone and fight if housed together.

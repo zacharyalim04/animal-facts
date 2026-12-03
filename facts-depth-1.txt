@@ -17,7 +17,6 @@
 🦩 American Flamingo: Flamingos eat with their heads upside down, filtering food from the water.
 🦩 American Flamingo: Flamingo chicks are born gray or white and take a few years to turn pink.
 🦩 American Flamingo: A group of flamingos is called a flamboyance.
-🐦 Ruby-throated Hummingbird: Hummingbirds are the only birds that can fly backward.
 🐦 Atlantic Puffin: Atlantic puffins can carry a dozen or more small fish in their beaks at once.
 🐦 Atlantic Puffin: Puffins' bright beaks fade to a duller color in winter.
 🐦 Atlantic Puffin: Puffins are nicknamed "sea parrots" and "clowns of the sea."
@@ -115,7 +114,6 @@
 🦏 Black Rhinoceros: Oxpecker birds often ride on rhinos, eating ticks and calling out alarms when danger approaches.
 🦍 Western Lowland Gorilla: Gorillas build a fresh sleeping nest out of leaves and branches nearly every night.
 🦍 Mountain Gorilla: Mountain gorillas live in cloud forests on the slopes of volcanoes in Rwanda, Uganda, and the DR Congo.
-🦍 Mountain Gorilla: Mountain gorillas have thicker, longer fur than other gorillas to stay warm in the cold mountains.
 🐒 Chimpanzee: Chimpanzees make and use tools, like stripping twigs to fish for termites.
 🐒 Chimpanzee: Jane Goodall's research at Gombe in Tanzania first showed the world that chimps make tools.
 🐒 Chimpanzee: Some chimpanzee groups crack nuts open using stones as hammers and anvils.
@@ -138,7 +136,6 @@
 🐅 Bengal Tiger: No two tigers have the same stripes, and the stripes are on their skin too, not just their fur.
 🐅 Bengal Tiger: Unlike most cats, tigers enjoy water and are excellent swimmers.
 🐅 Bengal Tiger: Tigers have white spots on the backs of their ears that may help cubs follow their mothers.
-🐅 Bengal Tiger: Tigers are mostly solitary and hunt alone, usually at dawn or dusk.
 🐆 Snow Leopard: Snow leopards use their thick, long tails like a scarf, wrapping them around their faces to stay warm.
 🐆 Snow Leopard: Snow leopards cannot roar.
 🐆 Snow Leopard: Snow leopards have wide, fur-covered paws that work like natural snowshoes.
@@ -236,7 +233,6 @@
 🐬 Orca: Orcas live in family groups called pods, often led by older females.
 🐬 Bottlenose Dolphin: Bottlenose dolphins have signature whistles that work like names.
 🐬 Bottlenose Dolphin: Dolphins sleep with one half of their brain at a time, so they can keep breathing.
-🦄 Narwhal: A narwhal's "horn" is actually a long tooth that grows through its upper lip.
 🦄 Narwhal: A narwhal's tusk has millions of nerve endings and may sense changes in the water.
 🦄 Narwhal: Narwhals are often called the "unicorns of the sea."
 🦄 Narwhal: Narwhals don't have dorsal fins, which may help them swim under sea ice.
@@ -291,6 +287,67 @@
 🐸 Red-eyed Tree Frog: Red-eyed tree frogs flash their red eyes to startle predators.
 🐸 Red-eyed Tree Frog: Red-eyed tree frog eggs can hatch early if they sense vibrations from a snake attacking.
 🐸 Red-eyed Tree Frog: Red-eyed tree frogs sleep during the day with their bright colors tucked away.
+🐶 Domestic Dog: A dog's nose print is unique, like a human fingerprint.
+🐶 Domestic Dog: Dogs sweat mainly through the pads of their paws.
+🐶 Domestic Dog: Puppies are born deaf and blind; their eyes open at about two weeks old.
+🐶 Domestic Dog: The Basenji, an ancient dog breed from Central Africa, yodels instead of barking.
+🐱 Domestic Cat: Ancient Egyptians honored cats, and some were mummified.
+🐱 Domestic Cat: Adult cats meow mostly to communicate with people, not with other cats.
+🐱 Domestic Cat: A cat's whiskers are about as wide as its body, helping it judge tight spaces.
+🐱 Domestic Cat: Cats can't taste sweetness.
+🐱 Domestic Cat: A group of kittens is called a kindle.
+🐱 Domestic Cat: Cats spend up to about half of their waking hours grooming.
+🐴 Horse: Horses can sleep standing up thanks to a "stay apparatus" that locks their legs.
+🐴 Horse: Horses have the largest eyes of any land mammal.
+🐴 Horse: Horses can't breathe through their mouths.
+🐴 Horse: Przewalski's horse from Mongolia is the last truly wild horse breed, and it was saved from extinction in the wild.
+🐄 Cow: Cows have one stomach with four compartments.
+🐄 Cow: Cows have best friends and get stressed when separated from them, according to research.
+🐄 Cow: Cows can sleep standing up but only dream when lying down.
+🐷 Domestic Pig: China raises about half of the world's pigs.
+🐑 Sheep: New Zealand has about five sheep for every person.
+🐐 Goat: Goats have rectangular pupils that give them a wide view to spot predators.
+🐐 Goat: In Morocco, goats climb argan trees to eat the fruit.
+🐐 Goat: Goats have regional "accents" in their bleats.
+🐇 European Rabbit: A rabbit's teeth never stop growing.
+🐇 European Rabbit: Happy rabbits jump and twist in the air, a move called a binky.
+🐇 European Rabbit: European rabbits originally came from Spain and Portugal.
+🐹 Guinea Pig: Guinea pigs were domesticated in the Andes thousands of years ago.
+🐹 Guinea Pig: Guinea pigs, like humans, can't make their own vitamin C.
+🐔 Chicken: Chickens are descended from the red junglefowl of Southeast Asia.
+🐔 Chicken: There are more chickens on Earth than any other bird, with tens of billions alive at once.
+🐔 Chicken: Mother hens "talk" to their chicks while they're still inside the egg.
+🐦 Common Ostrich: Ostriches don't need to drink often; they get much of their water from plants.
+🐦 Common Ostrich: A single kick from an ostrich is strong enough to hurt a lion.
+🦅 Bald Eagle: Bald eagles can see about four to eight times farther than humans.
+🦅 Bald Eagle: Bald eagle pairs often return to the same nest year after year, adding more sticks each time.
+🐧 Emperor Penguin: Emperor penguins can't fly, but they can launch themselves out of the water onto the ice.
+🦎 Komodo Dragon: Komodo dragons use their forked tongues to "smell" food several kilometers away.
+🐢 Green Sea Turtle: Green sea turtles can sleep underwater for several hours.
+🦎 Axolotl: Wild axolotls are usually dark brown or greenish with gold speckles.
+🐜 Ants: Ants leave scent trails to guide their nestmates to food.
+🐜 Ants: Some ants farm aphids, protecting them in exchange for sweet honeydew.
+🐝 Western Honeybee: Honeybees have five eyes: two big ones and three small ones on top of their heads.
+🐝 Western Honeybee: Honey never really spoils if it's stored properly.
+🦋 Monarch Butterfly: Monarchs use the sun as a compass to find their way to Mexico.
+🐼 Giant Panda: Giant pandas make goat-like bleats and other sounds to communicate.
+🐨 Koala: Koala joeys stay in their mother's pouch for about six months.
+🦘 Red Kangaroo: Kangaroos can't move their back legs independently on land, so they hop.
+🦆 Platypus: Platypuses store food in their cheek pouches while diving and eat it at the surface.
+🦁 Lion: A lion's tail ends in a dark tuft of hair.
+🐆 Cheetah: Cheetahs take as many as three breaths per second while sprinting.
+🦦 Sea Otter: Sea otter pups can't swim at first; they float like corks on their mother's belly.
+🐬 Bottlenose Dolphin: Dolphins can recognize themselves in mirrors.
+🐬 Orca: Some orca populations eat only fish, while others hunt seals and whales.
+🐬 Orca: Orca calves are born with orange-tinted patches that turn white later.
+🐋 Humpback Whale: Humpback whales sometimes protect other animals, like seals, from orcas.
+🐻‍❄️ Polar Bear: Polar bears can go months without eating when sea ice melts in summer.
+🦒 Giraffe: A giraffe's blood pressure is about twice as high as a human's, to push blood up its long neck.
+🦒 Giraffe: Giraffes hum to each other at night.
+🐘 African Savanna Elephant: Elephants can smell water from several kilometers away.
+🐙 Giant Pacific Octopus: Octopuses have been seen using coconut shells and rocks to build dens.
+🐾 Meerkat: Meerkat babysitters stay behind to watch the pups while the rest of the group forages.
+🦝 Raccoon: Urban raccoons have been found to be better at problem solving than rural ones.
 🐘 African Savanna Elephant: Both male and female African savanna elephants grow tusks.
 🐘 African Savanna Elephant: An elephant's trunk is a fusion of its nose and upper lip.
 🐘 African Savanna Elephant: Elephants spray dust and mud over their backs as a sunscreen and insect repellent.
@@ -487,65 +544,78 @@
 🦌 Reindeer: Reindeer eat lichen, which they find by digging through snow.
 🦌 Reindeer: A reindeer's nose warms cold air before it reaches the lungs.
 🦌 Reindeer: Reindeer have hollow hairs that trap air for insulation.
-🐶 Domestic Dog: A dog's nose print is unique, like a human fingerprint.
-🐶 Domestic Dog: Dogs sweat mainly through the pads of their paws.
-🐶 Domestic Dog: Puppies are born deaf and blind; their eyes open at about two weeks old.
-🐶 Domestic Dog: The Basenji, an ancient dog breed from Central Africa, yodels instead of barking.
-🐱 Domestic Cat: Ancient Egyptians honored cats, and some were mummified.
-🐱 Domestic Cat: Adult cats meow mostly to communicate with people, not with other cats.
-🐱 Domestic Cat: A cat's whiskers are about as wide as its body, helping it judge tight spaces.
-🐱 Domestic Cat: Cats can't taste sweetness.
-🐱 Domestic Cat: A group of kittens is called a kindle.
-🐱 Domestic Cat: Cats spend up to about half of their waking hours grooming.
-🐴 Horse: Horses can sleep standing up thanks to a "stay apparatus" that locks their legs.
-🐴 Horse: Horses have the largest eyes of any land mammal.
-🐴 Horse: Horses can't breathe through their mouths.
-🐴 Horse: Przewalski's horse from Mongolia is the last truly wild horse breed, and it was saved from extinction in the wild.
-🐄 Cow: Cows have one stomach with four compartments.
-🐄 Cow: Cows have best friends and get stressed when separated from them, according to research.
-🐄 Cow: Cows can sleep standing up but only dream when lying down.
-🐷 Domestic Pig: China raises about half of the world's pigs.
-🐑 Sheep: New Zealand has about five sheep for every person.
-🐐 Goat: Goats have rectangular pupils that give them a wide view to spot predators.
-🐐 Goat: In Morocco, goats climb argan trees to eat the fruit.
-🐐 Goat: Goats have regional "accents" in their bleats.
-🐇 European Rabbit: A rabbit's teeth never stop growing.
-🐇 European Rabbit: Happy rabbits jump and twist in the air, a move called a binky.
-🐇 European Rabbit: European rabbits originally came from Spain and Portugal.
-🐹 Guinea Pig: Guinea pigs were domesticated in the Andes thousands of years ago.
-🐹 Guinea Pig: Guinea pigs, like humans, can't make their own vitamin C.
-🐔 Chicken: Chickens are descended from the red junglefowl of Southeast Asia.
-🐔 Chicken: There are more chickens on Earth than any other bird, with tens of billions alive at once.
-🐔 Chicken: Mother hens "talk" to their chicks while they're still inside the egg.
-🐦 Common Ostrich: Ostriches don't need to drink often; they get much of their water from plants.
-🐦 Common Ostrich: A single kick from an ostrich is strong enough to hurt a lion.
-🦅 Bald Eagle: Bald eagles can see about four to eight times farther than humans.
-🦅 Bald Eagle: Bald eagle pairs often return to the same nest year after year, adding more sticks each time.
-🐧 Emperor Penguin: Emperor penguins can't fly, but they can launch themselves out of the water onto the ice.
-🐧 Emperor Penguin: Emperor penguin chicks are covered in fluffy gray down and stand on their parents' feet to keep warm.
-🦎 Komodo Dragon: Komodo dragons use their forked tongues to "smell" food several kilometers away.
-🐢 Green Sea Turtle: Green sea turtles can sleep underwater for several hours.
-🦎 Axolotl: Wild axolotls are usually dark brown or greenish with gold speckles.
-🐜 Ants: Ants leave scent trails to guide their nestmates to food.
-🐜 Ants: Some ants farm aphids, protecting them in exchange for sweet honeydew.
-🐝 Western Honeybee: Honeybees have five eyes: two big ones and three small ones on top of their heads.
-🐝 Western Honeybee: Honey never really spoils if it's stored properly.
-🦋 Monarch Butterfly: Monarchs use the sun as a compass to find their way to Mexico.
-🐼 Giant Panda: Giant pandas make goat-like bleats and other sounds to communicate.
-🐨 Koala: Koala joeys stay in their mother's pouch for about six months.
-🦘 Red Kangaroo: Kangaroos can't move their back legs independently on land, so they hop.
-🦆 Platypus: Platypuses store food in their cheek pouches while diving and eat it at the surface.
-🦁 Lion: A lion's tail ends in a dark tuft of hair.
-🐆 Cheetah: Cheetahs take as many as three breaths per second while sprinting.
-🦦 Sea Otter: Sea otter pups can't swim at first; they float like corks on their mother's belly.
-🐬 Bottlenose Dolphin: Dolphins can recognize themselves in mirrors.
-🐬 Orca: Some orca populations eat only fish, while others hunt seals and whales.
-🐬 Orca: Orca calves are born with orange-tinted patches that turn white later.
-🐋 Humpback Whale: Humpback whales sometimes protect other animals, like seals, from orcas.
-🐻‍❄️ Polar Bear: Polar bears can go months without eating when sea ice melts in summer.
-🦒 Giraffe: A giraffe's blood pressure is about twice as high as a human's, to push blood up its long neck.
-🦒 Giraffe: Giraffes hum to each other at night.
-🐘 African Savanna Elephant: Elephants can smell water from several kilometers away.
-🐙 Giant Pacific Octopus: Octopuses have been seen using coconut shells and rocks to build dens.
-🐾 Meerkat: Meerkat babysitters stay behind to watch the pups while the rest of the group forages.
-🦝 Raccoon: Urban raccoons have been found to be better at problem solving than rural ones.
+🦬 American Bison: Bison use their huge heads to sweep away snow to reach grass in winter.
+🦬 American Bison: Bison grazing helps keep prairie plants diverse.
+🐻 American Black Bear: American black bears are the most common bears in North America.
+🐻 American Black Bear: Black bears eat mostly plants, nuts, berries, and insects.
+🐻 American Black Bear: Black bears' sense of smell is several times better than a bloodhound's.
+🐻 Grizzly Bear: Grizzly bears get their name from the "grizzled" silver tips on their fur.
+🐻 Grizzly Bear: Grizzly bears gain weight fast before winter, a phase called hyperphagia.
+🐻 Grizzly Bear: Grizzlies live in Alaska, western Canada, and parts of Montana, Wyoming, Idaho, and Washington.
+🐻 Grizzly Bear: The California state flag shows a grizzly bear, even though grizzlies are extinct in California.
+🦫 North American Beaver: Beaver lodges have underwater entrances that keep predators out.
+🦫 North American Beaver: Beavers store branches underwater near their lodge to eat in winter.
+🦫 North American Beaver: Beavers have a second set of lips behind their front teeth so they can gnaw underwater without swallowing water.
+🫎 Moose: Moose can close their nostrils when they put their heads underwater.
+🫎 Moose: Moose calves can outrun a person when they are only a few days old.
+🫎 Moose: The flap of skin hanging from a moose's throat is called a bell or dewlap.
+🫎 Moose: Winter ticks can infest moose in the tens of thousands, weakening or killing them.
+🫎 Moose: Moose can swim for kilometers without stopping.
+🦝 Raccoon: Raccoons are found in cities across North America and have been introduced to Europe and Japan.
+🦝 Raccoon: A group of raccoons is called a gaze.
+🐿️ Eastern Gray Squirrel: Gray squirrels were introduced to Britain, Ireland, Italy, and South Africa.
+🐿️ Eastern Gray Squirrel: Gray squirrels use their tails for balance, as a parachute, and as an umbrella.
+🐿️ Eastern Gray Squirrel: Some gray squirrels are completely black.
+🐆 Jaguar: Jaguars are excellent swimmers and often live near rivers and swamps.
+🐆 Jaguar: Jaguars sometimes wander into Arizona and New Mexico from Mexico.
+🐆 Jaguar: Jaguars were sacred to the Maya and Aztecs.
+🐆 Jaguar: The name jaguar may come from a Tupi-Guarani word meaning "one who kills with one leap."
+🦥 Brown-throated Sloth: Sloths move so slowly that algae grow in their fur, giving them a greenish color.
+🦥 Brown-throated Sloth: Moths live in sloth fur and lay their eggs in sloth droppings.
+🦥 Brown-throated Sloth: Sloths have long, curved claws that let them hang from branches without effort.
+🦥 Brown-throated Sloth: Sloths have a body temperature that changes with the weather.
+🦥 Brown-throated Sloth: Brown-throated sloths have three toes on their front feet.
+🦥 Brown-throated Sloth: Sloths can fall from trees without getting hurt.
+🐹 Capybara: Birds often sit on capybaras to eat ticks and insects.
+🐹 Capybara: Capybaras communicate with barks, whistles, purrs, and clicks.
+🐹 Capybara: Capybaras' eyes, ears, and nostrils are high on their heads, like hippos'.
+🦙 Llama: Llamas are related to camels.
+🦙 Llama: Llamas can carry about a quarter to a third of their body weight.
+🦙 Llama: Llamas have padded feet that are gentle on mountain trails.
+🦙 Llama: The llama is descended from the wild guanaco.
+🦙 Alpaca: Alpacas are smaller than llamas and have shorter ears.
+🦙 Alpaca: Alpacas were bred mainly for their soft fleece.
+🦙 Alpaca: Alpacas are descended from the wild vicuña.
+🦙 Alpaca: Alpacas have no upper front teeth, just a hard dental pad.
+🦘 Red Kangaroo: Male kangaroos box each other, kicking and wrestling.
+🐨 Koala: Koalas eat almost nothing but eucalyptus leaves.
+🐨 Koala: Koalas get most of their water from the leaves they eat.
+🐨 Koala: Koalas have fingerprints that look almost exactly like human fingerprints.
+🐨 Koala: A koala's pouch opens toward its back legs.
+🐨 Koala: Koalas are listed as endangered in Queensland, New South Wales, and the Australian Capital Territory.
+🦆 Platypus: Platypuses find prey by sensing electrical signals with their bills.
+🦆 Platypus: Platypuses close their eyes, ears, and nostrils when they dive.
+🦆 Platypus: Platypuses have no stomach; their gullet connects directly to the intestine.
+🦆 Platypus: Platypuses store fat in their tails.
+🦆 Platypus: Platypuses have no teeth as adults and grind food with pads.
+🐾 Common Wombat: Wombats produce cube-shaped droppings.
+🐾 Common Wombat: Wombats have a hard plate on their rumps that they use to block burrow entrances.
+🐾 Common Wombat: Wombats' teeth keep growing throughout their lives.
+😈 Tasmanian Devil: Tasmanian devils store fat in their tails.
+🐶 Domestic Dog: Dogs can understand pointing gestures from humans.
+🐶 Domestic Dog: A dog's sense of smell is tens of thousands of times more sensitive than a human's.
+🐶 Domestic Dog: Dogs can be trained to sniff out cancer, diabetes changes, and other illnesses.
+🐶 Domestic Dog: Dogs see in shades of blue and yellow.
+🐶 Domestic Dog: Dogs yawn contagiously, especially when their owners yawn.
+🐱 Domestic Cat: Cats have a third eyelid called a nictitating membrane.
+🐱 Domestic Cat: A group of cats is called a clowder.
+🐱 Domestic Cat: Cats righting themselves in a fall is called the righting reflex.
+🐄 Cow: Cows can recognize faces of other cows and people.
+🐷 Domestic Pig: Pigs have an excellent sense of smell and are used to find truffles.
+🐷 Domestic Pig: Domestic pigs descend from the wild boar.
+🐷 Domestic Pig: Mother pigs "sing" to their piglets while nursing.
+🐑 Sheep: Sheep have rectangular pupils that give them a wide field of view.
+🐐 Goat: Goats have rectangular pupils.
+🐇 European Rabbit: Wild European rabbits live in burrow systems called warrens.
+🐹 Guinea Pig: Guinea pigs are neither pigs nor from Guinea; they come from the Andes of South America.
+🐹 Guinea Pig: Guinea pigs' teeth never stop growing.

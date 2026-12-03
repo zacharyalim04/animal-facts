@@ -1,15 +1,14 @@
 🐧 King Penguin: King penguin colonies can number in the hundreds of thousands.
 🐧 Adélie Penguin: Male Adélie penguins give pebbles to females to help build nests, and sometimes steal pebbles from neighbors.
-🐧 Little Penguin: Every evening on Phillip Island, Australia, crowds watch little penguins waddle ashore in a "penguin parade."
 🐧 African Penguin: African penguins have pink patches above their eyes that help them stay cool.
 🐧 African Penguin: Each African penguin has a unique pattern of black spots on its chest.
 🐧 African Penguin: At Boulders Beach in South Africa, African penguins nest right next to a popular swimming beach.
 🦅 Golden Eagle: In Mongolia and Kazakhstan, some people train golden eagles to hunt foxes.
-🦅 Golden Eagle: The golden eagle is the national bird of Mexico.
 🦅 Harpy Eagle: Harpy eagles snatch sloths and monkeys from rainforest trees.
 🦅 Philippine Eagle: The Philippine eagle is one of the largest and most powerful eagles in the world.
 🦉 Great Horned Owl: Great horned owls can grip with a force strong enough to sever a prey animal's spine.
 🦉 Great Horned Owl: The "horns" on a great horned owl are just tufts of feathers called plumicorns.
+🦉 Great Horned Owl: Great horned owls are one of the few animals that regularly eat skunks.
 🦉 Burrowing Owl: Burrowing owls live underground in burrows dug by prairie dogs or tortoises.
 🐦 Emu: Male emus sit on the eggs for about eight weeks, barely eating or drinking.
 🐦 Southern Cassowary: Male cassowaries raise the chicks alone.
@@ -19,6 +18,7 @@
 🥝 Kiwi: Kiwi feathers look and feel more like hair than typical feathers.
 🦜 Kākāpō: The kākāpō is the world's heaviest parrot and cannot fly.
 🦜 Kākāpō: Every kākāpō alive has a name and is tracked by conservationists.
+🦜 Kākāpō: Male kākāpō make deep "booming" calls that can travel several kilometers.
 🦜 Kea: The kea is the world's only alpine parrot, living in New Zealand's mountains.
 🦜 Kea: Keas are famously curious and mischievous, often pulling rubber off cars.
 🦜 Scarlet Macaw: Macaws gather at clay licks along rivers in Peru to eat clay, which may supply them with sodium.
@@ -33,7 +33,6 @@
 🐦 Superb Lyrebird: Lyrebirds can imitate almost any sound, including other birds, chainsaws, and camera shutters.
 🐦 Superb Lyrebird: A male lyrebird's tail feathers can form the shape of a lyre, an ancient harp.
 🐦 Greater Bird-of-Paradise: Male birds-of-paradise perform elaborate dances to show off their feathers.
-🐦 Greater Bird-of-Paradise: The superb bird-of-paradise turns into a black oval with a blue "smiley face" during its display.
 🐦 Bee Hummingbird: Bee hummingbird eggs are about the size of a coffee bean.
 🐦 Wandering Albatross: Albatrosses can glide for hours without flapping their wings.
 🐦 Wandering Albatross: Some albatrosses fly around the entire Southern Ocean in a few weeks.
@@ -43,22 +42,20 @@
 🐦‍⬛ American Crow: Crows sometimes gather around a dead crow, which may help them learn about danger.
 🐦‍⬛ American Crow: American crows have been seen using tools and dropping nuts onto roads.
 🐦 Australian Magpie: Australian magpies swoop at people who come near their nests in spring.
+🐦 Australian Magpie: Australian magpies have one of the most complex songs of any bird.
 🐦 Australian Magpie: Australian magpies have been seen helping each other remove tracking devices.
-🐦 Northern Cardinal: The northern cardinal is the state bird of seven U.S. states, more than any other bird.
 🐦 Northern Cardinal: Female cardinals sing too, often from the nest.
-🐦 Northern Cardinal: Male cardinals feed females beak-to-beak during courtship.
 🐦 Blue Jay: Blue jays aren't actually blue; their feathers scatter light to look blue.
 🐦 Blue Jay: Blue jays help spread oak trees by burying acorns.
 🐦 European Robin: The European robin was voted the United Kingdom's national bird.
 🐦 Common Kingfisher: The design of Japan's bullet train nose was inspired by the beak of a kingfisher.
 🐦 Common Kingfisher: Kingfishers dive into water at high speed to catch fish.
-🐦 Common Kingfisher: Kingfishers beat fish against a branch before swallowing them headfirst.
 🐦 Shoebill: Shoebills have huge, shoe-shaped bills that can catch lungfish and even baby crocodiles.
-🐦 Shoebill: Shoebills can stand completely still for long periods while waiting for prey.
 🐦 Shoebill: Shoebills make a loud clattering sound by clapping their bills.
 🐦 Secretary Bird: A secretary bird's kick can strike with a force of about five times its own body weight.
 🐦 Secretary Bird: The secretary bird appears on the coats of arms of Sudan and South Africa.
 🐦 Hornbills: Female hornbills seal themselves inside tree holes with mud while nesting, and the male passes food through a slit.
+🐦 Hornbills: The casque on top of a hornbill's bill is often hollow and may amplify its calls.
 🐦 Hornbills: The helmeted hornbill's casque is solid and has been called "red ivory."
 🐦 Resplendent Quetzal: The quetzal is Guatemala's national bird, and its currency is named the quetzal.
 🐦 Resplendent Quetzal: Male quetzals have tail feathers up to about a meter long.
@@ -74,28 +71,24 @@
 🐦 Woodpeckers: Woodpeckers have stiff tail feathers that work like a prop while they cling to trees.
 🐦 Black-capped Chickadee: Chickadees hide thousands of seeds and remember where they put them.
 🐦 Black-capped Chickadee: Chickadees grow new brain cells each fall to help remember their hidden food.
-🐦 Blue-footed Booby: Male blue-footed boobies show off their bright blue feet in a strutting courtship dance.
 🐦 Blue-footed Booby: Bluer feet signal a healthier booby.
 🐦 Common Loon: Loon chicks often ride on their parents' backs.
-🐦 Greater Roadrunner: Roadrunners are fast enough to catch and eat rattlesnakes.
 🦋 Blue Morpho Butterfly: Blue morpho wings aren't actually blue; tiny scales reflect light to create the color.
 🦋 Blue Morpho Butterfly: Blue morphos drink juice from rotting fruit instead of nectar.
 🦋 Atlas Moth: The tips of an atlas moth's wings look like snake heads to scare predators.
 🦋 Hawk Moths: Hummingbird hawk moths hover at flowers just like tiny hummingbirds.
-🦋 Hawk Moths: The death's-head hawk moth can squeak by forcing air through its mouth.
 🐜 Leafcutter Ants: Leafcutter ants don't eat the leaves they cut; they use them to grow fungus, which they eat.
 🐜 Leafcutter Ants: Leafcutter ants were farming fungus millions of years before humans started agriculture.
 🐜 Leafcutter Ants: A leafcutter colony can have millions of ants.
-🐜 Leafcutter Ants: Leafcutter ants can carry leaf pieces many times their own body weight.
 🪲 Dung Beetles: Dung beetles can navigate using the Milky Way at night.
 🪲 Dung Beetles: Ancient Egyptians honored dung beetles, called scarabs, as symbols of the sun god.
 🦗 Stick Insects: Stick insects sway back and forth to look like twigs moving in the breeze.
+🦗 Crickets: Crickets "hear" with ears on their front legs.
 🦗 Crickets: In China and Japan, crickets have been kept as singing pets for centuries.
 🐜 Termites: Termite mounds have air channels that work like natural air conditioning.
 🐻 Tardigrades: Tardigrades can dry out into a "tun" and come back to life decades later when wet.
 🐻 Tardigrades: Tardigrades are about half a millimeter long and live in moss all over the world.
 🕷️ Goliath Birdeater: Despite its name, the Goliath birdeater rarely eats birds.
-🕷️ Jumping Spiders: Jumping spiders can leap many times their body length.
 🕷️ Jumping Spiders: Jumping spiders have excellent eyesight and can see in color.
 🕷️ Sydney Funnel-web Spider: The Sydney funnel-web is one of the most venomous spiders in the world.
 🕷️ Sydney Funnel-web Spider: The Australian Reptile Park milks funnel-web spiders to make antivenom.
@@ -118,7 +111,6 @@
 🐟 West Indian Ocean Coelacanth: Coelacanths have fleshy, limb-like fins that move in an alternating pattern like walking.
 🐟 Mudskippers: Mudskippers are fish that spend most of their time out of water.
 🐟 Mudskippers: Mudskippers breathe through their skin and the lining of their mouths when on land.
-🐠 Parrotfish: Some parrotfish wrap themselves in a mucus "sleeping bag" at night.
 🦑 Common Cuttlefish: Cuttlefish have W-shaped pupils.
 🦑 Common Cuttlefish: Cuttlefish can pass a version of the "marshmallow test," waiting for a better snack.
 🦑 Common Cuttlefish: Cuttlefish can create moving, flashing patterns on their skin to hypnotize prey.
@@ -128,13 +120,13 @@
 🦛 Pygmy Hippopotamus: Pygmy hippos live mostly alone in the swampy forests of West Africa.
 🦛 Pygmy Hippopotamus: Unlike common hippos, pygmy hippos spend more of their time on land in the forest.
 🦛 Pygmy Hippopotamus: Pygmy hippos are shy and nocturnal, so they are very rarely seen in the wild.
-🦓 Grevy's Zebra: Grevy's zebra is the largest wild member of the horse family.
 🦓 Grevy's Zebra: Grevy's zebras have big, rounded ears that look a bit like a mule's.
 🦓 Grevy's Zebra: Grevy's zebra is endangered, with most of the population living in northern Kenya.
 🐒 Bonobo: Bonobos live only in the Democratic Republic of the Congo, south of the Congo River.
 🐒 Bonobo: Bonobo groups are usually led by females.
 🐒 Bonobo: Bonobos are known for being more peaceful than chimpanzees, often resolving tension through social bonding.
 🐾 Spotted Hyena: Spotted hyenas are skilled hunters that catch most of their own food rather than just scavenging.
+🐾 Spotted Hyena: Hyena clans are ruled by females, which are larger than the males.
 🐾 Spotted Hyena: A spotted hyena's "laugh" is actually a call that can signal excitement or frustration.
 🐾 Spotted Hyena: Hyenas have extremely strong jaws that can crunch through bones.
 🐾 Spotted Hyena: Despite looking like dogs, hyenas are more closely related to cats and mongooses.
@@ -143,14 +135,12 @@
 🐕 African Wild Dog: Wild dog packs share their food and care for sick or injured members.
 🦓 Okapi: The okapi is a national symbol of the Democratic Republic of the Congo.
 🐾 Aardvark: An aardvark can eat tens of thousands of ants and termites in a single night.
-🐾 Aardvark: Aardvarks can dig a burrow incredibly fast using their strong, spade-like claws.
 🐾 Aardvark: Abandoned aardvark burrows become homes for many other animals, including warthogs and porcupines.
 🐗 Warthog: Warthogs kneel on their padded front knees while grazing on short grass.
 🐗 Warthog: The "warts" on a warthog's face are thick pads that protect it during fights.
 🐗 Warthog: Warthogs often back into burrows tail-first so they can face out with their tusks.
-🐒 Aye-aye: The aye-aye taps on tree bark with a long, thin middle finger to find hollow spots where grubs live.
 🐾 Fossa: Fossas have ankles that can rotate, letting them climb down trees headfirst.
-🦌 Gerenuk: Gerenuks stand on their hind legs to reach leaves high up in bushes.
+🐾 Fossa: Though it looks like a small cougar, the fossa is related to mongooses.
 🦌 Gerenuk: The name gerenuk comes from a Somali word meaning "giraffe-necked."
 🦌 Gerenuk: Gerenuks can get most of the water they need from the plants they eat.
 🐃 Blue Wildebeest: Over a million wildebeest travel in a giant loop each year during the Great Migration in Tanzania and Kenya.
@@ -161,10 +151,13 @@
 🐭 Naked Mole-rat: Naked mole-rats feel very little pain from acid and certain chemicals.
 🦊 Fennec Fox: Fennec foxes are the smallest foxes in the world.
 🦊 Fennec Fox: A fennec fox's huge ears help release body heat and listen for insects underground.
+🦊 Fennec Fox: Fennec foxes can go a long time without drinking, getting water from their food.
+🐾 Pangolins: A pangolin's tongue can be longer than its body and is anchored near its pelvis.
 🐾 Pangolins: Pangolins have no teeth; they swallow small stones to help grind food in their stomachs.
 🐃 Cape Buffalo: Cape buffalo herds will band together to defend members against lions.
 🐃 Cape Buffalo: The thick shield of horn on a male buffalo's forehead is called a boss.
 🐃 Cape Buffalo: Cape buffalo herds can include hundreds of animals.
+🦊 Bat-eared Fox: Bat-eared foxes mostly eat termites and other insects, which they find by listening.
 🐈 Caracal: The long black tufts on a caracal's ears may help with communication.
 🐈 Caracal: The name caracal comes from a Turkish word meaning "black ear."
 🐈 Serval: Servals are among the most successful hunters of all cats, catching prey on about half their attempts.
@@ -185,37 +178,33 @@
 🐅 Amur Tiger: Amur tigers have thicker fur and a layer of fat to survive temperatures far below freezing.
 🐅 Sumatran Tiger: Sumatran tigers live only on the Indonesian island of Sumatra.
 🦧 Sumatran Orangutan: Sumatran orangutans spend even more time high in the trees than Bornean orangutans.
+🦧 Sumatran Orangutan: Sumatran orangutans use sticks as tools to get seeds out of tough fruit.
 🐒 Japanese Macaque: Some snow monkeys in Japan's Jigokudani area soak in hot springs to stay warm in winter.
 🐒 Japanese Macaque: Japanese macaques have been seen rolling snowballs, apparently just for play.
-🐒 Slow Lorises: Slow lorises can hold onto branches for hours thanks to a special network of blood vessels in their limbs.
-🐒 Philippine Tarsier: Each of a tarsier's eyes is about as big as its whole brain.
 🐒 Philippine Tarsier: Tarsiers can communicate using ultrasonic calls that humans can't hear.
 🐻 Sun Bear: Sun bears are the smallest bears in the world.
-🐻 Sun Bear: Sun bears have been observed copying the facial expressions of other sun bears.
 🐻 Sloth Bear: Sloth bears can close their nostrils and suck up termites like a vacuum cleaner.
+🐻 Sloth Bear: Sloth bears are missing two upper front teeth, which helps them slurp up insects.
 🐫 Bactrian Camel: Camel humps store fat, not water.
-🐫 Bactrian Camel: Camels have two rows of long eyelashes to protect their eyes from sand.
 🐫 Bactrian Camel: Camels can close their nostrils to keep out blowing sand.
 🐫 Dromedary Camel: Dromedary camels can lose about a quarter of their body weight in water and still survive.
 🐫 Dromedary Camel: Dromedaries can let their body temperature rise during the day to avoid sweating and save water.
 🦏 Indian Rhinoceros: Indian rhinos have skin with folds that make them look like they're wearing armor.
 🦏 Indian Rhinoceros: Most of the world's Indian rhinos live in Kaziranga National Park in India.
 🦏 Sumatran Rhinoceros: Sumatran rhinos are covered in reddish-brown hair, making them the hairiest rhinos.
+🦏 Sumatran Rhinoceros: The Sumatran rhino is the closest living relative of the extinct woolly rhino.
 🐾 Malayan Tapir: Malayan tapirs have a black-and-white coat that helps break up their outline in the moonlit forest.
-🐾 Malayan Tapir: Baby tapirs are born with stripes and spots that look like a watermelon.
-🐾 Malayan Tapir: Tapirs are related to horses and rhinos.
 🦇 Indian Flying Fox: Indian flying foxes roost in huge, noisy colonies in tall trees.
 🦌 Saiga Antelope: The saiga's big, floppy nose helps filter out dust in summer and warm cold air in winter.
 🦌 Saiga Antelope: Saiga antelopes once lived alongside woolly mammoths during the Ice Age.
 🐃 Yak: Yaks grunt instead of mooing.
+🐃 Takin: The takin is the national animal of Bhutan.
 🐃 Takin: Takins produce an oily substance on their coats that acts like a raincoat.
 🐃 Takin: The takin's closest relatives are sheep, not cattle.
-🐆 Clouded Leopard: Clouded leopards have the longest canine teeth relative to body size of any living cat.
 🐆 Clouded Leopard: Clouded leopards can climb down trees headfirst and hang upside down from branches.
 🐆 Clouded Leopard: Their name comes from the large, cloud-shaped markings on their fur.
 🦊 Raccoon Dog: Raccoon dogs are canines that look like raccoons but aren't related to them.
 🦊 Raccoon Dog: In Japan the raccoon dog is called the tanuki and appears in many folk tales.
-🐾 Binturong: Binturongs smell like buttered popcorn, thanks to a chemical in their urine.
 🐾 Binturong: Binturongs have prehensile tails that can grip branches like an extra hand.
 🐿️ Siberian Chipmunk: Siberian chipmunks stuff food into stretchy cheek pouches to carry back to their burrows.
 🦌 Lesser Mouse-deer: Lesser mouse deer are among the smallest hoofed mammals, about the size of a rabbit.
@@ -238,28 +227,33 @@
 🐐 Alpine Ibex: Male ibex have curved horns that can grow over a meter long.
 🐹 Common Hamster: Wild hamsters can carry food in their cheek pouches back to their burrows to store for winter.
 🐒 Barbary Macaque: Unlike most macaques, Barbary macaques have no visible tail.
-🐒 Barbary Macaque: Male Barbary macaques help take care of babies.
 🐾 Pine Marten: Pine martens have a sweet tooth and enjoy berries and even jam.
 🐾 Pine Marten: The return of pine martens in parts of Britain has helped red squirrels by reducing gray squirrels.
 🦦 Eurasian Otter: Otter droppings, called spraints, are said to smell like jasmine tea.
 🦦 Eurasian Otter: Otters have very dense fur that traps air to keep them warm and dry.
-🐾 Virginia Opossum: Opossums have a prehensile tail and opposable "thumbs" on their back feet.
 🐾 Virginia Opossum: Opossums eat thousands of ticks in a season by grooming.
+🐾 Virginia Opossum: Opossums rarely get rabies, possibly because of their low body temperature.
 🦨 Striped Skunk: Skunk spray contains sulfur chemicals called thiols, which give it the rotten smell.
 🦔 North American Porcupine: Porcupines are excellent climbers and spend a lot of time in trees.
 🦌 Pronghorn: Pronghorns are not true antelopes; their closest living relatives are giraffes and okapis.
 🦌 Pronghorn: Pronghorns shed the outer sheath of their horns every year.
 🐺 Coyote: Coyotes have expanded their range across almost all of North America and into Central America.
+🐆 Mountain Lion: Mountain lions purr like house cats but can't roar.
 🐆 Mountain Lion: Mountain lions have the largest range of any land mammal in the Western Hemisphere.
 🐈 Bobcat: Bobcats get their name from their short, "bobbed" tail.
 🐈 Bobcat: Bobcats are about twice the size of a house cat.
 🐈 Bobcat: Bobcats are the most common wild cat in North America.
+🐈 Canada Lynx: Canada lynx have huge paws that work like snowshoes.
+🐇 Snowshoe Hare: Snowshoe hares have large hind feet that help them hop across snow without sinking.
 🐿️ Black-tailed Prairie Dog: Prairie dogs live in huge underground towns that can stretch for kilometers.
 🐿️ Black-tailed Prairie Dog: Prairie dog calls are so detailed they can describe a predator's type, size, and even color.
 🐿️ Black-tailed Prairie Dog: Prairie dogs greet each other with a "kiss," touching their front teeth together.
 🐿️ Black-tailed Prairie Dog: Prairie dogs do a "jump-yip," leaping up and calling, and the call spreads through the colony like a stadium wave.
+🐿️ Eastern Chipmunk: Chipmunks can carry several nuts at once in their stretchy cheek pouches.
 🦇 Little Brown Bat: A single little brown bat can eat hundreds of mosquito-sized insects in an hour.
+🦇 Little Brown Bat: Bats are the only mammals capable of true flight.
 🦇 Little Brown Bat: White-nose syndrome, a fungal disease, has killed millions of bats in North America.
+🐜 Giant Anteater: Anteaters have no teeth.
 🐜 Giant Anteater: Baby anteaters ride on their mother's back, with stripes that line up to hide them.
 🦙 Vicuña: The vicuña is Peru's national animal and appears on its coat of arms.
 🐻 Spectacled Bear: Spectacled bears get their name from pale markings around their eyes that look like glasses.
@@ -279,26 +273,27 @@
 🐺 Maned Wolf: Despite its name, the maned wolf isn't a wolf or a fox; it's in a group of its own.
 🐺 Maned Wolf: Maned wolves have long, stilt-like legs to see over tall grasses.
 🐺 Maned Wolf: About half of the maned wolf's diet is fruit, especially the "wolf apple."
+🐾 South American Tapir: The South American tapir is the largest native land mammal in the Amazon.
+🐾 South American Tapir: Tapirs are called "gardeners of the forest" because they spread seeds in their droppings.
 🐾 Nine-banded Armadillo: Nine-banded armadillos almost always give birth to identical quadruplets.
 🐾 Nine-banded Armadillo: Armadillos can hold their breath for about six minutes and walk along the bottom of streams.
 🐾 Nine-banded Armadillo: To cross water, armadillos can gulp air to inflate their stomachs and float.
 🐭 Long-tailed Chinchilla: Chinchillas take dust baths to keep their thick fur clean.
 🦔 Short-beaked Echidna: Echidnas are egg-laying mammals, like the platypus.
 🦔 Short-beaked Echidna: A female echidna lays a single egg directly into her pouch.
-🦔 Short-beaked Echidna: Baby echidnas are called puggles.
 🦔 Short-beaked Echidna: Echidnas have no teeth and catch ants and termites with a sticky tongue.
 🐾 Quokka: Most quokkas live on Rottnest Island, off the coast of Western Australia.
 🐿️ Sugar Glider: Sugar gliders glide between trees using a skin flap stretched between their wrists and ankles.
-🐿️ Sugar Glider: Sugar gliders love sweet sap and nectar, which is how they got their name.
 🐇 Greater Bilby: Bilbies have huge rabbit-like ears and live in burrows in the Australian desert.
 🐇 Greater Bilby: In Australia, chocolate Easter bilbies are sold to raise awareness of this endangered animal.
 🐇 Greater Bilby: A bilby's pouch faces backward so it doesn't fill with soil when digging.
 🐜 Numbat: Numbats are the animal emblem of Western Australia.
+🐾 Cuscuses: Spotted cuscuses have big round eyes that help them see at night.
 🐋 Sperm Whale: Sperm whales have the largest brains of any animal on Earth.
 🐋 Sperm Whale: Sperm whales hunt giant squid in the deep sea.
+🐋 Sperm Whale: Sperm whales communicate with patterns of clicks called codas.
 🐋 Sperm Whale: Sperm whales sleep vertically, floating upright near the surface for short naps.
-🐋 Beluga Whale: Belugas are nicknamed "canaries of the sea" because of their chirps, whistles, and clicks.
-🐋 Gray Whale: Gray whales give birth in the warm lagoons of Baja California, Mexico.
+🐋 Beluga Whale: Beluga calves are born gray and slowly turn white as they grow up.
 🐋 Gray Whale: Some gray whales in Mexico's lagoons approach boats and let people touch them.
 🐋 Fin Whale: Fin whales have an asymmetrical face: the right jaw is white and the left is dark.
 🐬 Amazon River Dolphin: Amazon river dolphins, or botos, can be bright pink.
@@ -324,47 +319,70 @@
 🐊 Gharial: Gharials have a very long, thin snout perfect for catching fish.
 🐊 Gharial: Male gharials have a bulb on the tip of their snout called a ghara, named after an Indian pot.
 🦎 Green Iguana: Green iguanas have a "third eye" on top of their heads that senses light and shadow.
-🦎 Gila Monster: The Gila monster is one of the few venomous lizards in the world.
+🦎 Marine Iguana: Marine iguanas are the only lizards that swim and forage in the ocean.
 🦎 Gila Monster: A medicine for diabetes was developed from a compound found in Gila monster saliva.
+🦎 Gila Monster: Gila monsters store fat in their tails and can go months without eating.
 🦎 Tuatara: Tuatara look like lizards but belong to an ancient group of reptiles that lived alongside dinosaurs.
 🦎 Tuatara: Tuatara have a "third eye" on top of their heads that is visible in hatchlings.
 🦎 Tokay Gecko: Geckos can climb walls and ceilings thanks to millions of tiny hairs on their toes.
 🐍 Inland Taipan: Inland taipans change color with the seasons, getting darker in winter to absorb heat.
-🐍 Western Diamondback Rattlesnake: Rattlesnakes are born without a working rattle; they have just a "button."
 🐍 Western Diamondback Rattlesnake: Rattlesnakes can sense heat with pits between their eyes and nostrils.
-🐸 Glass Frogs: Sleeping glass frogs hide most of their red blood cells in their liver to become even more transparent.
 🐸 Glass Frogs: Male glass frogs guard their eggs on leaves over streams.
 🐸 Wood Frog: Wood frogs can freeze solid in winter and thaw back to life in spring.
-🐸 American Bullfrog: The American bullfrog is the largest frog in North America.
 🐸 American Bullfrog: Bullfrog calls sound like a deep "jug-o-rum" and can be heard over a kilometer away.
-🐸 American Bullfrog: Bullfrogs will eat almost anything they can fit in their mouths, including other frogs.
 🦎 Hellbender: Hellbenders are nicknamed "snot otters" because of their slimy skin.
-🦎 Hellbender: Hellbenders absorb oxygen through the wrinkly folds of their skin.
 🦎 Olm: One olm in Bosnia stayed in the same spot for over seven years.
 🪱 Caecilians: Some caecilian babies feed on a special skin layer that their mothers grow for them.
 🪱 Caecilians: Most caecilians live underground and are rarely seen.
+🐹 Golden Hamster: Hamsters can fill their cheek pouches until their heads look twice as wide.
+🦌 White-tailed Deer: Fawns have white spots for camouflage and almost no scent to protect them from predators.
+🦌 Red Deer: The red deer is the largest native land mammal in the United Kingdom.
+🦌 Red Deer: Red deer stags roar during the autumn rut to show off their strength.
+🦌 Pudús: Pudús sometimes climb fallen logs or stand on their hind legs to reach leaves.
+🐃 Musk Ox: Musk ox underwool, called qiviut, is about eight times warmer than sheep's wool.
+🦊 Arctic Fox: Arctic fox fur changes from white in winter to brown or gray in summer.
+🦊 Arctic Fox: Arctic foxes often follow polar bears to eat their leftovers.
+🐇 Arctic Hare: Arctic hares huddle in groups to stay warm.
+🐾 Ermine: Ermines, also called stoats, turn white in winter, except for a black tip on their tails.
+🐾 Ermine: Stoats do a "weasel war dance," leaping and twisting, possibly to confuse prey.
+🐾 Wolverine: Wolverines have huge, snowshoe-like paws and can travel dozens of kilometers a day through deep snow.
+🐾 Wolverine: Wolverines can smell food buried under several meters of snow.
+🦦 North American River Otter: River otters slide down muddy and snowy banks, apparently for fun.
+🦦 Giant Otter: Giant otters live in family groups and hunt piranhas and catfish.
+🦦 Asian Small-clawed Otter: The Asian small-clawed otter is the smallest otter in the world.
+🦦 Asian Small-clawed Otter: Asian small-clawed otters juggle pebbles, which may help them practice handling food.
+🦇 Common Vampire Bat: Vampire bats drink blood but take only about a tablespoon a night.
+🦇 Common Vampire Bat: Vampire bats can run and hop on the ground using their wings as front legs.
+🦇 Common Vampire Bat: Vampire bat saliva contains a compound that stops blood from clotting.
+🐾 Star-nosed Mole: Star-nosed moles can smell underwater by blowing and re-sniffing bubbles.
+🐕 Dingo: Dingoes can rotate their wrists and climb trees and fences.
+🐕 Dingo: Dingoes howl rather than bark.
+🐦 European Starling: Starlings in a murmuration react to their seven nearest neighbors, which keeps the flock in sync.
+🦅 Osprey: Ospreys turn fish headfirst in their talons to make them more aerodynamic.
+🦅 Osprey: An osprey's outer toe can swivel backward to help grip slippery fish.
+🦅 Turkey Vulture: Turkey vultures pee on their own legs to cool off.
+🦅 Turkey Vulture: Turkey vultures have extremely strong stomach acid that kills dangerous germs.
+🦅 Lammergeier: Bearded vultures paint their feathers orange by bathing in iron-rich mud.
+🐟 Antarctic Icefish: Antarctic icefish have clear blood with no red blood cells.
+🐿️ Groundhog: On Groundhog Day, a groundhog named Punxsutawney Phil "predicts" whether spring will come early.
+🐿️ Groundhog: Groundhogs are good swimmers and climbers.
+🐾 Black-footed Ferret: Black-footed ferrets eat mostly prairie dogs and live in their burrows.
 🦛 Pygmy Hippopotamus: Pygmy hippos' heads are rounder and their legs longer, relative to their size, than common hippos'.
 🦓 Grevy's Zebra: Grevy's zebras can go up to five days without water.
 🦓 Grevy's Zebra: Grevy's zebras have a brown stripe down the middle of their backs.
 🦓 Grevy's Zebra: Grevy's zebra foals stay hidden in vegetation while their mothers go to drink.
 🦓 Grevy's Zebra: Grevy's zebras' braying calls sound a bit like a donkey's.
-🐒 Bonobo: Bonobos are slightly more slender than chimpanzees and have longer legs.
 🐒 Bonobo: Bonobos have pink lips and dark faces, and their hair often parts down the middle.
 🐒 Bonobo: Bonobos are endangered, with numbers estimated in the tens of thousands.
 🐒 Bonobo: Bonobos often hold hands, hug, and kiss.
-🐾 Spotted Hyena: Spotted hyenas can eat about a third of their body weight in a single meal.
+🐒 Bonobo: A bonobo named Kanzi learned to communicate using a keyboard of symbols.
 🐾 Spotted Hyena: Hyenas can digest bones, skin, and even teeth; only hair and hooves are left in their droppings.
-🐾 Spotted Hyena: Hyena cubs are born with their eyes open and teeth already in.
 🐾 Spotted Hyena: Hyenas recognize each other by voice.
-🐾 Spotted Hyena: In Harar, Ethiopia, people have fed wild hyenas by hand for generations.
 🐕 African Wild Dog: African wild dogs are endangered, with only a few thousand adults left.
 🐕 African Wild Dog: Wild dog packs let pups eat first at a kill.
-🐕 African Wild Dog: Wild dogs chase prey until it's exhausted, sometimes running for kilometers.
 🐕 African Wild Dog: African wild dogs have large, round ears that help them hear and lose heat.
 🐕 African Wild Dog: Each African wild dog has a white tip on its tail, which may help pack members see each other.
-🐕 African Wild Dog: Wild dogs regurgitate food for pups and for adults that stayed behind at the den.
 🦓 Okapi: An okapi's tongue is long enough to lick its own eyelids.
-🦓 Okapi: Okapis live only in the Ituri rainforest and nearby forests of the Democratic Republic of the Congo.
 🦓 Okapi: The Okapi Wildlife Reserve is a UNESCO World Heritage Site.
 🐾 Aardvark: Aardvarks close their nostrils while digging to keep out dust and insects.
 🐾 Aardvark: Aardvarks have teeth without enamel, made of tubes of dentine.
@@ -379,30 +397,26 @@
 🐾 Fossa: Fossas are found only in Madagascar.
 🐾 Fossa: A fossa's tail is almost as long as its body.
 🐾 Fossa: Fossas are mostly solitary and hunt both day and night.
+🐾 Fossa: Female fossas go through a temporary stage when they look like males.
 🐾 Fossa: Fossas are listed as Vulnerable because of forest loss.
 🐾 Fossa: Fossas have semi-retractable claws, like cats.
 🦌 Gerenuk: Gerenuks have longer necks than other gazelles.
-🦌 Gerenuk: Only male gerenuks have horns.
 🦌 Gerenuk: Gerenuks use their long, narrow muzzles to pluck leaves between thorns.
-🐃 Blue Wildebeest: Around half a million wildebeest calves are born in about three weeks on the Serengeti plains.
 🐃 Blue Wildebeest: Thousands of wildebeest drown or are caught by crocodiles each year while crossing the Mara River.
 🐃 Blue Wildebeest: Both male and female wildebeest have curved horns.
 🐃 Blue Wildebeest: Wildebeest follow the rains to find fresh grass.
 🐃 Blue Wildebeest: Wildebeest can smell rain from long distances.
 🐃 Blue Wildebeest: Zebras and wildebeest often travel together; they prefer different parts of the same grass.
-🦌 Springbok: Springboks have a fold of skin along their backs that opens to show a fan of white hair when they pronk.
 🦌 Springbok: Springboks can survive without drinking for long periods.
 🦌 Springbok: Herds of millions of springboks once migrated across southern Africa, called treks.
 🐭 Naked Mole-rat: Naked mole-rats are almost cold-blooded and can't regulate their body temperature well.
 🐭 Naked Mole-rat: Naked mole-rats very rarely get cancer.
 🐭 Naked Mole-rat: Naked mole-rats have colony-specific dialects of chirps.
-🐭 Naked Mole-rat: Naked mole-rats eat underground roots and tubers.
 🐭 Naked Mole-rat: Naked mole-rats have very poor eyesight and rely on touch through sensitive hairs.
 🦊 Fennec Fox: Fennec foxes dig dens in sand that can have several entrances.
 🦊 Fennec Fox: Fennec foxes' thick coats keep them warm during cold desert nights.
 🐾 Pangolins: Pangolins close their ears and nostrils to keep ants out while feeding.
 🐾 Pangolins: Pangolins have poor eyesight and find food mainly by smell.
-🐃 Cape Buffalo: Cape buffalo can't go long without water and usually stay within reach of rivers or waterholes.
 🐃 Cape Buffalo: Oxpeckers often ride on buffalo to eat ticks.
 🐃 Cape Buffalo: Female buffalo seem to "vote" on which way the herd should move by standing and facing their chosen direction.
 🦊 Bat-eared Fox: Bat-eared fox ears can make up more than a third of their body length.
@@ -415,11 +429,10 @@
 🦡 Honey Badger: Honey badgers can recover after being bitten by a venomous snake.
 🦡 Honey Badger: Honey badgers dig burrows for shelter, sometimes several in one territory.
 🦡 Honey Badger: Honey badgers are mostly solitary.
-🐾 Rock Hyrax: Rock hyraxes have a sentry that calls out alarms when predators approach.
 🐾 Rock Hyrax: Rock hyrax males sing complex songs.
-🐾 Rock Hyrax: Hyraxes are often called dassies in South Africa.
 🐒 Mandrill: Mandrills eat fruit, seeds, insects, and small animals.
 🐒 Mandrill: Mandrills are vulnerable because of hunting and forest loss.
+🐺 Ethiopian Wolf: Ethiopian wolves live in packs but usually hunt alone.
 🦌 Bongo: Bongos are the largest forest antelopes.
 🦌 Bongo: Bongos eat clay and burnt wood for minerals.
 🦌 Bongo: The eastern or mountain bongo is critically endangered.
@@ -427,14 +440,13 @@
 🐒 Gelada: Geladas live only in the highlands of Ethiopia.
 🐒 Gelada: Geladas make a wide range of sounds, some with rhythms similar to human speech.
 🐒 Gelada: Geladas have short tails and long, thick manes on males.
+🐅 Amur Tiger: Amur tigers have been seen returning to parts of northeastern China.
 🐅 Sumatran Tiger: Sumatran tigers have the darkest coats and closest-together stripes of all tigers.
 🐅 Sumatran Tiger: Sumatran tigers have long manes and beards around their faces, especially males.
 🐅 Sumatran Tiger: Sumatran tigers are critically endangered, mainly because of palm oil and paper plantations replacing forests.
 🦧 Sumatran Orangutan: Sumatran orangutans have lighter, longer hair than Bornean orangutans.
-🦧 Sumatran Orangutan: Sumatran orangutan males have narrower faces and longer beards than Bornean males.
 🦧 Sumatran Orangutan: Sumatran orangutans eat more insects, such as termites, than their Bornean cousins.
 🐒 Japanese Macaque: Japanese macaques eat fruit, seeds, leaves, bark, and insects.
-🐒 Japanese Macaque: Snow monkey troops have different traditions, such as which foods they eat.
 🐒 Slow Lorises: Slow lorises roll into a ball and hiss when threatened.
 🐒 Slow Lorises: Slow lorises eat tree gum, nectar, fruit, and insects.
 🐒 Slow Lorises: Slow lorises' large eyes help them see at night.
@@ -451,34 +463,27 @@
 🐻 Sloth Bear: Sloth bears love honey and fruit.
 🐻 Sloth Bear: Sloth bears are found mainly in India and Sri Lanka.
 🐫 Bactrian Camel: Bactrian camels shed their thick winter coats in clumps in spring.
-🐫 Bactrian Camel: Bactrian camels can eat thorny plants that other animals avoid.
 🐫 Bactrian Camel: Bactrian camels carried goods along the Silk Road for centuries.
 🐫 Dromedary Camel: Dromedary camels have one hump.
 🐫 Dromedary Camel: Dromedaries are domesticated; almost none live in a truly wild state.
 🐫 Dromedary Camel: Australia has the world's largest population of feral dromedary camels.
-🐫 Dromedary Camel: Dromedaries have thick pads on their chests and knees so they can kneel on hot sand.
 🐫 Dromedary Camel: Camel milk is a staple food in parts of Africa and the Middle East.
 🐫 Dromedary Camel: Dromedaries can carry heavy loads across deserts.
 🐫 Dromedary Camel: Camels can close their nostrils between breaths to keep out sand.
 🦏 Indian Rhinoceros: Indian rhinos graze on grasses, fruit, and water plants.
 🦏 Indian Rhinoceros: Kaziranga National Park is a UNESCO World Heritage Site.
 🦏 Sumatran Rhinoceros: Sumatran rhinos live in dense forests in Sumatra and Borneo.
-🦏 Sumatran Rhinoceros: Sumatran rhinos wallow in mud for hours each day.
 🦏 Sumatran Rhinoceros: Sumatran rhinos make whistles and songs similar to those of humpback whales.
-🦏 Sumatran Rhinoceros: A captive breeding program has produced several Sumatran rhino calves.
 🦏 Sumatran Rhinoceros: The Sumatran rhino is the oldest surviving rhino lineage.
-🐾 Malayan Tapir: Malayan tapirs are endangered.
 🐾 Malayan Tapir: Tapirs are excellent swimmers and often escape predators by going into water.
 🐾 Malayan Tapir: Tapirs are sometimes called "living fossils" because they have changed little in millions of years.
 🐾 Malayan Tapir: Malayan tapirs eat leaves, shoots, and fruit.
+🦇 Indian Flying Fox: Some Indian flying fox colonies have thousands of bats.
 🦇 Indian Flying Fox: Flying foxes wrap their wings around themselves when they sleep.
-🦌 Saiga Antelope: Saiga herds migrate across the steppes of Central Asia.
 🐃 Yak: Yaks have large lungs and hearts to cope with thin mountain air.
 🐃 Yak: Yak milk is made into butter, cheese, and butter tea in Tibet.
-🐃 Takin: Takins migrate up mountains in summer and down to lower valleys in winter.
 🐃 Takin: Takins' large noses help warm the cold air they breathe.
 🐆 Clouded Leopard: Clouded leopards are among the smallest big cats.
-🐆 Clouded Leopard: Clouded leopards have short legs and large paws for climbing.
 🐆 Clouded Leopard: Clouded leopards are vulnerable because of deforestation.
 🐆 Clouded Leopard: Clouded leopards can't roar, but they can make a chuffing sound.
 🐕 Dhole: Dholes are endangered, with only a few thousand adults left.
@@ -489,27 +494,22 @@
 🐾 Binturong: Binturongs are mostly arboreal, living in the trees of Southeast Asia's rainforests.
 🐾 Binturong: Binturongs help spread the seeds of strangler figs.
 🐾 Binturong: Female binturongs can delay pregnancy so cubs are born at a good time of year.
-🐿️ Siberian Chipmunk: Siberian chipmunks have five dark stripes running down their backs.
-🐿️ Siberian Chipmunk: Siberian chipmunks are kept as pets and have become invasive in parts of Europe.
 🐿️ Siberian Chipmunk: Siberian chipmunks can store several kilograms of seeds for winter.
 🦌 Lesser Mouse-deer: Mouse-deer are not true deer; they belong to their own family.
 🦌 Lesser Mouse-deer: Mouse-deer drum their hooves rapidly when alarmed.
 🦌 Lesser Mouse-deer: Mouse-deer can dive underwater to escape predators.
 🦡 Eurasian Badger: A single badger can eat hundreds of earthworms in a night.
 🦡 Eurasian Badger: Badgers have black-and-white striped faces.
-🦡 Eurasian Badger: Badgers are strong diggers with powerful front claws.
-🐿️ Eurasian Red Squirrel: Red squirrels eat pine cone seeds, nuts, fungi, and berries.
 🐿️ Eurasian Red Squirrel: Red squirrels can live up to about seven years in the wild.
-🐿️ Eurasian Red Squirrel: Gray squirrels carry squirrelpox, which is deadly to red squirrels but doesn't harm grays.
 🐿️ Eurasian Red Squirrel: Red squirrels build nests called dreys out of twigs and leaves.
 🐾 European Mole: European moles are almost blind and find food by touch and smell.
 🐾 European Mole: Moles can eat close to their body weight in food each day.
 🐾 European Mole: Moles' velvety fur can lie in any direction, so they can move backward in tunnels easily.
 🐈 Eurasian Lynx: Eurasian lynx live mostly alone.
-🐈 Eurasian Lynx: Eurasian lynx have short tails with black tips.
 🐈 Eurasian Lynx: Eurasian lynx can live in forests with deep snow.
 🐃 European Bison: European bison are browsers and eat leaves and bark as well as grass.
 🐃 European Bison: European bison have been released in Romania, Germany, and the United Kingdom.
+🦫 Eurasian Beaver: Eurasian beavers now number more than a million.
 🦫 Eurasian Beaver: Beavers have transparent eyelids that act like goggles underwater.
 🦫 Eurasian Beaver: Beavers' flat, scaly tails store fat and help them steer.
 🦫 Eurasian Beaver: Beavers slap their tails on the water to warn others of danger.
@@ -520,32 +520,102 @@
 🐹 Common Hamster: Wild common hamsters are critically endangered.
 🐹 Common Hamster: Common hamsters have black bellies, unusual for mammals.
 🐹 Common Hamster: Intensive farming has caused common hamster numbers to drop sharply.
-🐒 Barbary Macaque: Barbary macaques live in the mountains of Morocco and Algeria.
 🐒 Barbary Macaque: Barbary macaques are endangered.
+🐾 Pine Marten: Pine martens eat small mammals, birds, eggs, and fruit.
 🐾 Pine Marten: Pine martens make dens in tree holes and old bird nests.
-🦦 Eurasian Otter: Eurasian otters eat mostly fish, but also frogs and crayfish.
 🦦 Eurasian Otter: Eurasian otters are found across Europe, Asia, and North Africa.
-🦦 Eurasian Otter: Eurasian otters can hold their breath for about four minutes.
-🦌 White-tailed Deer: Fawns have white spots for camouflage and almost no scent to protect them from predators.
-🐃 Musk Ox: Musk ox underwool, called qiviut, is about eight times warmer than sheep's wool.
-🦊 Arctic Fox: Arctic fox fur changes from white in winter to brown or gray in summer.
-🦊 Arctic Fox: Arctic foxes often follow polar bears to eat their leftovers.
-🐾 Wolverine: Wolverines have huge, snowshoe-like paws and can travel dozens of kilometers a day through deep snow.
-🐾 Wolverine: Wolverines can smell food buried under several meters of snow.
-🦦 Giant Otter: Giant otters live in family groups and hunt piranhas and catfish.
-🦇 Common Vampire Bat: Vampire bats drink blood but take only about a tablespoon a night.
-🦇 Common Vampire Bat: Vampire bats can run and hop on the ground using their wings as front legs.
-🐾 Star-nosed Mole: The star-nosed mole is one of the fastest-eating mammals, eating an item in about a quarter of a second.
-🐾 Star-nosed Mole: Star-nosed moles can smell underwater by blowing and re-sniffing bubbles.
-🐕 Dingo: Dingoes can rotate their wrists and climb trees and fences.
-🐕 Dingo: Dingoes howl rather than bark.
-🐦 European Starling: Starlings in a murmuration react to their seven nearest neighbors, which keeps the flock in sync.
-🦅 Osprey: Ospreys turn fish headfirst in their talons to make them more aerodynamic.
-🦅 Osprey: An osprey's outer toe can swivel backward to help grip slippery fish.
-🦅 Turkey Vulture: Turkey vultures pee on their own legs to cool off.
-🦅 Turkey Vulture: Turkey vultures have extremely strong stomach acid that kills dangerous germs.
-🦅 Lammergeier: Bearded vultures drop bones from great heights to smash them on rocks.
-🦅 Lammergeier: Bearded vultures paint their feathers orange by bathing in iron-rich mud.
-🐟 Antarctic Icefish: Antarctic icefish have clear blood with no red blood cells.
-🐿️ Groundhog: On Groundhog Day, a groundhog named Punxsutawney Phil "predicts" whether spring will come early.
-🐾 Black-footed Ferret: Black-footed ferrets eat mostly prairie dogs and live in their burrows.
+🐾 Virginia Opossum: Opossums are partly resistant to snake venom.
+🐾 Virginia Opossum: Baby opossums ride on their mother's back once they leave the pouch.
+🐾 Virginia Opossum: Opossums have a prehensile tail that can grip branches.
+🦨 Striped Skunk: Skunks warn predators by stamping their feet, hissing, and raising their tails before they spray.
+🦨 Striped Skunk: The smell of skunk spray can be detected by humans more than a kilometer away.
+🦔 North American Porcupine: Porcupine quills have tiny backward-facing barbs that make them hard to remove.
+🦔 North American Porcupine: Porcupine quills have a natural antibiotic coating.
+🦔 North American Porcupine: Porcupines eat bark, leaves, and twigs, and they love salt.
+🦔 North American Porcupine: Baby porcupines are called porcupettes and are born with soft quills that harden within hours.
+🦌 Pronghorn: Pronghorns have large eyes that can spot movement several kilometers away.
+🐺 Coyote: Coyotes now live in every US state except Hawaii.
+🐺 Coyote: Coyotes can breed with wolves and dogs.
+🐺 Coyote: A group of coyotes yipping and howling can sound like many more animals than there are.
+🐺 Coyote: Coyotes mate for life.
+🐆 Mountain Lion: Florida panthers are a small, endangered population of mountain lions.
+🐆 Mountain Lion: Mountain lion kittens are born with spots that fade as they grow.
+🐈 Bobcat: Bobcats mainly eat rabbits and hares.
+🐈 Bobcat: Bobcats live in forests, swamps, deserts, and suburbs.
+🐈 Canada Lynx: Snowshoe hares can make up most of a Canada lynx's diet.
+🐈 Canada Lynx: Canada lynx have huge paws that spread out to walk on deep snow.
+🐇 Snowshoe Hare: Snowshoe hare babies, called leverets, are born furry with their eyes open.
+🐿️ Black-tailed Prairie Dog: Prairie dogs have different alarm calls for different predators.
+🐿️ Black-tailed Prairie Dog: Prairie dog burrows help aerate soil and provide homes for burrowing owls and other animals.
+🐿️ Eastern Chipmunk: Eastern chipmunks are mostly active during the day.
+🦇 Mexican Free-tailed Bat: Mexican free-tailed bats eat huge numbers of crop pests, saving farmers money.
+🦇 Mexican Free-tailed Bat: Mother free-tailed bats find their own pups among millions by voice and smell.
+🐇 American Pika: Pikas make a loud "eeep" call to warn of danger.
+🐜 Giant Anteater: Giant anteater mothers carry their babies on their backs.
+🐜 Giant Anteater: Giant anteaters can defend themselves against jaguars with their claws.
+🦙 Vicuña: Vicuñas are the smallest members of the camel family.
+🐻 Spectacled Bear: Spectacled bears are vulnerable.
+🐒 Golden Lion Tamarin: Golden lion tamarins often have twins.
+🐒 Golden Lion Tamarin: Golden lion tamarins sleep in tree holes.
+🐒 Howler Monkeys: Howler monkeys eat mainly leaves.
+🐒 Howler Monkeys: Howler monkeys have prehensile tails with a bare patch on the underside for grip.
+🐒 Howler Monkeys: Howler monkeys howl most at dawn and dusk.
+🐒 Pygmy Marmoset: Pygmy marmosets usually give birth to twins.
+🐾 Kinkajou: Kinkajous are related to raccoons.
+🦝 Coatis: Coatis are related to raccoons.
+🦝 Coatis: Coatis hold their long, ringed tails straight up as they walk.
+🦝 Coatis: Coatis use their long snouts to sniff out insects in leaf litter.
+🦝 Coatis: Coatis sleep in trees.
+🐆 Ocelot: Ocelots are mostly nocturnal.
+🐆 Ocelot: Ocelot fur patterns are unique to each cat.
+🐺 Maned Wolf: Maned wolves are the tallest wild canids, with very long legs.
+🐺 Maned Wolf: Maned wolves' urine smells strongly of cannabis.
+🐺 Maned Wolf: Maned wolves live in the grasslands of central South America.
+🐺 Maned Wolf: Maned wolves raise a black mane on their shoulders when threatened.
+🐺 Maned Wolf: Maned wolves are mostly solitary.
+🐾 South American Tapir: South American tapirs have a short mane on their necks.
+🐾 South American Tapir: South American tapirs are vulnerable.
+🐾 Nine-banded Armadillo: Nine-banded armadillos have spread from Mexico into much of the southern United States.
+🐭 Long-tailed Chinchilla: Chinchillas can release a clump of fur to escape a predator, called a fur slip.
+🐭 Long-tailed Chinchilla: Chinchillas live in the Andes of Chile.
+🦌 White-tailed Deer: White-tailed deer are the most common large mammals in North America.
+🦌 White-tailed Deer: Deer antlers are among the fastest-growing tissues in the animal kingdom.
+🦌 White-tailed Deer: White-tailed deer can swim well.
+🦌 Elk: Elk are also known as wapiti, a Shawnee word meaning "white rump."
+🦌 Elk: Elk herds in Yellowstone can number in the thousands in winter.
+🦌 Elk: Elk calves are born with spots.
+🐃 Musk Ox: Musk oxen form a circle around their young when threatened by wolves.
+🦊 Arctic Fox: Some Arctic foxes, called blue morphs, stay gray-blue all year.
+🦊 Arctic Fox: Arctic foxes have fur on the soles of their feet.
+🦊 Arctic Fox: Arctic foxes curl their bushy tails around themselves like a blanket.
+🐭 Norway Lemming: Norway lemmings have bold black, yellow, and brown patterns.
+🐇 Arctic Hare: Arctic hares can form groups of hundreds or even thousands.
+🐇 Arctic Hare: Arctic hares dig into snow to make shelters.
+🐾 Ermine: Ermines are also called stoats or short-tailed weasels.
+🐾 Ermine: Ermines were introduced to New Zealand and now threaten native birds.
+🐾 Wolverine: Wolverines need deep spring snow to dig their dens.
+🦦 North American River Otter: River otters slide on their bellies down mud and snow banks.
+🦦 North American River Otter: River otters have been reintroduced to many US states where they had disappeared.
+🦦 Giant Otter: Giant otters are endangered.
+🦦 Giant Otter: Each giant otter has a unique pattern of cream-colored markings on its throat.
+🦦 Giant Otter: Giant otters are sometimes called "river wolves."
+🦦 Asian Small-clawed Otter: Asian small-clawed otters are the smallest otters in the world.
+🦦 Asian Small-clawed Otter: Asian small-clawed otters have short claws that don't extend past their finger pads.
+🦔 Short-beaked Echidna: Echidnas have long, sticky tongues for eating ants and termites.
+🦔 Short-beaked Echidna: Echidnas blow mucus bubbles from their noses to cool down.
+🐾 Quokka: Quokkas are small wallabies.
+🐾 Quokka: Rottnest Island was named "rat's nest" by a Dutch explorer who mistook quokkas for rats.
+🐿️ Sugar Glider: Sugar gliders live in groups and mark members with their scent.
+🐜 Numbat: Numbat mothers don't have true pouches.
+🦘 Tree Kangaroos: Tree kangaroos live in rainforests of New Guinea and northern Queensland.
+🦘 Tree Kangaroos: Tree kangaroos' long tails help them balance in trees.
+🐾 Cuscuses: Cuscuses have prehensile tails with bare skin at the tip for gripping.
+🐾 Cuscuses: Cuscuses live in New Guinea, nearby islands, and northern Australia.
+🐾 Cuscuses: Male common spotted cuscuses have blotchy coats, while females are often plain.
+🫏 Donkey: Donkeys are known for being cautious, not stubborn.
+🐹 Golden Hamster: Golden hamsters are nocturnal.
+🦌 Red Deer: Red deer stags shed their antlers every spring.
+🦌 Red Deer: Red deer were introduced to New Zealand and Argentina.
+🦌 Red Deer: Red deer calves are spotted at birth.
+🦌 Pudús: Pudús bark when frightened.
+🦌 Pudús: Male pudús have short, spike-like antlers.

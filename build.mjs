@@ -91,7 +91,7 @@ const facts = [];
 const seenText = new Set();
 const seenAnimal = new Set();
 
-for (const file of readdirSync("data/src").filter((f) => f.endsWith(".txt")).sort()) {
+for (const file of readdirSync("data/src").filter((f) => f.endsWith(".txt")).sort((a, b) => (a[0] === "x") - (b[0] === "x") || a.localeCompare(b))) {
   const lines = readFileSync(`data/src/${file}`, "utf8").split("\n");
   let cat = null;
   let cur = null;
