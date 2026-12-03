@@ -945,7 +945,12 @@
 "src": "https://www.inaturalist.org/photos/3154572",
 "taxon": "Acinonyx jubatus venaticus"
 },
-"asiatic-lion": null,
+"asiatic-lion": {
+"by": "(c) Greg Lasley, some rights reserved (CC BY-NC), uploaded by Greg Lasley",
+"lic": "cc-by-nc",
+"src": "https://www.inaturalist.org/photos/27579558",
+"taxon": "Panthera leo"
+},
 "asp": {
 "by": "(c) Julien Renoult, some rights reserved (CC BY), uploaded by Julien Renoult",
 "lic": "cc-by",
@@ -1499,7 +1504,12 @@
 "src": "https://www.inaturalist.org/photos/8608809",
 "taxon": "Catopuma badia"
 },
-"beaked-sea-snake": null,
+"beaked-sea-snake": {
+"by": "(c) Shaunak Modi, some rights reserved (CC BY)",
+"lic": "cc-by",
+"src": "https://www.inaturalist.org/photos/48372448",
+"taxon": "Hydrophis schistosus"
+},
 "bearded-capuchin": {
 "by": "(c) guyincognito, some rights reserved (CC BY-NC), uploaded by guyincognito",
 "lic": "cc-by-nc",
@@ -4642,7 +4652,12 @@
 "src": "https://www.inaturalist.org/photos/52720939",
 "taxon": "Gopherus agassizii"
 },
-"devil-s-flower-mantis": null,
+"devil-s-flower-mantis": {
+"by": "(c) BenJee, some rights reserved (CC BY-NC)",
+"lic": "cc-by-nc",
+"src": "https://www.inaturalist.org/photos/107502734",
+"taxon": "Idolomantis diabolica"
+},
 "devil-scorpionfish": {
 "by": "(c) Luis P. B., some rights reserved (CC BY-NC), uploaded by Luis P. B.",
 "lic": "cc-by-nc",
@@ -4916,7 +4931,12 @@
 "src": "https://www.inaturalist.org/photos/2662873",
 "taxon": "Tympanocryptis"
 },
-"earless-monitor-lizard": null,
+"earless-monitor-lizard": {
+"by": "(c) Vojtěch Víta, some rights reserved (CC BY-NC)",
+"lic": "cc-by-nc",
+"src": "https://www.inaturalist.org/photos/252498403",
+"taxon": "Lanthanotus borneensis"
+},
 "earwigs": {
 "by": "(c) Bryan Wright, some rights reserved (CC BY-NC), uploaded by Bryan Wright",
 "lic": "cc-by-nc",
@@ -5031,7 +5051,12 @@
 "src": "https://www.inaturalist.org/photos/458618130",
 "taxon": "Chelodina longicollis"
 },
-"eastern-lubber-grasshopper": null,
+"eastern-lubber-grasshopper": {
+"by": "no rights reserved",
+"lic": "cc0",
+"src": "https://www.inaturalist.org/photos/77663425",
+"taxon": "Romalea microptera"
+},
 "eastern-meadowlark": {
 "by": "(c) Greg Lasley, some rights reserved (CC BY-NC), uploaded by Greg Lasley",
 "lic": "cc-by-nc",
@@ -5945,7 +5970,12 @@
 "src": "https://www.inaturalist.org/photos/457666343",
 "taxon": "Pseudorca crassidens"
 },
-"false-tomato-frog": null,
+"false-tomato-frog": {
+"by": "(c) Kai Manning, some rights reserved (CC BY-NC)",
+"lic": "cc-by-nc",
+"src": "https://www.inaturalist.org/photos/570722154",
+"taxon": "Dyscophus guineti"
+},
 "fanaloka": {
 "by": "(c) anthonyrm28, some rights reserved (CC BY-NC)",
 "lic": "cc-by-nc",
@@ -6162,7 +6192,12 @@
 "src": "https://www.inaturalist.org/photos/31735957",
 "taxon": "Chamaeleo dilepis"
 },
-"flapjack-octopus": null,
+"flapjack-octopus": {
+"by": "(c) Benoît Segerer, some rights reserved (CC BY-NC), uploaded by Benoît Segerer",
+"lic": "cc-by-nc",
+"src": "https://www.inaturalist.org/photos/116380756",
+"taxon": "Opisthoteuthis"
+},
 "flashlight-fish": {
 "by": "(c) cacher_alec, some rights reserved (CC BY-NC)",
 "lic": "cc-by-nc",
@@ -7000,7 +7035,12 @@
 "src": "https://www.inaturalist.org/photos/41903912",
 "taxon": "Mastigias papua etpisoni"
 },
-"golden-lancehead": null,
+"golden-lancehead": {
+"by": "(c) globalherping, some rights reserved (CC BY-NC)",
+"lic": "cc-by-nc",
+"src": "https://www.inaturalist.org/photos/404206084",
+"taxon": "Bothrops insularis"
+},
 "golden-lion-tamarin": {
 "by": "(c) Giverny, some rights reserved (CC BY-NC), uploaded by Giverny",
 "lic": "cc-by-nc",
@@ -7667,7 +7707,12 @@
 "src": "https://www.inaturalist.org/photos/39918766",
 "taxon": "Marmota monax"
 },
-"guam-rail": null,
+"guam-rail": {
+"by": "(c) Trenton Voytko, some rights reserved (CC BY-NC)",
+"lic": "cc-by-nc",
+"src": "https://www.inaturalist.org/photos/176424626",
+"taxon": "Gallirallus owstoni"
+},
 "guanaco": {
 "by": "(c) Greg Easton, some rights reserved (CC BY-NC), uploaded by Greg Easton",
 "lic": "cc-by-nc",
@@ -7958,7 +8003,12 @@
 "taxon": "Cephalorhynchus hectori"
 },
 "helicoprion": null,
-"helicopter-damselflies": null,
+"helicopter-damselflies": {
+"by": "(c) Justin Cook, some rights reserved (CC BY-NC), uploaded by Justin Cook",
+"lic": "cc-by-nc",
+"src": "https://www.inaturalist.org/photos/18646895",
+"taxon": "Mecistogaster"
+},
 "hellbender": {
 "by": "(c) John Garrett, some rights reserved (CC BY-NC), uploaded by John Garrett",
 "lic": "cc-by-nc",
@@ -9085,7 +9135,12 @@
 "src": "https://www.inaturalist.org/photos/458673791",
 "taxon": "Elops saurus"
 },
-"lake-malawi-cichlids": null,
+"lake-malawi-cichlids": {
+"by": "(c) Adrián Afonso, some rights reserved (CC BY-NC-SA)",
+"lic": "cc-by-nc-sa",
+"src": "https://www.inaturalist.org/photos/11071881",
+"taxon": "Maylandia"
+},
 "lake-pa-tzcuaro-salamander": {
 "by": "(c) hector_castelan1989, some rights reserved (CC BY-NC)",
 "lic": "cc-by-nc",
@@ -9724,7 +9779,12 @@
 "src": "https://www.inaturalist.org/photos/75856962",
 "taxon": "Actias luna"
 },
-"lungfish": null,
+"lungfish": {
+"by": "(c) H.Grenier, some rights reserved (CC BY-NC), uploaded by H.Grenier",
+"lic": "cc-by-nc",
+"src": "https://www.inaturalist.org/photos/332924061",
+"taxon": "Protopterus"
+},
 "lystrosaurus": {
 "by": "(c) Ghedoghedo, some rights reserved (CC BY-SA)",
 "lic": "cc-by-sa",
@@ -9834,7 +9894,12 @@
 "src": "https://www.inaturalist.org/photos/25812",
 "taxon": "Nectarinia famosa"
 },
-"malagasy-rainbow-frog": null,
+"malagasy-rainbow-frog": {
+"by": "(c) Bobby Bok, some rights reserved (CC BY-NC)",
+"lic": "cc-by-nc",
+"src": "https://www.inaturalist.org/photos/624472245",
+"taxon": "Scaphiophryne gottlebei"
+},
 "malayan-pit-viper": {
 "by": "(c) Gerard Chartier, some rights reserved (CC BY)",
 "lic": "cc-by",
@@ -10602,7 +10667,12 @@
 "src": "https://www.inaturalist.org/photos/42633041",
 "taxon": "Odocoileus hemionus"
 },
-"mummichog": null,
+"mummichog": {
+"by": "(c) amfibifish, some rights reserved (CC BY-NC)",
+"lic": "cc-by-nc",
+"src": "https://www.inaturalist.org/photos/707756597",
+"taxon": "Fundulus heteroclitus"
+},
 "murray-cod": {
 "by": "(c) laekresag13579, some rights reserved (CC BY-NC)",
 "lic": "cc-by-nc",
@@ -11221,7 +11291,12 @@
 "src": "https://www.inaturalist.org/photos/608548210",
 "taxon": "Leopardus pardalis"
 },
-"ogre-faced-spider": null,
+"ogre-faced-spider": {
+"by": "(c) Amber M. King, some rights reserved (CC BY)",
+"lic": "cc-by",
+"src": "https://www.inaturalist.org/photos/563721575",
+"taxon": "Deinopis"
+},
 "oil-beetles": {
 "by": "(c) katunchik, some rights reserved (CC BY), uploaded by katunchik",
 "lic": "cc-by",
@@ -12606,7 +12681,12 @@
 "src": "https://www.inaturalist.org/photos/71756380",
 "taxon": "Astrochelys radiata"
 },
-"railroad-worms": null,
+"railroad-worms": {
+"by": "(c) Mike Quinn, San Marcos, some rights reserved (CC BY-NC), uploaded by Mike Quinn, San Marcos",
+"lic": "cc-by-nc",
+"src": "https://www.inaturalist.org/photos/58192773",
+"taxon": "Phengodidae"
+},
 "rainbow-bee-eater": {
 "by": "(c) Nicole Brooker, some rights reserved (CC BY-NC), uploaded by Nicole Brooker",
 "lic": "cc-by-nc",
@@ -13136,7 +13216,12 @@
 "src": "https://www.inaturalist.org/photos/186120166",
 "taxon": "Cyclura cornuta"
 },
-"rhinoceros-viper": null,
+"rhinoceros-viper": {
+"by": "(c) Adedotun Ajibade, some rights reserved (CC BY-NC)",
+"lic": "cc-by-nc",
+"src": "https://www.inaturalist.org/photos/314128944",
+"taxon": "Bitis nasicornis"
+},
 "ribbon-eel": {
 "by": "(c) François Libert, some rights reserved (CC BY-NC-SA), uploaded by François Libert",
 "lic": "cc-by-nc-sa",
@@ -13828,7 +13913,12 @@
 "src": "https://www.inaturalist.org/photos/431429618",
 "taxon": "Pseudocolochirus violaceus"
 },
-"sea-butterflies": null,
+"sea-butterflies": {
+"by": "(c) Census of Marine Zooplankton, some rights reserved (CC BY-NC-SA)",
+"lic": "cc-by-nc-sa",
+"src": "https://www.inaturalist.org/photos/5570791",
+"taxon": "Pteropoda"
+},
 "sea-cucumbers": {
 "by": "(c) François Michonneau, some rights reserved (CC BY)",
 "lic": "cc-by",
@@ -14341,7 +14431,12 @@
 "src": "https://www.inaturalist.org/photos/9816107",
 "taxon": "Melursus ursinus"
 },
-"slow-lorises": null,
+"slow-lorises": {
+"by": "(c) Rejoice Gassah, some rights reserved (CC BY)",
+"lic": "cc-by",
+"src": "https://www.inaturalist.org/photos/53263540",
+"taxon": "Nycticebus"
+},
 "slow-worm": {
 "by": "(c) royc614, some rights reserved (CC BY-NC), uploaded by royc614",
 "lic": "cc-by-nc",
@@ -14366,7 +14461,12 @@
 "src": "https://www.inaturalist.org/photos/28420401",
 "taxon": "Pieris rapae"
 },
-"smallmouth-bass": null,
+"smallmouth-bass": {
+"by": "(c) carsonsanders, some rights reserved (CC BY-NC)",
+"lic": "cc-by-nc",
+"src": "https://www.inaturalist.org/photos/459565522",
+"taxon": "Micropterus dolomieu"
+},
 "smalltooth-sawfish": {
 "by": "(c) swamphiker, some rights reserved (CC BY-NC), uploaded by swamphiker",
 "lic": "cc-by-nc",
@@ -15460,7 +15560,12 @@
 "src": "https://www.inaturalist.org/photos/441927444",
 "taxon": "Xiphias gladius"
 },
-"sydney-funnel-web-spider": null,
+"sydney-funnel-web-spider": {
+"by": "(c) Thomas Mesaglio, some rights reserved (CC BY)",
+"lic": "cc-by",
+"src": "https://www.inaturalist.org/photos/54337827",
+"taxon": "Atrax robustus"
+},
 "taimen": {
 "by": "(c) andreaudzungwa, some rights reserved (CC BY-NC)",
 "lic": "cc-by-nc",
