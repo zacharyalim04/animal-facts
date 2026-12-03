@@ -1,0 +1,428 @@
+# category: reptiles
+# Batch x16: dinosaurs and other prehistoric animals
+
+@ Tyrannosaurus Rex | 🦖 | north-america | United States, Canada | amnh, nhm
+- Tyrannosaurus rex had one of the strongest bites of any land animal, estimated at around 35,000 newtons or more.
+- T. rex teeth could be about 30 centimeters long including the root.
+- T. rex lived about 68–66 million years ago, near the very end of the age of dinosaurs.
+- T. rex lived closer in time to humans than to Stegosaurus.
+- The T. rex skeleton named Sue, at Chicago's Field Museum, is one of the most complete ever found.
+
+@ Triceratops | 🦕 | north-america | United States, Canada | amnh, si
+- Triceratops had a skull up to about 2.5 meters long, one of the largest of any land animal.
+- Triceratops used its horns in fights with other Triceratops, as shown by healed wounds.
+- Triceratops had hundreds of teeth arranged in batteries for slicing plants.
+- Triceratops lived alongside T. rex.
+- Triceratops is the state dinosaur of Wyoming.
+
+@ Stegosaurus | 🦕 | north-america, europe | United States, Portugal | nhm, amnh
+- Stegosaurus had a brain about the size of a lime.
+- Stegosaurus had four tail spikes, nicknamed the "thagomizer" after a Far Side cartoon.
+- Stegosaurus plates may have helped with display or controlling temperature.
+- A Stegosaurus skeleton named Apex sold for about $44.6 million in 2024.
+
+@ Velociraptor | 🦖 | asia | Mongolia, China | amnh, nhm
+- Real Velociraptors were about the size of a turkey.
+- Velociraptors had feathers, shown by quill knobs on their arm bones.
+- A famous fossil shows a Velociraptor locked in battle with a Protoceratops.
+- Velociraptors had a large curved claw on each foot.
+
+@ Brachiosaurus | 🦕 | north-america | United States | amnh, britannica
+- Brachiosaurus had front legs longer than its back legs, like a giraffe.
+- Brachiosaurus could probably reach leaves about 9 meters up.
+- Brachiosaurus weighed around 40 tons or more.
+- Brachiosaurus was found in Colorado in 1900.
+
+@ Apatosaurus | 🦕 | north-america | United States | amnh, britannica
+- Apatosaurus could reach about 22 meters long.
+- Apatosaurus may have cracked its tail like a whip.
+- Apatosaurus had thick, strong neck bones.
+- Apatosaurus lived about 150 million years ago.
+
+@ Brontosaurus | 🦕 | north-america | United States | amnh, smag
+- Brontosaurus was thought to be the same as Apatosaurus for over a century.
+- A 2015 study brought Brontosaurus back as its own genus.
+- Brontosaurus means "thunder lizard."
+- Brontosaurus appeared on a U.S. postage stamp in 1989.
+
+@ Diplodocus | 🦕 | north-america | United States | nhm, amnh
+- Diplodocus could reach about 26 meters long.
+- Casts of a Diplodocus skeleton named Dippy were given to museums around the world by Andrew Carnegie.
+- Diplodocus had peg-like teeth for stripping leaves.
+- Diplodocus had a very long, thin tail.
+
+@ Argentinosaurus | 🦕 | south-america | Argentina | amnh, britannica
+- Argentinosaurus may have been the heaviest land animal ever, at around 70 tons or more.
+- Argentinosaurus could reach about 35 meters long.
+- Argentinosaurus is known only from a few bones.
+- Argentinosaurus was found by a rancher in 1987.
+
+@ Spinosaurus | 🦖 | africa | Egypt, Morocco | natgeo, nhm
+- Spinosaurus was longer than T. rex, reaching about 14 meters.
+- Spinosaurus had a sail on its back made of long spines.
+- Spinosaurus ate fish and may have hunted in water.
+- The first Spinosaurus fossils were destroyed in a 1944 bombing raid in Munich.
+
+@ Allosaurus | 🦖 | north-america, europe | United States, Portugal | amnh, nps
+- Allosaurus was the top predator of the Late Jurassic in North America.
+- Allosaurus is the state fossil of Utah.
+- Allosaurus fossils show many healed injuries.
+- Allosaurus had small horns above its eyes.
+
+@ Giganotosaurus | 🦖 | south-america | Argentina | natgeo, britannica
+- Giganotosaurus was one of the largest meat-eating dinosaurs, rivaling T. rex in size.
+- Giganotosaurus was found by an amateur fossil hunter in 1993.
+- Giganotosaurus had a brain smaller than T. rex.
+- Giganotosaurus had blade-like teeth.
+
+@ Carnotaurus | 🦖 | south-america | Argentina | nhm, britannica
+- Carnotaurus had two horns like a bull.
+- Carnotaurus had tiny arms, even smaller than T. rex.
+- Carnotaurus fossils include skin impressions.
+- Carnotaurus may have been a fast runner.
+
+@ Ankylosaurus | 🦕 | north-america | United States, Canada | amnh, britannica
+- Ankylosaurus had a heavy bony club on its tail.
+- Ankylosaurus was covered in bony armor plates.
+- Ankylosaurus was about the size of a bus.
+- Even Ankylosaurus eyelids had armor.
+
+@ Parasaurolophus | 🦕 | north-america | United States, Canada | amnh, britannica
+- Parasaurolophus had a long, hollow head crest.
+- Parasaurolophus may have used its crest to make trombone-like sounds.
+- Scientists have built models of the crest to recreate its sound.
+- Parasaurolophus was a duck-billed dinosaur.
+
+@ Pachycephalosaurus | 🦕 | north-america | United States | amnh, britannica
+- Pachycephalosaurus had a dome of bone up to about 25 centimeters thick.
+- Pachycephalosaurus may have butted heads.
+- Pachycephalosaurus had bumps around its dome.
+- Pachycephalosaurus lived alongside T. rex.
+
+@ Iguanodon | 🦕 | europe | Belgium, United Kingdom, Germany | nhm, britannica
+- Iguanodon was one of the first dinosaurs ever named, in 1825.
+- Iguanodon had thumb spikes.
+- Early scientists put Iguanodon's thumb spike on its nose.
+- Over 30 Iguanodon skeletons were found in a Belgian coal mine.
+
+@ Deinonychus | 🦖 | north-america | United States | amnh, britannica
+- Deinonychus helped scientists realize dinosaurs were related to birds.
+- Deinonychus had a large sickle claw on each foot.
+- Deinonychus inspired the Velociraptors in Jurassic Park.
+- Deinonychus was about 3 meters long.
+
+@ Microraptor | 🦖 | asia | China | amnh, britannica
+- Microraptor had feathered wings on its arms and legs.
+- Microraptor had shiny black feathers.
+- Microraptor could glide or fly.
+- Microraptor was about the size of a crow.
+
+@ Archaeopteryx | 🐦 | europe | Germany | nhm, britannica
+- Archaeopteryx was a feathered dinosaur with bird features.
+- Archaeopteryx had teeth and a bony tail.
+- The first Archaeopteryx skeleton was found in 1861, two years after Darwin's "On the Origin of Species."
+- Archaeopteryx lived about 150 million years ago.
+
+@ Yutyrannus | 🦖 | asia | China | natgeo, britannica
+- Yutyrannus was a large tyrannosaur covered in feathers.
+- Yutyrannus was about 9 meters long.
+- Yutyrannus means "feathered tyrant."
+- Yutyrannus lived in cold climates.
+
+@ Therizinosaurus | 🦖 | asia | Mongolia | nhm, britannica
+- Therizinosaurus had claws up to about 1 meter long.
+- Therizinosaurus probably ate plants.
+- Therizinosaurus fossils were first thought to be a giant turtle.
+- Therizinosaurus was about 10 meters long.
+
+@ Oviraptor | 🦖 | asia | Mongolia | amnh, britannica
+- Oviraptor means "egg thief."
+- Oviraptor was wrongly accused of stealing eggs.
+- Oviraptor fossils show adults sitting on their own nests.
+- Oviraptor had a toothless beak.
+
+@ Protoceratops | 🦕 | asia | Mongolia, China | amnh, britannica
+- Protoceratops was about the size of a sheep.
+- Protoceratops skulls may have inspired legends of griffins.
+- Protoceratops had a neck frill.
+- Protoceratops lived in herds.
+
+@ Maiasaura | 🦕 | north-america | United States | amnh, britannica
+- Maiasaura means "good mother lizard."
+- Maiasaura nesting grounds show parents cared for their young.
+- Maiasaura was the first dinosaur in space, in 1985.
+- Maiasaura is the state fossil of Montana.
+
+@ Compsognathus | 🦖 | europe | Germany, France | nhm, britannica
+- Compsognathus was about the size of a chicken.
+- Compsognathus ate lizards.
+- Compsognathus was one of the first small dinosaurs found.
+- Compsognathus was a fast runner.
+
+@ Dilophosaurus | 🦖 | north-america | United States | nps, britannica
+- Dilophosaurus had two thin crests on its head.
+- Dilophosaurus did not spit venom or have a neck frill as shown in Jurassic Park.
+- Dilophosaurus was about 7 meters long.
+
+@ Coelophysis | 🦖 | north-america | United States | nps, britannica
+- Coelophysis was one of the earliest dinosaurs.
+- Hundreds of Coelophysis skeletons were found at Ghost Ranch, New Mexico.
+- Coelophysis was the second dinosaur in space, in 1998.
+- Coelophysis is the state fossil of New Mexico.
+
+@ Herrerasaurus | 🦖 | south-america | Argentina | britannica
+- Herrerasaurus was one of the earliest known dinosaurs.
+- Herrerasaurus lived about 231 million years ago.
+- Herrerasaurus was a meat-eater.
+- Herrerasaurus was named after the goat herder who found it.
+
+@ Patagotitan | 🦕 | south-america | Argentina | amnh, britannica
+- Patagotitan was one of the largest dinosaurs, about 37 meters long.
+- A cast of Patagotitan is displayed at the American Museum of Natural History.
+- Patagotitan's head pokes out of the exhibit hall.
+- Patagotitan weighed about 57 tons.
+
+@ Edmontosaurus | 🦕 | north-america | United States, Canada | amnh, britannica
+- Edmontosaurus had over 1,000 teeth.
+- An Edmontosaurus mummy preserved skin and a fleshy comb.
+- Edmontosaurus fossils show T. rex bite marks.
+- Edmontosaurus was a duck-billed dinosaur.
+
+@ Mosasaurus | 🐊 | oceans, europe, north-america | Netherlands, Belgium, United States | nhm, britannica
+- Mosasaurus was a giant marine lizard related to monitor lizards and snakes.
+- Mosasaurus could reach about 17 meters long.
+- The first Mosasaurus skull was found in the Netherlands in the 1700s.
+- Mosasaurus had a second row of teeth on the roof of its mouth.
+
+@ Plesiosaurus | 🐊 | oceans, europe | United Kingdom | nhm, britannica
+- Plesiosaurus was discovered by Mary Anning in 1823.
+- Plesiosaurus swam using four flippers.
+- Plesiosaurus had a long neck and small head.
+- Plesiosaurus lived about 200 million years ago.
+
+@ Elasmosaurus | 🐊 | oceans, north-america | United States | amnh, britannica
+- Elasmosaurus had a neck about 7 meters long.
+- Elasmosaurus had about 72 neck vertebrae.
+- Edward Drinker Cope first put Elasmosaurus's head on its tail by mistake.
+- Elasmosaurus lived about 80 million years ago.
+
+@ Ichthyosaurus | 🐊 | oceans, europe | United Kingdom, Germany | nhm, britannica
+- Ichthyosaurus looked like a dolphin.
+- Ichthyosaurus gave birth to live young.
+- Mary Anning and her brother found one of the first Ichthyosaurus skeletons.
+- Ichthyosaurus had huge eyes.
+
+@ Shonisaurus | 🐊 | oceans, north-america | United States | nps, britannica
+- Shonisaurus was a giant ichthyosaur about 15 meters long.
+- Shonisaurus is the state fossil of Nevada.
+- Shonisaurus fossils are at Berlin–Ichthyosaur State Park.
+- Shonisaurus had a long snout.
+
+@ Pteranodon | 🦅 | north-america | United States | amnh, britannica
+- Pteranodon wasn't a dinosaur; it was a pterosaur.
+- Pteranodon had a wingspan of about 6 meters.
+- Pteranodon had no teeth.
+- Pteranodon had a long head crest.
+
+@ Quetzalcoatlus | 🦅 | north-america | United States | smag, britannica
+- Quetzalcoatlus was one of the largest flying animals ever, with a wingspan of about 10–11 meters.
+- Quetzalcoatlus was as tall as a giraffe when standing.
+- Quetzalcoatlus may have hunted on the ground like a stork.
+- Quetzalcoatlus is named after an Aztec god.
+
+@ Rhamphorhynchus | 🦅 | europe | Germany | nhm, britannica
+- Rhamphorhynchus had a long tail with a diamond-shaped vane.
+- Rhamphorhynchus had forward-pointing teeth for catching fish.
+- Rhamphorhynchus was a pterosaur.
+- Rhamphorhynchus fossils are found in Germany.
+
+@ Dimorphodon | 🦅 | europe | United Kingdom | nhm, britannica
+- Dimorphodon had a big head with two types of teeth.
+- Dimorphodon was found by Mary Anning.
+- Dimorphodon was a pterosaur.
+- Dimorphodon could climb.
+
+@ Sarcosuchus | 🐊 | africa | Niger | natgeo, britannica
+- Sarcosuchus was a giant crocodile relative about 11–12 meters long.
+- Sarcosuchus is nicknamed "SuperCroc."
+- Sarcosuchus had a bulb at the tip of its snout.
+- Sarcosuchus lived about 110 million years ago.
+
+@ Deinosuchus | 🐊 | north-america | United States, Mexico | amnh, britannica
+- Deinosuchus was a giant alligator relative up to about 10 meters long.
+- Deinosuchus may have hunted dinosaurs.
+- Deinosuchus had teeth as big as bananas.
+- Deinosuchus lived about 80 million years ago.
+
+@ Titanoboa | 🐍 | south-america | Colombia | si, smag
+- Titanoboa was the largest snake ever, about 13 meters long.
+- Titanoboa weighed about 1,100 kilograms.
+- Titanoboa was found in a Colombian coal mine.
+- Titanoboa lived about 60 million years ago, after the dinosaurs.
+
+@ Dimetrodon | 🦎 | north-america, europe | United States, Germany | amnh, britannica
+- Dimetrodon wasn't a dinosaur; it's more closely related to mammals.
+- Dimetrodon had a large sail on its back.
+- Dimetrodon lived about 280 million years ago, before dinosaurs.
+- Dimetrodon had two kinds of teeth.
+
+@ Archelon | 🐢 | oceans, north-america | United States | amnh, britannica
+- Archelon was the largest turtle ever, about 4.6 meters long.
+- Archelon had a leathery shell.
+- Archelon had a hooked beak.
+- Archelon lived about 75 million years ago.
+
+@ Stupendemys | 🐢 | south-america | Venezuela, Colombia | natgeo, britannica
+- Stupendemys was one of the largest freshwater turtles ever, with a shell about 3 meters long.
+- Male Stupendemys had horns on their shells.
+- Stupendemys fossils show crocodile bite marks.
+- Stupendemys lived about 13–7 million years ago.
+
+@ Megalania | 🦎 | oceania | Australia | ausmus, britannica
+- Megalania was a giant monitor lizard, possibly up to about 7 meters long.
+- Megalania lived alongside early humans in Australia.
+- Megalania was related to Komodo dragons.
+- Megalania died out about 40,000 years ago.
+
+@ Lystrosaurus | 🦎 | africa, asia, polar | South Africa, China, India, Antarctica | amnh, britannica
+- Lystrosaurus survived the largest mass extinction in Earth's history.
+- Lystrosaurus fossils in Antarctica helped prove continental drift.
+- Lystrosaurus was a plant-eater with two tusks.
+- Lystrosaurus was more closely related to mammals than to reptiles.
+
+# category: fish
+@ Tiktaalik | 🐟 | north-america, polar | Canada | amnh, britannica
+- Tiktaalik was a fish with features of land animals.
+- Tiktaalik had a neck and wrist-like fins.
+- Tiktaalik was found on Ellesmere Island in 2004.
+- Tiktaalik lived about 375 million years ago.
+
+@ Megalodon | 🦈 | oceans | United States, Peru, Chile, Malta, Australia | amnh, nhm
+- Megalodon could reach about 15–18 meters long.
+- Megalodon teeth could be over 17 centimeters long.
+- Megalodon died out about 3.6 million years ago.
+- Megalodon had one of the strongest bites of any animal ever.
+- Megalodon was probably warm-blooded.
+
+@ Dunkleosteus | 🐟 | north-america, africa, europe | United States, Morocco, Poland | amnh, britannica
+- Dunkleosteus had bony plates instead of teeth.
+- Dunkleosteus could snap its jaws open very fast.
+- Dunkleosteus lived about 360 million years ago.
+- Dunkleosteus was armored.
+
+@ Helicoprion | 🦈 | north-america, asia | United States, Russia, Japan | britannica
+- Helicoprion had a spiral of teeth in its lower jaw.
+- Helicoprion's tooth whorl puzzled scientists for over a century.
+- Helicoprion was related to ratfish.
+- Helicoprion lived about 290 million years ago.
+
+@ Leedsichthys | 🐟 | europe | United Kingdom, France | nhm, britannica
+- Leedsichthys was one of the largest fish ever, possibly about 16 meters long.
+- Leedsichthys filtered plankton.
+- Leedsichthys lived about 165 million years ago.
+- Leedsichthys means "Leeds's fish."
+
+@ Xiphactinus | 🐟 | north-america | United States | amnh, britannica
+- Xiphactinus was a giant predatory fish about 6 meters long.
+- A Xiphactinus fossil was found with a whole fish in its stomach.
+- Xiphactinus had fang-like teeth.
+- Xiphactinus lived in the Western Interior Seaway.
+
+# category: sea-creatures
+@ Trilobites | 🪲 | oceans | United States, Morocco, Canada, China, Russia | nhm, britannica
+- Trilobites lived for about 270 million years.
+- Trilobites had eyes made of calcite crystals.
+- Over 20,000 trilobite species are known.
+- Trilobites could roll into balls.
+
+@ Ammonites | 🐚 | oceans | United Kingdom, Germany, Morocco, Madagascar, Canada | nhm, britannica
+- Ammonites were relatives of squid with coiled shells.
+- Ammonites died out with the dinosaurs.
+- The largest ammonite shells were about 2 meters wide.
+- Ammonites were once thought to be coiled snakes turned to stone.
+
+@ Anomalocaris | 🦐 | oceans | Canada, China, Australia | amnh, britannica
+- Anomalocaris was one of the first large predators, about 1 meter long.
+- Anomalocaris had spiny grasping arms.
+- Anomalocaris parts were first thought to be three different animals.
+- Anomalocaris lived about 508 million years ago.
+
+@ Hallucigenia | 🪱 | oceans | Canada, China | amnh, britannica
+- Hallucigenia was first reconstructed upside down.
+- Hallucigenia had spines on its back.
+- Hallucigenia is related to velvet worms.
+- Hallucigenia lived about 508 million years ago.
+
+@ Opabinia | 🦐 | oceans | Canada | amnh, britannica
+- Opabinia had five eyes.
+- Opabinia had a long nozzle with a claw.
+- Scientists laughed when Opabinia was first shown.
+- Opabinia was found in the Burgess Shale.
+
+@ Sea Scorpions | 🦂 | oceans, north-america | United States, United Kingdom, Germany | amnh, britannica
+- The largest sea scorpions were about 2.5 meters long.
+- Sea scorpions were related to spiders and scorpions.
+- Sea scorpions lived about 470–250 million years ago.
+- Sea scorpions are New York's state fossil.
+
+@ Orthocone Nautiloids | 🐚 | oceans | United States, Morocco, Sweden | amnh, britannica
+- Orthocone nautiloids had straight shells.
+- Some orthocone nautiloids were about 6 meters long.
+- Orthocone nautiloids were top predators.
+- Orthocone fossils are often polished and sold.
+
+# category: bugs
+@ Meganeura | 🦗 | europe | France | nhm, britannica
+- Meganeura was a giant dragonfly relative with a wingspan of about 70 centimeters.
+- Meganeura lived about 300 million years ago.
+- High oxygen levels may have helped Meganeura grow big.
+- Meganeura was a predator.
+
+@ Arthropleura | 🐛 | north-america, europe | United States, United Kingdom, Germany | nhm, britannica
+- Arthropleura was a giant millipede about 2.6 meters long.
+- Arthropleura was the largest arthropod ever on land.
+- Arthropleura lived about 300 million years ago.
+- Arthropleura was found in England in 2021.
+
+# category: birds
+@ Terror Birds | 🦅 | south-america, north-america | Argentina, Uruguay, Brazil, United States | amnh, britannica
+- Terror birds were flightless predators up to about 3 meters tall.
+- Terror birds had huge hooked beaks.
+- Terror birds lived in South America.
+- Terror birds hunted mammals.
+
+@ Haast's Eagle | 🦅 | oceania | New Zealand | britannica
+- Haast's eagle was the largest eagle ever.
+- Haast's eagles hunted moa.
+- Haast's eagles may appear in Māori legends.
+- Haast's eagles went extinct about 600 years ago.
+
+@ Argentavis | 🦅 | south-america | Argentina | britannica
+- Argentavis was one of the largest flying birds ever, with a wingspan of about 7 meters.
+- Argentavis weighed about 70 kilograms.
+- Argentavis soared like a condor.
+- Argentavis lived about 6 million years ago.
+
+@ Pelagornis | 🦅 | oceans, north-america | United States | britannica
+- Pelagornis had the largest wingspan of any known bird, about 6.4 meters.
+- Pelagornis had tooth-like spikes on its beak.
+- Pelagornis was found in South Carolina.
+- Pelagornis soared over oceans.
+
+@ Gastornis | 🦅 | europe, north-america | France, Germany, United States | britannica
+- Gastornis was a giant flightless bird about 2 meters tall.
+- Gastornis probably ate plants.
+- Gastornis had a huge beak.
+- Gastornis lived after the dinosaurs.
+
+@ Hesperornis | 🐦 | oceans, north-america | United States, Canada | britannica
+- Hesperornis was a flightless diving bird with teeth.
+- Hesperornis swam with its feet.
+- Hesperornis lived about 80 million years ago.
+- Hesperornis had tiny wings.
+
+@ Kumimanu | 🐧 | oceania | New Zealand | britannica
+- Kumimanu was a giant penguin weighing about 150 kilograms.
+- Kumimanu is the heaviest penguin known.
+- Kumimanu lived about 57 million years ago.
+- Kumimanu means "monster bird" in Māori.

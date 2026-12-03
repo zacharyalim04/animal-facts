@@ -234,7 +234,6 @@
 🦀 Hermit Crabs: Hermit crabs sometimes line up by size to swap shells in a chain.
 🦐 Antarctic Krill: Antarctic krill may have the largest total weight of any wild animal species on Earth.
 🦐 Antarctic Krill: Krill swarms can be so dense they turn the ocean red or pink.
-🦐 Antarctic Krill: Krill are a main food for whales, penguins, and seals in Antarctica.
 🪼 Australian Box Jellyfish: Box jellyfish have 24 eyes.
 🪼 Lion's Mane Jellyfish: The lion's mane jellyfish is the largest known jellyfish; its tentacles can exceed 30 meters.
 🪼 Immortal Jellyfish: The immortal jellyfish can turn back into a young polyp when stressed, restarting its life cycle.
@@ -288,7 +287,6 @@
 🐻 Sun Bear: A sun bear's tongue can be over 20 centimeters long, perfect for licking honey and insects out of trees.
 🐫 Bactrian Camel: A thirsty camel can drink over 100 liters of water in about 10 to 15 minutes.
 🐃 Yak: Wild yaks live on the Tibetan Plateau at elevations above 4,000 meters.
-🦊 Raccoon Dog: Raccoon dogs are the only canines known to hibernate during cold winters.
 🐿️ Siberian Chipmunk: Siberian chipmunks hibernate through winter and wake up to snack on stored food.
 🐾 European Mole: Moles can dig up to about 20 meters of tunnel in a day.
 🐃 European Bison: European bison went extinct in the wild in the 1920s and were brought back from zoo animals.
@@ -301,7 +299,6 @@
 🐆 Mountain Lion: Mountain lions can leap about 4.5 meters straight up.
 🐆 Mountain Lion: P-22, a famous mountain lion, lived in Los Angeles' Griffith Park for about a decade.
 🐈 Canada Lynx: Canada lynx populations rise and fall in a roughly 10-year cycle along with snowshoe hares.
-🦇 Little Brown Bat: Bats find food in the dark using echolocation, listening for echoes of their calls.
 🦇 Mexican Free-tailed Bat: Mexican free-tailed bats have been clocked flying at about 160 km/h, among the fastest flight speeds of any animal.
 🦇 Mexican Free-tailed Bat: The Congress Avenue Bridge in Austin, Texas, shelters up to about 1.5 million bats.
 🐇 American Pika: Pikas are sensitive to heat and can be harmed by temperatures as mild as about 25°C.
@@ -319,7 +316,6 @@
 🦘 Tree Kangaroos: Tree kangaroos live high in rainforest trees and can jump down from about 18 meters without getting hurt.
 🐾 Cuscuses: Cuscuses are slow-moving marsupials with grasping tails, living in rainforest trees.
 🐋 Sperm Whale: Sperm whales can dive over 1,000 meters deep and hold their breath for over an hour.
-🐋 Beluga Whale: Unlike most whales, belugas can turn their heads because their neck vertebrae aren't fused.
 🐋 Gray Whale: Gray whales make one of the longest migrations of any mammal, up to about 20,000 kilometers round-trip.
 🐋 Bowhead Whale: Bowhead whales may live over 200 years, longer than any other mammal.
 🐋 Bowhead Whale: Bowhead whales can break through sea ice up to about 60 centimeters thick with their heads.
@@ -823,7 +819,6 @@
 🐕 African Wild Dog: African wild dogs can run at about 70 kilometers per hour.
 🐕 African Wild Dog: African wild dogs need huge territories, sometimes over 1,000 square kilometers.
 🦓 Okapi: Okapis eat over 100 kinds of plants, including some that are poisonous to humans.
-🦓 Okapi: Okapis have scent glands on their feet that leave a sticky substance to mark territory.
 🐾 Aardvark: An aardvark's tongue can be about 30 centimeters long.
 🐾 Aardvark: Aardvarks can travel more than 10 kilometers a night searching for food.
 🐗 Warthog: Warthogs can run at around 48 kilometers per hour.
@@ -883,7 +878,6 @@
 🐃 Yak: Yaks can't handle heat well and become uncomfortable above about 15°C.
 🐃 Takin: Takins can weigh up to about 350 kilograms.
 🐃 Takin: Takins live in herds that can number up to about 100 in summer.
-🐆 Clouded Leopard: The Sunda clouded leopard of Borneo and Sumatra is a separate species.
 🐕 Dhole: Dhole packs can have more than 30 members.
 🦊 Raccoon Dog: Raccoon dogs were introduced to Europe from Asia in the 1900s for the fur trade.
 🦊 Raccoon Dog: Raccoon dogs eat almost anything, including fruit, frogs, and rodents.
@@ -925,7 +919,6 @@
 🐒 Pygmy Marmoset: Pygmy marmosets can turn their heads 180 degrees.
 🐾 Kinkajou: Kinkajous have tongues about 13 centimeters long for licking nectar and honey.
 🐆 Ocelot: Only around 100 ocelots remain in the United States, all in southern Texas.
-🐺 Maned Wolf: Maned wolves aren't wolves or foxes; they're in a genus of their own.
 🐭 Long-tailed Chinchilla: Chinchillas can jump up to about 1.8 meters.
 🦌 White-tailed Deer: White-tailed deer can run at about 55 kilometers per hour.
 🦌 White-tailed Deer: White-tailed deer can jump about 3 meters high.
@@ -991,7 +984,6 @@
 🐃 Wild Water Buffalo: Wild water buffaloes have the widest horns of any living bovid, spanning up to about 2 meters.
 🦌 Barasingha: Barasingha in Kanha National Park recovered from about 66 animals in 1970 to over 1,000.
 🦌 Reeves's Muntjac: Reeves's muntjacs escaped from Woburn Abbey in England in the early 1900s and spread across the country.
-🦌 Père David's Deer: The Duke of Bedford gathered the last Père David's deer at Woburn Abbey in England, saving the species.
 🦌 Père David's Deer: Père David's deer were reintroduced to China in the 1980s.
 🦌 Siberian Musk Deer: Musk deer are hunted heavily for their musk glands.
 🦌 Saola: The saola was discovered by scientists in 1992 in Vietnam.
@@ -1004,7 +996,6 @@
 🐎 Przewalski's Horse: Przewalski's horses have 66 chromosomes, two more than domestic horses.
 🐏 Argali: Male argali horns can weigh over 20 kilograms.
 🐏 Argali: Argali horns can be about 1.9 meters long when measured along the curve.
-🐏 Argali: The Marco Polo sheep is a subspecies of argali famous for its huge spiraling horns.
 🦌 Tibetan Antelope: Tibetan antelope numbers fell to around 70,000 in the 1990s but have since recovered to around 300,000.
 🦌 Tibetan Antelope: Tibetan antelopes live at elevations up to 5,500 meters.
 🦊 Tibetan Fox: Tibetan foxes live at elevations up to about 5,300 meters.
@@ -1048,7 +1039,6 @@
 🐇 Black-tailed Jackrabbit: Black-tailed jackrabbits can leap about 6 meters in one bound.
 🐀 Muskrat: Muskrats can stay underwater for about 15 minutes.
 🦇 Big Brown Bat: Big brown bats can live about 20 years.
-🦇 Big Brown Bat: Big brown bats can survive cold winters by hibernating.
 🦇 Pallid Bat: Pallid bats hunt mostly by listening for prey walking rather than echolocating.
 🐈 Jaguarundi: Jaguarundis make at least 13 different calls, including chirps and whistles.
 🐈 Margay: Margays can rotate their back ankles 180 degrees and run headfirst down trees.
@@ -1081,7 +1071,6 @@
 🐁 Leadbeater's Possum: Leadbeater's possum was thought to be extinct until it was rediscovered in 1961.
 🐾 Eastern Quoll: Eastern quolls disappeared from mainland Australia in the 1960s but survived in Tasmania.
 🐾 Eastern Quoll: Eastern quolls were reintroduced to the mainland in 2018.
-🐁 Brown Antechinus: Antechinuses are marsupials, not mice.
 🐁 Brown Antechinus: Brown antechinus mothers carry up to about 10 babies on their nipples.
 🐁 Fat-tailed Dunnart: Fat-tailed dunnarts are tiny carnivorous marsupials.
 🐁 Fat-tailed Dunnart: Fat-tailed dunnarts can go into torpor to save energy.
@@ -1093,7 +1082,6 @@
 🦇 Grey-headed Flying Fox: Grey-headed flying foxes can fly about 50 kilometers in a night to find food.
 🐁 Mahogany Glider: Mahogany gliders were thought extinct until they were rediscovered in 1989.
 🐁 Mahogany Glider: Mahogany gliders can glide about 60 meters.
-🐺 Thylacine: The thylacine, or Tasmanian tiger, was a carnivorous marsupial with dog-like looks and striped back.
 🐺 Thylacine: The last known thylacine died at Hobart Zoo in 1936.
 🐺 Thylacine: Thylacines were declared extinct in the 1980s, though people still report sightings.
 🐺 Thylacine: Scientists have sequenced the thylacine genome from museum specimens.
@@ -1117,7 +1105,6 @@
 🐋 Sei Whale: Sei whales are among the fastest whales, reaching about 50 kilometers per hour.
 🐋 Sei Whale: Sei whales are the third-largest baleen whale.
 🐋 Sei Whale: Sei whales are endangered after heavy whaling in the 1900s.
-🐋 Sei Whale: Sei whales skim the surface to feed on tiny crustaceans.
 🐋 Bryde's Whale: Rice's whale in the Gulf of Mexico was recognized as a separate species from Bryde's whale in 2021.
 🐋 North Atlantic Right Whale: North Atlantic right whales are among the most endangered whales, with fewer than about 400 left.
 🐋 Southern Right Whale: Southern right whale numbers have recovered to over 10,000.
@@ -1147,7 +1134,6 @@
 🦅 White-tailed Eagle: White-tailed eagles have wingspans of up to about 2.5 meters.
 🦅 White-tailed Eagle: White-tailed eagles were wiped out in Britain and reintroduced to Scotland from 1975.
 🦅 Cinereous Vulture: Cinereous vultures have wingspans of nearly 3 meters.
-🦅 American Kestrel: Kestrels can see ultraviolet light, which may help them track the urine trails of voles.
 🦉 Eurasian Eagle-owl: Eurasian eagle-owls have wingspans of up to about 1.9 meters.
 🦉 Great Grey Owl: Great grey owls can hear voles under about 60 centimeters of snow.
 🦉 Little Owl: Little owls were introduced to Britain in the 1800s.
@@ -1156,7 +1142,6 @@
 🪶 Great Egret: In the late 1800s, egrets were killed in huge numbers for their plumes to decorate hats.
 🪶 Little Egret: Little egrets have spread north into Britain since the 1990s.
 🪶 Cattle Egret: Cattle egrets spread from Africa to the Americas on their own in the late 1800s.
-🪶 Scarlet Ibis: Scarlet ibises get their bright red color from pigments in the crabs and shrimp they eat.
 🪶 Eurasian Spoonbill: Eurasian spoonbills returned to breed in Britain in 2010 after hundreds of years.
 🪶 Wood Stork: Wood storks snap their bills shut on fish in about 25 milliseconds, one of the fastest reflexes of any vertebrate.
 🪶 Wood Stork: Wood storks were moved from endangered to threatened in 2014.
@@ -1233,7 +1218,6 @@
 🐦 Club-winged Manakin: Club-winged manakins shake their wings over 100 times a second.
 🐦 White Bellbird: The white bellbird has the loudest bird call ever recorded, at about 125 decibels.
 🐦 Screaming Piha: Screaming piha calls can reach about 116 decibels.
-🐦 Loggerhead Shrike: Loggerhead shrikes impale toxic lubber grasshoppers and wait days for the toxins to break down before eating them.
 🐦 Red-backed Shrike: Red-backed shrikes disappeared as a regular breeding bird in Britain in the 1990s.
 🐦 Fork-tailed Drongo: Fork-tailed drongos can mimic the alarm calls of other species.
 🐦 Eurasian Jay: A single Eurasian jay can bury around 5,000 acorns in autumn.
@@ -1254,7 +1238,6 @@
 🐦 Kirtland's Warbler: Kirtland's warblers fell to about 167 singing males in 1974 and 1987.
 🐦 Kirtland's Warbler: Kirtland's warblers recovered to over 2,000 pairs and were removed from the endangered list in 2019.
 🐦 Blackpoll Warbler: Blackpoll warblers can fly about 2,500 kilometers without stopping.
-🐦 Paradise Tanager: Paradise tanagers travel in mixed flocks with other species.
 🐦 Evening Grosbeak: Evening grosbeak numbers have dropped sharply since the 1980s.
 🐦 Hawfinch: A hawfinch's bill can exert a force of about 50 kilograms or more.
 🐦 Medium Ground Finch: During a 1977 drought, medium ground finches with bigger beaks survived better, showing evolution in action.
@@ -1320,7 +1303,6 @@
 🐢 Spotted Turtle: Spotted turtles are small, reaching about 12 centimeters.
 🐢 Olive Ridley Sea Turtle: Over 100,000 olive ridleys can nest at one beach during an arribada.
 🐸 Golden Poison Frog: A single golden poison frog carries enough toxin to kill about 10 people.
-🐸 Golden Poison Frog: Golden poison frogs raised in captivity are not poisonous, because their toxins come from wild food.
 🐸 Strawberry Poison Frog: Strawberry poison frogs come in over 15 color forms in Panama's Bocas del Toro islands.
 🐸 Harlequin Toad: Some harlequin toad populations in Costa Rica were rediscovered after being thought extinct.
 🐸 Lake Titicaca Water Frog: In 2015, over 10,000 Lake Titicaca water frogs died in a pollution event.
@@ -1333,7 +1315,6 @@
 🐸 Archey's Frog: Archey's frogs have barely changed in about 200 million years.
 🐸 Golden Mantella: Golden mantellas get toxins from the ants they eat.
 🐸 Indian Dancing Frogs: Fourteen new dancing frog species were described in 2014.
-🐸 Marsupial Frog: Female marsupial frogs carry eggs in pouches on their backs.
 🐸 Marsupial Frog: Marsupial frog eggs hatch as tadpoles that the mother releases into water.
 🐸 Marsupial Frog: Marsupial frogs have declined greatly in recent decades.
 🐸 Long-nosed Rain Frog: Long-nosed rain frogs are small, about 2 centimeters long.
@@ -1372,7 +1353,6 @@
 🐟 Atlantic Blue Marlin: Blue marlin can weigh over 800 kilograms.
 🐟 Giant Trevally: Giant trevally can reach over 1.5 meters long.
 🐟 Great Barracuda: Great barracudas can swim at about 58 kilometers per hour.
-🐟 Great Barracuda: Large barracudas can carry ciguatera toxin.
 🐟 Atlantic Tarpon: Atlantic tarpon can live over 50 years.
 🐟 Atlantic Halibut: Atlantic halibut are the largest flatfish, reaching over 2.5 meters.
 🐟 Atlantic Halibut: Atlantic halibut can live over 50 years.
@@ -1389,7 +1369,6 @@
 🐟 Mariana Snailfish: Mariana snailfish live deeper than almost any other fish, over 8,000 meters.
 🐟 Mariana Snailfish: Mariana snailfish were described in 2017.
 🐟 Wels Catfish: Wels catfish can reach about 2.7 meters long.
-🐟 Elephantnose Fish: Elephantnose fish use electric fields to sense their surroundings.
 🐟 Koi: Koi can live over 50 years.
 🐟 Koi: A koi named Hanako reportedly lived about 226 years.
 🐟 Goliath Tigerfish: Goliath tigerfish can weigh over 50 kilograms.
@@ -1402,7 +1381,6 @@
 🐙 Common Octopus: Common octopuses have about 500 million neurons, many of them in their arms.
 🐙 Common Octopus: An octopus called Paul in a German aquarium became famous for "predicting" World Cup results in 2010.
 🐙 Wunderpus: The wunderpus was formally described in 2006.
-🐙 Glass Octopus: Only the eyes, optic nerves, and digestive organs of a glass octopus are visible.
 🐙 Blanket Octopuses: Female blanket octopuses can be up to about 40,000 times heavier than males.
 🐙 Blanket Octopuses: Male blanket octopuses are only about 2.4 centimeters long.
 🐙 Seven-arm Octopus: Seven-arm octopuses are one of the largest octopuses, reaching about 3.5 meters.
@@ -1421,7 +1399,6 @@
 🦀 Red King Crab: Red king crabs can span about 1.8 meters across their legs.
 🦀 Red King Crab: Red king crabs were introduced to Norway by Soviet scientists.
 🦀 Ghost Crabs: Ghost crabs can run at about 4 meters per second.
-🦀 European Green Crab: European green crabs are one of the world's worst invasive species.
 🦞 European Lobster: European lobsters can live over 50 years.
 🪱 Pompeii Worm: Pompeii worms live on hydrothermal vents.
 🪱 Pompeii Worm: Pompeii worms can survive temperatures up to about 80°C at their tails.
@@ -1447,10 +1424,8 @@
 🧽 Giant Barrel Sponge: Giant barrel sponges can live over 2,000 years.
 🧽 Giant Barrel Sponge: Giant barrel sponges can reach about 2 meters tall.
 🐚 Sea Squirts: Sea squirt larvae look like tadpoles.
-🐚 Sea Squirts: Sea squirts are distant relatives of vertebrates.
 🐟 Lancelets: Lancelets help scientists study vertebrate evolution.
 🪸 Bryozoans: Bryozoans have existed for about 480 million years.
-🪱 Arrow Worms: Arrow worms are common in plankton.
 🪱 Ribbon Worms: Ribbon worms can reach over 30 meters long.
 🪼 Giant Siphonophore: Giant siphonophores can reach over 40 meters long.
 🦋 Peacock Butterfly: Peacock butterflies hibernate as adults in sheds and hollow trees.
@@ -1487,7 +1462,6 @@
 🪲 Froghoppers: Froghoppers can jump over 100 times their length.
 🪲 Silverfish: Silverfish have existed for about 400 million years.
 🦟 Fleas: Fleas can jump about 100 times their body length.
-🦟 Caddisflies: Caddisfly larvae spin underwater silk.
 🦟 Green Lacewings: Green lacewing larvae eat aphids.
 🦟 Green Lacewings: Green lacewing larvae cover themselves with debris.
 🦟 Owlflies: Owlfly larvae ambush prey.
@@ -1514,15 +1488,10 @@
 🐌 Giant African Land Snail: Giant African land snails eat over 500 plants.
 🐌 Roman Snail: Roman snails can live over 30 years.
 🐌 Leopard Slug: Leopard slugs can reach about 20 centimeters.
-🦣 Woolly Mammoth: The last woolly mammoths lived on Wrangel Island until about 4,000 years ago, after the Great Pyramid of Giza was built.
-🦣 Woolly Mammoth: Woolly mammoths had tusks up to about 4 meters long.
 🦣 American Mastodon: Mastodons disappeared about 11,000 years ago.
 🦣 Columbian Mammoth: Columbian mammoths were bigger than woolly mammoths, standing about 4 meters at the shoulder.
 🦏 Woolly Rhinoceros: Woolly rhinoceroses had a front horn over 1 meter long.
 🦏 Woolly Rhinoceros: Woolly rhinos died out about 14,000 years ago.
-🐅 Saber-toothed Cat: Smilodon had canine teeth up to about 28 centimeters long.
-🐅 Saber-toothed Cat: Smilodon could open its jaws about 120 degrees.
-🐅 Saber-toothed Cat: Over 2,000 Smilodon fossils have been found at the La Brea Tar Pits.
 🦁 American Lion: American lions were about 25% bigger than modern lions.
 🦁 American Lion: American lions died out about 11,000 years ago.
 🐻 Cave Bear: Cave bears were about 30% bigger than brown bears.
@@ -1592,3 +1561,90 @@
 🦭 Caribbean Monk Seal: Caribbean monk seals were declared extinct in 2008.
 🦭 Caribbean Monk Seal: Christopher Columbus's crew killed Caribbean monk seals in 1494.
 🦭 Caribbean Monk Seal: The last Caribbean monk seal was seen in 1952.
+🦕 Apatosaurus: Apatosaurus could reach about 22 meters long.
+🦕 Apatosaurus: Apatosaurus lived about 150 million years ago.
+🦕 Brontosaurus: A 2015 study brought Brontosaurus back as its own genus.
+🦕 Brontosaurus: Brontosaurus appeared on a U.S. postage stamp in 1989.
+🦕 Diplodocus: Diplodocus could reach about 26 meters long.
+🦕 Argentinosaurus: Argentinosaurus may have been the heaviest land animal ever, at around 70 tons or more.
+🦕 Argentinosaurus: Argentinosaurus could reach about 35 meters long.
+🦕 Argentinosaurus: Argentinosaurus was found by a rancher in 1987.
+🦖 Spinosaurus: Spinosaurus was longer than T. rex, reaching about 14 meters.
+🦖 Spinosaurus: The first Spinosaurus fossils were destroyed in a 1944 bombing raid in Munich.
+🦖 Giganotosaurus: Giganotosaurus was found by an amateur fossil hunter in 1993.
+🦕 Parasaurolophus: Scientists have built models of the crest to recreate its sound.
+🦕 Pachycephalosaurus: Pachycephalosaurus had a dome of bone up to about 25 centimeters thick.
+🦕 Iguanodon: Iguanodon was one of the first dinosaurs ever named, in 1825.
+🦕 Iguanodon: Over 30 Iguanodon skeletons were found in a Belgian coal mine.
+🦖 Deinonychus: Deinonychus helped scientists realize dinosaurs were related to birds.
+🦖 Deinonychus: Deinonychus was about 3 meters long.
+🐦 Archaeopteryx: The first Archaeopteryx skeleton was found in 1861, two years after Darwin's "On the Origin of Species."
+🐦 Archaeopteryx: Archaeopteryx lived about 150 million years ago.
+🦖 Yutyrannus: Yutyrannus was about 9 meters long.
+🦖 Therizinosaurus: Therizinosaurus had claws up to about 1 meter long.
+🦖 Therizinosaurus: Therizinosaurus was about 10 meters long.
+🦕 Maiasaura: Maiasaura was the first dinosaur in space, in 1985.
+🦖 Dilophosaurus: Dilophosaurus was about 7 meters long.
+🦖 Coelophysis: Coelophysis was the second dinosaur in space, in 1998.
+🦖 Herrerasaurus: Herrerasaurus lived about 231 million years ago.
+🦕 Patagotitan: Patagotitan was one of the largest dinosaurs, about 37 meters long.
+🦕 Patagotitan: Patagotitan weighed about 57 tons.
+🦕 Edmontosaurus: Edmontosaurus had over 1,000 teeth.
+🐊 Mosasaurus: Mosasaurus could reach about 17 meters long.
+🐊 Mosasaurus: The first Mosasaurus skull was found in the Netherlands in the 1700s.
+🐊 Plesiosaurus: Plesiosaurus was discovered by Mary Anning in 1823.
+🐊 Plesiosaurus: Plesiosaurus lived about 200 million years ago.
+🐊 Elasmosaurus: Elasmosaurus had a neck about 7 meters long.
+🐊 Elasmosaurus: Elasmosaurus had about 72 neck vertebrae.
+🐊 Elasmosaurus: Elasmosaurus lived about 80 million years ago.
+🐊 Shonisaurus: Shonisaurus was a giant ichthyosaur about 15 meters long.
+🦅 Pteranodon: Pteranodon had a wingspan of about 6 meters.
+🦅 Quetzalcoatlus: Quetzalcoatlus was one of the largest flying animals ever, with a wingspan of about 10–11 meters.
+🐊 Sarcosuchus: Sarcosuchus was a giant crocodile relative about 11–12 meters long.
+🐊 Sarcosuchus: Sarcosuchus lived about 110 million years ago.
+🐊 Deinosuchus: Deinosuchus was a giant alligator relative up to about 10 meters long.
+🐊 Deinosuchus: Deinosuchus lived about 80 million years ago.
+🐍 Titanoboa: Titanoboa was the largest snake ever, about 13 meters long.
+🐍 Titanoboa: Titanoboa weighed about 1,100 kilograms.
+🐍 Titanoboa: Titanoboa lived about 60 million years ago, after the dinosaurs.
+🦎 Dimetrodon: Dimetrodon lived about 280 million years ago, before dinosaurs.
+🐢 Archelon: Archelon was the largest turtle ever, about 4.6 meters long.
+🐢 Archelon: Archelon lived about 75 million years ago.
+🐢 Stupendemys: Stupendemys was one of the largest freshwater turtles ever, with a shell about 3 meters long.
+🐢 Stupendemys: Stupendemys lived about 13–7 million years ago.
+🦎 Megalania: Megalania was a giant monitor lizard, possibly up to about 7 meters long.
+🦎 Megalania: Megalania died out about 40,000 years ago.
+🐟 Tiktaalik: Tiktaalik was found on Ellesmere Island in 2004.
+🐟 Tiktaalik: Tiktaalik lived about 375 million years ago.
+🐟 Dunkleosteus: Dunkleosteus lived about 360 million years ago.
+🦈 Helicoprion: Helicoprion lived about 290 million years ago.
+🐟 Leedsichthys: Leedsichthys was one of the largest fish ever, possibly about 16 meters long.
+🐟 Leedsichthys: Leedsichthys filtered plankton.
+🐟 Leedsichthys: Leedsichthys lived about 165 million years ago.
+🐟 Xiphactinus: Xiphactinus was a giant predatory fish about 6 meters long.
+🪲 Trilobites: Trilobites lived for about 270 million years.
+🪲 Trilobites: Over 20,000 trilobite species are known.
+🐚 Ammonites: The largest ammonite shells were about 2 meters wide.
+🦐 Anomalocaris: Anomalocaris was one of the first large predators, about 1 meter long.
+🦐 Anomalocaris: Anomalocaris lived about 508 million years ago.
+🪱 Hallucigenia: Hallucigenia lived about 508 million years ago.
+🦐 Opabinia: Scientists laughed when Opabinia was first shown.
+🦂 Sea Scorpions: The largest sea scorpions were about 2.5 meters long.
+🦂 Sea Scorpions: Sea scorpions lived about 470–250 million years ago.
+🐚 Orthocone Nautiloids: Some orthocone nautiloids were about 6 meters long.
+🦗 Meganeura: Meganeura was a giant dragonfly relative with a wingspan of about 70 centimeters.
+🦗 Meganeura: Meganeura lived about 300 million years ago.
+🐛 Arthropleura: Arthropleura was a giant millipede about 2.6 meters long.
+🐛 Arthropleura: Arthropleura was the largest arthropod ever on land.
+🐛 Arthropleura: Arthropleura lived about 300 million years ago.
+🐛 Arthropleura: Arthropleura was found in England in 2021.
+🦅 Terror Birds: Terror birds were flightless predators up to about 3 meters tall.
+🦅 Haast's Eagle: Haast's eagles went extinct about 600 years ago.
+🦅 Argentavis: Argentavis was one of the largest flying birds ever, with a wingspan of about 7 meters.
+🦅 Argentavis: Argentavis weighed about 70 kilograms.
+🦅 Argentavis: Argentavis lived about 6 million years ago.
+🦅 Pelagornis: Pelagornis had the largest wingspan of any known bird, about 6.4 meters.
+🦅 Gastornis: Gastornis was a giant flightless bird about 2 meters tall.
+🐦 Hesperornis: Hesperornis lived about 80 million years ago.
+🐧 Kumimanu: Kumimanu was a giant penguin weighing about 150 kilograms.
+🐧 Kumimanu: Kumimanu lived about 57 million years ago.

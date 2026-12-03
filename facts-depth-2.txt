@@ -61,7 +61,6 @@
 🐾 Spotted Hyena: A spotted hyena's "laugh" is actually a call that can signal excitement or frustration.
 🐾 Spotted Hyena: Hyenas have extremely strong jaws that can crunch through bones.
 🦓 Okapi: The okapi is a national symbol of the Democratic Republic of the Congo.
-🐾 Aardvark: The name aardvark means "earth pig" in Afrikaans.
 🐾 Aardvark: Abandoned aardvark burrows become homes for many other animals, including warthogs and porcupines.
 🐗 Warthog: Warthogs run with their thin tails sticking straight up like an antenna.
 🐒 Aye-aye: After finding a grub, the aye-aye gnaws a hole in the wood and fishes it out with its special finger.
@@ -429,7 +428,6 @@
 🐏 Mouflon: Mouflons are thought to be among the ancestors of domestic sheep.
 🦇 Common Pipistrelle: Common pipistrelles are the most common bats in Britain.
 🦇 Common Pipistrelle: Common and soprano pipistrelles look almost identical but call at different frequencies.
-🦇 Greater Horseshoe Bat: Greater horseshoe bats have horseshoe-shaped flaps of skin around their noses.
 🦇 Brown Long-eared Bat: Brown long-eared bats fold their ears under their wings when resting.
 🐕 Golden Jackal: Golden jackals have been spreading north and west across Europe in recent decades.
 🐕 Golden Jackal: Golden jackals have reached countries including Estonia, Denmark, and the Netherlands.
@@ -555,7 +553,6 @@
 🦭 Galápagos Sea Lion: Galápagos sea lions sometimes team up to herd tuna into coves.
 🦭 Australian Sea Lion: Australian sea lions are found only in Australia.
 🦭 Australian Sea Lion: Australian sea lions can climb cliffs to rest.
-🦭 Hooded Seal: Male hooded seals also inflate a black hood on their heads.
 🦭 Hooded Seal: Hooded seal pups double their weight in those four days.
 🦭 Ross Seal: Ross seals have the largest eyes relative to body size of any seal.
 🦭 Baikal Seal: Baikal seals are the only seals that live only in fresh water.
@@ -628,6 +625,7 @@
 🪶 Dalmatian Pelican: The Dalmatian pelican is the largest pelican.
 🪶 Australian Pelican: Australian pelicans flock to desert lakes like Kati Thanda-Lake Eyre when they fill with water.
 🪶 Australian Pelican: Australian pelicans are found across Australia.
+🪶 Flightless Cormorant: The flightless cormorant is the only cormorant that cannot fly.
 🪶 Flightless Cormorant: Flightless cormorants dive to catch eels and octopuses.
 🪶 Great Cormorant: Great cormorants hold their wings out to dry after diving.
 🪶 Anhinga: Anhingas swim with only their snake-like necks above water, earning the nickname "snakebird."
@@ -818,7 +816,6 @@
 🐦 Brown Thrasher: Brown thrashers sweep their bills through leaf litter to find insects.
 🐦 Mountain Bluebird: The mountain bluebird is the state bird of Idaho and Nevada.
 🐦 Wood Thrush: Wood thrushes can sing two notes at once, creating flute-like harmonies.
-🐦 Wood Thrush: The wood thrush is the official bird of Washington, D.C.
 🐦 Wood Thrush: Wood thrushes often add a piece of white material, like paper or plastic, to their nests.
 🐦 Hermit Thrush: The hermit thrush is the state bird of Vermont.
 🐦 Hermit Thrush: Hermit thrushes slowly raise and lower their tails.
@@ -955,7 +952,6 @@
 🐍 Boomslang: Boomslangs have huge eyes and excellent eyesight.
 🐍 Boomslang: Boomslang venom stops blood from clotting.
 🐍 Mangrove Snake: Mangrove snakes have mild venom and are back-fanged.
-🐍 Mangrove Snake: Mangrove snakes live in trees near water in mangrove swamps.
 🐍 Black Rat Snake: Black rat snakes can climb straight up tree trunks.
 🐍 Black Rat Snake: Black rat snakes are excellent mouse catchers on farms.
 🐍 Bullsnake: Bullsnakes hiss very loudly using a special flap in their windpipe.
@@ -1003,6 +999,7 @@
 🦎 Mexican Mole Lizard: Mexican mole lizards live in Baja California.
 🦎 Gould's Monitor: Gould's monitors eat insects, birds, and small mammals.
 🐊 Black Caiman: Black caimans nearly disappeared because of hunting for their skins.
+🐊 Orinoco Crocodile: Orinoco crocodiles are among the largest crocodiles in the Americas.
 🐊 Orinoco Crocodile: Orinoco crocodiles live in the Orinoco River basin.
 🐊 Philippine Crocodile: Philippine crocodiles are critically endangered.
 🐊 Yacare Caiman: Jaguars in the Pantanal hunt yacare caimans.
@@ -1166,6 +1163,7 @@
 🐟 Atlantic Halibut: Atlantic halibut are endangered from overfishing.
 🐟 European Plaice: European plaice lie on their left side.
 🐟 Peacock Flounder: Peacock flounders hide in sand.
+🐟 Common Sole: Common sole feed at night.
 🐟 American Shad: American shad swim up rivers to spawn.
 🐟 American Shad: American shad can hear ultrasound, which helps them avoid dolphins.
 🐟 American Shad: American shad were an important food for early Americans.
@@ -1236,7 +1234,6 @@
 🐟 Brown Trout: Brown trout have red and black spots.
 🐟 Brown Trout: Brown trout are popular with fly fishermen.
 🐟 Grayling: Graylings live in clean, fast rivers.
-🐟 Tench: Tench are nicknamed "doctor fish" from a myth that their slime heals other fish.
 🐟 Tench: Tench live in still ponds.
 🐟 Koi: Koi were bred from carp in Japan.
 🐟 Pacu: Pacus are related to piranhas.
@@ -1410,6 +1407,7 @@
 🪲 Namib Desert Beetle: Namib desert beetle shells inspired water-collecting materials.
 🪲 Namib Desert Beetle: Namib desert beetles live in one of the driest places on Earth.
 🪲 Burying Beetles: Burying beetle parents feed their young.
+🪲 Burying Beetles: The American burying beetle is endangered.
 🪲 Whirligig Beetles: Whirligig beetles have eyes split in two to see above and below water.
 🪲 Click Beetles: Click beetles flip into the air with a loud click.
 🪲 Rove Beetles: Rove beetles have short wing covers.
@@ -1510,9 +1508,7 @@
 🐛 Springtails: Springtails can jump with a spring under their bodies.
 🐛 Springtails: Springtails live in Antarctica.
 🐛 Springtails: Snow fleas are springtails.
-🦣 Woolly Mammoth: Woolly mammoths were about the size of modern African elephants.
 🦣 Columbian Mammoth: Columbian mammoth fossils are common at the La Brea Tar Pits.
-🐅 Saber-toothed Cat: Smilodon was not closely related to modern tigers.
 🦁 American Lion: American lions lived from Alaska to Mexico.
 🐻 Cave Bear: Thousands of cave bear skeletons have been found in European caves.
 🐻 Cave Bear: Cave bears ate mostly plants.
@@ -1592,3 +1588,63 @@
 🐋 Ambulocetus: Ambulocetus means "walking whale."
 🐋 Basilosaurus: Basilosaurus had tiny back legs.
 🐋 Livyatan: Livyatan is named after Herman Melville, author of Moby-Dick.
+🦕 Apatosaurus: Apatosaurus may have cracked its tail like a whip.
+🦕 Apatosaurus: Apatosaurus had thick, strong neck bones.
+🦕 Brontosaurus: Brontosaurus means "thunder lizard."
+🦕 Diplodocus: Casts of a Diplodocus skeleton named Dippy were given to museums around the world by Andrew Carnegie.
+🦕 Diplodocus: Diplodocus had peg-like teeth for stripping leaves.
+🦕 Diplodocus: Diplodocus had a very long, thin tail.
+🦖 Spinosaurus: Spinosaurus ate fish and may have hunted in water.
+🦖 Allosaurus: Allosaurus had small horns above its eyes.
+🦖 Giganotosaurus: Giganotosaurus had blade-like teeth.
+🦕 Ankylosaurus: Ankylosaurus was covered in bony armor plates.
+🦕 Ankylosaurus: Ankylosaurus was about the size of a bus.
+🦕 Ankylosaurus: Even Ankylosaurus eyelids had armor.
+🦕 Parasaurolophus: Parasaurolophus had a long, hollow head crest.
+🦖 Deinonychus: Deinonychus had a large sickle claw on each foot.
+🦖 Deinonychus: Deinonychus inspired the Velociraptors in Jurassic Park.
+🦖 Microraptor: Microraptor had feathered wings on its arms and legs.
+🦖 Microraptor: Microraptor had shiny black feathers.
+🐦 Archaeopteryx: Archaeopteryx had teeth and a bony tail.
+🦖 Yutyrannus: Yutyrannus means "feathered tyrant."
+🦖 Yutyrannus: Yutyrannus lived in cold climates.
+🦖 Oviraptor: Oviraptor means "egg thief."
+🦕 Protoceratops: Protoceratops was about the size of a sheep.
+🦕 Maiasaura: Maiasaura means "good mother lizard."
+🦖 Compsognathus: Compsognathus ate lizards.
+🦖 Dilophosaurus: Dilophosaurus did not spit venom or have a neck frill as shown in Jurassic Park.
+🦖 Herrerasaurus: Herrerasaurus was one of the earliest known dinosaurs.
+🦕 Patagotitan: A cast of Patagotitan is displayed at the American Museum of Natural History.
+🦕 Edmontosaurus: An Edmontosaurus mummy preserved skin and a fleshy comb.
+🐊 Mosasaurus: Mosasaurus was a giant marine lizard related to monitor lizards and snakes.
+🐊 Mosasaurus: Mosasaurus had a second row of teeth on the roof of its mouth.
+🐊 Ichthyosaurus: Ichthyosaurus looked like a dolphin.
+🐊 Ichthyosaurus: Ichthyosaurus had huge eyes.
+🦅 Pteranodon: Pteranodon had no teeth.
+🦅 Pteranodon: Pteranodon had a long head crest.
+🦅 Quetzalcoatlus: Quetzalcoatlus may have hunted on the ground like a stork.
+🦅 Rhamphorhynchus: Rhamphorhynchus had forward-pointing teeth for catching fish.
+🦅 Rhamphorhynchus: Rhamphorhynchus was a pterosaur.
+🦅 Dimorphodon: Dimorphodon was found by Mary Anning.
+🦅 Dimorphodon: Dimorphodon could climb.
+🐊 Sarcosuchus: Sarcosuchus had a bulb at the tip of its snout.
+🐊 Deinosuchus: Deinosuchus may have hunted dinosaurs.
+🐊 Deinosuchus: Deinosuchus had teeth as big as bananas.
+🐍 Titanoboa: Titanoboa was found in a Colombian coal mine.
+🦎 Dimetrodon: Dimetrodon had a large sail on its back.
+🦎 Dimetrodon: Dimetrodon had two kinds of teeth.
+🐢 Archelon: Archelon had a hooked beak.
+🐢 Stupendemys: Male Stupendemys had horns on their shells.
+🦎 Megalania: Megalania lived alongside early humans in Australia.
+🦎 Megalania: Megalania was related to Komodo dragons.
+🦎 Lystrosaurus: Lystrosaurus survived the largest mass extinction in Earth's history.
+🦎 Lystrosaurus: Lystrosaurus was more closely related to mammals than to reptiles.
+🐟 Dunkleosteus: Dunkleosteus could snap its jaws open very fast.
+🐟 Leedsichthys: Leedsichthys means "Leeds's fish."
+🐚 Ammonites: Ammonites were relatives of squid with coiled shells.
+🪱 Hallucigenia: Hallucigenia had spines on its back.
+🦂 Sea Scorpions: Sea scorpions are New York's state fossil.
+🦗 Meganeura: Meganeura was a predator.
+🦅 Haast's Eagle: Haast's eagles hunted moa.
+🦅 Haast's Eagle: Haast's eagles may appear in Māori legends.
+🦅 Pelagornis: Pelagornis had tooth-like spikes on its beak.

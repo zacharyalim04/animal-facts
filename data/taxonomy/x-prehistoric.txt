@@ -1,0 +1,71 @@
+# Prehistoric animals (batch x16): Name | Scientific name | rank | meaning
+Tyrannosaurus Rex | Tyrannosaurus rex |  | Greek tyrannos "tyrant" + sauros "lizard"; Latin rex "king".
+Triceratops | Triceratops horridus | | Greek tri "three" + keras "horn" + ōps "face"; Latin horridus "bristly".
+Stegosaurus | Stegosaurus stenops | | Greek stegos "roof" + sauros "lizard"; stenos "narrow" + ōps "face".
+Velociraptor | Velociraptor mongoliensis | | Latin velox "swift" + raptor "robber"; "of Mongolia".
+Brachiosaurus | Brachiosaurus altithorax | | Greek brachiōn "arm" + sauros "lizard"; Latin altus "deep" + thorax "chest".
+Apatosaurus | Apatosaurus ajax | | Greek apatē "deception" + sauros "lizard"; Ajax, a Greek hero.
+Brontosaurus | Brontosaurus excelsus | | Greek brontē "thunder" + sauros "lizard"; Latin excelsus "lofty".
+Diplodocus | Diplodocus carnegii | | Greek diplos "double" + dokos "beam"; honors Andrew Carnegie.
+Argentinosaurus | Argentinosaurus huinculensis | | "Argentine lizard"; "of Plaza Huincul".
+Spinosaurus | Spinosaurus aegyptiacus | | Latin spina "spine" + Greek sauros; "Egyptian".
+Allosaurus | Allosaurus fragilis | | Greek allos "different" + sauros "lizard"; Latin fragilis "fragile".
+Giganotosaurus | Giganotosaurus carolinii | | Greek gigas "giant" + notos "south" + sauros; honors fossil hunter Rubén Carolini.
+Carnotaurus | Carnotaurus sastrei | | Latin carnis "meat" + taurus "bull"; honors landowner Angel Sastre.
+Ankylosaurus | Ankylosaurus magniventris | | Greek ankylos "fused" + sauros; Latin magnus "great" + venter "belly".
+Parasaurolophus | Parasaurolophus walkeri | | Greek para "near" + sauros + lophos "crest"; honors William Walker.
+Pachycephalosaurus | Pachycephalosaurus wyomingensis | | Greek pachys "thick" + kephalē "head" + sauros; "of Wyoming".
+Iguanodon | Iguanodon bernissartensis | | "Iguana tooth"; "of Bernissart", Belgium.
+Deinonychus | Deinonychus antirrhopus | | Greek deinos "terrible" + onyx "claw"; antirrhopos "counterbalancing".
+Microraptor | Microraptor zhaoianus | | Greek mikros "small" + Latin raptor; honors Chinese paleontologist Zhao Xijin.
+Archaeopteryx | Archaeopteryx lithographica | | Greek archaios "ancient" + pteryx "wing"; "of lithographic stone".
+Yutyrannus | Yutyrannus huali | | Mandarin yu "feather" + Latin tyrannus; Mandarin huali "beautiful".
+Therizinosaurus | Therizinosaurus cheloniformis | | Greek therizō "to reap" + sauros; "turtle-shaped".
+Oviraptor | Oviraptor philoceratops | | Latin ovum "egg" + raptor "thief"; Greek philos "fond of" + ceratops.
+Protoceratops | Protoceratops andrewsi | | Greek prōtos "first" + keras + ōps; honors explorer Roy Chapman Andrews.
+Maiasaura | Maiasaura peeblesorum | | Greek maia "good mother" + saura "lizard"; honors the Peebles family.
+Compsognathus | Compsognathus longipes | | Greek kompsos "elegant" + gnathos "jaw"; Latin longipes "long-footed".
+Dilophosaurus | Dilophosaurus wetherilli | | Greek di "two" + lophos "crest" + sauros; honors John Wetherill.
+Coelophysis | Coelophysis bauri | | Greek koilos "hollow" + physis "form"; honors Georg Baur.
+Herrerasaurus | Herrerasaurus ischigualastensis | | Honors rancher Victorino Herrera; "of Ischigualasto".
+Patagotitan | Patagotitan mayorum | | "Patagonian titan"; honors the Mayo family.
+Edmontosaurus | Edmontosaurus regalis | | "Lizard from Edmonton"; Latin regalis "royal".
+Mosasaurus | Mosasaurus hoffmannii | | Latin Mosa "Meuse River" + Greek sauros; honors a Dr. Hoffmann.
+Plesiosaurus | Plesiosaurus dolichodeirus | | Greek plēsios "near" + sauros; dolichos "long" + deirē "neck".
+Elasmosaurus | Elasmosaurus platyurus | | Greek elasmos "plate" + sauros; platys "flat" + oura "tail".
+Ichthyosaurus | Ichthyosaurus communis | | Greek ichthys "fish" + sauros; Latin communis "common".
+Shonisaurus | Shonisaurus popularis | | "Lizard of the Shoshone Mountains"; Latin popularis "popular".
+Pteranodon | Pteranodon longiceps | | Greek pteron "wing" + anodōn "toothless"; Latin longus "long" + caput "head".
+Quetzalcoatlus | Quetzalcoatlus northropi | | Quetzalcoatl, the Aztec feathered serpent god; honors aircraft maker Jack Northrop.
+Rhamphorhynchus | Rhamphorhynchus muensteri | | Greek rhamphos "beak" + rhynchos "snout"; honors Georg zu Münster.
+Dimorphodon | Dimorphodon macronyx | | Greek di "two" + morphē "form" + odous "tooth"; makros "large" + onyx "claw".
+Sarcosuchus | Sarcosuchus imperator | | Greek sarx "flesh" + souchos "crocodile"; Latin imperator "emperor".
+Deinosuchus | Deinosuchus riograndensis | | Greek deinos "terrible" + souchos "crocodile"; "of the Rio Grande".
+Titanoboa | Titanoboa cerrejonensis | | "Titan boa"; "of Cerrejón", Colombia.
+Dimetrodon | Dimetrodon limbatus | | Greek di "two" + metron "measure" + odous "tooth"; Latin limbatus "bordered".
+Archelon | Archelon ischyros | | Greek archē "ruling" + chelōnē "turtle"; ischyros "strong".
+Stupendemys | Stupendemys geographicus | | Latin stupendus "astonishing" + Greek emys "turtle"; honors National Geographic.
+Megalania | Varanus priscus | | Varanus, monitor lizard; Latin priscus "ancient". Megalania is Greek "great roamer".
+Lystrosaurus | Lystrosaurus | genus | Greek lystron "shovel" + sauros.
+Tiktaalik | Tiktaalik roseae | | Inuktitut tiktaalik "large freshwater fish"; honors a donor.
+Megalodon | Otodus megalodon | | Greek ous "ear" + odous "tooth"; megas "great" + odous "tooth".
+Dunkleosteus | Dunkleosteus terrelli | | Honors David Dunkle + Greek osteon "bone"; honors Jay Terrell.
+Helicoprion | Helicoprion | genus | Greek helix "spiral" + priōn "saw".
+Leedsichthys | Leedsichthys problematicus | | Honors collector Alfred Leeds + Greek ichthys "fish"; "problematic".
+Xiphactinus | Xiphactinus audax | | Greek xiphos "sword" + aktis "ray"; Latin audax "bold".
+Trilobites | Trilobita | class | Greek tri "three" + lobos "lobe".
+Ammonites | Ammonoidea | subclass | Named for the ram-horned Egyptian god Ammon.
+Anomalocaris | Anomalocaris canadensis | | Greek anōmalos "unlike" + karis "shrimp"; "Canadian".
+Hallucigenia | Hallucigenia sparsa | | Latin hallucinari "to dream"; sparsus "scattered".
+Opabinia | Opabinia regalis | | Named after Opabin Pass in Canada; Latin regalis "royal".
+Sea Scorpions | Eurypterida | order | Greek eurys "broad" + pteron "wing".
+Meganeura | Meganeura monyi | | Greek megas "great" + neuron "vein"; honors a Mr. Mony.
+Arthropleura | Arthropleura | genus | Greek arthron "joint" + pleura "side".
+Orthocone Nautiloids | Orthoceras | genus | Greek orthos "straight" + keras "horn".
+Terror Birds | Phorusrhacos | genus | Greek phoros "bearing" + rhakos "wrinkle".
+Haast's Eagle | Hieraaetus moorei | | Greek hierax "hawk" + aetos "eagle"; honors George Moore.
+Argentavis | Argentavis magnificens | | "Argentine bird"; Latin magnificens "magnificent".
+Pelagornis | Pelagornis sandersi | | Greek pelagos "sea" + ornis "bird"; honors Albert Sanders.
+Gastornis | Gastornis | genus | Honors French collector Gaston Planté + Greek ornis "bird".
+Hesperornis | Hesperornis regalis | | Greek hesperos "western" + ornis "bird"; Latin regalis "royal".
+Kumimanu | Kumimanu biceae | | Māori kumi "monster" + manu "bird"; honors Beatrice "Bice" Tennyson.

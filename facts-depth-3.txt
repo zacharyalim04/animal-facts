@@ -14,6 +14,7 @@
 🦜 Kākāpō: The kākāpō is the world's heaviest parrot and cannot fly.
 🦜 Kākāpō: Every kākāpō alive has a name and is tracked by conservationists.
 🦜 Kea: The kea is the world's only alpine parrot, living in New Zealand's mountains.
+🦜 Kea: Keas are famously curious and mischievous, often pulling rubber off cars.
 🦜 Scarlet Macaw: Macaws gather at clay licks along rivers in Peru to eat clay, which may supply them with sodium.
 🦜 Scarlet Macaw: Scarlet macaws mate for life.
 🦜 Scarlet Macaw: The scarlet macaw is the national bird of Honduras.
@@ -119,6 +120,7 @@
 🦡 Eurasian Badger: Eurasian badgers live in underground tunnel systems called setts.
 🦡 Eurasian Badger: Some badger setts have been used by generations of badgers for over a hundred years.
 🦡 Eurasian Badger: Badgers bring in fresh bedding like grass and leaves to keep their setts cozy.
+🐿️ Eurasian Red Squirrel: Red squirrels have ear tufts that are most noticeable in winter.
 🐿️ Eurasian Red Squirrel: Red squirrels bury food in many hidden stores, and the ones they forget can grow into trees.
 🐈 Eurasian Lynx: Lynx were reintroduced to the Alps and other parts of Europe where they had disappeared.
 🐃 European Bison: Many European bison live in the Białowieża Forest on the Poland-Belarus border.
@@ -180,6 +182,7 @@
 🪱 Caecilians: Most caecilians live underground and are rarely seen.
 🐹 Golden Hamster: Hamsters can fill their cheek pouches until their heads look twice as wide.
 🐇 Arctic Hare: Arctic hares huddle in groups to stay warm.
+🐾 Wolverine: Wolverines have huge, snowshoe-like paws and can travel dozens of kilometers a day through deep snow.
 🐾 Wolverine: Wolverines can smell food buried under several meters of snow.
 🦦 North American River Otter: River otters slide down muddy and snowy banks, apparently for fun.
 🦦 Giant Otter: Giant otters live in family groups and hunt piranhas and catfish.
@@ -442,6 +445,7 @@
 🐿️ Fox Squirrel: Fox squirrels are the largest tree squirrels in North America.
 🐿️ Fox Squirrel: Fox squirrels spend more time on the ground than gray squirrels.
 🐿️ Yellow-bellied Marmot: Yellow-bellied marmots whistle to warn each other of danger.
+🐇 Black-tailed Jackrabbit: Black-tailed jackrabbits' huge ears help release heat.
 🐇 Black-tailed Jackrabbit: Jackrabbit babies are born furry with their eyes open.
 🐀 Coypu: Coypu mothers have nipples high on their sides so babies can nurse while they float.
 🐀 Muskrat: Muskrats build lodges out of plants and mud, like small beaver lodges.
@@ -606,7 +610,6 @@
 🪶 Dalmatian Pelican: Dalmatian pelicans' pouches turn bright orange-red in breeding season.
 🪶 Australian Pelican: Australian pelicans can soar to great heights on rising air.
 🪶 Flightless Cormorant: The flightless cormorant lives only on the Galápagos Islands.
-🪶 Flightless Cormorant: The flightless cormorant is the only cormorant that cannot fly.
 🪶 Flightless Cormorant: Flightless cormorants have tiny wings about a third the size needed for flight.
 🪶 Great Cormorant: Cormorant feathers are less waterproof than ducks', helping them sink and dive.
 🪶 Great Cormorant: Fishermen in China and Japan have trained cormorants to catch fish for centuries.
@@ -954,7 +957,6 @@
 🦎 Gould's Monitor: Gould's monitors stand on their hind legs to look around.
 🐊 Cuban Crocodile: Cuban crocodiles live only in Cuba's Zapata Swamp.
 🐊 False Gharial: False gharials have long, thin snouts.
-🐊 Orinoco Crocodile: Orinoco crocodiles are among the largest crocodiles in the Americas.
 🐊 Orinoco Crocodile: Orinoco crocodiles are critically endangered.
 🐊 Philippine Crocodile: Philippine crocodiles are protected by local communities.
 🐢 Gopher Tortoise: The gopher tortoise is the state reptile of Florida.
@@ -1112,7 +1114,6 @@
 🐟 European Plaice: European plaice are common in British fish and chips.
 🐟 Peacock Flounder: Peacock flounders have blue rings on their bodies.
 🐟 Common Sole: Common sole is also called Dover sole.
-🐟 Common Sole: Common sole feed at night.
 🐟 Common Sole: Common soles have both eyes on their right side.
 🐟 Common Sole: Common sole is a famous dish in French cooking.
 🐟 American Shad: American shad are bony fish.
@@ -1374,7 +1375,6 @@
 🐞 Harlequin Ladybird: Harlequin ladybirds were introduced to control aphids.
 🪲 Giraffe Weevil: Giraffe weevils use their necks to fight.
 🪲 Burying Beetles: Burying beetles can smell dead animals from far away.
-🪲 Burying Beetles: The American burying beetle is endangered.
 🪲 Whirligig Beetles: Whirligig beetles spin in circles on water.
 🪲 Rove Beetles: Rove beetles are the largest beetle family.
 🪲 Golden Tortoise Beetle: Golden tortoise beetles can change color.
@@ -1387,6 +1387,7 @@
 🪲 Mountain Pine Beetle: Mountain pine beetles have killed huge areas of forest in western North America.
 🪲 Mountain Pine Beetle: Warmer winters help mountain pine beetles spread.
 🦗 Common Green Darner: Common green darners are one of the largest dragonflies in North America.
+🦗 Emperor Dragonfly: Emperor dragonflies eat while flying.
 🦗 Banded Demoiselle: Banded demoiselles flutter like butterflies.
 🦗 Banded Demoiselle: Banded demoiselles live by slow rivers.
 🦗 Helicopter Damselflies: Helicopter damselflies pluck spiders from webs.
@@ -1506,7 +1507,6 @@
 🐌 Roman Snail: Roman snails were brought to Britain by Romans.
 🐌 Leopard Slug: Leopard slugs eat other slugs.
 🐛 Springtails: Springtails are among the most numerous animals.
-🐅 Saber-toothed Cat: Smilodon is the state fossil of California.
 🐻 Short-faced Bear: Short-faced bears had long legs for walking long distances.
 🦌 Irish Elk: Irish elk skeletons are common in Irish bogs.
 🦓 Quagga: The Quagga Project in South Africa breeds zebras to look like quaggas.
@@ -1592,3 +1592,60 @@
 🦇 Northern Ghost Bat: Northern ghost bats roost under palm leaves.
 🦇 Madagascar Sucker-footed Bat: Madagascar sucker-footed bats roost in rolled leaves.
 🦇 New Zealand Long-tailed Bat: New Zealand long-tailed bats are critically endangered.
+🦕 Brontosaurus: Brontosaurus was thought to be the same as Apatosaurus for over a century.
+🦕 Argentinosaurus: Argentinosaurus is known only from a few bones.
+🦖 Spinosaurus: Spinosaurus had a sail on its back made of long spines.
+🦖 Allosaurus: Allosaurus is the state fossil of Utah.
+🦖 Allosaurus: Allosaurus fossils show many healed injuries.
+🦖 Giganotosaurus: Giganotosaurus had a brain smaller than T. rex.
+🦖 Carnotaurus: Carnotaurus fossils include skin impressions.
+🦖 Carnotaurus: Carnotaurus may have been a fast runner.
+🦕 Ankylosaurus: Ankylosaurus had a heavy bony club on its tail.
+🦕 Parasaurolophus: Parasaurolophus was a duck-billed dinosaur.
+🦕 Pachycephalosaurus: Pachycephalosaurus may have butted heads.
+🦕 Pachycephalosaurus: Pachycephalosaurus had bumps around its dome.
+🦕 Pachycephalosaurus: Pachycephalosaurus lived alongside T. rex.
+🦕 Iguanodon: Iguanodon had thumb spikes.
+🦖 Microraptor: Microraptor could glide or fly.
+🦖 Oviraptor: Oviraptor was wrongly accused of stealing eggs.
+🦖 Oviraptor: Oviraptor fossils show adults sitting on their own nests.
+🦕 Protoceratops: Protoceratops skulls may have inspired legends of griffins.
+🦕 Maiasaura: Maiasaura nesting grounds show parents cared for their young.
+🦖 Compsognathus: Compsognathus was about the size of a chicken.
+🦖 Compsognathus: Compsognathus was one of the first small dinosaurs found.
+🦖 Compsognathus: Compsognathus was a fast runner.
+🦖 Dilophosaurus: Dilophosaurus had two thin crests on its head.
+🦖 Coelophysis: Coelophysis was one of the earliest dinosaurs.
+🦖 Herrerasaurus: Herrerasaurus was a meat-eater.
+🦖 Herrerasaurus: Herrerasaurus was named after the goat herder who found it.
+🦕 Edmontosaurus: Edmontosaurus was a duck-billed dinosaur.
+🐊 Elasmosaurus: Edward Drinker Cope first put Elasmosaurus's head on its tail by mistake.
+🐊 Ichthyosaurus: Mary Anning and her brother found one of the first Ichthyosaurus skeletons.
+🐊 Shonisaurus: Shonisaurus is the state fossil of Nevada.
+🐊 Shonisaurus: Shonisaurus fossils are at Berlin–Ichthyosaur State Park.
+🦅 Pteranodon: Pteranodon wasn't a dinosaur; it was a pterosaur.
+🦅 Dimorphodon: Dimorphodon had a big head with two types of teeth.
+🦅 Dimorphodon: Dimorphodon was a pterosaur.
+🐊 Sarcosuchus: Sarcosuchus is nicknamed "SuperCroc."
+🦎 Lystrosaurus: Lystrosaurus was a plant-eater with two tusks.
+🐟 Tiktaalik: Tiktaalik was a fish with features of land animals.
+🐟 Dunkleosteus: Dunkleosteus had bony plates instead of teeth.
+🦈 Helicoprion: Helicoprion had a spiral of teeth in its lower jaw.
+🦈 Helicoprion: Helicoprion was related to ratfish.
+🐟 Xiphactinus: A Xiphactinus fossil was found with a whole fish in its stomach.
+🐟 Xiphactinus: Xiphactinus had fang-like teeth.
+🪲 Trilobites: Trilobites could roll into balls.
+🐚 Ammonites: Ammonites died out with the dinosaurs.
+🦐 Anomalocaris: Anomalocaris had spiny grasping arms.
+🦐 Anomalocaris: Anomalocaris parts were first thought to be three different animals.
+🪱 Hallucigenia: Hallucigenia was first reconstructed upside down.
+🪱 Hallucigenia: Hallucigenia is related to velvet worms.
+🦐 Opabinia: Opabinia was found in the Burgess Shale.
+🦂 Sea Scorpions: Sea scorpions were related to spiders and scorpions.
+🐚 Orthocone Nautiloids: Orthocone nautiloids had straight shells.
+🦅 Terror Birds: Terror birds had huge hooked beaks.
+🦅 Terror Birds: Terror birds hunted mammals.
+🦅 Pelagornis: Pelagornis was found in South Carolina.
+🦅 Pelagornis: Pelagornis soared over oceans.
+🦅 Gastornis: Gastornis lived after the dinosaurs.
+🐦 Hesperornis: Hesperornis had tiny wings.
