@@ -1,9 +1,147 @@
 {
+"acorn-woodpecker": {
+"by": "(c) Dmitry Mozzherin, some rights reserved (CC BY)",
+"lic": "cc-by",
+"src": "https://www.inaturalist.org/photos/3085",
+"taxon": "Melanerpes formicivorus"
+},
+"ade-lie-penguin": {
+"by": "(c) Seig, some rights reserved (CC BY), uploaded by Seig",
+"lic": "cc-by",
+"src": "https://www.inaturalist.org/photos/49209619",
+"taxon": "Pygoscelis adeliae"
+},
+"african-grey-parrot": {
+"by": "(c) http://commons.wikimedia.org/wiki/User:Lmbuga, some rights reserved (CC BY-SA)",
+"lic": "cc-by-sa",
+"src": "https://www.inaturalist.org/photos/319398053",
+"taxon": "Psittacus erithacus"
+},
+"african-penguin": {
+"by": "(c) gillbsydney, some rights reserved (CC BY-NC), uploaded by gillbsydney",
+"lic": "cc-by-nc",
+"src": "https://www.inaturalist.org/photos/88160952",
+"taxon": "Spheniscus demersus"
+},
+"american-crow": {
+"by": "(c) Joe McKenna, some rights reserved (CC BY-NC)",
+"lic": "cc-by-nc",
+"src": "https://www.inaturalist.org/photos/24115",
+"taxon": "Corvus brachyrhynchos"
+},
+"american-flamingo": {
+"by": "(c) Antonio Robles, some rights reserved (CC BY-NC-SA), uploaded by Antonio Robles",
+"lic": "cc-by-nc-sa",
+"src": "https://www.inaturalist.org/photos/108374016",
+"taxon": "Phoenicopterus ruber"
+},
+"american-robin": {
+"by": "(c) John D Reynolds, some rights reserved (CC BY-NC), uploaded by John D Reynolds",
+"lic": "cc-by-nc",
+"src": "https://www.inaturalist.org/photos/34859026",
+"taxon": "Turdus migratorius"
+},
+"andean-condor": {
+"by": "(c) heikkih, some rights reserved (CC BY-NC), uploaded by heikkih",
+"lic": "cc-by-nc",
+"src": "https://www.inaturalist.org/photos/74741181",
+"taxon": "Vultur gryphus"
+},
+"arctic-tern": {
+"by": "(c) pelagicgraf, some rights reserved (CC BY-NC), uploaded by pelagicgraf",
+"lic": "cc-by-nc",
+"src": "https://www.inaturalist.org/photos/149865822",
+"taxon": "Sterna paradisaea"
+},
+"atlantic-puffin": {
+"by": "(c) Paul Steeves, some rights reserved (CC BY-NC), uploaded by Paul Steeves",
+"lic": "cc-by-nc",
+"src": "https://www.inaturalist.org/photos/63139388",
+"taxon": "Fratercula arctica"
+},
+"australian-magpie": {
+"by": "(c) sarah macdonald, some rights reserved (CC BY-NC), uploaded by sarah macdonald",
+"lic": "cc-by-nc",
+"src": "https://www.inaturalist.org/photos/221720407",
+"taxon": "Gymnorhina tibicen"
+},
 "axolotl": {
 "by": "(c) fbarry591, some rights reserved (CC BY-NC)",
 "lic": "cc-by-nc",
 "src": "https://www.inaturalist.org/photos/225927301",
 "taxon": "Ambystoma mexicanum"
+},
+"bald-eagle": {
+"by": "(c) Joe Zigmont, some rights reserved (CC BY-NC), uploaded by Joe Zigmont",
+"lic": "cc-by-nc",
+"src": "https://www.inaturalist.org/photos/28935620",
+"taxon": "Haliaeetus leucocephalus"
+},
+"bar-tailed-godwit": {
+"by": "(c) Caiden, some rights reserved (CC BY-NC), uploaded by Caiden",
+"lic": "cc-by-nc",
+"src": "https://www.inaturalist.org/photos/463499194",
+"taxon": "Limosa lapponica"
+},
+"barn-owl": {
+"by": "(c) john.purvis, some rights reserved (CC BY)",
+"lic": "cc-by",
+"src": "https://www.inaturalist.org/photos/165796940",
+"taxon": "Tyto alba"
+},
+"bee-hummingbird": {
+"by": "(c) Sean Werle, some rights reserved (CC BY-NC), uploaded by Sean Werle",
+"lic": "cc-by-nc",
+"src": "https://www.inaturalist.org/photos/162743552",
+"taxon": "Mellisuga helenae"
+},
+"black-capped-chickadee": {
+"by": "(c) Kent Ross, some rights reserved (CC BY-NC), uploaded by Kent Ross",
+"lic": "cc-by-nc",
+"src": "https://www.inaturalist.org/photos/178279576",
+"taxon": "Poecile atricapillus"
+},
+"blue-footed-booby": {
+"by": "(c) Ad Konings, some rights reserved (CC BY-NC), uploaded by Ad Konings",
+"lic": "cc-by-nc",
+"src": "https://www.inaturalist.org/photos/184079683",
+"taxon": "Sula nebouxii"
+},
+"blue-jay": {
+"by": "(c) Judy Gallagher, some rights reserved (CC BY)",
+"lic": "cc-by",
+"src": "https://www.inaturalist.org/photos/530721418",
+"taxon": "Cyanocitta cristata"
+},
+"budgerigar": {
+"by": "(c) Joseph j7uy5, some rights reserved (CC BY-NC-SA)",
+"lic": "cc-by-nc-sa",
+"src": "https://www.inaturalist.org/photos/66388650",
+"taxon": "Melopsittacus undulatus"
+},
+"burrowing-owl": {
+"by": "(c) Bill Levine, some rights reserved (CC BY), uploaded by Bill Levine",
+"lic": "cc-by",
+"src": "https://www.inaturalist.org/photos/105784586",
+"taxon": "Athene cunicularia"
+},
+"california-condor": {
+"by": "(c) Andrea Carpio, some rights reserved (CC BY-NC), uploaded by Andrea Carpio",
+"lic": "cc-by-nc",
+"src": "https://www.inaturalist.org/photos/205288597",
+"taxon": "Gymnogyps californianus"
+},
+"canada-goose": {
+"by": "(c) mhalsted, some rights reserved (CC BY-NC)",
+"lic": "cc-by-nc",
+"src": "https://www.inaturalist.org/photos/271239259",
+"taxon": "Branta canadensis"
+},
+"common-kingfisher": {
+"by": "(c) Mark Kilner, some rights reserved (CC BY-NC-SA)",
+"lic": "cc-by-nc-sa",
+"src": "https://www.inaturalist.org/photos/61266631",
+"taxon": "Alcedo atthis"
 },
 "common-octopus": {
 "by": "(c) Kaila Wheatley Kornblum, some rights reserved (CC BY-NC), uploaded by Kaila Wheatley Kornblum",
@@ -11,11 +149,95 @@
 "src": "https://www.inaturalist.org/photos/177557549",
 "taxon": "Octopus vulgaris"
 },
+"common-ostrich": {
+"by": "(c) Steve Murray, some rights reserved (CC BY-NC), uploaded by Steve Murray",
+"lic": "cc-by-nc",
+"src": "https://www.inaturalist.org/photos/256201078",
+"taxon": "Struthio camelus"
+},
+"common-raven": {
+"by": "(c) arbyreed, some rights reserved (CC BY-NC-SA)",
+"lic": "cc-by-nc-sa",
+"src": "https://www.inaturalist.org/photos/54389687",
+"taxon": "Corvus corax"
+},
+"common-swift": {
+"by": "(c) Алексей Эбель, some rights reserved (CC BY-NC), uploaded by Алексей Эбель",
+"lic": "cc-by-nc",
+"src": "https://www.inaturalist.org/photos/40612214",
+"taxon": "Apus apus"
+},
+"emperor-penguin": {
+"by": "(c) M. A. Naturalist, some rights reserved (CC BY-NC), uploaded by M. A. Naturalist",
+"lic": "cc-by-nc",
+"src": "https://www.inaturalist.org/photos/66287203",
+"taxon": "Aptenodytes forsteri"
+},
+"emu": {
+"by": "(c) David Cook, some rights reserved (CC BY-NC)",
+"lic": "cc-by-nc",
+"src": "https://www.inaturalist.org/photos/187562017",
+"taxon": "Dromaius novaehollandiae"
+},
+"eurasian-magpie": {
+"by": "(c) Agustín Povedano, some rights reserved (CC BY-NC-SA)",
+"lic": "cc-by-nc-sa",
+"src": "https://www.inaturalist.org/photos/103446096",
+"taxon": "Pica pica"
+},
+"european-robin": {
+"by": "(c) naturpel, some rights reserved (CC BY-NC), uploaded by naturpel",
+"lic": "cc-by-nc",
+"src": "https://www.inaturalist.org/photos/104940884",
+"taxon": "Erithacus rubecula"
+},
+"gala-pagos-penguin": {
+"by": "(c) William Hull, some rights reserved (CC BY-NC), uploaded by William Hull",
+"lic": "cc-by-nc",
+"src": "https://www.inaturalist.org/photos/120636083",
+"taxon": "Spheniscus mendiculus"
+},
+"gentoo-penguin": {
+"by": "(c) Sebastián Lescano, some rights reserved (CC BY-NC), uploaded by Sebastián Lescano",
+"lic": "cc-by-nc",
+"src": "https://www.inaturalist.org/photos/44210941",
+"taxon": "Pygoscelis papua"
+},
+"golden-eagle": {
+"by": "(c) Jef-B, some rights reserved (CC BY-NC), uploaded by Jef-B",
+"lic": "cc-by-nc",
+"src": "https://www.inaturalist.org/photos/465326450",
+"taxon": "Aquila chrysaetos"
+},
+"great-blue-heron": {
+"by": "(c) Dan Roach, some rights reserved (CC BY-NC), uploaded by Dan Roach",
+"lic": "cc-by-nc",
+"src": "https://www.inaturalist.org/photos/65060931",
+"taxon": "Ardea herodias"
+},
+"great-horned-owl": {
+"by": "(c) Paul G. Johnson, some rights reserved (CC BY-NC-SA), uploaded by Paul G. Johnson",
+"lic": "cc-by-nc-sa",
+"src": "https://www.inaturalist.org/photos/14549085",
+"taxon": "Bubo virginianus"
+},
 "great-white-shark": {
 "by": "(c) Ken Bondy, some rights reserved (CC BY-NC-SA)",
 "lic": "cc-by-nc-sa",
 "src": "https://www.inaturalist.org/photos/145303",
 "taxon": "Carcharodon carcharias"
+},
+"greater-bird-of-paradise": {
+"by": "(c) Nik Borrow, some rights reserved (CC BY-NC)",
+"lic": "cc-by-nc",
+"src": "https://www.inaturalist.org/photos/102389588",
+"taxon": "Paradisaea apoda"
+},
+"greater-rhea": {
+"by": "(c) Martin Arregui, some rights reserved (CC BY-NC), uploaded by Martin Arregui",
+"lic": "cc-by-nc",
+"src": "https://www.inaturalist.org/photos/68235230",
+"taxon": "Rhea americana"
 },
 "green-sea-turtle": {
 "by": "(c) MARC MARTIN SOLA, some rights reserved (CC BY-NC), uploaded by MARC MARTIN SOLA",
@@ -23,11 +245,137 @@
 "src": "https://www.inaturalist.org/photos/197457958",
 "taxon": "Chelonia mydas"
 },
+"harpy-eagle": {
+"by": "(c) Christoph Moning, some rights reserved (CC BY), uploaded by Christoph Moning",
+"lic": "cc-by",
+"src": "https://www.inaturalist.org/photos/447085421",
+"taxon": "Harpia harpyja"
+},
+"hoatzin": {
+"by": "no rights reserved, uploaded by Philipp Hoenle",
+"lic": "cc0",
+"src": "https://www.inaturalist.org/photos/335722298",
+"taxon": "Opisthocomus hoazin"
+},
+"hornbills": {
+"by": "(c) soarexcursions, some rights reserved (CC BY-NC)",
+"lic": "cc-by-nc",
+"src": "https://www.inaturalist.org/photos/110097347",
+"taxon": "Bucerotidae"
+},
+"indian-peafowl": {
+"by": "(c) Sarah Stierch, some rights reserved (CC BY)",
+"lic": "cc-by",
+"src": "https://www.inaturalist.org/photos/407381945",
+"taxon": "Pavo cristatus"
+},
+"ka-ka-po": {
+"by": "(c) Jake Osborne, some rights reserved (CC BY-NC-SA)",
+"lic": "cc-by-nc-sa",
+"src": "https://www.inaturalist.org/photos/592580290",
+"taxon": "Strigops habroptilus"
+},
+"kea": {
+"by": "(c) Ben Ackerley, some rights reserved (CC BY-NC), uploaded by Ben Ackerley",
+"lic": "cc-by-nc",
+"src": "https://www.inaturalist.org/photos/487649966",
+"taxon": "Nestor notabilis"
+},
+"keel-billed-toucan": {
+"by": "(c) Greg Lasley, some rights reserved (CC BY-NC), uploaded by Greg Lasley",
+"lic": "cc-by-nc",
+"src": "https://www.inaturalist.org/photos/2964195",
+"taxon": "Ramphastos sulfuratus"
+},
+"king-penguin": {
+"by": "(c) meta4, some rights reserved (CC BY-NC)",
+"lic": "cc-by-nc",
+"src": "https://www.inaturalist.org/photos/602978114",
+"taxon": "Aptenodytes patagonicus"
+},
+"kiwi": {
+"by": "(c) Genevieve Early, some rights reserved (CC BY), uploaded by Genevieve Early",
+"lic": "cc-by",
+"src": "https://www.inaturalist.org/photos/473849812",
+"taxon": "Apteryx"
+},
+"laughing-kookaburra": {
+"by": "(c) Elliot Blythman, some rights reserved (CC BY-NC), uploaded by Elliot Blythman",
+"lic": "cc-by-nc",
+"src": "https://www.inaturalist.org/photos/533737970",
+"taxon": "Dacelo novaeguineae"
+},
+"laysan-albatross": {
+"by": "(c) Ken Chamberlain, some rights reserved (CC BY-NC), uploaded by Ken Chamberlain",
+"lic": "cc-by-nc",
+"src": "https://www.inaturalist.org/photos/23832693",
+"taxon": "Phoebastria immutabilis"
+},
+"lesser-flamingo": {
+"by": "(c) Uday Agashe, some rights reserved (CC BY-NC), uploaded by Uday Agashe",
+"lic": "cc-by-nc",
+"src": "https://www.inaturalist.org/photos/89723844",
+"taxon": "Phoeniconaias minor"
+},
+"lilac-breasted-roller": {
+"by": "(c) Rails and roadtrips, some rights reserved (CC BY-NC), uploaded by Rails and roadtrips",
+"lic": "cc-by-nc",
+"src": "https://www.inaturalist.org/photos/689801400",
+"taxon": "Coracias caudatus"
+},
+"little-penguin": {
+"by": "(c) Alexandre Roux, some rights reserved (CC BY-NC-SA)",
+"lic": "cc-by-nc-sa",
+"src": "https://www.inaturalist.org/photos/141899752",
+"taxon": "Eudyptula minor"
+},
+"magnificent-frigatebird": {
+"by": "(c) Kenneth Lorenzen, some rights reserved (CC BY-NC), uploaded by Kenneth Lorenzen",
+"lic": "cc-by-nc",
+"src": "https://www.inaturalist.org/photos/176818863",
+"taxon": "Fregata magnificens"
+},
+"mallard": {
+"by": "(c) anonymous, some rights reserved (CC BY-SA)",
+"lic": "cc-by-sa",
+"src": "https://www.inaturalist.org/photos/95268822",
+"taxon": "Anas platyrhynchos"
+},
+"mandarin-duck": {
+"by": "(c) Alexis Lours, some rights reserved (CC BY), uploaded by Alexis Lours",
+"lic": "cc-by",
+"src": "https://www.inaturalist.org/photos/171955255",
+"taxon": "Aix galericulata"
+},
 "monarch-butterfly": {
 "by": "(c) Alejandro Lopez, some rights reserved (CC BY-NC-SA), uploaded by Alejandro Lopez",
 "lic": "cc-by-nc-sa",
 "src": "https://www.inaturalist.org/photos/227923335",
 "taxon": "Danaus plexippus"
+},
+"mute-swan": {
+"by": "(c) missoulabirdnerd, some rights reserved (CC BY-NC), uploaded by missoulabirdnerd",
+"lic": "cc-by-nc",
+"src": "https://www.inaturalist.org/photos/622245220",
+"taxon": "Cygnus olor"
+},
+"new-caledonian-crow": {
+"by": "(c) Jakob Fahr, some rights reserved (CC BY-NC), uploaded by Jakob Fahr",
+"lic": "cc-by-nc",
+"src": "https://www.inaturalist.org/photos/2858382",
+"taxon": "Corvus moneduloides"
+},
+"northern-cardinal": {
+"by": "(c) Laura Keene, some rights reserved (CC BY-NC), uploaded by Laura Keene",
+"lic": "cc-by-nc",
+"src": "https://www.inaturalist.org/photos/189434971",
+"taxon": "Cardinalis cardinalis"
+},
+"northern-gannet": {
+"by": "(c) PÃ©tur Gauti Valgeirsson, some rights reserved (CC BY-NC-SA)",
+"lic": "cc-by-nc-sa",
+"src": "https://www.inaturalist.org/photos/8811",
+"taxon": "Morus bassanus"
 },
 "okapi": {
 "by": "(c) Ralf Bürglin, some rights reserved (CC BY-NC), uploaded by Ralf Bürglin",
@@ -35,16 +383,118 @@
 "src": "https://www.inaturalist.org/photos/265065738",
 "taxon": "Okapia johnstoni"
 },
+"peregrine-falcon": {
+"by": "(c) nautiboy, some rights reserved (CC BY-NC)",
+"lic": "cc-by-nc",
+"src": "https://www.inaturalist.org/photos/212499566",
+"taxon": "Falco peregrinus"
+},
+"philippine-eagle": {
+"by": "(c) kdonbo, some rights reserved (CC BY-NC)",
+"lic": "cc-by-nc",
+"src": "https://www.inaturalist.org/photos/30332073",
+"taxon": "Pithecophaga jefferyi"
+},
+"rainbow-lorikeet": {
+"by": "(c) Andrew Allen, some rights reserved (CC BY), uploaded by Andrew Allen",
+"lic": "cc-by",
+"src": "https://www.inaturalist.org/photos/49571056",
+"taxon": "Trichoglossus moluccanus"
+},
+"red-crowned-crane": {
+"by": "(c) naturepower2021, some rights reserved (CC BY-NC)",
+"lic": "cc-by-nc",
+"src": "https://www.inaturalist.org/photos/122932380",
+"taxon": "Grus japonensis"
+},
 "red-panda": {
 "by": "(c) pfaucher, some rights reserved (CC BY-NC), uploaded by pfaucher",
 "lic": "cc-by-nc",
 "src": "https://www.inaturalist.org/photos/26989188",
 "taxon": "Ailurus fulgens"
 },
+"resplendent-quetzal": {
+"by": "(c) er-birds, some rights reserved (CC BY), uploaded by er-birds",
+"lic": "cc-by",
+"src": "https://www.inaturalist.org/photos/269755032",
+"taxon": "Pharomachrus mocinno"
+},
+"ruby-throated-hummingbird": {
+"by": "(c) Kent Ross, some rights reserved (CC BY-NC), uploaded by Kent Ross",
+"lic": "cc-by-nc",
+"src": "https://www.inaturalist.org/photos/221352761",
+"taxon": "Archilochus colubris"
+},
+"satin-bowerbird": {
+"by": "(c) Charles Dove, some rights reserved (CC BY-NC), uploaded by Charles Dove",
+"lic": "cc-by-nc",
+"src": "https://www.inaturalist.org/photos/127644371",
+"taxon": "Ptilonorhynchus violaceus"
+},
+"scarlet-macaw": {
+"by": "(c) Matthew Patchett, some rights reserved (CC BY-NC), uploaded by Matthew Patchett",
+"lic": "cc-by-nc",
+"src": "https://www.inaturalist.org/photos/233350330",
+"taxon": "Ara macao"
+},
+"secretary-bird": {
+"by": "(c) Jan Ebr &amp; Ivana Ebrová, some rights reserved (CC BY), uploaded by Jan Ebr &amp; Ivana Ebrová",
+"lic": "cc-by",
+"src": "https://www.inaturalist.org/photos/116433622",
+"taxon": "Sagittarius serpentarius"
+},
+"shoebill": {
+"by": "(c) Nik Borrow, some rights reserved (CC BY-NC), uploaded by Nik Borrow",
+"lic": "cc-by-nc",
+"src": "https://www.inaturalist.org/photos/46952988",
+"taxon": "Balaeniceps rex"
+},
 "snowy-owl": {
 "by": "(c) Patrick Randall, some rights reserved (CC BY-NC-SA)",
 "lic": "cc-by-nc-sa",
 "src": "https://www.inaturalist.org/photos/150549757",
 "taxon": "Bubo scandiacus"
+},
+"southern-cassowary": {
+"by": "(c) John D Reynolds, some rights reserved (CC BY-NC), uploaded by John D Reynolds",
+"lic": "cc-by-nc",
+"src": "https://www.inaturalist.org/photos/29209302",
+"taxon": "Casuarius casuarius"
+},
+"sulphur-crested-cockatoo": {
+"by": "(c) Peter and Shelly, some rights reserved (CC BY-NC), uploaded by Peter and Shelly",
+"lic": "cc-by-nc",
+"src": "https://www.inaturalist.org/photos/247007913",
+"taxon": "Cacatua galerita"
+},
+"superb-lyrebird": {
+"by": "(c) pdubbin, some rights reserved (CC BY-NC)",
+"lic": "cc-by-nc",
+"src": "https://www.inaturalist.org/photos/204606779",
+"taxon": "Menura novaehollandiae"
+},
+"wandering-albatross": {
+"by": "(c) Jonathan Newman, some rights reserved (CC BY-NC), uploaded by Jonathan Newman",
+"lic": "cc-by-nc",
+"src": "https://www.inaturalist.org/photos/445953950",
+"taxon": "Diomedea exulans"
+},
+"whooping-crane": {
+"by": "(c) U.S. Fish and Wildlife Service Headquarters, some rights reserved (CC BY)",
+"lic": "cc-by",
+"src": "https://www.inaturalist.org/photos/132879083",
+"taxon": "Grus americana"
+},
+"wild-turkey": {
+"by": "(c) Matt K, some rights reserved (CC BY-NC), uploaded by Matt K",
+"lic": "cc-by-nc",
+"src": "https://www.inaturalist.org/photos/31353610",
+"taxon": "Meleagris gallopavo"
+},
+"woodpeckers": {
+"by": "(c) bwood708, some rights reserved (CC BY-NC), uploaded by bwood708",
+"lic": "cc-by-nc",
+"src": "https://www.inaturalist.org/photos/254906446",
+"taxon": "Picidae"
 }
 }
