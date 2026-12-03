@@ -1,0 +1,37 @@
+# New mammals (batch x27): Name | Scientific name | rank | meaning
+Black Howler Monkey | Alouatta caraya | | Tupi caraya.
+Mantled Howler | Alouatta palliata | | Latin "cloaked".
+Geoffroy's Spider Monkey | Ateles geoffroyi | | Greek ateles "imperfect"; honors Geoffroy.
+Black-bearded Saki | Chiropotes satanas | | Greek cheir "hand" + potes "drinker"; "Satan".
+Dusky Titi | Plecturocebus moloch | | Greek plektron + kebos "monkey"; Moloch.
+Tufted Capuchin | Sapajus apella | | Tupi; Latin "without skin".
+Black Lion Tamarin | Leontopithecus chrysopygus | | Greek "gold rump".
+Goeldi's Monkey | Callimico goeldii | | Honors Emil Goeldi.
+King Colobus | Colobus polykomos | | Greek "much hair".
+Silvery Lutung | Trachypithecus cristatus | | Greek trachys "rough" + pithekos.
+Purple-faced Langur | Semnopithecus vetulus | | Latin "little old one".
+Francois' Langur | Trachypithecus francoisi | | Honors François.
+Yellow Baboon | Papio cynocephalus | | Greek "dog-headed".
+Guinea Baboon | Papio papio | | French papion.
+Pig-tailed Macaque | Macaca nemestrina | | Latin Nemestrinus, a god of groves.
+Bonnet Macaque | Macaca radiata | | Latin "rayed".
+Tibetan Macaque | Macaca thibetana | | "of Tibet".
+Diana Monkey | Cercopithecus diana | | Roman goddess Diana.
+Mona Monkey | Cercopithecus mona | | Spanish mona "monkey".
+Talapoin | Miopithecus talapoin | | Greek meion "less" + pithekos.
+Grey-cheeked Mangabey | Lophocebus albigena | | Greek lophos "crest" + kebos.
+Sooty Mangabey | Cercocebus atys | | Greek kerkos + kebos.
+Northern White-cheeked Gibbon | Nomascus leucogenys | | Greek "white-cheeked".
+Tapanuli Orangutan | Pongo tapanuliensis | | "of Tapanuli".
+Slender Loris | Loris | genus | Dutch loeris "clown".
+Potto | Perodicticus potto | | Greek pera "pouch" + deiktikos.
+Senegal Bushbaby | Galago senegalensis | | Wolof golokh.
+Thick-tailed Bushbaby | Otolemur crassicaudatus | | Greek ous "ear" + lemur; "thick-tailed".
+Verreaux's Sifaka | Propithecus verreauxi | | Greek pro + pithekos; honors Verreaux.
+Golden-crowned Sifaka | Propithecus tattersalli | | Honors Ian Tattersall.
+Blue-eyed Black Lemur | Eulemur flavifrons | | Latin "yellow-fronted".
+Crowned Lemur | Eulemur coronatus | | Latin "crowned".
+Red-bellied Lemur | Eulemur rubriventer | | Latin "red-bellied".
+Greater Bamboo Lemur | Prolemur simus | | Latin "snub-nosed".
+Fat-tailed Dwarf Lemur | Cheirogaleus medius | | Greek cheir "hand" + gale "weasel".
+Common Brown Lemur | Eulemur fulvus | | Latin "tawny".

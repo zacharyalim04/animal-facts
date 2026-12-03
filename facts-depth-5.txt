@@ -326,6 +326,7 @@
 🦇 Indian Flying Fox: Flying foxes are bats that eat fruit and nectar, not insects.
 🦇 Indian Flying Fox: Fruit bats help spread seeds and pollinate many plants, including some we eat.
 🐃 Yak: Wild yaks live on the Tibetan Plateau at elevations above 4,000 meters.
+🐕 Dhole: Dholes, or Asian wild dogs, communicate with whistles.
 🦊 Raccoon Dog: Raccoon dogs are the only canines known to hibernate during cold winters.
 🐿️ Siberian Chipmunk: Siberian chipmunks hibernate through winter and wake up to snack on stored food.
 🦊 Red Fox: Scientists think red foxes may use Earth's magnetic field to aim their pounces.
@@ -396,6 +397,7 @@
 🦭 Hawaiian Monk Seal: Hawaiian monk seals live only in the Hawaiian Islands.
 🐢 Leatherback Sea Turtle: Leatherbacks are the largest turtles in the world, weighing up to about 900 kilograms.
 🐢 Leatherback Sea Turtle: Leatherbacks can dive over 1,000 meters deep.
+🐢 Leatherback Sea Turtle: Leatherbacks travel thousands of kilometers across oceans between feeding and nesting grounds.
 🐢 Loggerhead Sea Turtle: Loggerhead hatchlings use Earth's magnetic field to navigate across the ocean.
 🐢 Hawksbill Sea Turtle: Hawksbills have been found to glow under blue light, a phenomenon called biofluorescence.
 🐢 Galápagos Giant Tortoise: Lonesome George was the last known Pinta Island tortoise and died in 2012.
@@ -810,6 +812,7 @@
 🐿️ Cape Ground Squirrel: Cape ground squirrels hold their bushy tails over their heads like an umbrella for shade.
 🐈 Iberian Lynx: The Iberian lynx was once the world's most endangered cat, with fewer than 100 in 2002.
 🐈 Iberian Lynx: Thanks to conservation, the Iberian lynx population reached a record 2,663 in 2025.
+🐈 Iberian Lynx: Iberian lynx eat mostly rabbits.
 🐐 Chamois: Chamois can leap about 2 meters high and 6 meters far on steep mountain slopes.
 🐗 Wild Boar: Wild boars are the ancestors of domestic pigs.
 🐗 Wild Boar: Wild boar piglets have striped coats for camouflage.
@@ -1111,6 +1114,7 @@
 🐒 Olive Baboon: Olive baboons live in troops of up to about 150 animals.
 🐒 Olive Baboon: Olive baboons are the most widespread baboon species.
 🐒 Chacma Baboon: Chacma baboons can survive in deserts by digging for water.
+🦍 Grauer's Gorilla: Grauer's gorilla numbers have fallen sharply because of mining, hunting, and conflict.
 🦍 Cross River Gorilla: The Cross River gorilla is the rarest gorilla, with only about 250 to 300 left.
 🐒 Zanzibar Red Colobus: Zanzibar red colobus monkeys eat charcoal, which may help them digest leaves with toxins.
 🦇 Straw-colored Fruit Bat: About 10 million straw-colored fruit bats gather in Zambia's Kasanka National Park every year.
@@ -1162,6 +1166,7 @@
 🐒 Celebes Crested Macaque: A Celebes crested macaque named Naruto took a famous "monkey selfie" with a photographer's camera in 2011.
 🐻 Gobi Bear: There are only about 50 Gobi bears left.
 🐀 Pyrenean Desman: Pyrenean desmans hunt insect larvae in fast mountain streams.
+🦦 European Polecat: European polecats have a dark mask across their faces.
 🐈 European Wildcat: Wildcats bred in captivity have been released in the Scottish Highlands since 2023.
 🐏 Mouflon: Mouflons were introduced to many parts of Europe for hunting.
 🐁 Edible Dormouse: Edible dormice hibernate for up to about seven months a year.
@@ -1374,6 +1379,7 @@
 🐦 Greater Prairie-Chicken: The extinct heath hen was an eastern subspecies of the greater prairie-chicken.
 🐦 Common Pheasant: Male common pheasants have red face wattles and long tails.
 🐦 Himalayan Monal: Himalayan monals live at elevations of about 2,100 to 4,500 meters.
+🐦 Satyr Tragopan: Satyr tragopans live in Himalayan forests.
 🐓 Red Junglefowl: Chickens were first domesticated from red junglefowl in Southeast Asia, perhaps around 3,500 years ago.
 🐦 Helmeted Guineafowl: Helmeted guineafowl have a bony casque on top of their heads.
 🐦 Helmeted Guineafowl: Helmeted guineafowl eat ticks and are kept on farms to control them.
@@ -1493,6 +1499,7 @@
 🐍 Coastal Taipan: An antivenom for the coastal taipan was developed in 1955 after a young snake catcher died collecting one.
 🐍 Coastal Taipan: Coastal taipans can reach about 2 meters long.
 🐍 Tiger Snake: Tiger snakes give birth to live young, sometimes over 60 at once.
+🐍 Many-banded Krait: Many-banded kraits are black with white bands.
 🐍 Russell's Viper: Russell's vipers cause more snakebite deaths in India than any other species.
 🐍 Saw-scaled Viper: Saw-scaled vipers are small, usually under 1 meter long.
 🐍 Puff Adder: Puff adders can give birth to over 80 young at once.
@@ -1514,6 +1521,7 @@
 🦎 Water Monitor: Water monitors eat almost anything, including carrion.
 🦎 Crocodile Monitor: Crocodile monitors can reach over 2.5 meters long.
 🦎 Parson's Chameleon: Parson's chameleons can reach about 70 centimeters long.
+🦎 Rhinoceros Iguana: Rhinoceros iguanas live on the island of Hispaniola.
 🦎 Blue Iguana: Blue iguanas fell to only about 10–25 animals in the wild in 2002.
 🦎 Blue Iguana: Breeding programs have brought blue iguanas back to over 1,000 animals.
 🦎 Blue Iguana: Blue iguanas can live for over 60 years.
@@ -1554,6 +1562,7 @@
 🐸 Lake Titicaca Water Frog: In 2015, over 10,000 Lake Titicaca water frogs died in a pollution event.
 🐸 White's Tree Frog: Scientists have studied chemicals in White's tree frog skin that kill bacteria.
 🐸 White's Tree Frog: White's tree frogs can live over 20 years.
+🐸 White-lipped Tree Frog: White-lipped tree frogs have a white stripe along their lower lips.
 🐸 Gastric-brooding Frog: Gastric-brooding frogs were declared extinct in the 1980s.
 🐸 Gastric-brooding Frog: Scientists have tried to revive gastric-brooding frogs using cloning.
 🐸 Pouched Frog: Male pouched frogs carry tadpoles in pouches on their hips.
@@ -1573,6 +1582,7 @@
 🐸 Marsupial Frog: Marsupial frogs have declined greatly in recent decades.
 🐸 Long-nosed Rain Frog: Long-nosed rain frogs are small, about 2 centimeters long.
 🐸 Mutable Rain Frog: Mutable rain frogs were described in 2015.
+🐸 Bornean Foot-flagging Frog: Bornean foot-flagging frogs live near loud waterfalls.
 🐸 Bornean Flat-headed Frog: Bornean flat-headed frogs were rediscovered in 2007 after decades.
 🐸 American Toad: American toads have warts and poison glands.
 🐸 American Toad: American toads hibernate underground in winter.
@@ -1594,6 +1604,7 @@
 🐸 Northern Two-lined Salamander: Northern two-lined salamanders have two dark lines down their backs.
 🐸 Greater Siren: Greater sirens can reach about 1 meter long.
 🐸 Two-toed Amphiuma: Two-toed amphiumas can reach over 1 meter long.
+🐸 Mexican Caecilian: Baby Mexican caecilians feed on secretions inside their mother.
 🐸 Atretochoana: Atretochoana was known only from museum specimens until 2011.
 🐸 African Clawed Frog: African clawed frogs were used for pregnancy tests in the 1940s and 1950s.
 🐸 Kihansi Spray Toad: Kihansi spray toads were declared extinct in the wild in 2009 after a dam reduced the spray.
@@ -1730,6 +1741,7 @@
 🐚 Sea Squirts: Sea squirts are distant relatives of vertebrates.
 🐟 Lancelets: Lancelets help scientists study vertebrate evolution.
 🪸 Bryozoans: Bryozoans have existed for about 480 million years.
+🪱 Arrow Worms: Arrow worms use venom.
 🪱 Arrow Worms: Arrow worms are common in plankton.
 🪱 Ribbon Worms: Ribbon worms can reach over 30 meters long.
 🪱 Ribbon Worms: Ribbon worms shoot out their proboscis to catch prey.
@@ -2007,6 +2019,7 @@
 🦆 King Eider: King eiders dive deeper than 40 meters.
 🦆 Long-tailed Duck: Long-tailed ducks can dive deeper than about 60 meters.
 🦆 Long-tailed Duck: Long-tailed ducks molt several times a year.
+🦆 Common Merganser: Common mergansers nest in tree holes.
 🐦 Greater Painted-snipe: Greater painted-snipes live in marshes.
 🐦 Eurasian Woodcock: Eurasian woodcocks can see almost 360 degrees around them.
 🐦 Eurasian Woodcock: Eurasian woodcocks are well camouflaged.
@@ -2066,15 +2079,19 @@
 🐟 Muskellunge: Muskellunge are called "fish of 10,000 casts."
 🐟 Muskellunge: Muskellunge can reach about 1.8 meters long.
 🐟 Zander: Zander hunt at dusk.
+🐟 Zander: Zander are popular food fish.
 🐟 European Bullhead: Male bullheads guard eggs.
 🐟 Baikal Oilfish: Baikal oilfish are about 40% fat.
 🐟 Atlantic Menhaden: Atlantic menhaden filter plankton.
+🐟 Pacific Herring: Pacific herring spawn turns coastal water milky white.
 🐟 Pacific Sardine: The Pacific sardine collapse in the 1950s closed Cannery Row.
 🐟 Pacific Sardine: Pacific sardines filter plankton.
 🐟 Pacific Sardine: Pacific sardine numbers rise and fall with ocean temperatures.
+🐟 Cobia: Cobia are farmed in Asia.
 🐟 Greater Amberjack: Greater amberjacks can reach about 1.9 meters.
 🐟 Red Snapper: Red snapper can live over 50 years.
 🐟 Nassau Grouper: Nassau groupers can live about 30 years.
+🐟 Oriental Sweetlips: Oriental sweetlips have stripes and spots.
 🐟 Ballan Wrasse: Ballan wrasse can live about 29 years.
 🐟 Convict Surgeonfish: Convict surgeonfish graze in schools.
 🐟 Pennant Bannerfish: Pennant bannerfish eat plankton.
@@ -2183,6 +2200,7 @@
 🐢 Spur-thighed Tortoise: Spur-thighed tortoises can live over 100 years.
 🐢 Russian Tortoise: Russian tortoises were the first animals to travel around the Moon, in 1968.
 🐭 Tuco-tuco: Tuco-tucos rarely leave their burrows.
+🐀 Damaraland Mole-rat: Damaraland mole-rats live in colonies with one breeding queen.
 🐭 Garden Dormouse: Garden dormice hibernate.
 🐭 Grasshopper Mouse: Grasshopper mice are carnivores.
 🐭 Cactus Mouse: Cactus mice can go into torpor.
@@ -2204,6 +2222,7 @@
 🐿️ European Ground Squirrel: European ground squirrels hibernate.
 🐿️ Gunnison's Prairie Dog: Gunnison's prairie dogs hibernate.
 🐿️ Utah Prairie Dog: Utah prairie dogs hibernate.
+🐇 Hispid Hare: Hispid hares live in tall grass.
 🦇 Indiana Bat: Indiana bats hibernate in clusters.
 🦇 Large Flying Fox: Large flying foxes have wingspans of about 1.5 meters.
 🦇 Golden-capped Fruit Bat: Golden-capped fruit bats have wingspans of about 1.7 meters.
@@ -2256,3 +2275,13 @@
 🐂 Kouprey: Koupreys were described in 1937.
 🐫 Wild Bactrian Camel: Wild Bactrian camels are a separate species from domestic camels.
 🐗 Chacoan Peccary: Chacoan peccaries were known only from fossils until 1975.
+🐒 Yellow Baboon: Yellow baboons at Amboseli are among the best-studied primates.
+🐒 Diana Monkey: Diana monkeys warn other species of predators.
+🐒 Sooty Mangabey: Sooty mangabeys carry a virus related to HIV-2 without getting sick.
+🦧 Tapanuli Orangutan: Tapanuli orangutans were named a new species in 2017.
+🦧 Tapanuli Orangutan: Fewer than about 800 Tapanuli orangutans remain.
+🐒 Slender Loris: Slender lorises have huge eyes.
+🐒 Senegal Bushbaby: Senegal bushbabies leap over 2 meters.
+🐒 Golden-crowned Sifaka: Golden-crowned sifakas were described in 1988.
+🐒 Fat-tailed Dwarf Lemur: Fat-tailed dwarf lemurs hibernate up to 7 months.
+🐒 Fat-tailed Dwarf Lemur: Fat-tailed dwarf lemurs were the first tropical primates found to hibernate.

@@ -363,7 +363,6 @@
 🦦 Smooth-coated Otter: In parts of Bangladesh, fishermen train smooth-coated otters to drive fish into nets.
 🐿️ Common Treeshrew: Treeshrew mothers visit their babies only once every two days to feed them.
 🐀 Moonrat: The moonrat is one of the largest insectivores alive.
-🐿️ Japanese Giant Flying Squirrel: Japanese giant flying squirrels nest in tree holes, including at shrines and temples.
 🐿️ Japanese Giant Flying Squirrel: Japanese giant flying squirrels eat leaves, seeds, buds, and fruit.
 🐗 Babirusas: A babirusa's tusks can curve back and grow into its own skull if not worn down.
 🐗 Babirusas: Babirusas lick mineral-rich soil at volcanic springs.
@@ -812,7 +811,6 @@
 🐍 Bullsnake: Bullsnakes mimic rattlesnakes when threatened.
 🐍 Tentacled Snake: Tentacled snakes strike faster than fish can react.
 🐍 Mexican Burrowing Python: Mexican burrowing pythons dig into soil using their flat snouts.
-🐍 Sunbeam Snake: Sunbeam snakes are nonvenomous.
 🦎 Nile Monitor: Nile monitors are Africa's longest lizards.
 🦎 Nile Monitor: Nile monitors are invasive in Florida.
 🦎 Lace Monitor: Lace monitors are Australia's second-largest lizards.
@@ -1238,7 +1236,6 @@
 🦗 Helicopter Damselflies: Helicopter damselflies pluck spiders from webs.
 🦗 Helicopter Damselflies: Helicopter damselflies breed in tree holes.
 🦗 Devil's Flower Mantis: Devil's flower mantises flash colors to scare predators.
-🦗 Chinese Mantis: Chinese mantises are the largest mantises in North America.
 🦗 Chinese Mantis: Chinese mantises sometimes catch hummingbirds.
 🦗 European Mole Cricket: European mole crickets dig with mole-like front legs.
 🦗 European Mole Cricket: Male mole crickets sing from burrows shaped like megaphones.
@@ -1424,7 +1421,6 @@
 🦖 Allosaurus: Allosaurus is the state fossil of Utah.
 🦖 Allosaurus: Allosaurus fossils show many healed injuries.
 🦖 Giganotosaurus: Giganotosaurus had a brain smaller than T. rex.
-🦖 Carnotaurus: Carnotaurus fossils include skin impressions.
 🦖 Carnotaurus: Carnotaurus may have been a fast runner.
 🦕 Ankylosaurus: Ankylosaurus had a heavy bony club on its tail.
 🦕 Parasaurolophus: Parasaurolophus was a duck-billed dinosaur.
@@ -1479,7 +1475,6 @@
 🐦 American Bittern: American bitterns make a gulping "pump-er-lunk" call.
 🐦 American Bittern: American bitterns live in marshes.
 🦩 Greater Flamingo: Greater flamingos get their pink color from carotenoids in their food.
-🦩 Andean Flamingo: Andean flamingos are the rarest flamingos.
 🐦 Siberian Crane: Siberian cranes are white with red faces.
 🐦 Siberian Crane: Almost all Siberian cranes spend winter at Poyang Lake in China.
 🐦 Great Bustard: Male great bustards puff up into white "foam" displays.
@@ -1775,7 +1770,6 @@
 🪲 Coconut Rhinoceros Beetle: Coconut rhinoceros beetles have a single horn.
 🪲 Eastern Hercules Beetle: Male Eastern Hercules beetles have horns.
 🪲 Eastern Hercules Beetle: Eastern Hercules beetles eat fruit.
-🪲 Green June Beetle: Green June beetles are shiny green.
 🪲 Green June Beetle: Green June beetles buzz loudly.
 🪲 Figeater Beetle: Figeater beetles buzz like bumblebees.
 🪲 Flower Chafers: Flower chafers include Goliath beetles.
@@ -1894,7 +1888,6 @@
 🐍 Amazon Tree Boa: Amazon tree boas have heat-sensing pits.
 🐍 Amazon Tree Boa: Amazon tree boas are aggressive.
 🐍 North American Racer: North American racers vibrate their tails.
-🐍 Coachwhip: Coachwhips are among the fastest snakes in North America.
 🐍 Coachwhip: Coachwhips raise their heads to look around.
 🐍 Western Hognose Snake: Western hognose snakes play dead.
 🐍 Western Hognose Snake: Western hognose snakes eat toads.
@@ -1986,7 +1979,6 @@
 🐀 Chinchilla Rat: Chinchilla rats eat plants.
 🐇 Mountain Viscacha: Mountain viscachas live in the Andes.
 🐭 Tuco-tuco: Tuco-tucos dig tunnels.
-🐹 Rock Cavy: Rock cavies are related to guinea pigs.
 🐹 Rock Cavy: Rock cavies climb trees.
 🐹 Rock Cavy: Rock cavies live in rocky areas.
 🦔 Crested Porcupine: Crested porcupines rattle hollow tail quills to warn predators.
@@ -2214,7 +2206,6 @@
 🐈 Fanaloka: Fanalokas eat frogs.
 🦡 Ring-tailed Vontsira: Ring-tailed vontsiras eat lemurs.
 🦡 Yellow Mongoose: Yellow mongooses live in colonies.
-🦡 Marsh Mongoose: Marsh mongooses have shaggy fur.
 🦡 White-tailed Mongoose: White-tailed mongooses are the largest mongooses.
 🦡 Crab-eating Mongoose: Crab-eating mongooses eat crabs.
 🦌 Bontebok: Bonteboks live in fynbos.
@@ -2257,3 +2248,40 @@
 🫏 Onager: Onagers are fast.
 🫏 Onager: Onagers live in deserts.
 🫏 Onager: Onagers are endangered.
+🐒 Mantled Howler: Mantled howlers are among the loudest land animals.
+🐒 Geoffroy's Spider Monkey: Geoffroy's spider monkeys split into small groups to forage.
+🐒 Geoffroy's Spider Monkey: Geoffroy's spider monkeys eat fruit.
+🐒 Black-bearded Saki: Black-bearded sakis have puffy beards.
+🐒 Tufted Capuchin: Tufted capuchins have tufts on their heads.
+🐒 Tufted Capuchin: Tufted capuchins live in groups.
+🐒 King Colobus: King colobus are endangered.
+🐒 Silvery Lutung: Silvery lutung babies are bright orange.
+🐒 Purple-faced Langur: Purple-faced langurs live only in Sri Lanka.
+🐒 Purple-faced Langur: Purple-faced langurs have dark faces.
+🐒 Francois' Langur: Francois' langurs sleep in caves.
+🐒 Yellow Baboon: Yellow baboons eat almost anything.
+🐒 Bonnet Macaque: Bonnet macaques live near temples.
+🐒 Bonnet Macaque: Bonnet macaques use tools.
+🐒 Tibetan Macaque: Tibetan macaques are the largest macaques.
+🐒 Tibetan Macaque: Tibetan macaques live on Mount Huangshan.
+🐒 Talapoin: Talapoins live near rivers.
+🐒 Grey-cheeked Mangabey: Grey-cheeked mangabeys have shaggy capes.
+🐒 Sooty Mangabey: Sooty mangabeys are gray.
+🐒 Sooty Mangabey: Sooty mangabeys forage on the ground.
+🐒 Sooty Mangabey: Sooty mangabeys live in groups.
+🐒 Northern White-cheeked Gibbon: Male northern white-cheeked gibbons are black with white cheeks.
+🐒 Northern White-cheeked Gibbon: Northern white-cheeked gibbons are critically endangered.
+🦧 Tapanuli Orangutan: Tapanuli orangutans are the rarest great apes.
+🐒 Slender Loris: Slender lorises move slowly.
+🐒 Potto: Pottos move slowly.
+🐒 Thick-tailed Bushbaby: Thick-tailed bushbabies are the largest bushbabies.
+🐒 Thick-tailed Bushbaby: Thick-tailed bushbabies have bushy tails.
+🐒 Thick-tailed Bushbaby: Thick-tailed bushbabies scream at night.
+🐒 Golden-crowned Sifaka: Golden-crowned sifakas have golden crowns.
+🐒 Golden-crowned Sifaka: Golden-crowned sifakas live in northern Madagascar.
+🐒 Crowned Lemur: Crowned lemurs climb limestone.
+🐒 Crowned Lemur: Crowned lemurs eat fruit.
+🐒 Red-bellied Lemur: Red-bellied lemurs have red bellies.
+🐒 Red-bellied Lemur: Red-bellied lemurs live in pairs.
+🐒 Red-bellied Lemur: Red-bellied lemurs live in rainforests.
+🐒 Greater Bamboo Lemur: Greater bamboo lemurs eat cyanide-rich bamboo.

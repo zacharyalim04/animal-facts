@@ -484,6 +484,7 @@
 🦦 Sea Otter: Sea otters eat about a quarter of their body weight in food every day.
 🦦 Sea Otter: Sea otters protect kelp forests by eating sea urchins that would otherwise destroy them.
 🦦 Sea Otter: A group of sea otters floating together is called a raft.
+🐾 West Indian Manatee: Manatees in Florida gather at warm springs and power plant outflows in winter.
 🦭 Walrus: Both male and female walruses have long tusks.
 🦭 Walrus: Walruses use their tusks to haul themselves out of the water onto ice.
 🦭 Walrus: Walruses find clams on the seafloor using their sensitive whiskers.
@@ -1201,6 +1202,7 @@
 🦌 Père David's Deer: Père David's deer went extinct in the wild in China and survived only in captivity.
 🦌 Saola: No scientist has ever seen a saola in the wild.
 🐎 Przewalski's Horse: A wild herd of Przewalski's horses lives in the Chernobyl Exclusion Zone.
+🐐 Himalayan Tahr: Himalayan tahrs are wild goats with thick, shaggy manes.
 🦌 Tibetan Antelope: Female Tibetan antelopes migrate hundreds of kilometers to give birth.
 🦊 Corsac Fox: Corsac foxes are good climbers.
 🐈 Asian Golden Cat: Asian golden cats come in many colors, from golden to gray to black to spotted.
@@ -1336,6 +1338,7 @@
 🦅 Northern Goshawk: Northern goshawks fiercely defend their nests, sometimes attacking people.
 🦅 Common Buzzard: The common buzzard is one of the most widespread birds of prey in Europe.
 🦅 Common Buzzard: Common buzzards make a mewing call like a cat.
+🦅 Black Kite: The black kite may be the most numerous bird of prey in the world.
 🦅 Martial Eagle: Martial eagles hunt guineafowl, monitor lizards, and small antelopes.
 🦅 Crowned Eagle: Crowned eagles are powerful enough to kill monkeys and small antelopes.
 🦅 Crowned Eagle: Crowned eagles have the strongest talons of any African eagle.
@@ -1408,6 +1411,7 @@
 🦜 Palm Cockatoo: Male palm cockatoos drum on hollow trees with sticks they shape themselves.
 🦜 Swift Parrot: Swift parrots feed on eucalyptus nectar.
 🦜 Orange-bellied Parrot: Orange-bellied parrots migrate across Bass Strait each year.
+🐦 Great Blue Turaco: Great blue turacos eat mostly fruit and leaves.
 🐦 Smooth-billed Ani: Several ani females lay eggs in one communal nest.
 🐦 Eastern Whip-poor-will: Eastern whip-poor-wills lay eggs directly on leaf litter.
 🐦 Common Nighthawk: Common nighthawks are not hawks; they're nightjars.
@@ -1498,6 +1502,7 @@
 🐍 Twig Snake: Twig snakes look just like twigs and can stay perfectly still.
 🐍 Mangrove Snake: Mangrove snakes live in trees near water in mangrove swamps.
 🐍 Bullsnake: Bullsnakes hiss very loudly using a special flap in their windpipe.
+🐍 Tentacled Snake: Tentacled snakes startle fish into swimming toward their mouths.
 🐍 Arafura File Snake: Arafura file snakes may eat only once a month or less.
 🐍 Brahminy Blind Snake: Brahminy blind snakes have spread around the world in the soil of potted plants.
 🐍 Sunbeam Snake: Sunbeam snakes have rainbow-colored scales that shine in sunlight.
@@ -1559,6 +1564,7 @@
 🐸 Alpine Salamander: Alpine salamander pregnancies can last two to four years.
 🐸 Ensatina: Ensatinas have no lungs.
 🐸 Northern Two-lined Salamander: Northern two-lined salamanders live in streams.
+🐸 Lake Pátzcuaro Salamander: Lake Pátzcuaro salamanders are critically endangered.
 🐸 Lake Pátzcuaro Salamander: Lake Pátzcuaro salamanders are used in a traditional cough syrup.
 🐸 Mexican Caecilian: Mexican caecilians give birth to live young.
 🐸 Mexican Caecilian: Mexican caecilians burrow in soil.
@@ -1576,6 +1582,7 @@
 🦈 Thresher Shark: Thresher sharks slap their tails like whips to stun fish.
 🦈 Lemon Shark: Lemon sharks return to the place they were born to give birth.
 🦈 Whitetip Reef Shark: Whitetip reef sharks hunt in groups at night.
+🦈 Nurse Shark: Nurse sharks have whisker-like barbels near their mouths.
 🦈 Bonnethead: A female bonnethead in a zoo gave birth without a male.
 🦈 Scalloped Hammerhead: Scalloped hammerheads dive deep at night to hunt squid.
 🦈 Pacific Sleeper Shark: Pacific sleeper sharks swim very slowly.
@@ -1775,6 +1782,7 @@
 🐒 Red-faced Spider Monkey: Red-faced spider monkeys have red faces.
 🐒 Panamanian White-faced Capuchin: Panamanian white-faced capuchins rub plants on their fur as insect repellent.
 🐒 Bearded Capuchin: Bearded capuchins live in Brazil's dry forests.
+🐒 Venezuelan Red Howler: Venezuelan red howlers rest for long periods.
 🐒 Sportive Lemurs: Sportive lemurs eat leaves.
 🐹 Bush Hyrax: Bush hyraxes share burrows with rock hyraxes.
 🐀 Round-eared Sengi: Round-eared sengis are elephant relatives.
@@ -1865,6 +1873,7 @@
 🦅 Griffon Vulture: Griffon vultures feed in large groups.
 🦅 Eurasian Sparrowhawk: Eurasian sparrowhawks hunt in gardens.
 🦅 Eurasian Hobby: Eurasian hobbies migrate to Africa.
+🦅 Swainson's Hawk: Swainson's hawks eat grasshoppers.
 🐦 Goldcrest: Goldcrests migrate across the North Sea.
 🐦 Common Chiffchaff: Common chiffchaffs are among the first migrants to arrive in spring.
 🐦 Common Chiffchaff: Common chiffchaffs are small and olive.
@@ -1879,6 +1888,7 @@
 🐧 Snares Penguin: Snares penguins live only on the Snares Islands.
 🐧 Snares Penguin: Snares penguins are small.
 🦈 Winghead Shark: Winghead sharks have the widest heads of any hammerhead, up to half their body length.
+🦈 Winghead Shark: Winghead sharks live in shallow coastal waters of the Indo-Pacific.
 🐟 Beluga Sturgeon: Beluga sturgeon are critically endangered.
 🐟 Spotted Gar: Spotted gar eggs are poisonous to people.
 🐟 Bowfin: Bowfins are the last survivors of an ancient fish group.
@@ -1934,6 +1944,7 @@
 🐟 Flying Gurnard: Flying gurnards can't actually fly.
 🐟 Flying Gurnard: Flying gurnards walk on fins.
 🐟 Red Mullet: Red mullet have whiskers.
+🐟 Yellowfin Goatfish: Yellowfin goatfish change color.
 🐟 Bigeye Trevally: Bigeye trevally form huge spiraling schools.
 🐟 Red-lipped Batfish: Red-lipped batfish have a lure on their heads.
 🐟 Sargassum Fish: Sargassum fish swallow fish their own size.
@@ -2257,3 +2268,21 @@
 🐗 Bushpig: Bushpigs dig for roots.
 🐗 Visayan Warty Pig: Visayan warty pigs have warts.
 🐗 Visayan Warty Pig: Visayan warty pigs grow manes.
+🐒 Black Howler Monkey: Male black howler monkeys are black and females are blond.
+🐒 Mantled Howler: Mantled howlers have golden fringes on their sides.
+🐒 Mantled Howler: Mantled howlers rest most of the day.
+🐒 Black-bearded Saki: Black-bearded sakis crack hard seeds.
+🐒 Dusky Titi: Dusky titis sing duets.
+🐒 Dusky Titi: Dusky titi fathers carry the babies.
+🐒 Black Lion Tamarin: Black lion tamarins were thought extinct for decades.
+🐒 Goeldi's Monkey: Goeldi's monkeys are black.
+🐒 Yellow Baboon: Yellow baboons live in troops.
+🐒 Guinea Baboon: Guinea baboons are the smallest baboons.
+🐒 Diana Monkey: Diana monkeys live high in trees.
+🐒 Talapoin: Talapoins are the smallest Old World monkeys.
+🐒 Talapoin: Talapoins swim.
+🐒 Talapoin: Talapoins live in large groups.
+🐒 Northern White-cheeked Gibbon: Female northern white-cheeked gibbons are golden.
+🐒 Potto: Pottos have spines on their necks.
+🐒 Potto: Pottos eat gum.
+🐒 Verreaux's Sifaka: Verreaux's sifakas are white.

@@ -84,7 +84,6 @@
 🐃 Takin: Takins produce an oily substance on their coats that acts like a raincoat.
 🐃 Takin: The takin's closest relatives are sheep, not cattle.
 🐆 Clouded Leopard: Clouded leopards have the longest canine teeth relative to body size of any living cat.
-🐕 Dhole: Dholes, or Asian wild dogs, communicate with whistles.
 🐕 Dhole: Dhole packs let pups eat first after a kill.
 🐾 Binturong: Binturongs smell like buttered popcorn, thanks to a chemical in their urine.
 🐾 Binturong: Binturongs have prehensile tails that can grip branches like an extra hand.
@@ -129,7 +128,6 @@
 🦭 Steller Sea Lion: Steller sea lions roar instead of barking like California sea lions.
 🦭 Northern Elephant Seal: Elephant seals spend most of the year at sea, sleeping in short naps while diving.
 🦭 Hawaiian Monk Seal: Hawaiian monk seals are among the most endangered seals in the world.
-🐢 Leatherback Sea Turtle: Leatherbacks travel thousands of kilometers across oceans between feeding and nesting grounds.
 🐢 Hawksbill Sea Turtle: Hawksbill sea turtles help keep coral reefs healthy by eating sponges that compete with corals.
 🐊 Nile Crocodile: Nile crocodiles lie in wait at river crossings during the Great Migration.
 🐊 Nile Crocodile: Ancient Egyptians worshipped a crocodile-headed god named Sobek.
@@ -162,7 +160,6 @@
 🦅 Osprey: An osprey's outer toe can swivel backward to help grip slippery fish.
 🦅 Lammergeier: Bearded vultures drop bones from great heights to smash them on rocks.
 🦅 Lammergeier: Bearded vultures paint their feathers orange by bathing in iron-rich mud.
-🐈 Iberian Lynx: Iberian lynx eat mostly rabbits.
 🐒 Bonobo: Bonobos are slightly more slender than chimpanzees and have longer legs.
 🐾 Spotted Hyena: Spotted hyenas can eat about a third of their body weight in a single meal.
 🐾 Spotted Hyena: A spotted hyena's whoop can be heard several kilometers away.
@@ -334,7 +331,6 @@
 🐒 Drill: Drills live on Bioko Island and in a small area of Nigeria and Cameroon.
 🐒 Drill: Male drills have bright red lower lips and colorful rumps.
 🐒 Olive Baboon: Olive baboons have greenish-gray fur that looks olive from a distance.
-🦍 Grauer's Gorilla: Grauer's gorilla numbers have fallen sharply because of mining, hunting, and conflict.
 🦍 Cross River Gorilla: Cross River gorillas live in hilly forests along the Nigeria-Cameroon border.
 🐒 Zanzibar Red Colobus: Zanzibar red colobus monkeys have no thumbs, just a small bump.
 🐒 Zanzibar Red Colobus: Zanzibar red colobus monkeys are endangered.
@@ -369,6 +365,7 @@
 🐿️ Common Treeshrew: Treeshrews are not true shrews and have their own mammal order.
 🐿️ Indian Giant Squirrel: Indian giant squirrels have colorful fur in maroon, orange, cream, and black.
 🐿️ Japanese Giant Flying Squirrel: Japanese giant flying squirrels are found only in Japan.
+🐿️ Japanese Giant Flying Squirrel: Japanese giant flying squirrels nest in tree holes, including at shrines and temples.
 🐗 Babirusas: Male babirusas have upper tusks that grow up through the top of their snouts.
 🐗 Babirusas: Babirusas have two-chambered stomachs, unlike other pigs.
 🐗 Bornean Bearded Pig: Bornean bearded pigs migrate long distances to follow fruiting trees.
@@ -385,7 +382,6 @@
 🐒 Crab-eating Macaque: Some crab-eating macaques in Thailand use stones to crack open shellfish.
 🐻 Gobi Bear: Gobi bears depend on rare desert springs for water.
 🐀 Pyrenean Desman: Pyrenean desmans are aquatic relatives of moles.
-🦦 European Polecat: European polecats have a dark mask across their faces.
 🦦 European Polecat: European polecats store live frogs and toads in their dens, paralyzed by a bite.
 🐈 European Wildcat: European wildcats look like large tabby cats with thick, blunt, black-ringed tails.
 🦌 Roe Deer: Roe deer bark like dogs when alarmed.
@@ -625,7 +621,6 @@
 🐦 Black Grouse: Black grouse numbers have fallen sharply in Britain.
 🐦 Common Pheasant: Common pheasants are native to Asia but have been introduced around the world for hunting.
 🐦 Great Argus: When displaying, male great arguses fan their wings into a huge circle.
-🐦 Satyr Tragopan: Satyr tragopans live in Himalayan forests.
 🐓 Red Junglefowl: Red junglefowl can fly short distances into trees to roost.
 🐦 Vulturine Guineafowl: Vulturine guineafowl live in multi-level societies, a structure once thought unique to mammals.
 🐦 Malleefowl: Malleefowl build huge mounds of sand and leaves to incubate their eggs.
@@ -802,7 +797,6 @@
 🐍 Eastern Brown Snake: Eastern brown snakes raise their bodies in an S-shape when threatened.
 🐍 Tiger Snake: Tiger snakes are named for the yellow and dark bands on many of them.
 🐍 Common Death Adder: Death adders have one of the fastest strikes of any snake.
-🐍 Many-banded Krait: Many-banded kraits are black with white bands.
 🐍 Russell's Viper: Russell's vipers give birth to live young.
 🐍 Saw-scaled Viper: Saw-scaled vipers coil into a figure-eight shape when making their warning sound.
 🐍 Rhinoceros Viper: Rhinoceros vipers live in rainforests of Central and West Africa.
@@ -846,6 +840,7 @@
 🐍 Mexican Burrowing Python: Mexican burrowing pythons have iridescent scales.
 🐍 Mexican Burrowing Python: Mexican burrowing pythons belong to their own family.
 🐍 Sunbeam Snake: Sunbeam snakes burrow in mud and soil.
+🐍 Sunbeam Snake: Sunbeam snakes are nonvenomous.
 🐍 Sunbeam Snake: Sunbeam snakes shake their tails when threatened.
 🦎 Water Monitor: Water monitors live in Bangkok's parks and canals.
 🦎 Nile Monitor: Nile monitors lay eggs inside termite mounds.
@@ -857,7 +852,6 @@
 🦎 Parson's Chameleon: Parson's chameleon eggs can take over a year to hatch.
 🦎 Flap-necked Chameleon: Flap-necked chameleons have flaps on the back of their heads.
 🦎 Flap-necked Chameleon: Flap-necked chameleons are common across southern and eastern Africa.
-🦎 Rhinoceros Iguana: Rhinoceros iguanas live on the island of Hispaniola.
 🦎 Rhinoceros Iguana: Rhinoceros iguanas eat mostly plants.
 🦎 Rhinoceros Iguana: Rhinoceros iguanas are threatened by habitat loss.
 🦎 Fiji Banded Iguana: Fiji banded iguanas can change color when stressed.
@@ -929,7 +923,6 @@
 🐸 Mimic Poison Frog: Mimic poison frog fathers carry tadpoles to tiny pools, and mothers feed them eggs.
 🐸 Lake Titicaca Water Frog: Lake Titicaca water frogs are nicknamed "scrotum frogs."
 🐸 Cranwell's Horned Frog: Cranwell's horned frogs form cocoons of skin during dry seasons.
-🐸 White-lipped Tree Frog: White-lipped tree frogs have a white stripe along their lower lips.
 🐸 White-lipped Tree Frog: White-lipped tree frogs make barking calls.
 🐸 White-lipped Tree Frog: White-lipped tree frogs live in rainforests of northern Queensland and New Guinea.
 🐸 Water-holding Frog: Water-holding frogs store water in their bladders and under their skin.
@@ -954,7 +947,6 @@
 🐸 Long-nosed Rain Frog: Long-nosed rain frog eggs hatch into froglets without a tadpole stage.
 🐸 Mutable Rain Frog: Mutable rain frogs can change their skin from smooth to spiky in minutes.
 🐸 Bornean Foot-flagging Frog: Bornean foot-flagging frogs wave their legs to signal each other.
-🐸 Bornean Foot-flagging Frog: Bornean foot-flagging frogs live near loud waterfalls.
 🐸 Bornean Flat-headed Frog: The Bornean flat-headed frog is the only known frog without lungs.
 🐸 American Toad: American toads make a long, musical trill.
 🐸 American Toad: American toads eat thousands of insects each summer.
@@ -987,7 +979,6 @@
 🐸 Greater Siren: Greater sirens can live for years buried in mud during droughts.
 🐸 Lake Pátzcuaro Salamander: Lake Pátzcuaro salamanders keep their gills for life, like axolotls.
 🐸 Ringed Caecilian: Ringed caecilians look like large earthworms.
-🐸 Mexican Caecilian: Baby Mexican caecilians feed on secretions inside their mother.
 🐸 Seychelles Frog: Seychelles frogs are among the smallest frogs in the world.
 🐸 Seychelles Frog: Seychelles frog fathers carry froglets on their backs.
 🐸 Seychelles Frog: Seychelles frogs live only on the Seychelles islands.
@@ -1192,7 +1183,6 @@
 🐟 Lancelets: Lancelets have a rod along their backs.
 🪸 Bryozoans: Bryozoans look like moss.
 🪸 Bryozoans: Bryozoans filter food.
-🪱 Arrow Worms: Arrow worms use venom.
 🪱 Ribbon Worms: Ribbon worms can be colorful.
 🦋 Western Tiger Swallowtail: Western tiger swallowtails are yellow with black tiger stripes.
 🦋 Zebra Longwing: Zebra longwings roost together in groups at night.
@@ -1263,6 +1253,7 @@
 🦗 Devil's Flower Mantis: Devil's flower mantises are among the largest mantises.
 🦗 Devil's Flower Mantis: Devil's flower mantises look like flowers.
 🦗 Devil's Flower Mantis: Devil's flower mantises catch flying insects.
+🦗 Chinese Mantis: Chinese mantises are the largest mantises in North America.
 🦗 Giant Wētā: Giant wētā fill a role similar to mice.
 🦗 European Mole Cricket: European mole crickets can fly and swim.
 🦗 Painted Grasshopper: Painted grasshoppers are toxic.
@@ -1437,6 +1428,7 @@
 🦖 Giganotosaurus: Giganotosaurus was one of the largest meat-eating dinosaurs, rivaling T. rex in size.
 🦖 Carnotaurus: Carnotaurus had two horns like a bull.
 🦖 Carnotaurus: Carnotaurus had tiny arms, even smaller than T. rex.
+🦖 Carnotaurus: Carnotaurus fossils include skin impressions.
 🦕 Parasaurolophus: Parasaurolophus may have used its crest to make trombone-like sounds.
 🦖 Microraptor: Microraptor was about the size of a crow.
 🦖 Yutyrannus: Yutyrannus was a large tyrannosaur covered in feathers.
@@ -1475,6 +1467,7 @@
 🐦 Glossy Ibis: Glossy ibises shine with bronze and green feathers.
 🦩 Greater Flamingo: Greater flamingos feed with their heads upside down.
 🦩 Andean Flamingo: Andean flamingos live in salt lakes high in the Andes.
+🦩 Andean Flamingo: Andean flamingos are the rarest flamingos.
 🦩 Andean Flamingo: Andean flamingos filter tiny algae called diatoms.
 🐦 Siberian Crane: Siberian cranes are critically endangered.
 🐦 Houbara Bustard: Houbara bustards live in deserts.
@@ -1483,7 +1476,6 @@
 🦢 Black-necked Swan: Black-necked swans have black necks and white bodies.
 🦢 Brant: Brant are called brent geese in Britain.
 🦆 Long-tailed Duck: Long-tailed ducks have yodeling calls.
-🦆 Common Merganser: Common mergansers nest in tree holes.
 🦆 Northern Pintail: Male northern pintails have long, pointed tails.
 🐦 Great Hornbill: Male great hornbills feed the female and chicks through a slit.
 🐦 Helmeted Hornbill: Helmeted hornbills are critically endangered because of poaching for their casques.
@@ -1607,7 +1599,6 @@
 🐟 European Perch: European perch swim in schools.
 🐟 European Perch: European perch are popular with anglers.
 🐟 Zander: Zander have big, glassy eyes.
-🐟 Zander: Zander are popular food fish.
 🐟 Ruffe: Ruffe eat fish eggs.
 🐟 Roach: Roach are among the most common fish in Britain.
 🐟 European Bitterling: European bitterlings lay eggs inside freshwater mussels.
@@ -1621,7 +1612,6 @@
 🐟 Inconnu: Inconnu are the largest whitefish.
 🐟 Lake Whitefish: Lake whitefish are an important food fish.
 🐟 Alewife: Alewives migrate up rivers to spawn.
-🐟 Pacific Herring: Pacific herring spawn turns coastal water milky white.
 🐟 Atlantic Saury: Atlantic sauries skip across the surface.
 🐟 Atlantic Saury: Atlantic sauries swim in schools.
 🐟 Needlefishes: Needlefishes have long, needle-like jaws.
@@ -1633,7 +1623,6 @@
 🐟 Escolar: Escolar are related to mackerel.
 🐟 Atlantic Pomfret: Atlantic pomfrets are deep-bodied.
 🐟 Cobia: Cobia follow sharks, rays, and turtles.
-🐟 Cobia: Cobia are farmed in Asia.
 🐟 Japanese Amberjack: Japanese amberjack are popular in sushi.
 🐟 Florida Pompano: Florida pompano dig for crabs.
 🐟 Permit: Permit eat crabs.
@@ -1646,7 +1635,6 @@
 🐟 Black-and-white Snapper: Black-and-white snappers gather in schools.
 🐟 Black-and-white Snapper: Black-and-white snappers feed at night.
 🐟 Oriental Sweetlips: Oriental sweetlips have thick lips.
-🐟 Oriental Sweetlips: Oriental sweetlips have stripes and spots.
 🐟 Spanish Hogfish: Young Spanish hogfish clean other fish.
 🐟 Spanish Hogfish: Spanish hogfish change sex.
 🐟 Spanish Hogfish: Spanish hogfish live on reefs.
@@ -1758,6 +1746,7 @@
 🪲 Elephant Beetle: Elephant beetles eat fruit.
 🪲 Harlequin Beetle: Harlequin beetles carry pseudoscorpions under their wings.
 🪲 Coconut Rhinoceros Beetle: Coconut rhinoceros beetles bore into palm trees.
+🪲 Green June Beetle: Green June beetles are shiny green.
 🪲 Flower Chafers: Flower chafers are colorful.
 🪲 Weevils: Weevils are among the largest animal families.
 🪲 Diabolical Ironclad Beetle: Diabolical ironclad beetles have super-tough shells.
@@ -1862,6 +1851,7 @@
 🐍 Amazon Tree Boa: Amazon tree boas come in many colors.
 🐍 Amazon Tree Boa: Amazon tree boas live in trees.
 🐍 North American Racer: North American racers hunt with their heads raised.
+🐍 Coachwhip: Coachwhips are among the fastest snakes in North America.
 🐍 Western Hognose Snake: Western hognose snakes have upturned snouts for digging.
 🐍 Northern Water Snake: Northern water snakes eat fish.
 🐍 Northern Water Snake: Northern water snakes bite when handled.
@@ -1961,11 +1951,11 @@
 🐀 Chinchilla Rat: Chinchilla rats live in the Andes.
 🐇 Mountain Viscacha: Mountain viscachas sunbathe on rocks.
 🐭 Tuco-tuco: Tuco-tucos are named for their "tuc-tuc" calls.
+🐹 Rock Cavy: Rock cavies are related to guinea pigs.
 🦔 Crested Porcupine: Crested porcupines live in Italy.
 🦔 Crested Porcupine: Crested porcupines run backward into attackers.
 🦔 Brush-tailed Porcupine: Brush-tailed porcupines live in rainforests.
 🐀 Cape Dune Mole-rat: Cape dune mole-rats drum their feet to communicate.
-🐀 Damaraland Mole-rat: Damaraland mole-rats live in colonies with one breeding queen.
 🐀 Damaraland Mole-rat: Damaraland mole-rats dig tunnels.
 🐀 Damaraland Mole-rat: Damaraland mole-rats are social.
 🐀 Blind Mole-rat: Blind mole-rats bang their heads on tunnel walls to communicate.
@@ -2013,7 +2003,6 @@
 🐇 Amami Rabbit: Amami rabbits live on two islands in Japan.
 🐇 Amami Rabbit: Amami rabbits are endangered.
 🐇 Riverine Rabbit: Riverine rabbits are critically endangered.
-🐇 Hispid Hare: Hispid hares live in tall grass.
 🐇 Desert Cottontail: Desert cottontails have white tails.
 🐇 Desert Cottontail: Desert cottontails eat cactus.
 🦇 Indiana Bat: Indiana bats have been hit hard by white-nose syndrome.
@@ -2205,6 +2194,7 @@
 🐈 Fanaloka: Fanalokas hunt at night.
 🦡 Yellow Mongoose: Yellow mongooses are yellow.
 🦡 Egyptian Mongoose: Egyptian mongooses were sacred in Egypt.
+🦡 Marsh Mongoose: Marsh mongooses have shaggy fur.
 🦡 White-tailed Mongoose: White-tailed mongooses hunt at night.
 🦡 White-tailed Mongoose: White-tailed mongooses eat insects.
 🦡 Crab-eating Mongoose: Crab-eating mongooses swim.
@@ -2256,3 +2246,42 @@
 🐗 Bushpig: Bushpigs have tufted ears.
 🐗 Bushpig: Bushpigs live in groups.
 🐗 Visayan Warty Pig: Visayan warty pigs live on two islands.
+🐒 Black Howler Monkey: Black howler monkeys eat leaves.
+🐒 Geoffroy's Spider Monkey: Geoffroy's spider monkeys have grasping tails.
+🐒 Geoffroy's Spider Monkey: Geoffroy's spider monkeys have no thumbs.
+🐒 Black-bearded Saki: Black-bearded sakis have bushy tails.
+🐒 Tufted Capuchin: Tufted capuchins are smart.
+🐒 Black Lion Tamarin: Black lion tamarins have golden rumps.
+🐒 Goeldi's Monkey: Goeldi's monkeys eat fungi.
+🐒 Goeldi's Monkey: Goeldi's monkeys leap between trees.
+🐒 King Colobus: King colobus have no thumbs.
+🐒 King Colobus: King colobus have white tails.
+🐒 Silvery Lutung: Silvery lutungs have silvery fur.
+🐒 Silvery Lutung: Silvery lutungs eat leaves.
+🐒 Purple-faced Langur: Purple-faced langurs live in cities.
+🐒 Purple-faced Langur: Purple-faced langurs are endangered.
+🐒 Francois' Langur: Francois' langur babies are orange.
+🐒 Francois' Langur: Francois' langurs live on limestone cliffs.
+🐒 Yellow Baboon: Yellow baboons have yellow fur.
+🐒 Guinea Baboon: Guinea baboons are reddish.
+🐒 Guinea Baboon: Guinea baboons grunt to greet.
+🐒 Pig-tailed Macaque: Pig-tailed macaques have short tails.
+🐒 Bonnet Macaque: Bonnet macaques have caps of hair.
+🐒 Bonnet Macaque: Bonnet macaques live in southern India.
+🐒 Mona Monkey: Mona monkeys were taken to Grenada.
+🐒 Mona Monkey: Mona monkeys have white rumps.
+🐒 Mona Monkey: Mona monkeys live in groups.
+🐒 Slender Loris: Slender lorises eat insects.
+🐒 Potto: Pottos grip branches tightly.
+🐒 Senegal Bushbaby: Senegal bushbabies have big ears.
+🐒 Senegal Bushbaby: Senegal bushbabies cry like babies.
+🐒 Thick-tailed Bushbaby: Thick-tailed bushbabies eat gum.
+🐒 Verreaux's Sifaka: Verreaux's sifakas sunbathe.
+🐒 Golden-crowned Sifaka: Golden-crowned sifakas are critically endangered.
+🐒 Blue-eyed Black Lemur: Blue-eyed black lemurs are critically endangered.
+🐒 Blue-eyed Black Lemur: Blue-eyed black lemurs eat fruit.
+🐒 Crowned Lemur: Crowned lemurs have orange crowns.
+🐒 Red-bellied Lemur: Red-bellied lemurs eat fruit.
+🐒 Greater Bamboo Lemur: Greater bamboo lemurs eat bamboo.
+🐒 Greater Bamboo Lemur: Greater bamboo lemurs have tufted ears.
+🐒 Common Brown Lemur: Common brown lemurs eat fruit.
