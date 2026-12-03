@@ -883,8 +883,10 @@
 🐾 Pangolins: Some African pangolins walk on their hind legs, using their tail for balance.
 🐃 Cape Buffalo: Cape buffalo are one of Africa's "Big Five" animals.
 🦊 Bat-eared Fox: Bat-eared foxes usually live in pairs and are monogamous.
+🦊 Bat-eared Fox: Male bat-eared foxes do much of the babysitting.
 🐈 Caracal: Caracals can go a long time without drinking.
 🐈 Caracal: Caracals are mostly nocturnal.
+🐈 Serval: Servals have the largest ears relative to body size of any cat.
 🐺 Ethiopian Wolf: Rabies spread by domestic dogs is a major threat to Ethiopian wolves.
 🦌 Bongo: Bongos are mostly nocturnal and very shy.
 🐼 Giant Panda: Giant pandas have been on Earth for millions of years; their ancestors lived in Europe too.
@@ -2183,3 +2185,42 @@
 🦆 Ruddy Duck: Male ruddy ducks have blue bills.
 🦆 Musk Duck: A musk duck named Ripper copied the words "you bloody fool."
 🦆 Whistling Duck: Whistling ducks perch in trees.
+🐈 Bay Cat: Bay cats have reddish fur.
+🐈 Chinese Mountain Cat: Chinese mountain cats live on the Tibetan Plateau.
+🦊 Hoary Fox: Hoary foxes are gray.
+🦊 Pale Fox: Pale foxes live in the Sahel.
+🦊 Pale Fox: Pale foxes are pale.
+🦊 Rüppell's Fox: Rüppell's foxes have furry feet for sand.
+🦊 Rüppell's Fox: Rüppell's foxes live in deserts.
+🦊 Rüppell's Fox: Rüppell's foxes eat insects.
+🦊 Blanford's Fox: Blanford's foxes have bushy tails.
+🦊 Blanford's Fox: Blanford's foxes eat fruit.
+🦊 Bengal Fox: Bengal foxes are India's native foxes.
+🐕 Side-striped Jackal: Side-striped jackals have white tail tips.
+🐺 Red Wolf: Red wolves are reddish.
+🐺 Eastern Wolf: Eastern wolves hunt deer.
+🐺 Arctic Wolf: Arctic wolves hunt muskoxen.
+🦝 Mountain Coati: Mountain coatis live in the Andes.
+🦝 Mountain Coati: Mountain coatis eat insects.
+🦡 Tayra: Tayras hide unripe fruit to eat later.
+🦡 Tayra: Tayras climb trees.
+🦡 Beech Marten: Beech martens live in cities.
+🦡 Beech Marten: Beech martens have white throats.
+🦡 Least Weasel: Least weasels turn white in the north.
+🦡 Marbled Polecat: Marbled polecats have marbled fur.
+🦡 Ferret-badger: Ferret-badgers eat worms.
+🦨 Eastern Spotted Skunk: Eastern spotted skunks are small.
+🦨 Hog-nosed Skunk: Hog-nosed skunks have bare snouts for rooting.
+🦨 Hog-nosed Skunk: Hog-nosed skunks are large skunks.
+🦦 African Clawless Otter: African clawless otters are large.
+🦡 Otter Civet: Otter civets have webbed feet.
+🦡 Banded Palm Civet: Banded palm civets hunt at night.
+🦡 Banded Palm Civet: Banded palm civets live in forests.
+🦡 Owston's Palm Civet: Owston's palm civets eat earthworms.
+🐈 Large-spotted Genet: Large-spotted genets climb.
+🐈 African Linsang: African linsangs are slender.
+🐈 Fanaloka: Fanalokas store fat in their tails.
+🦡 Ring-tailed Vontsira: Ring-tailed vontsiras have ringed tails.
+🦡 Yellow Mongoose: Yellow mongooses share burrows with meerkats.
+🦡 Marsh Mongoose: Marsh mongooses live near water.
+🦡 Crab-eating Mongoose: Crab-eating mongooses have white neck stripes.

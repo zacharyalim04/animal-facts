@@ -1,0 +1,52 @@
+# New mammals (batch x25): Name | Scientific name | rank | meaning
+Oncilla | Leopardus tigrinus | | Latin "tiger-like".
+Pampas Cat | Leopardus colocola | | Mapuche name.
+Bay Cat | Catopuma badia | | Latin "chestnut".
+African Golden Cat | Caracal aurata | | Turkish karakulak; Latin "golden".
+Chinese Mountain Cat | Felis bieti | | Honors Félix Biet.
+Darwin's Fox | Lycalopex fulvipes | | Latin "tawny-footed".
+Hoary Fox | Lycalopex vetulus | | Latin "little old one".
+Cape Fox | Vulpes chama | | Local name.
+Pale Fox | Vulpes pallida | | Latin "pale".
+Rüppell's Fox | Vulpes rueppellii | | Honors Rüppell.
+Blanford's Fox | Vulpes cana | | Latin "gray".
+Bengal Fox | Vulpes bengalensis | | "of Bengal".
+Side-striped Jackal | Lupulella adusta | | Latin "scorched".
+Red Wolf | Canis rufus | | Latin "red".
+Eastern Wolf | Canis lycaon | | Greek Lykaon, a king turned wolf.
+Arctic Wolf | Canis lupus arctos | | Greek "bear/north".
+Kodiak Bear | Ursus arctos middendorffi | | Honors Middendorff.
+Olingo | Bassaricyon | genus | Greek bassaris "fox" + kyon "dog".
+Olinguito | Bassaricyon neblina | | Spanish neblina "fog".
+Cacomistle | Bassariscus sumichrasti | | Honors Sumichrast.
+Mountain Coati | Nasuella olivacea | | Latin "olive".
+Crab-eating Raccoon | Procyon cancrivorus | | Greek "before dog"; Latin "crab-eating".
+Cozumel Raccoon | Procyon pygmaeus | | Greek "pygmy".
+Tayra | Eira barbara | | Tupi; Latin "foreign".
+Beech Marten | Martes foina | | French fouine.
+Sable | Martes zibellina | | Italian zibellino.
+Least Weasel | Mustela nivalis | | Latin "snowy".
+Steppe Polecat | Mustela eversmanii | | Honors Eversmann.
+Marbled Polecat | Vormela peregusna | | German Würmlein "little worm".
+Ferret-badger | Melogale | genus | Latin meles + Greek gale "weasel".
+Stink Badger | Mydaus | genus | Greek mydaos "damp, smelly".
+Eastern Spotted Skunk | Spilogale putorius | | Greek spilos "spot" + gale.
+Hog-nosed Skunk | Conepatus | genus | Nahuatl conepatl.
+African Clawless Otter | Aonyx capensis | | "of the Cape".
+Spotted-necked Otter | Hydrictis maculicollis | | Greek hydor + iktis; Latin "spot-necked".
+Hairy-nosed Otter | Lutra sumatrana | | "of Sumatra".
+Large Indian Civet | Viverra zibetha | | Latin viverra "ferret".
+Masked Palm Civet | Paguma larvata | | Latin "masked".
+Otter Civet | Cynogale bennettii | | Greek kyon "dog" + gale; honors Bennett.
+Banded Palm Civet | Hemigalus derbyanus | | Greek hemi "half" + gale.
+Owston's Palm Civet | Chrotogale owstoni | | Greek chroa "color" + gale; honors Owston.
+Large-spotted Genet | Genetta tigrina | | Latin "tiger-like".
+African Linsang | Poiana richardsonii | | Local name; honors Richardson.
+Banded Linsang | Prionodon linsang | | Greek prion "saw" + odous.
+Fanaloka | Fossa fossana | | Malagasy name.
+Ring-tailed Vontsira | Galidia elegans | | Latin "elegant".
+Yellow Mongoose | Cynictis penicillata | | Greek kyon + iktis; Latin "brush-tailed".
+Egyptian Mongoose | Herpestes ichneumon | | Greek herpestes "creeper"; ichneumon "tracker".
+Marsh Mongoose | Atilax paludinosus | | Latin "of marshes".
+White-tailed Mongoose | Ichneumia albicauda | | Latin "white-tailed".
+Crab-eating Mongoose | Urva urva | | Nepali name.

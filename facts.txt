@@ -10922,3 +10922,207 @@
 🦆 Whistling Duck: Whistling ducks perch in trees.
 🦆 Whistling Duck: Whistling ducks have long legs.
 🦆 Whistling Duck: Whistling ducks walk well.
+🐈 Oncilla: Oncillas are about the size of house cats.
+🐈 Oncilla: Oncillas look like tiny jaguars.
+🐈 Oncilla: Oncillas live in cloud forests.
+🐈 Oncilla: Oncillas are vulnerable.
+🐈 Pampas Cat: Pampas cats raise their fur to look bigger.
+🐈 Pampas Cat: Pampas cats live in grasslands and mountains.
+🐈 Pampas Cat: Pampas cats hunt guinea pigs.
+🐈 Pampas Cat: Pampas cats vary in color.
+🐈 Bay Cat: Bay cats live only on Borneo.
+🐈 Bay Cat: Bay cats are rarely seen.
+🐈 Bay Cat: Bay cats were first photographed alive in 1998.
+🐈 Bay Cat: Bay cats have reddish fur.
+🐈 African Golden Cat: African golden cats can be gold or gray.
+🐈 African Golden Cat: African golden cats live in rainforests.
+🐈 African Golden Cat: African golden cats hunt monkeys.
+🐈 African Golden Cat: African golden cats are rarely seen.
+🐈 Chinese Mountain Cat: Chinese mountain cats live on the Tibetan Plateau.
+🐈 Chinese Mountain Cat: Chinese mountain cats have sandy fur.
+🐈 Chinese Mountain Cat: Chinese mountain cats hunt pikas.
+🐈 Chinese Mountain Cat: Chinese mountain cats are rarely seen.
+🦊 Darwin's Fox: Darwin's foxes were collected by Charles Darwin.
+🦊 Darwin's Fox: Darwin's foxes live on Chiloé Island.
+🦊 Darwin's Fox: Darwin's foxes are endangered.
+🦊 Darwin's Fox: Darwin's foxes live in forests.
+🦊 Hoary Fox: Hoary foxes eat termites.
+🦊 Hoary Fox: Hoary foxes live in the Cerrado.
+🦊 Hoary Fox: Hoary foxes have small teeth.
+🦊 Hoary Fox: Hoary foxes are gray.
+🦊 Cape Fox: Cape foxes are Africa's only true foxes south of the equator.
+🦊 Cape Fox: Cape foxes have silver backs.
+🦊 Cape Fox: Cape foxes eat mice.
+🦊 Cape Fox: Cape foxes hunt at night.
+🦊 Pale Fox: Pale foxes live in the Sahel.
+🦊 Pale Fox: Pale foxes dig big dens.
+🦊 Pale Fox: Pale foxes get water from food.
+🦊 Pale Fox: Pale foxes are pale.
+🦊 Rüppell's Fox: Rüppell's foxes have furry feet for sand.
+🦊 Rüppell's Fox: Rüppell's foxes live in deserts.
+🦊 Rüppell's Fox: Rüppell's foxes have white-tipped tails.
+🦊 Rüppell's Fox: Rüppell's foxes eat insects.
+🦊 Blanford's Fox: Blanford's foxes climb cliffs like cats.
+🦊 Blanford's Fox: Blanford's foxes have bushy tails.
+🦊 Blanford's Fox: Blanford's foxes eat fruit.
+🦊 Blanford's Fox: Blanford's foxes have cat-like claws.
+🦊 Bengal Fox: Bengal foxes have black-tipped tails.
+🦊 Bengal Fox: Bengal foxes live in grasslands.
+🦊 Bengal Fox: Bengal foxes eat insects.
+🦊 Bengal Fox: Bengal foxes are India's native foxes.
+🐕 Side-striped Jackal: Side-striped jackals have stripes on their sides.
+🐕 Side-striped Jackal: Side-striped jackals have white tail tips.
+🐕 Side-striped Jackal: Side-striped jackals hoot.
+🐕 Side-striped Jackal: Side-striped jackals eat fruit.
+🐺 Red Wolf: Red wolves are among the most endangered wolves.
+🐺 Red Wolf: Red wolves were declared extinct in the wild in 1980.
+🐺 Red Wolf: Red wolves were reintroduced in North Carolina.
+🐺 Red Wolf: Red wolves are reddish.
+🐺 Eastern Wolf: Eastern wolves live in Ontario.
+🐺 Eastern Wolf: Eastern wolves are called Algonquin wolves.
+🐺 Eastern Wolf: Eastern wolves hunt deer.
+🐺 Eastern Wolf: Eastern wolves are threatened.
+🐺 Arctic Wolf: Arctic wolves are white.
+🐺 Arctic Wolf: Arctic wolves live in the High Arctic.
+🐺 Arctic Wolf: Arctic wolves hunt muskoxen.
+🐺 Arctic Wolf: Arctic wolves live through months of winter darkness.
+🐻 Kodiak Bear: Kodiak bears are the largest brown bears.
+🐻 Kodiak Bear: Kodiak bears live on Kodiak Island.
+🐻 Kodiak Bear: Kodiak bears eat salmon.
+🐻 Kodiak Bear: Kodiak bears can weigh over 600 kilograms.
+🦝 Olingo: Olingos are often mistaken for kinkajous.
+🦝 Olingo: Olingos live in trees.
+🦝 Olingo: Olingos eat fruit and nectar.
+🦝 Olingo: Olingos are active at night.
+🦝 Olinguito: The olinguito was announced as a new species in 2013.
+🦝 Olinguito: An olinguito lived in US zoos for years unrecognized.
+🦝 Olinguito: Olinguitos live in cloud forests.
+🦝 Olinguito: Olinguitos eat figs.
+🦝 Cacomistle: Cacomistles have ringed tails.
+🦝 Cacomistle: Cacomistles live in trees.
+🦝 Cacomistle: Cacomistles are related to raccoons.
+🦝 Cacomistle: Cacomistles hunt at night.
+🦝 Mountain Coati: Mountain coatis live in the Andes.
+🦝 Mountain Coati: Mountain coatis are small.
+🦝 Mountain Coati: Mountain coatis have long snouts.
+🦝 Mountain Coati: Mountain coatis eat insects.
+🦝 Crab-eating Raccoon: Crab-eating raccoons eat crabs.
+🦝 Crab-eating Raccoon: Crab-eating raccoons have short fur.
+🦝 Crab-eating Raccoon: Crab-eating raccoons live near water.
+🦝 Crab-eating Raccoon: Crab-eating raccoons are active at night.
+🦝 Cozumel Raccoon: Cozumel raccoons live only on Cozumel.
+🦝 Cozumel Raccoon: Cozumel raccoons are pygmy raccoons.
+🦝 Cozumel Raccoon: Cozumel raccoons are critically endangered.
+🦝 Cozumel Raccoon: Cozumel raccoons eat crabs.
+🦡 Tayra: Tayras hide unripe fruit to eat later.
+🦡 Tayra: Tayras climb trees.
+🦡 Tayra: Tayras are related to weasels.
+🦡 Tayra: Tayras are active by day.
+🦡 Beech Marten: Beech martens chew car cables.
+🦡 Beech Marten: Beech martens live in cities.
+🦡 Beech Marten: Beech martens have white throats.
+🦡 Beech Marten: Beech martens are called stone martens.
+🦡 Sable: Sables have valuable fur.
+🦡 Sable: Sable fur drove the Russian push into Siberia.
+🦡 Sable: Sables live in forests.
+🦡 Sable: Sables hunt chipmunks.
+🦡 Least Weasel: Least weasels are the smallest carnivorans.
+🦡 Least Weasel: Least weasels fit through mouse holes.
+🦡 Least Weasel: Least weasels turn white in the north.
+🦡 Least Weasel: Least weasels eat voles.
+🦡 Steppe Polecat: Steppe polecats live in grasslands.
+🦡 Steppe Polecat: Steppe polecats eat ground squirrels.
+🦡 Steppe Polecat: Steppe polecats are pale.
+🦡 Steppe Polecat: Steppe polecats live in burrows.
+🦡 Marbled Polecat: Marbled polecats have marbled fur.
+🦡 Marbled Polecat: Marbled polecats arch their tails to warn.
+🦡 Marbled Polecat: Marbled polecats spray scent.
+🦡 Marbled Polecat: Marbled polecats live in deserts.
+🦡 Ferret-badger: Ferret-badgers have masks.
+🦡 Ferret-badger: Ferret-badgers climb trees.
+🦡 Ferret-badger: Ferret-badgers eat worms.
+🦡 Ferret-badger: Ferret-badgers smell bad.
+🦡 Stink Badger: Stink badgers spray smelly liquid.
+🦡 Stink Badger: Stink badgers are related to skunks.
+🦡 Stink Badger: Stink badgers dig for worms.
+🦡 Stink Badger: Stink badgers live in Indonesia.
+🦨 Eastern Spotted Skunk: Eastern spotted skunks do handstands before spraying.
+🦨 Eastern Spotted Skunk: Eastern spotted skunks are small.
+🦨 Eastern Spotted Skunk: Eastern spotted skunks climb trees.
+🦨 Eastern Spotted Skunk: Eastern spotted skunks are declining.
+🦨 Hog-nosed Skunk: Hog-nosed skunks have bare snouts for rooting.
+🦨 Hog-nosed Skunk: Hog-nosed skunks dig for grubs.
+🦨 Hog-nosed Skunk: Hog-nosed skunks are large skunks.
+🦨 Hog-nosed Skunk: Hog-nosed skunks have white backs.
+🦦 African Clawless Otter: African clawless otters have no claws on their front feet.
+🦦 African Clawless Otter: African clawless otters eat crabs.
+🦦 African Clawless Otter: African clawless otters use hands like people.
+🦦 African Clawless Otter: African clawless otters are large.
+🦦 Spotted-necked Otter: Spotted-necked otters have spotted throats.
+🦦 Spotted-necked Otter: Spotted-necked otters live in Lake Victoria.
+🦦 Spotted-necked Otter: Spotted-necked otters eat fish.
+🦦 Spotted-necked Otter: Spotted-necked otters need clear water.
+🦦 Hairy-nosed Otter: Hairy-nosed otters have hairy noses.
+🦦 Hairy-nosed Otter: Hairy-nosed otters were thought extinct.
+🦦 Hairy-nosed Otter: Hairy-nosed otters are endangered.
+🦦 Hairy-nosed Otter: Hairy-nosed otters live in swamps.
+🦡 Large Indian Civet: Large Indian civets have striped tails.
+🦡 Large Indian Civet: Large Indian civets make musk.
+🦡 Large Indian Civet: Large Indian civets hunt at night.
+🦡 Large Indian Civet: Large Indian civets live in forests.
+🦡 Masked Palm Civet: Masked palm civets have white masks.
+🦡 Masked Palm Civet: Masked palm civets were linked to the SARS outbreak.
+🦡 Masked Palm Civet: Masked palm civets eat fruit.
+🦡 Masked Palm Civet: Masked palm civets climb.
+🦡 Otter Civet: Otter civets have webbed feet.
+🦡 Otter Civet: Otter civets have whiskers for hunting in water.
+🦡 Otter Civet: Otter civets are endangered.
+🦡 Otter Civet: Otter civets eat fish.
+🦡 Banded Palm Civet: Banded palm civets have dark bands.
+🦡 Banded Palm Civet: Banded palm civets eat insects.
+🦡 Banded Palm Civet: Banded palm civets hunt at night.
+🦡 Banded Palm Civet: Banded palm civets live in forests.
+🦡 Owston's Palm Civet: Owston's palm civets have stripes.
+🦡 Owston's Palm Civet: Owston's palm civets eat earthworms.
+🦡 Owston's Palm Civet: Owston's palm civets are endangered.
+🦡 Owston's Palm Civet: Owston's palm civets live in Vietnam.
+🐈 Large-spotted Genet: Large-spotted genets have big spots.
+🐈 Large-spotted Genet: Large-spotted genets live near houses.
+🐈 Large-spotted Genet: Large-spotted genets climb.
+🐈 Large-spotted Genet: Large-spotted genets hunt at night.
+🐈 African Linsang: African linsangs live in trees.
+🐈 African Linsang: African linsangs build nests.
+🐈 African Linsang: African linsangs eat insects.
+🐈 African Linsang: African linsangs are slender.
+🐈 Banded Linsang: Banded linsangs are related to cats.
+🐈 Banded Linsang: Banded linsangs have bands.
+🐈 Banded Linsang: Banded linsangs live in trees.
+🐈 Banded Linsang: Banded linsangs are rarely seen.
+🐈 Fanaloka: Fanalokas store fat in their tails.
+🐈 Fanaloka: Fanalokas live in Madagascar.
+🐈 Fanaloka: Fanalokas eat frogs.
+🐈 Fanaloka: Fanalokas hunt at night.
+🦡 Ring-tailed Vontsira: Ring-tailed vontsiras have ringed tails.
+🦡 Ring-tailed Vontsira: Ring-tailed vontsiras live in Madagascar.
+🦡 Ring-tailed Vontsira: Ring-tailed vontsiras are active by day.
+🦡 Ring-tailed Vontsira: Ring-tailed vontsiras eat lemurs.
+🦡 Yellow Mongoose: Yellow mongooses share burrows with meerkats.
+🦡 Yellow Mongoose: Yellow mongooses are yellow.
+🦡 Yellow Mongoose: Yellow mongooses eat insects.
+🦡 Yellow Mongoose: Yellow mongooses live in colonies.
+🦡 Egyptian Mongoose: Egyptian mongooses were sacred in Egypt.
+🦡 Egyptian Mongoose: Egyptian mongooses live in Spain.
+🦡 Egyptian Mongoose: Egyptian mongooses walk in lines.
+🦡 Egyptian Mongoose: Egyptian mongooses eat snakes.
+🦡 Marsh Mongoose: Marsh mongooses smash crabs on rocks.
+🦡 Marsh Mongoose: Marsh mongooses live near water.
+🦡 Marsh Mongoose: Marsh mongooses swim.
+🦡 Marsh Mongoose: Marsh mongooses have shaggy fur.
+🦡 White-tailed Mongoose: White-tailed mongooses are the largest mongooses.
+🦡 White-tailed Mongoose: White-tailed mongooses have white tails.
+🦡 White-tailed Mongoose: White-tailed mongooses hunt at night.
+🦡 White-tailed Mongoose: White-tailed mongooses eat insects.
+🦡 Crab-eating Mongoose: Crab-eating mongooses eat crabs.
+🦡 Crab-eating Mongoose: Crab-eating mongooses swim.
+🦡 Crab-eating Mongoose: Crab-eating mongooses have white neck stripes.
+🦡 Crab-eating Mongoose: Crab-eating mongooses spray scent.

@@ -1,0 +1,308 @@
+# category: mammals
+# Batch x25: small cats, foxes, weasels, civets and mongooses
+
+@ Oncilla | 🐈 | south-america, north-america | Brazil, Colombia, Costa Rica, Venezuela | britannica
+- Oncillas are about the size of house cats.
+- Oncillas look like tiny jaguars.
+- Oncillas live in cloud forests.
+- Oncillas are vulnerable.
+
+@ Pampas Cat | 🐈 | south-america | Argentina, Chile, Peru, Bolivia | britannica
+- Pampas cats raise their fur to look bigger.
+- Pampas cats live in grasslands and mountains.
+- Pampas cats hunt guinea pigs.
+- Pampas cats vary in color.
+
+@ Bay Cat | 🐈 | asia | Malaysia, Indonesia, Brunei | britannica
+- Bay cats live only on Borneo.
+- Bay cats are rarely seen.
+- Bay cats were first photographed alive in 1998.
+- Bay cats have reddish fur.
+
+@ African Golden Cat | 🐈 | africa | Gabon, Cameroon, Congo, Uganda | britannica
+- African golden cats can be gold or gray.
+- African golden cats live in rainforests.
+- African golden cats hunt monkeys.
+- African golden cats are rarely seen.
+
+@ Chinese Mountain Cat | 🐈 | asia | China | britannica
+- Chinese mountain cats live on the Tibetan Plateau.
+- Chinese mountain cats have sandy fur.
+- Chinese mountain cats hunt pikas.
+- Chinese mountain cats are rarely seen.
+
+@ Darwin's Fox | 🦊 | south-america | Chile | britannica
+- Darwin's foxes were collected by Charles Darwin.
+- Darwin's foxes live on Chiloé Island.
+- Darwin's foxes are endangered.
+- Darwin's foxes live in forests.
+
+@ Hoary Fox | 🦊 | south-america | Brazil | britannica
+- Hoary foxes eat termites.
+- Hoary foxes live in the Cerrado.
+- Hoary foxes have small teeth.
+- Hoary foxes are gray.
+
+@ Cape Fox | 🦊 | africa | South Africa, Namibia, Botswana | britannica
+- Cape foxes are Africa's only true foxes south of the equator.
+- Cape foxes have silver backs.
+- Cape foxes eat mice.
+- Cape foxes hunt at night.
+
+@ Pale Fox | 🦊 | africa | Senegal, Mali, Niger, Sudan | britannica
+- Pale foxes live in the Sahel.
+- Pale foxes dig big dens.
+- Pale foxes get water from food.
+- Pale foxes are pale.
+
+@ Rüppell's Fox | 🦊 | africa, asia | Morocco, Egypt, Saudi Arabia, Iran | britannica
+- Rüppell's foxes have furry feet for sand.
+- Rüppell's foxes live in deserts.
+- Rüppell's foxes have white-tipped tails.
+- Rüppell's foxes eat insects.
+
+@ Blanford's Fox | 🦊 | asia, africa | Iran, Afghanistan, Israel, Egypt | britannica
+- Blanford's foxes climb cliffs like cats.
+- Blanford's foxes have bushy tails.
+- Blanford's foxes eat fruit.
+- Blanford's foxes have cat-like claws.
+
+@ Bengal Fox | 🦊 | asia | India, Nepal, Pakistan | britannica
+- Bengal foxes have black-tipped tails.
+- Bengal foxes live in grasslands.
+- Bengal foxes eat insects.
+- Bengal foxes are India's native foxes.
+
+@ Side-striped Jackal | 🐕 | africa | Kenya, Tanzania, Zambia, Uganda | britannica
+- Side-striped jackals have stripes on their sides.
+- Side-striped jackals have white tail tips.
+- Side-striped jackals hoot.
+- Side-striped jackals eat fruit.
+
+@ Red Wolf | 🐺 | north-america | United States | usfws, britannica
+- Red wolves are among the most endangered wolves.
+- Red wolves were declared extinct in the wild in 1980.
+- Red wolves were reintroduced in North Carolina.
+- Red wolves are reddish.
+
+@ Eastern Wolf | 🐺 | north-america | Canada | britannica
+- Eastern wolves live in Ontario.
+- Eastern wolves are called Algonquin wolves.
+- Eastern wolves hunt deer.
+- Eastern wolves are threatened.
+
+@ Arctic Wolf | 🐺 | polar, north-america | Canada, Greenland | britannica
+- Arctic wolves are white.
+- Arctic wolves live in the High Arctic.
+- Arctic wolves hunt muskoxen.
+- Arctic wolves live through months of winter darkness.
+
+@ Kodiak Bear | 🐻 | north-america | United States | britannica
+- Kodiak bears are the largest brown bears.
+- Kodiak bears live on Kodiak Island.
+- Kodiak bears eat salmon.
+- Kodiak bears can weigh over 600 kilograms.
+
+@ Olingo | 🦝 | south-america, north-america | Costa Rica, Panama, Colombia, Ecuador | britannica
+- Olingos are often mistaken for kinkajous.
+- Olingos live in trees.
+- Olingos eat fruit and nectar.
+- Olingos are active at night.
+
+@ Olinguito | 🦝 | south-america | Colombia, Ecuador | smag, britannica
+- The olinguito was announced as a new species in 2013.
+- An olinguito lived in US zoos for years unrecognized.
+- Olinguitos live in cloud forests.
+- Olinguitos eat figs.
+
+@ Cacomistle | 🦝 | north-america | Mexico, Costa Rica, Honduras | britannica
+- Cacomistles have ringed tails.
+- Cacomistles live in trees.
+- Cacomistles are related to raccoons.
+- Cacomistles hunt at night.
+
+@ Mountain Coati | 🦝 | south-america | Colombia, Ecuador, Venezuela | britannica
+- Mountain coatis live in the Andes.
+- Mountain coatis are small.
+- Mountain coatis have long snouts.
+- Mountain coatis eat insects.
+
+@ Crab-eating Raccoon | 🦝 | south-america, north-america | Brazil, Colombia, Panama, Argentina | britannica
+- Crab-eating raccoons eat crabs.
+- Crab-eating raccoons have short fur.
+- Crab-eating raccoons live near water.
+- Crab-eating raccoons are active at night.
+
+@ Cozumel Raccoon | 🦝 | north-america | Mexico | britannica
+- Cozumel raccoons live only on Cozumel.
+- Cozumel raccoons are pygmy raccoons.
+- Cozumel raccoons are critically endangered.
+- Cozumel raccoons eat crabs.
+
+@ Tayra | 🦡 | south-america, north-america | Brazil, Mexico, Costa Rica, Argentina | britannica
+- Tayras hide unripe fruit to eat later.
+- Tayras climb trees.
+- Tayras are related to weasels.
+- Tayras are active by day.
+
+@ Beech Marten | 🦡 | europe, asia | Germany, France, Italy, Turkey | britannica
+- Beech martens chew car cables.
+- Beech martens live in cities.
+- Beech martens have white throats.
+- Beech martens are called stone martens.
+
+@ Sable | 🦡 | asia | Russia, Mongolia, China | britannica
+- Sables have valuable fur.
+- Sable fur drove the Russian push into Siberia.
+- Sables live in forests.
+- Sables hunt chipmunks.
+
+@ Least Weasel | 🦡 | europe, asia, north-america | United Kingdom, Russia, Canada, United States | britannica
+- Least weasels are the smallest carnivorans.
+- Least weasels fit through mouse holes.
+- Least weasels turn white in the north.
+- Least weasels eat voles.
+
+@ Steppe Polecat | 🦡 | europe, asia | Russia, Ukraine, Mongolia, China | britannica
+- Steppe polecats live in grasslands.
+- Steppe polecats eat ground squirrels.
+- Steppe polecats are pale.
+- Steppe polecats live in burrows.
+
+@ Marbled Polecat | 🦡 | europe, asia | Ukraine, Turkey, Mongolia, China | britannica
+- Marbled polecats have marbled fur.
+- Marbled polecats arch their tails to warn.
+- Marbled polecats spray scent.
+- Marbled polecats live in deserts.
+
+@ Ferret-badger | 🦡 | asia | China, Vietnam, Taiwan, Indonesia | britannica
+- Ferret-badgers have masks.
+- Ferret-badgers climb trees.
+- Ferret-badgers eat worms.
+- Ferret-badgers smell bad.
+
+@ Stink Badger | 🦡 | asia | Indonesia, Malaysia, Philippines | britannica
+- Stink badgers spray smelly liquid.
+- Stink badgers are related to skunks.
+- Stink badgers dig for worms.
+- Stink badgers live in Indonesia.
+
+@ Eastern Spotted Skunk | 🦨 | north-america | United States | britannica
+- Eastern spotted skunks do handstands before spraying.
+- Eastern spotted skunks are small.
+- Eastern spotted skunks climb trees.
+- Eastern spotted skunks are declining.
+
+@ Hog-nosed Skunk | 🦨 | north-america, south-america | United States, Mexico, Argentina, Chile | britannica
+- Hog-nosed skunks have bare snouts for rooting.
+- Hog-nosed skunks dig for grubs.
+- Hog-nosed skunks are large skunks.
+- Hog-nosed skunks have white backs.
+
+@ African Clawless Otter | 🦦 | africa | South Africa, Kenya, Nigeria, Zambia | britannica
+- African clawless otters have no claws on their front feet.
+- African clawless otters eat crabs.
+- African clawless otters use hands like people.
+- African clawless otters are large.
+
+@ Spotted-necked Otter | 🦦 | africa | Tanzania, Uganda, Zambia, Nigeria | britannica
+- Spotted-necked otters have spotted throats.
+- Spotted-necked otters live in Lake Victoria.
+- Spotted-necked otters eat fish.
+- Spotted-necked otters need clear water.
+
+@ Hairy-nosed Otter | 🦦 | asia | Cambodia, Thailand, Vietnam, Indonesia | britannica
+- Hairy-nosed otters have hairy noses.
+- Hairy-nosed otters were thought extinct.
+- Hairy-nosed otters are endangered.
+- Hairy-nosed otters live in swamps.
+
+@ Large Indian Civet | 🦡 | asia | India, Nepal, China, Thailand | britannica
+- Large Indian civets have striped tails.
+- Large Indian civets make musk.
+- Large Indian civets hunt at night.
+- Large Indian civets live in forests.
+
+@ Masked Palm Civet | 🦡 | asia | China, India, Nepal, Vietnam | britannica
+- Masked palm civets have white masks.
+- Masked palm civets were linked to the SARS outbreak.
+- Masked palm civets eat fruit.
+- Masked palm civets climb.
+
+@ Otter Civet | 🦡 | asia | Malaysia, Indonesia, Thailand | britannica
+- Otter civets have webbed feet.
+- Otter civets have whiskers for hunting in water.
+- Otter civets are endangered.
+- Otter civets eat fish.
+
+@ Banded Palm Civet | 🦡 | asia | Malaysia, Indonesia, Thailand | britannica
+- Banded palm civets have dark bands.
+- Banded palm civets eat insects.
+- Banded palm civets hunt at night.
+- Banded palm civets live in forests.
+
+@ Owston's Palm Civet | 🦡 | asia | Vietnam, Laos, China | britannica
+- Owston's palm civets have stripes.
+- Owston's palm civets eat earthworms.
+- Owston's palm civets are endangered.
+- Owston's palm civets live in Vietnam.
+
+@ Large-spotted Genet | 🐈 | africa | South Africa, Kenya, Tanzania, Zambia | britannica
+- Large-spotted genets have big spots.
+- Large-spotted genets live near houses.
+- Large-spotted genets climb.
+- Large-spotted genets hunt at night.
+
+@ African Linsang | 🐈 | africa | Cameroon, Gabon, Congo | britannica
+- African linsangs live in trees.
+- African linsangs build nests.
+- African linsangs eat insects.
+- African linsangs are slender.
+
+@ Banded Linsang | 🐈 | asia | Malaysia, Indonesia, Thailand | britannica
+- Banded linsangs are related to cats.
+- Banded linsangs have bands.
+- Banded linsangs live in trees.
+- Banded linsangs are rarely seen.
+
+@ Fanaloka | 🐈 | africa | Madagascar | britannica
+- Fanalokas store fat in their tails.
+- Fanalokas live in Madagascar.
+- Fanalokas eat frogs.
+- Fanalokas hunt at night.
+
+@ Ring-tailed Vontsira | 🦡 | africa | Madagascar | britannica
+- Ring-tailed vontsiras have ringed tails.
+- Ring-tailed vontsiras live in Madagascar.
+- Ring-tailed vontsiras are active by day.
+- Ring-tailed vontsiras eat lemurs.
+
+@ Yellow Mongoose | 🦡 | africa | South Africa, Namibia, Botswana | britannica
+- Yellow mongooses share burrows with meerkats.
+- Yellow mongooses are yellow.
+- Yellow mongooses eat insects.
+- Yellow mongooses live in colonies.
+
+@ Egyptian Mongoose | 🦡 | africa, europe, asia | Egypt, Spain, Portugal, Israel | britannica
+- Egyptian mongooses were sacred in Egypt.
+- Egyptian mongooses live in Spain.
+- Egyptian mongooses walk in lines.
+- Egyptian mongooses eat snakes.
+
+@ Marsh Mongoose | 🦡 | africa | South Africa, Kenya, Nigeria, Zambia | britannica
+- Marsh mongooses smash crabs on rocks.
+- Marsh mongooses live near water.
+- Marsh mongooses swim.
+- Marsh mongooses have shaggy fur.
+
+@ White-tailed Mongoose | 🦡 | africa, asia | Kenya, Tanzania, Ethiopia, Oman | britannica
+- White-tailed mongooses are the largest mongooses.
+- White-tailed mongooses have white tails.
+- White-tailed mongooses hunt at night.
+- White-tailed mongooses eat insects.
+
+@ Crab-eating Mongoose | 🦡 | asia | China, Vietnam, Thailand, Taiwan | britannica
+- Crab-eating mongooses eat crabs.
+- Crab-eating mongooses swim.
+- Crab-eating mongooses have white neck stripes.
+- Crab-eating mongooses spray scent.
