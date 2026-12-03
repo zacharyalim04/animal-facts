@@ -18,12 +18,17 @@
 🐦 Common Ostrich: Ostriches have just two toes on each foot.
 🐦 Common Ostrich: Ostriches don't bury their heads in sand; they lower them to the ground to turn their eggs.
 🦩 American Flamingo: Flamingos eat with their heads upside down, filtering food from the water.
+🦩 American Flamingo: Flamingos often stand on one leg, and it may take less energy than standing on two.
 🦩 American Flamingo: Flamingo chicks are born gray or white and take a few years to turn pink.
 🦩 American Flamingo: A group of flamingos is called a flamboyance.
+🦩 American Flamingo: The bend in a flamingo's leg that looks like a backward knee is actually its ankle.
+🐦 Ruby-throated Hummingbird: Ruby-throated hummingbirds fly nonstop across the Gulf of Mexico during migration.
 🐦 Ruby-throated Hummingbird: Hummingbirds are the only birds that can fly backward.
+🐦 Ruby-throated Hummingbird: Hummingbirds can go into a deep sleep called torpor to save energy at night.
 🐦 Atlantic Puffin: Atlantic puffins can carry a dozen or more small fish in their beaks at once.
 🐦 Atlantic Puffin: Puffins' bright beaks fade to a duller color in winter.
 🐦 Atlantic Puffin: Puffins return to the same burrow with the same partner year after year.
+🐦 Atlantic Puffin: Iceland is home to the largest Atlantic puffin colonies in the world.
 🐦 Atlantic Puffin: Puffins are nicknamed "sea parrots" and "clowns of the sea."
 🐦‍⬛ Common Raven: Ravens can solve complex puzzles and plan for the future.
 🐦‍⬛ Common Raven: Ravens have been seen sliding down snowy roofs, apparently for fun.
@@ -53,6 +58,7 @@
 🦂 Scorpions: Scorpion mothers carry their babies on their backs.
 🦂 Scorpions: Some scorpions can survive a year without eating.
 🦈 Great White Shark: Great white sharks can detect tiny amounts of blood in the water from far away.
+🦈 Great White Shark: Sharks constantly lose and replace teeth, going through thousands in a lifetime.
 🦈 Great White Shark: Great white sharks can launch their whole bodies out of the water while hunting seals, a move called breaching.
 🦈 Great White Shark: Great whites are warm-bodied, keeping parts of their bodies warmer than the surrounding water.
 🦈 Whale Shark: Each whale shark has a unique pattern of spots, like a fingerprint.
@@ -83,10 +89,13 @@
 🦞 American Lobster: Lobsters taste with their legs.
 🪼 Moon Jellyfish: Jellyfish have no brain, heart, or bones.
 🪼 Moon Jellyfish: A group of jellyfish is called a smack or a bloom.
+🪸 Corals: The Great Barrier Reef is the largest structure built by living things and can be seen from space.
 🪸 Corals: Many corals get their colors from tiny algae living inside them.
 🪸 Corals: Many corals spawn all at once on certain nights after a full moon.
 ⭐ Sea Stars: Sea stars can regrow lost arms, and some can regrow a whole body from one arm.
 ⭐ Sea Stars: Sea stars eat by pushing their stomachs out of their bodies onto their food.
+⭐ Sea Stars: Sea stars have an eye at the tip of each arm.
+⭐ Sea Stars: Sea stars move using hundreds of tiny tube feet powered by water.
 🐘 African Savanna Elephant: An elephant's trunk has tens of thousands of muscles and can pick up something as small as a peanut.
 🐘 African Savanna Elephant: Elephants can hear low-frequency rumbles through the ground using sensitive nerve endings in their feet.
 🐘 African Savanna Elephant: African elephants' huge ears radiate heat to help keep them cool in hot weather.
@@ -109,6 +118,8 @@
 🐆 Cheetah: Male cheetahs, often brothers, sometimes live together in small groups called coalitions.
 🐆 Cheetah: Cheetahs usually hunt during the day to avoid competing with lions and hyenas.
 🐆 Cheetah: A tiny population of Asiatic cheetahs still survives in Iran.
+🐆 Leopard: Leopards often drag their prey high into trees to keep it away from lions and hyenas.
+🐆 Leopard: A leopard can haul a carcass heavier than itself up a tree trunk.
 🐆 Leopard: Leopard spots are called rosettes because their shape looks a bit like a rose.
 🐆 Leopard: Leopards are found in more kinds of habitats than any other big cat, from deserts to rainforests.
 🐆 Leopard: Some leopards are almost entirely black and are often called "black panthers."
@@ -117,10 +128,12 @@
 🦛 Hippopotamus: Despite spending their days in water, hippos can't actually swim; they walk or bounce along the bottom.
 🦛 Hippopotamus: Hippos can hold their breath for about five minutes underwater.
 🦛 Hippopotamus: Hippos leave the water at night to graze, often walking several kilometers and eating dozens of kilograms of grass.
+🦛 Hippopotamus: A hippo's closest living relatives are whales and dolphins.
 🦛 Hippopotamus: Hippos are one of the most dangerous large animals in Africa because they fiercely defend their territory.
 🦛 Hippopotamus: Baby hippos can be born underwater and even nurse underwater.
 🦛 Hippopotamus: The name hippopotamus comes from ancient Greek words meaning "river horse."
 🦓 Plains Zebra: No two zebras have exactly the same stripe pattern.
+🦓 Plains Zebra: Zebras have black skin underneath their black and white striped coats.
 🦓 Plains Zebra: Zebra foals can stand within minutes of birth and run within about an hour.
 🦓 Plains Zebra: Zebras sleep standing up, with others in the herd keeping watch.
 🦓 Plains Zebra: Every year, hundreds of thousands of zebras join wildebeest in the Great Migration across the Serengeti and Maasai Mara.
@@ -132,6 +145,8 @@
 🦏 Black Rhinoceros: Oxpecker birds often ride on rhinos, eating ticks and calling out alarms when danger approaches.
 🦍 Western Lowland Gorilla: Adult male gorillas are called silverbacks because of the silver hair that develops on their backs.
 🦍 Western Lowland Gorilla: Gorillas build a fresh sleeping nest out of leaves and branches nearly every night.
+🦍 Western Lowland Gorilla: Gorillas mostly eat plants, including leaves, stems, and fruit.
+🦍 Western Lowland Gorilla: Gorillas beat their chests to communicate, and the sound can carry long distances through the forest.
 🦍 Mountain Gorilla: Mountain gorillas live in cloud forests on the slopes of volcanoes in Rwanda, Uganda, and the DR Congo.
 🦍 Mountain Gorilla: Mountain gorillas have thicker, longer fur than other gorillas to stay warm in the cold mountains.
 🐒 Chimpanzee: Chimpanzees make and use tools, like stripping twigs to fish for termites.
@@ -139,6 +154,7 @@
 🐒 Chimpanzee: Some chimpanzee groups crack nuts open using stones as hammers and anvils.
 🐒 Chimpanzee: Chimps groom each other to bond and keep the peace within their group.
 🐒 Chimpanzee: Chimpanzees and bonobos are humans' closest living relatives.
+🐾 Meerkat: Meerkats take turns standing guard, watching for predators while the others forage.
 🐾 Meerkat: Meerkats have dark patches around their eyes that work like built-in sunglasses.
 🐾 Meerkat: A group of meerkats is called a mob, gang, or clan.
 🐾 Meerkat: Meerkats eat scorpions and have some resistance to their venom.
@@ -147,6 +163,7 @@
 🐒 Ring-tailed Lemur: Lemurs live naturally only on the island of Madagascar.
 🐒 Ring-tailed Lemur: Ring-tailed lemurs sunbathe in the morning, sitting with their arms out to warm their bellies.
 🐒 Ring-tailed Lemur: Male ring-tailed lemurs hold "stink fights," waving scented tails at their rivals.
+🐒 Ring-tailed Lemur: Ring-tailed lemur groups are led by females.
 🐼 Giant Panda: Pandas have an extended wrist bone that works like a thumb to help them grip bamboo.
 🐼 Giant Panda: Giant pandas live in the mountain forests of central China.
 🐼 Giant Panda: Giant panda cubs are born pink, nearly hairless, and blind.
@@ -172,6 +189,7 @@
 🦧 Bornean Orangutan: Orangutans are the largest tree-dwelling animals on Earth.
 🦧 Bornean Orangutan: The name orangutan comes from Malay words meaning "person of the forest."
 🦧 Bornean Orangutan: Orangutans build a new sleeping nest in the trees almost every night.
+🦧 Bornean Orangutan: Orangutan mothers stay with their young for about seven to eight years, one of the longest childhoods in the animal world.
 🦧 Bornean Orangutan: Orangutans have been seen using big leaves as umbrellas in the rain.
 🦧 Bornean Orangutan: A wild orangutan in Sumatra was seen treating a face wound with a chewed-up medicinal plant.
 🦊 Red Fox: Red foxes pounce on mice under snow by leaping high into the air and diving headfirst.
@@ -186,6 +204,8 @@
 🐻 Brown Bear: Brown bears in Alaska gather at rivers to catch salmon as the fish swim upstream.
 🐻 Brown Bear: Grizzly bears are a kind of brown bear found in North America.
 🐻 Brown Bear: Brown bears can smell food from kilometers away.
+🐻 Brown Bear: Alaska's Katmai National Park holds a "Fat Bear Week" contest celebrating its chunkiest brown bears.
+🦌 Reindeer: Reindeer are the only deer in which both males and females grow antlers.
 🦌 Reindeer: In North America, wild reindeer are called caribou.
 🦌 Reindeer: Reindeer eyes change from gold in summer to blue in winter to see better in the dark.
 🦌 Reindeer: Reindeer knees make a clicking sound as they walk, which may help herds stay together.
@@ -198,6 +218,7 @@
 🐻 American Black Bear: The white "spirit bears" of British Columbia are black bears with a rare gene.
 🐻 American Black Bear: Black bears are excellent tree climbers.
 🐻 American Black Bear: Black bears can smell food from more than a kilometer away.
+🐻 American Black Bear: During hibernation, black bears don't eat, drink, urinate, or defecate for months.
 🐻 Grizzly Bear: Grizzly bears have a large shoulder hump made of muscle that powers their digging.
 🐻 Grizzly Bear: Some grizzlies in Yellowstone feast on moths, eating tens of thousands in a day.
 🦫 North American Beaver: A beaver's front teeth never stop growing, so it must keep gnawing to wear them down.
@@ -212,6 +233,7 @@
 🦝 Raccoon: Raccoons have been shown to remember solutions to tasks for at least three years.
 🦝 Raccoon: The black mask around a raccoon's eyes may help reduce glare.
 🦝 Raccoon: Raccoons can rotate their hind feet to climb down trees headfirst.
+🐿️ Eastern Gray Squirrel: Gray squirrels may bury thousands of nuts each fall and find many of them later by memory and smell.
 🐿️ Eastern Gray Squirrel: Gray squirrels sometimes pretend to bury nuts to trick watching thieves.
 🐿️ Eastern Gray Squirrel: A squirrel's front teeth never stop growing.
 🐆 Jaguar: Jaguars have the strongest bite relative to size of any big cat.
@@ -230,6 +252,7 @@
 🐹 Capybara: Capybaras are famously calm and often let birds and other animals sit on them.
 🦙 Llama: Llamas were domesticated in the Andes thousands of years ago from wild guanacos.
 🦙 Llama: Llamas can be used as guard animals to protect sheep from coyotes.
+🦙 Llama: Llamas hum to communicate with each other.
 🦙 Llama: Llamas usually spit at other llamas, not people.
 🦙 Alpaca: Alpacas were domesticated from wild vicuñas.
 🦙 Alpaca: Alpaca fiber is warmer than sheep's wool and doesn't contain lanolin.
@@ -240,6 +263,7 @@
 🦘 Red Kangaroo: Kangaroos use their thick tails as a fifth leg when moving slowly.
 🦘 Red Kangaroo: A mother kangaroo can produce two kinds of milk at once for joeys of different ages.
 🦘 Red Kangaroo: A group of kangaroos is called a mob.
+🐨 Koala: Koalas eat eucalyptus leaves, which are toxic to most other animals.
 🐨 Koala: Koalas have fingerprints that are very similar to human fingerprints.
 🐨 Koala: Koala joeys eat a special kind of their mother's droppings, called pap, to get gut microbes for digesting eucalyptus.
 🐨 Koala: Koalas rarely drink water, getting most of their moisture from leaves.
@@ -249,6 +273,7 @@
 🦆 Platypus: Platypuses have no stomach; their food goes straight from the esophagus to the intestine.
 🦆 Platypus: Platypus mothers don't have nipples; milk seeps out through patches of skin.
 🐾 Common Wombat: Wombats make cube-shaped poop, which helps it stay put when they use it to mark territory.
+🐾 Common Wombat: A wombat's pouch faces backward so dirt doesn't get in while it digs.
 🐾 Common Wombat: Wombats have a tough, bony plate on their rump to block their burrow from predators.
 😈 Tasmanian Devil: Tasmanian devils have one of the strongest bites for their size of any mammal.
 😈 Tasmanian Devil: Tasmanian devils eat almost every part of their prey, including bones and fur.
@@ -265,6 +290,7 @@
 🐬 Orca: Different orca groups have their own dialects and hunting traditions.
 🐬 Orca: Some orcas create waves to wash seals off floating ice.
 🐬 Orca: Orcas live in family groups called pods, often led by older females.
+🐬 Orca: Orcas are found in every ocean on Earth.
 🐬 Bottlenose Dolphin: Bottlenose dolphins have signature whistles that work like names.
 🐬 Bottlenose Dolphin: Dolphins sleep with one half of their brain at a time, so they can keep breathing.
 🐬 Bottlenose Dolphin: Some bottlenose dolphins in Australia wear sea sponges on their beaks to protect them while foraging.
@@ -274,22 +300,29 @@
 🦄 Narwhal: Narwhals don't have dorsal fins, which may help them swim under sea ice.
 🦦 Sea Otter: Sea otters have the densest fur of any animal, with up to about a million hairs per square inch.
 🦦 Sea Otter: Sea otters hold hands or wrap themselves in kelp while sleeping so they don't drift apart.
+🦦 Sea Otter: Sea otters use rocks as tools to crack open shellfish, often using their bellies as a table.
 🦦 Sea Otter: Sea otters have a pouch of loose skin under each arm to store food and their favorite rock.
 🦦 Sea Otter: Sea otters eat about a quarter of their body weight in food every day.
 🦦 Sea Otter: Sea otters protect kelp forests by eating sea urchins that would otherwise destroy them.
+🦦 Sea Otter: A group of sea otters floating together is called a raft.
 🦭 Walrus: Both male and female walruses have long tusks.
+🦭 Walrus: Walruses use their tusks to haul themselves out of the water onto ice.
 🦭 Walrus: Walruses find clams on the seafloor using their sensitive whiskers.
 🦭 Walrus: A walrus can suck a clam out of its shell with powerful suction.
 🦭 Walrus: Walruses can sleep while floating, using air sacs in their necks like built-in pool floats.
 🦭 Walrus: Walruses turn pinkish when they lie in the sun because blood vessels in their skin widen.
 🦭 California Sea Lion: California sea lions can rotate their back flippers forward to walk on land.
+🦭 California Sea Lion: Sea lions have small external ear flaps, while true seals don't.
 🦭 California Sea Lion: A California sea lion named Ronan can keep a beat and bob her head to music.
 🐻‍❄️ Polar Bear: Polar bear fur isn't white; each hair is transparent and hollow and reflects light.
 🐻‍❄️ Polar Bear: Polar bears have black skin under their fur, which helps absorb the sun's heat.
 🐻‍❄️ Polar Bear: Polar bears are classified as marine mammals because they spend so much of their life on sea ice.
 🐻‍❄️ Polar Bear: Polar bears can smell a seal from about a kilometer away.
+🐻‍❄️ Polar Bear: Polar bears can swim for days, covering hundreds of kilometers.
 🐻‍❄️ Polar Bear: Polar bears have small bumps called papillae on their foot pads that help grip the ice.
 🐻‍❄️ Polar Bear: Canada is home to about two-thirds of the world's polar bears.
+🦎 Komodo Dragon: Komodo dragons have venom glands in their lower jaw.
+🦎 Komodo Dragon: Komodo dragons live only on a few islands in Indonesia, including Komodo and Rinca.
 🦎 Komodo Dragon: Young Komodo dragons live in trees to avoid being eaten by adults.
 🦎 Komodo Dragon: Komodo dragon teeth are coated in iron, giving them orange tips.
 🐢 Green Sea Turtle: Green sea turtles are named for the greenish color of their fat, not their shells.
@@ -301,11 +334,14 @@
 🐢 Galápagos Giant Tortoise: The Galápagos Islands were named after these tortoises; "galápago" is an old Spanish word for tortoise.
 🐢 Galápagos Giant Tortoise: Galápagos tortoises can go up to a year without eating or drinking.
 🐢 Galápagos Giant Tortoise: Some Galápagos tortoises have saddle-shaped shells that let them stretch their necks up to reach plants.
+🐊 American Alligator: American alligators were once endangered but have made one of the greatest recoveries of any species.
+🐊 American Alligator: Alligators can't chew; they swallow food whole or tear it into chunks.
 🐊 American Alligator: Alligator nest temperature determines whether babies are male or female.
 🐊 American Alligator: Alligator mothers carry their hatchlings gently in their mouths to the water.
 🐊 American Alligator: Alligators dig "gator holes" that hold water in dry seasons and help other wildlife.
 🐊 American Alligator: In cold weather, alligators sometimes freeze into ice with just their snouts sticking out to breathe.
 🐊 Saltwater Crocodile: Saltwater crocodiles have one of the strongest bites ever measured in any animal.
+🐊 Saltwater Crocodile: Saltwater crocodiles can travel long distances at sea by riding ocean currents.
 🐊 Saltwater Crocodile: Crocodiles swallow stones, which may help them digest food or stay balanced in water.
 🦎 Panther Chameleon: Chameleons change color mainly to communicate and control body temperature, not just for camouflage.
 🦎 Panther Chameleon: Chameleons change color by adjusting tiny crystals in their skin cells.
@@ -349,6 +385,7 @@
 🐄 Cow: Cows spend up to about eight hours a day chewing their cud.
 🐄 Cow: Cows have best friends and get stressed when separated from them, according to research.
 🐄 Cow: Cows can sleep standing up but only dream when lying down.
+🐷 Domestic Pig: Pigs are considered among the smartest domestic animals and can learn to play simple video games.
 🐷 Domestic Pig: China raises about half of the world's pigs.
 🐑 Sheep: New Zealand has about five sheep for every person.
 🐐 Goat: Goats have rectangular pupils that give them a wide view to spot predators.
@@ -371,6 +408,7 @@
 🦅 Bald Eagle: Bald eagle pairs often return to the same nest year after year, adding more sticks each time.
 🐧 Emperor Penguin: Emperor penguins can't fly, but they can launch themselves out of the water onto the ice.
 🐧 Emperor Penguin: Emperor penguin chicks are covered in fluffy gray down and stand on their parents' feet to keep warm.
+🦉 Snowy Owl: Snowy owls are among the heaviest owls in North America.
 🦎 Komodo Dragon: Komodo dragons use their forked tongues to "smell" food several kilometers away.
 🐢 Green Sea Turtle: Green sea turtles can sleep underwater for several hours.
 🦎 Axolotl: Axolotls come in several colors in captivity, including pink, gold, and black.
@@ -391,6 +429,7 @@
 🐆 Cheetah: Cheetahs take as many as three breaths per second while sprinting.
 🦦 Sea Otter: Sea otter pups can't swim at first; they float like corks on their mother's belly.
 🐬 Bottlenose Dolphin: Dolphins can recognize themselves in mirrors.
+🐬 Bottlenose Dolphin: A dolphin's skin replaces its outer layer about every two hours.
 🐬 Orca: Some orca populations eat only fish, while others hunt seals and whales.
 🐬 Orca: Orca calves are born with orange-tinted patches that turn white later.
 🐋 Humpback Whale: Humpback whales sometimes protect other animals, like seals, from orcas.
@@ -415,11 +454,14 @@
 🐘 African Savanna Elephant: Elephant calves sometimes suck their trunks for comfort, much like human babies suck their thumbs.
 🐘 African Savanna Elephant: Elephants walk on the tips of their toes, supported by a thick pad of fatty tissue under the heel.
 🐘 African Savanna Elephant: African elephants' ears are shaped a bit like the continent of Africa.
+🐘 African Savanna Elephant: Elephants are a keystone species: they knock down trees and open up grassland that many other animals depend on.
+🐘 African Savanna Elephant: Seeds of many trees sprout better after passing through an elephant's gut.
 🐘 African Savanna Elephant: Elephants dig for water in dry riverbeds, creating waterholes other animals use too.
 🐘 African Savanna Elephant: Female elephants can keep giving birth into their fifties.
 🐘 African Savanna Elephant: The wrinkles in an elephant's skin trap moisture, which helps keep it cool.
 🐘 African Savanna Elephant: Elephants use their trunks to greet each other, often twisting them together.
 🐘 African Savanna Elephant: Some elephant populations have evolved to be born without tusks, a change linked to heavy ivory poaching.
+🐘 African Savanna Elephant: In Mozambique's Gorongosa National Park, the share of tuskless females rose sharply after decades of civil war and poaching.
 🦒 Giraffe: A giraffe has to splay its front legs wide apart to lower its head to drink.
 🦒 Giraffe: Giraffes can go several days without drinking, getting much of their water from leaves.
 🦒 Giraffe: Acacia thorns don't stop giraffes; their thick saliva and tough lips protect them as they eat.
@@ -427,6 +469,7 @@
 🦒 Giraffe: Giraffes have special valves in their neck veins and tight skin on their legs to stop blood from pooling.
 🦒 Giraffe: Giraffes chew their cud, like cows.
 🦒 Giraffe: A giraffe's kick is powerful enough to kill a lion.
+🦒 Giraffe: Oxpecker birds often ride on giraffes, picking off ticks.
 🦒 Giraffe: Giraffes are found only in Africa.
 🦒 Giraffe: A giraffe's spots help it give off heat; each patch is surrounded by a network of blood vessels.
 🦒 Giraffe: A group of giraffes is called a tower.
@@ -443,6 +486,7 @@
 🦁 Lion: Some lions in Botswana's Okavango Delta have become skilled swimmers.
 🦁 Lion: A lion's tongue is covered in tiny backward-facing spines that help scrape meat off bones.
 🦁 Lion: Lion prides sometimes hunt elephants and giraffes, especially in dry seasons.
+🦁 Lion: A lion's roar is produced by vocal folds shaped to let them make very deep, loud sounds.
 🦁 Lion: Groups of male lions that team up together are called coalitions.
 🐆 Cheetah: Cheetahs can't climb trees as well as leopards because their claws don't fully retract.
 🐆 Cheetah: A cheetah's sprint usually lasts less than a minute before it has to stop and cool down.
@@ -454,6 +498,7 @@
 🐆 Cheetah: Female cheetahs live alone, except when raising cubs.
 🐆 Cheetah: Cheetahs knock prey off balance by tripping it with a front paw.
 🐆 Cheetah: Cheetahs have a lighter build than other big cats, with long legs and a small head.
+🐆 Cheetah: Cheetahs were once kept and trained by royalty in ancient Egypt, Persia, and India to hunt.
 🐆 Cheetah: Namibia has one of the largest populations of wild cheetahs in the world.
 🐆 Cheetah: Cheetahs can see well over long distances, spotting prey from far away.
 🐆 Cheetah: Livestock guarding dogs in Namibia have helped reduce conflict between farmers and cheetahs.
@@ -469,6 +514,7 @@
 🐆 Leopard: A leopard's rosettes help it blend into dappled light under trees.
 🦛 Hippopotamus: Hippos are the third-largest land mammals after elephants and white rhinos.
 🦛 Hippopotamus: A hippo's ears and nostrils close when it goes underwater.
+🦛 Hippopotamus: Hippos' eyes, ears, and nostrils sit high on their heads so they can see, hear, and breathe while nearly submerged.
 🦛 Hippopotamus: Hippos spread their dung by spinning their tails like a fan, which helps mark territory.
 🦛 Hippopotamus: Hippo dung adds nutrients to rivers that feed fish and other animals.
 🦛 Hippopotamus: Hippos surface to breathe automatically, even while sleeping underwater.
@@ -483,6 +529,7 @@
 🦓 Plains Zebra: Zebra foals are born with brownish stripes that darken as they grow.
 🦓 Plains Zebra: Mother zebras keep their newborns away from others so the foal learns her stripe pattern.
 🦓 Plains Zebra: Zebras have a strong kick that can seriously injure a lion or hyena.
+🦓 Plains Zebra: Zebras graze on tough grasses that many other grazers avoid, which helps shorten the grass for other species.
 🦓 Plains Zebra: Zebras bark, snort, and bray to communicate.
 🦓 Plains Zebra: Zebras' ears show their mood: ears flat back signal aggression.
 🦓 Plains Zebra: Zebras have never been widely domesticated.
@@ -493,6 +540,7 @@
 🦏 White Rhinoceros: White rhinos have a hump on the back of their necks made of muscle to support their heavy heads.
 🦏 White Rhinoceros: Rhino calves are born without horns.
 🦏 White Rhinoceros: White rhino calves usually run in front of their mothers, while black rhino calves run behind.
+🦏 White Rhinoceros: Rhinos wallow in mud to cool off and protect their skin from insects and sun.
 🦏 Black Rhinoceros: Black rhinos are browsers that eat leaves, twigs, and shrubs rather than grass.
 🦏 Black Rhinoceros: Black rhinos are critically endangered, though their numbers have slowly been rising.
 🦏 Black Rhinoceros: Black rhinos are mostly solitary.
@@ -500,6 +548,7 @@
 🦏 Black Rhinoceros: Namibia has moved black rhinos to new areas to start new populations.
 🦏 Black Rhinoceros: Black rhinos have two horns, with the front one usually longer.
 🦏 Black Rhinoceros: Black rhinos can eat plants that are poisonous to many other animals, such as some euphorbias.
+🦍 Western Lowland Gorilla: Western lowland gorillas are the type most often seen in zoos.
 🦍 Western Lowland Gorilla: A gorilla troop is usually led by one silverback and includes several females and their young.
 🦍 Western Lowland Gorilla: Gorillas are mostly gentle and spend much of the day eating and resting.
 🦍 Western Lowland Gorilla: Gorillas sometimes wade into swampy clearings called bais to eat water plants.
@@ -514,9 +563,11 @@
 🦍 Mountain Gorilla: Mountain gorillas can catch human illnesses, so visitors must keep their distance and wear masks.
 🦍 Mountain Gorilla: Mountain gorillas have been moved from Critically Endangered to Endangered thanks to conservation.
 🐒 Chimpanzee: Chimps split into smaller groups during the day that change membership, called fission-fusion.
+🐒 Chimpanzee: Chimpanzees hunt monkeys, especially red colobus, sometimes in coordinated groups.
 🐒 Chimpanzee: Chimpanzees use leaves as sponges to soak up drinking water.
 🐒 Chimpanzee: Chimpanzees make new sleeping nests in trees every night.
 🐒 Chimpanzee: Chimpanzees can recognize themselves in mirrors.
+🐒 Chimpanzee: Male chimpanzees stay in the community they were born in, while females usually move to another one.
 🐒 Chimpanzee: Chimpanzees have been seen using sticks as spears to hunt bushbabies in Senegal.
 🐒 Chimpanzee: Chimpanzees laugh when they play, making a panting sound.
 🐒 Chimpanzee: A chimpanzee can be several times stronger than a human of the same size.
@@ -531,6 +582,7 @@
 🐾 Meerkat: A meerkat can dig through sand equal to its own body weight in seconds.
 🐾 Meerkat: Meerkats use their tails to balance when standing upright.
 🐒 Ring-tailed Lemur: Ring-tailed lemurs spend more time on the ground than any other lemur.
+🐒 Ring-tailed Lemur: Ring-tailed lemurs have scent glands on their wrists and chests.
 🐒 Ring-tailed Lemur: Ring-tailed lemurs use their tails as flags to keep their troop together.
 🐒 Ring-tailed Lemur: Ring-tailed lemur babies cling to their mothers' bellies at first, then ride on their backs.
 🐒 Ring-tailed Lemur: Ring-tailed lemurs are endangered because their forest habitat in Madagascar is shrinking.
@@ -550,6 +602,7 @@
 🐼 Giant Panda: Giant pandas are good tree climbers and can swim.
 🐼 Red Panda: Red pandas are about the size of a house cat.
 🐼 Red Panda: Red pandas eat mainly bamboo leaves, but also fruit, acorns, and eggs.
+🐼 Red Panda: Red pandas have fur on the soles of their feet to keep them warm and help them grip.
 🐼 Red Panda: Red pandas curl their tails around themselves to stay warm when sleeping.
 🐼 Red Panda: Red pandas have a "bleat" and a "huff-quack" call.
 🐼 Red Panda: Red pandas can rotate their ankles to climb down trees headfirst.
@@ -593,6 +646,7 @@
 🦊 Red Fox: Red foxes can be red, silver, black, or a mix called "cross" foxes.
 🦊 Red Fox: Red foxes have vertical pupils like cats.
 🦊 Red Fox: Red foxes bury extra food in caches to eat later.
+🦊 Red Fox: Red fox cubs are called kits and are born dark brown.
 🦊 Red Fox: Red foxes live in many cities, including London, where thousands live.
 🦊 Red Fox: The tip of a red fox's tail is usually white.
 🦊 Red Fox: Red foxes have whiskers on their legs, as well as their faces.
@@ -602,6 +656,7 @@
 🦔 European Hedgehog: Hedgehogs can swim and climb.
 🦔 European Hedgehog: Hedgehogs are lactose intolerant, so milk is bad for them.
 🦔 European Hedgehog: Hedgehogs have poor eyesight but a strong sense of smell and hearing.
+🦔 European Hedgehog: Hedgehog "highways," small holes cut in garden fences, help them move between gardens.
 🐺 Gray Wolf: Gray wolves are the largest wild members of the dog family.
 🐺 Gray Wolf: Most wolf packs are made up of a breeding pair and their offspring.
 🐺 Gray Wolf: Wolf pups are born deaf and blind.
@@ -613,6 +668,7 @@
 🐻 Brown Bear: Brown bears have a large hump of muscle on their shoulders for digging.
 🐻 Brown Bear: Brown bears eat grass, roots, berries, insects, fish, and mammals.
 🐻 Brown Bear: Brown bears can stand up on their hind legs to look and smell around.
+🐻 Brown Bear: The brown bear is the national animal of Finland.
 🐻 Brown Bear: Brown bears live in parts of Spain, Italy, Romania, and Slovakia.
 🦌 Reindeer: Reindeer have been herded by people for thousands of years.
 🦌 Reindeer: The Sámi people of northern Scandinavia have herded reindeer for generations.
@@ -631,9 +687,11 @@
 🐻 Grizzly Bear: Grizzly bears gain weight fast before winter, a phase called hyperphagia.
 🐻 Grizzly Bear: Grizzlies live in Alaska, western Canada, and parts of Montana, Wyoming, Idaho, and Washington.
 🐻 Grizzly Bear: The California state flag shows a grizzly bear, even though grizzlies are extinct in California.
+🦫 North American Beaver: Beaver teeth have hard orange enamel on the front and softer dentine behind, keeping them sharp as they wear.
 🦫 North American Beaver: Beaver lodges have underwater entrances that keep predators out.
 🦫 North American Beaver: Beavers store branches underwater near their lodge to eat in winter.
 🦫 North American Beaver: Beaver fur trading helped drive the European exploration of North America.
+🦫 North American Beaver: Beavers can chew through a small tree in just a few minutes.
 🦫 North American Beaver: Beavers have a second set of lips behind their front teeth so they can gnaw underwater without swallowing water.
 🦫 North American Beaver: Beavers comb their fur with a split claw on their back feet.
 🫎 Moose: Moose can close their nostrils when they put their heads underwater.
@@ -650,6 +708,7 @@
 🐿️ Eastern Gray Squirrel: Gray squirrels use their tails for balance, as a parachute, and as an umbrella.
 🐿️ Eastern Gray Squirrel: Some gray squirrels are completely black.
 🐆 Jaguar: Jaguars are excellent swimmers and often live near rivers and swamps.
+🐆 Jaguar: The Pantanal in Brazil has one of the highest densities of jaguars.
 🐆 Jaguar: Jaguars sometimes wander into Arizona and New Mexico from Mexico.
 🐆 Jaguar: Jaguars were sacred to the Maya and Aztecs.
 🐆 Jaguar: The name jaguar may come from a Tupi-Guarani word meaning "one who kills with one leap."
@@ -674,6 +733,7 @@
 🦙 Alpaca: Alpacas are descended from the wild vicuña.
 🦙 Alpaca: Alpacas have no upper front teeth, just a hard dental pad.
 🦘 Red Kangaroo: Female kangaroos can pause the development of an embryo until conditions improve.
+🦘 Red Kangaroo: A baby kangaroo is called a joey.
 🦘 Red Kangaroo: Male kangaroos box each other, kicking and wrestling.
 🦘 Red Kangaroo: Kangaroos lick their forearms to cool off.
 🐨 Koala: Koalas eat almost nothing but eucalyptus leaves.
@@ -697,8 +757,10 @@
 🐶 Domestic Dog: Dogs can be trained to sniff out cancer, diabetes changes, and other illnesses.
 🐶 Domestic Dog: Dogs see in shades of blue and yellow.
 🐶 Domestic Dog: Dogs yawn contagiously, especially when their owners yawn.
+🐱 Domestic Cat: A cat's nose print is unique.
 🐱 Domestic Cat: Cats have a third eyelid called a nictitating membrane.
 🐱 Domestic Cat: A group of cats is called a clowder.
+🐱 Domestic Cat: Cats walk on their toes.
 🐱 Domestic Cat: Cats righting themselves in a fall is called the righting reflex.
 🐴 Horse: A horse's age can be estimated by looking at its teeth.
 🐄 Cow: Cows can recognize faces of other cows and people.
@@ -707,8 +769,10 @@
 🐷 Domestic Pig: Mother pigs "sing" to their piglets while nursing.
 🐑 Sheep: Sheep have rectangular pupils that give them a wide field of view.
 🐐 Goat: Goats have rectangular pupils.
+🐐 Goat: Goats can have accents; their bleats change depending on their social group.
 🐐 Goat: Goats are curious and will taste almost anything, but they are picky eaters.
 🐇 European Rabbit: European rabbits are the ancestors of all domestic rabbits.
+🐇 European Rabbit: Rabbits eat some of their own droppings to digest food twice.
 🐇 European Rabbit: Wild European rabbits live in burrow systems called warrens.
 🐹 Guinea Pig: Guinea pigs are neither pigs nor from Guinea; they come from the Andes of South America.
 🐹 Guinea Pig: Guinea pigs' teeth never stop growing.

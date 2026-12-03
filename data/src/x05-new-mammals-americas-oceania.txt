@@ -1,0 +1,468 @@
+# category: mammals
+# Batch x05: new mammal species from the Americas and Oceania
+
+@ Gray Fox | 🦊 | north-america, south-america | United States, Mexico, Canada, Venezuela, Colombia | nwf, britannica
+- Gray foxes are one of the only canids that can climb trees.
+- Gray foxes have hooked claws and can rotate their forearms to grip tree trunks.
+- Gray foxes sometimes rest in trees or even raise pups in hollow trunks.
+- Gray foxes have a black stripe running down the top of their tails.
+- Gray foxes are one of the oldest living canid lineages, dating back millions of years.
+
+@ Kit Fox | 🦊 | north-america | United States, Mexico | nps, britannica
+- Kit foxes are the smallest foxes in North America.
+- Kit foxes have huge ears that help them lose heat in the desert.
+- Kit foxes get almost all their water from the animals they eat.
+- Kit foxes use several dens and switch between them often.
+- The San Joaquin kit fox of California is endangered.
+
+@ Swift Fox | 🦊 | north-america | United States, Canada | nwf, britannica
+- Swift foxes are about the size of a house cat.
+- Swift foxes can run at around 60 kilometers per hour.
+- Swift foxes disappeared from Canada in the 1930s and were reintroduced from 1983.
+- Swift foxes spend more time in their dens than most foxes, even in summer.
+
+@ Island Fox | 🦊 | north-america | United States | nps, usfws
+- Island foxes live only on six of California's Channel Islands.
+- Island foxes are about the size of a house cat.
+- Island fox numbers on some islands fell to fewer than 100 in the late 1990s, mainly because of golden eagles.
+- Island foxes recovered so quickly that they were removed from the endangered list in 2016.
+- Each island has its own subspecies of island fox.
+- Island foxes are descended from gray foxes that reached the islands thousands of years ago.
+
+@ Ringtail | 🐾 | north-america | United States, Mexico | nps, britannica
+- Ringtails are related to raccoons, not cats.
+- Ringtails have bushy tails with 14 to 16 black and white rings.
+- Ringtails can rotate their back feet 180 degrees to climb down rocks headfirst.
+- Miners once kept ringtails to catch mice, earning them the name "miner's cat."
+- The ringtail is the state mammal of Arizona.
+
+@ American Marten | 🐾 | north-america | Canada, United States | nwf, britannica
+- American martens spend much of their time in trees.
+- American martens tunnel under the snow to hunt voles in winter.
+- American martens can rotate their back feet to climb down trees headfirst.
+- American martens need old forests with fallen logs.
+
+@ American Mink | 🦦 | north-america, europe | United States, Canada, United Kingdom, Iceland, Sweden | nwf, nhm
+- American minks escaped or were released from fur farms and are now invasive in Europe.
+- American minks have harmed water voles and seabirds in Britain.
+- American minks have oily, waterproof fur.
+- American minks can dive about 5 meters deep.
+
+@ Collared Peccary | 🐗 | north-america, south-america | United States, Mexico, Brazil, Argentina, Venezuela | nps, britannica
+- Collared peccaries are also called javelinas.
+- Peccaries look like pigs but belong to a different family.
+- Collared peccaries can eat prickly pear cactus, spines and all.
+- Collared peccaries live in herds and rub against each other to share a group scent.
+- Collared peccaries have a scent gland on their backs that smells musky.
+- Collared peccaries have poor eyesight but good hearing.
+
+@ White-lipped Peccary | 🐗 | south-america | Brazil, Peru, Bolivia, Paraguay, Mexico | britannica
+- White-lipped peccaries live in herds that can number over 300.
+- White-lipped peccary herds clack their teeth loudly when threatened.
+- White-lipped peccaries travel long distances through the rainforest.
+- White-lipped peccaries are vulnerable because of hunting and forest loss.
+
+@ Mule Deer | 🦌 | north-america | United States, Canada, Mexico | nps, britannica
+- Mule deer are named for their large, mule-like ears.
+- Mule deer bounce on all four legs at once, a gait called stotting.
+- Mule deer antlers fork as they grow, unlike white-tailed deer antlers.
+- Mule deer in Wyoming migrate up to about 400 kilometers round trip.
+- Mule deer have black-tipped tails.
+
+@ Dall Sheep | 🐏 | north-america | United States, Canada | nps, britannica
+- Dall sheep are the only wild white sheep in the world.
+- Male Dall sheep have thick, curling amber-colored horns.
+- Dall sheep live in the mountains of Alaska and northwestern Canada.
+- Dall sheep can climb steep slopes to escape wolves.
+
+@ Thirteen-lined Ground Squirrel | 🐿️ | north-america | United States, Canada | britannica
+- Thirteen-lined ground squirrels have alternating stripes and rows of spots.
+- During hibernation, their body temperature can drop to just a few degrees above freezing.
+- Thirteen-lined ground squirrels hibernate for up to about eight months.
+- Thirteen-lined ground squirrels eat more insects than most squirrels.
+
+@ Southern Flying Squirrel | 🐿️ | north-america | United States, Canada, Mexico | nwf, britannica
+- Southern flying squirrels can glide about 45 meters between trees.
+- Southern flying squirrels glow pink under ultraviolet light.
+- Southern flying squirrels share nests in winter to stay warm.
+- Southern flying squirrels are nocturnal and have big eyes.
+
+@ American Red Squirrel | 🐿️ | north-america | Canada, United States | britannica
+- American red squirrels store thousands of cones in big piles called middens.
+- American red squirrels are very territorial and chatter loudly at intruders.
+- American red squirrels drink sugary maple sap by biting into trees.
+- Some red squirrel mothers adopt orphaned pups from relatives.
+
+@ Fox Squirrel | 🐿️ | north-america | United States, Canada, Mexico | britannica
+- Fox squirrels are the largest tree squirrels in North America.
+- Fox squirrels can be orange, gray, or black.
+- Fox squirrels sort nuts by quality and store them in clusters.
+- Fox squirrels spend more time on the ground than gray squirrels.
+
+@ Yellow-bellied Marmot | 🐿️ | north-america | United States, Canada | nps, britannica
+- Yellow-bellied marmots hibernate for up to eight months a year.
+- Yellow-bellied marmots whistle to warn each other of danger.
+- Yellow-bellied marmots are sometimes called rockchucks.
+- Yellow-bellied marmots have been studied in Colorado's Rocky Mountains for more than 60 years.
+
+@ Eastern Cottontail | 🐇 | north-america | United States, Canada, Mexico | nwf, britannica
+- Eastern cottontails are the most common rabbits in North America.
+- Eastern cottontails can have several litters a year.
+- Eastern cottontails zigzag when they run to escape predators.
+- Eastern cottontail mothers visit their nests only at dawn and dusk to avoid attracting predators.
+
+@ Black-tailed Jackrabbit | 🐇 | north-america | United States, Mexico | nps, britannica
+- Jackrabbits are hares, not rabbits.
+- Black-tailed jackrabbits can run at about 60 kilometers per hour.
+- Black-tailed jackrabbits' huge ears help release heat.
+- Black-tailed jackrabbits can leap about 6 meters in one bound.
+- Jackrabbit babies are born furry with their eyes open.
+
+@ Coypu | 🐀 | south-america, north-america, europe | Argentina, Chile, United States, Italy, France | britannica, usfws
+- Coypus are large, beaver-like rodents from South America.
+- Coypus have bright orange front teeth.
+- Coypus were brought to North America and Europe for fur farms and escaped.
+- Coypus damage wetlands by eating roots, especially in Louisiana.
+- Coypu mothers have nipples high on their sides so babies can nurse while they float.
+
+@ Muskrat | 🐀 | north-america, europe, asia | United States, Canada, Finland, Russia, Germany | nwf, britannica
+- Muskrats can stay underwater for about 15 minutes.
+- Muskrats build lodges out of plants and mud, like small beaver lodges.
+- Muskrats have flat, scaly tails that they use like rudders.
+- Muskrats can close their lips behind their teeth to gnaw underwater.
+
+@ Hoary Bat | 🦇 | north-america, south-america | United States, Canada, Mexico, Argentina, Chile | usfws, britannica
+- Hoary bats are the most widespread bats in the Americas.
+- Hoary bats have frosted, silver-tipped fur.
+- The hoary bat is Hawaii's only native land mammal.
+- Hoary bats roost alone in trees rather than in caves.
+- Hoary bats migrate long distances.
+
+@ Big Brown Bat | 🦇 | north-america, south-america | United States, Canada, Mexico, Colombia, Venezuela | nps, britannica
+- Big brown bats often roost in barns, attics, and other buildings.
+- Big brown bats can live about 20 years.
+- Big brown bats eat lots of beetles, including crop pests.
+- Big brown bats can survive cold winters by hibernating.
+
+@ Pallid Bat | 🦇 | north-america | United States, Mexico | nps, britannica
+- Pallid bats catch scorpions on the ground and seem unaffected by their stings.
+- Pallid bats hunt mostly by listening for prey walking rather than echolocating.
+- Pallid bats are the state bat of California.
+- Pallid bats have large ears and pale fur.
+
+@ Jaguarundi | 🐈 | north-america, south-america | Mexico, Brazil, Argentina, Colombia, Peru | britannica
+- Jaguarundis look more like weasels or otters than cats.
+- Jaguarundis are most closely related to cougars.
+- Jaguarundis are more active during the day than most wild cats.
+- Jaguarundis make at least 13 different calls, including chirps and whistles.
+
+@ Margay | 🐈 | north-america, south-america | Mexico, Brazil, Costa Rica, Colombia, Peru | britannica, sdzoo
+- Margays can rotate their back ankles 180 degrees and run headfirst down trees.
+- Margays can hang from branches by one back foot.
+- Margays are among the most skilled climbers of all cats.
+- Margays have huge eyes for hunting at night.
+
+@ Geoffroy's Cat | 🐈 | south-america | Argentina, Uruguay, Paraguay, Bolivia, Chile | britannica
+- Geoffroy's cats sometimes stand upright on their back legs to look around.
+- Geoffroy's cats are about the size of a house cat.
+- Geoffroy's cats are good swimmers and catch fish.
+- Some Geoffroy's cats are completely black.
+
+@ Kodkod | 🐈 | south-america | Chile, Argentina | britannica
+- The kodkod is the smallest wild cat in the Americas.
+- Kodkods weigh only about 2 kilograms.
+- Kodkods live in the temperate rainforests of Chile and Argentina.
+- Kodkods are skilled climbers that hunt birds in trees.
+
+@ Culpeo | 🦊 | south-america | Chile, Argentina, Peru, Bolivia, Ecuador | britannica
+- The culpeo is the second-largest canid in South America, after the maned wolf.
+- Culpeos live from Ecuador to Tierra del Fuego.
+- Culpeos eat rodents, rabbits, and sometimes young guanacos.
+
+@ Crab-eating Fox | 🦊 | south-america | Brazil, Venezuela, Colombia, Argentina, Uruguay | britannica
+- Crab-eating foxes eat crabs on muddy floodplains during the rainy season.
+- Crab-eating foxes usually hunt in pairs.
+- Crab-eating foxes eat fruit and help spread seeds.
+- Crab-eating foxes are not true foxes; they're in their own genus.
+
+@ Short-eared Dog | 🐕 | south-america | Brazil, Peru, Colombia, Ecuador, Bolivia | britannica
+- Short-eared dogs live only in the Amazon rainforest.
+- Short-eared dogs are so rarely seen that scientists know little about them.
+- Short-eared dogs have partly webbed feet and are good swimmers.
+- Short-eared dogs have small, rounded ears.
+
+@ Mountain Tapir | 🐗 | south-america | Colombia, Ecuador, Peru | britannica, wwf
+- Mountain tapirs are the smallest and hairiest tapirs.
+- Mountain tapirs live in cloud forests and grasslands up to about 4,500 meters.
+- Mountain tapirs have thick, woolly coats to stay warm.
+- Mountain tapirs are endangered.
+
+@ Giant Armadillo | 🦔 | south-america | Brazil, Paraguay, Bolivia, Argentina, Peru | natgeo, britannica
+- Giant armadillos are the largest armadillos, weighing up to about 50 kilograms.
+- Giant armadillos have the most teeth of any land mammal, up to about 100.
+- Giant armadillos have huge middle claws on their front feet, up to about 20 centimeters long.
+- Giant armadillo burrows are used by more than 20 other species.
+- Giant armadillos are rarely seen because they spend most of their time underground.
+
+@ Southern Three-banded Armadillo | 🦔 | south-america | Brazil, Bolivia, Paraguay, Argentina | britannica
+- Three-banded armadillos are the only armadillos that can roll into a complete ball.
+- A rolled-up three-banded armadillo can snap shut on a predator's paw.
+- The Brazilian three-banded armadillo was the mascot of the 2014 World Cup in Brazil.
+- Three-banded armadillos run on the tips of their front claws.
+
+@ Silky Anteater | 🐾 | south-america, north-america | Brazil, Colombia, Mexico, Costa Rica, Panama | britannica
+- The silky anteater is the smallest anteater, about the size of a squirrel.
+- Silky anteaters live high in trees and rarely come to the ground.
+- Silky anteaters eat thousands of ants a day.
+- Silky anteaters stand on their back legs and hold their claws by their faces to defend themselves.
+
+@ Southern Tamandua | 🐾 | south-america | Brazil, Venezuela, Argentina, Bolivia, Peru | britannica, sdzoo
+- Southern tamanduas have black "vests" on their pale fur.
+- Southern tamanduas can give off a strong smell when threatened, earning them the nickname "stinker of the forest."
+- Southern tamanduas have prehensile tails for climbing.
+- Southern tamanduas can eat around 9,000 ants a day.
+
+@ Hoffmann's Two-toed Sloth | 🦥 | north-america, south-america | Costa Rica, Panama, Nicaragua, Ecuador, Peru | britannica, sdzoo
+- Two-toed sloths have two claws on their front feet but three on their back feet.
+- Two-toed sloths are more active at night than three-toed sloths.
+- Two-toed sloths eat leaves, fruit, and sometimes insects.
+- Two-toed sloths have only five to seven neck vertebrae, while most mammals have seven.
+
+@ Pygmy Three-toed Sloth | 🦥 | north-america | Panama | zsl, britannica
+- Pygmy three-toed sloths live only on Isla Escudo de Veraguas, a small island off Panama.
+- Pygmy three-toed sloths live in mangrove forests and eat mangrove leaves.
+- Pygmy three-toed sloths are critically endangered.
+- Pygmy three-toed sloths are smaller than their mainland relatives, an example of island dwarfism.
+
+@ Degu | 🐀 | south-america | Chile | britannica
+- Degus are among the few rodents active during the day.
+- Degus can see ultraviolet light.
+- Degus live in groups and dig shared burrow systems.
+- Degus can shed the skin of their tails to escape predators.
+
+@ Brazilian Porcupine | 🦔 | south-america | Brazil, Venezuela, Colombia, Argentina, Bolivia | britannica
+- Brazilian porcupines have prehensile tails that they wrap around branches.
+- Brazilian porcupines spend nearly all their lives in trees.
+- Brazilian porcupines have bulbous pink noses.
+- Brazilian porcupines eat leaves, fruit, and bark at night.
+
+@ Pacarana | 🐀 | south-america | Peru, Colombia, Bolivia, Ecuador, Venezuela | britannica
+- The pacarana is a large, slow-moving rodent that can weigh about 15 kilograms.
+- Pacarana means "false paca" in Tupi.
+- Pacaranas are the only living member of their rodent family.
+- Pacaranas are so rarely seen they were once thought to be nearly extinct.
+
+@ Woolly Monkey | 🐒 | south-america | Brazil, Peru, Colombia, Ecuador | britannica, sdzoo
+- Woolly monkeys have thick, soft fur and strong prehensile tails.
+- Woolly monkeys can hang from branches by their tails alone.
+- Woolly monkeys eat mostly fruit.
+- Woolly monkeys are endangered because of hunting.
+
+@ Northern Muriqui | 🐒 | south-america | Brazil | britannica, wwf
+- Muriquis are the largest monkeys in the Americas.
+- Muriquis are known as peaceful monkeys that rarely fight.
+- Northern muriquis are critically endangered, with fewer than 1,000 left.
+- Muriquis hug each other often.
+
+@ Night Monkey | 🐒 | south-america, north-america | Brazil, Peru, Colombia, Panama, Bolivia | britannica
+- Night monkeys are the only truly nocturnal monkeys.
+- Night monkeys have huge eyes to see at night.
+- Night monkey fathers carry and care for their babies most of the time.
+- Night monkeys are also called owl monkeys.
+
+@ White-faced Saki | 🐒 | south-america | Brazil, Venezuela, Guyana, Suriname, French Guiana | britannica, sdzoo
+- Male white-faced sakis are black with white faces, while females are grayish brown.
+- White-faced sakis can leap about 10 meters between trees.
+- White-faced sakis use their strong teeth to crack hard seeds.
+- White-faced sakis' bushy tails are not prehensile.
+
+@ Emperor Tamarin | 🐒 | south-america | Peru, Brazil, Bolivia | sdzoo, britannica
+- Emperor tamarins have long, white mustaches.
+- The emperor tamarin was named as a joke for its resemblance to German Emperor Wilhelm II.
+- Emperor tamarins often travel with saddleback tamarins.
+- Emperor tamarin fathers carry the babies.
+
+@ Cotton-top Tamarin | 🐒 | south-america | Colombia | sdzoo, britannica
+- Cotton-top tamarins have a crest of long white hair on their heads.
+- Cotton-top tamarins live only in northwestern Colombia.
+- Cotton-top tamarins are critically endangered.
+- Cotton-top tamarins have more than 30 different calls.
+
+@ Common Marmoset | 🐒 | south-america | Brazil | britannica
+- Common marmosets have white ear tufts.
+- Common marmosets usually give birth to twins.
+- Common marmosets take turns talking politely, waiting for each other to finish calling.
+- Common marmosets gouge holes in trees to feed on gum.
+
+@ Huemul | 🦌 | south-america | Chile, Argentina | wwf, britannica
+- The huemul appears on Chile's coat of arms.
+- Huemuls are endangered, with only about 1,500 left.
+- Huemuls live in the Andes of southern Chile and Argentina.
+- Huemuls have thick coats to cope with cold, snowy winters.
+
+@ Marsh Deer | 🦌 | south-america | Brazil, Argentina, Paraguay, Bolivia, Peru | britannica
+- Marsh deer are the largest deer in South America.
+- Marsh deer have stretchy skin between their hooves that helps them walk on soft mud.
+- Marsh deer can stand belly-deep in water to feed.
+- Marsh deer are vulnerable.
+
+@ Monito del Monte | 🐁 | south-america | Chile, Argentina | britannica
+- The monito del monte is a tiny marsupial closely related to Australian marsupials.
+- Monitos del monte hibernate and store fat in their tails.
+- Monitos del monte are important seed spreaders for mistletoe in Chilean forests.
+- The monito del monte is called a "living fossil" because its lineage is very old.
+
+@ Water Opossum | 🐀 | south-america, north-america | Brazil, Mexico, Argentina, Colombia, Venezuela | britannica
+- The water opossum is the only living marsupial adapted to life in water.
+- Female water opossums have a watertight pouch that seals shut when they swim.
+- Male water opossums also have a pouch, which protects their genitals while swimming.
+- Water opossums have webbed back feet.
+
+@ Eastern Grey Kangaroo | 🦘 | oceania | Australia | ausmus, britannica
+- Eastern grey kangaroos are the second-largest marsupials after red kangaroos.
+- Eastern grey kangaroos live in large groups called mobs.
+- Eastern grey kangaroos can reach about 64 kilometers per hour.
+- Eastern grey kangaroos are common on golf courses in eastern Australia.
+
+@ Common Wallaroo | 🦘 | oceania | Australia | ausmus, britannica
+- Wallaroos are in between wallabies and kangaroos in size.
+- Wallaroos live in rocky, hilly areas.
+- Wallaroos have a large black nose pad.
+- Wallaroos can survive with little water by sheltering in caves during the heat.
+
+@ Yellow-footed Rock-wallaby | 🦘 | oceania | Australia | ausmus, britannica
+- Yellow-footed rock-wallabies have striped tails with yellow and brown rings.
+- Rock-wallabies have padded, grippy feet for leaping across rocks.
+- Yellow-footed rock-wallabies can jump about 4 meters.
+- Yellow-footed rock-wallabies live in rocky outcrops of South Australia and New South Wales.
+
+@ Musky Rat-kangaroo | 🦘 | oceania | Australia | ausmus, britannica
+- The musky rat-kangaroo is the smallest kangaroo relative.
+- Musky rat-kangaroos hop on all four legs instead of just the back two.
+- Musky rat-kangaroos are active during the day, unusual for kangaroo relatives.
+- Musky rat-kangaroos often have twins, unlike most kangaroos.
+
+@ Woylie | 🦘 | oceania | Australia | ausmus, britannica
+- Woylies are also called brush-tailed bettongs.
+- Woylies eat mostly underground fungi and help spread fungal spores.
+- Woylies carry nesting material curled in their tails.
+- Woylies are critically endangered because of introduced foxes and cats.
+
+@ Long-nosed Potoroo | 🦘 | oceania | Australia | ausmus, britannica
+- Long-nosed potoroos dig for underground fungi, roots, and insects.
+- Long-nosed potoroos are small relatives of kangaroos.
+- A single potoroo can dig thousands of small holes a year, helping turn over the soil.
+- Long-nosed potoroos live in dense undergrowth.
+
+@ Common Brushtail Possum | 🐾 | oceania | Australia, New Zealand | ausmus, britannica
+- Common brushtail possums often live in roofs of Australian houses.
+- Brushtail possums were introduced to New Zealand in 1837 and are now a major pest there.
+- Brushtail possums make loud hisses, growls, and screeches at night.
+
+@ Common Ringtail Possum | 🐾 | oceania | Australia | ausmus, britannica
+- Common ringtail possums have prehensile tails with a white tip.
+- Ringtail possums build ball-shaped nests called dreys.
+- Ringtail possums eat their own soft droppings to get more nutrients from leaves.
+- Ringtail possums are common in Australian city gardens.
+
+@ Honey Possum | 🐁 | oceania | Australia | ausmus, britannica
+- Honey possums feed only on nectar and pollen.
+- Honey possums have brush-tipped tongues for collecting nectar.
+- Honey possums weigh only about 7 to 10 grams.
+- Male honey possums produce the longest sperm of any mammal.
+- Honey possums are important pollinators of plants such as banksias.
+
+@ Feathertail Glider | 🐁 | oceania | Australia | ausmus, britannica
+- The feathertail glider is the smallest gliding mammal in the world.
+- Feathertail gliders weigh only about 10 to 14 grams.
+- Feathertail gliders have flat tails fringed with stiff hairs like a feather.
+- Feathertail gliders have grooved toe pads that let them climb glass.
+
+@ Leadbeater's Possum | 🐁 | oceania | Australia | ausmus, britannica
+- Leadbeater's possum was thought to be extinct until it was rediscovered in 1961.
+- Leadbeater's possum is the state animal emblem of Victoria.
+- Leadbeater's possums live only in the mountain ash forests of Victoria's Central Highlands.
+- Leadbeater's possums are critically endangered.
+
+@ Striped Possum | 🐾 | oceania | Australia, Papua New Guinea, Indonesia | ausmus, britannica
+- Striped possums have black-and-white stripes like a skunk.
+- Striped possums have an extra-long fourth finger for pulling grubs out of wood, like the aye-aye.
+- Striped possums give off a strong musky smell.
+- Striped possums tap on wood to find hollow spots with insects.
+
+@ Eastern Quoll | 🐾 | oceania | Australia | ausmus, britannica
+- Eastern quolls disappeared from mainland Australia in the 1960s but survived in Tasmania.
+- Eastern quolls were reintroduced to the mainland in 2018.
+- Eastern quolls can be fawn or black, always with white spots.
+- Eastern quolls eat insects, small mammals, and fruit.
+
+@ Brown Antechinus | 🐁 | oceania | Australia | ausmus, britannica
+- Male brown antechinuses die after their first breeding season.
+- Male antechinuses mate so intensely for about two weeks that their bodies break down from stress.
+- Antechinuses are marsupials, not mice.
+- Brown antechinus mothers carry up to about 10 babies on their nipples.
+
+@ Fat-tailed Dunnart | 🐁 | oceania | Australia | ausmus, britannica
+- Fat-tailed dunnarts store fat in their tails for times when food is scarce.
+- Fat-tailed dunnarts are tiny carnivorous marsupials.
+- Fat-tailed dunnarts can go into torpor to save energy.
+- Fat-tailed dunnarts eat insects and spiders.
+
+@ Southern Marsupial Mole | 🐀 | oceania | Australia | ausmus, britannica
+- Marsupial moles are blind and have no external ears.
+- Marsupial moles "swim" through sand without leaving permanent tunnels.
+- Marsupial moles have a horny shield on their noses for pushing through sand.
+- Marsupial moles are so rarely seen that little is known about them.
+- Marsupial moles look like golden moles but are not related.
+
+@ Northern Hairy-nosed Wombat | 🐾 | oceania | Australia | ausmus, britannica
+- The northern hairy-nosed wombat is one of the rarest mammals in the world.
+- The population fell to about 35 in the 1980s but has grown to over 400.
+- Northern hairy-nosed wombats live mainly in Epping Forest National Park in Queensland.
+- A predator-proof fence protects the main northern hairy-nosed wombat colony.
+
+@ Western Long-beaked Echidna | 🦔 | oceania | Indonesia, Papua New Guinea | zsl, britannica
+- Long-beaked echidnas are egg-laying mammals from New Guinea.
+- Long-beaked echidnas eat mostly earthworms.
+- Attenborough's long-beaked echidna was rediscovered in 2023 after not being recorded for over 60 years.
+- Long-beaked echidnas are critically endangered.
+
+@ Grey-headed Flying Fox | 🦇 | oceania | Australia | ausmus, britannica
+- Grey-headed flying foxes are Australia's largest bats.
+- Grey-headed flying foxes have a ring of orange fur around their necks.
+- Grey-headed flying foxes can fly about 50 kilometers in a night to find food.
+- Extreme heatwaves have killed tens of thousands of grey-headed flying foxes in a single day.
+- Grey-headed flying foxes pollinate eucalyptus trees.
+
+@ Ghost Bat | 🦇 | oceania | Australia | ausmus, britannica
+- Ghost bats are the only carnivorous bats in Australia.
+- Ghost bats eat other bats, birds, frogs, and lizards.
+- Ghost bats have pale fur and thin wings that look ghostly at night.
+- Ghost bats are vulnerable.
+
+@ Tasmanian Pademelon | 🦘 | oceania | Australia | ausmus, britannica
+- Tasmanian pademelons are small, stocky wallabies.
+- Tasmanian pademelons disappeared from mainland Australia and survive mainly in Tasmania.
+- Pademelons make tunnels through thick undergrowth.
+- Pademelons thump the ground with their back feet to warn others.
+
+@ Mahogany Glider | 🐁 | oceania | Australia | ausmus, britannica
+- Mahogany gliders live only in a small area of northern Queensland.
+- Mahogany gliders were thought extinct until they were rediscovered in 1989.
+- Mahogany gliders can glide about 60 meters.
+- Mahogany gliders are endangered.
+
+@ Lowland Streaked Tenrec | 🦔 | africa | Madagascar | britannica, natgeo
+- Lowland streaked tenrecs have yellow and black stripes and spines.
+- Lowland streaked tenrecs rub special quills together to make sounds, a behavior called stridulation.
+- Lowland streaked tenrecs are the only mammals known to stridulate.
+- Lowland streaked tenrecs can detach their spines into a predator.
+
+@ Thylacine | 🐺 | oceania | Australia | ausmus, nhm
+- The thylacine, or Tasmanian tiger, was a carnivorous marsupial with dog-like looks and striped back.
+- The last known thylacine died at Hobart Zoo in 1936.
+- Thylacines were declared extinct in the 1980s, though people still report sightings.
+- Female and male thylacines both had pouches.
+- Thylacines could open their jaws very wide.
+- The thylacine was the largest carnivorous marsupial in modern times.
+- Scientists have sequenced the thylacine genome from museum specimens.
