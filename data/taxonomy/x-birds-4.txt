@@ -1,0 +1,86 @@
+# New birds (batch x17): Name | Scientific name | rank | meaning
+Lesser Rhea | Rhea pennata | | Rhea, mother of the Greek gods; Latin pennata "feathered".
+Green Heron | Butorides virescens | | Latin butio "bittern" + Greek -oidēs "like"; Latin virescens "greenish".
+Black-crowned Night Heron | Nycticorax nycticorax | | Greek nyx "night" + korax "raven".
+Eurasian Bittern | Botaurus stellaris | | Latin bos "ox" + taurus "bull", for its booming call; stellaris "starry".
+American Bittern | Botaurus lentiginosus | | "Ox-bull"; Latin lentiginosus "freckled".
+Glossy Ibis | Plegadis falcinellus | | Greek plēgas "sickle"; Latin falcinellus "little sickle".
+Greater Flamingo | Phoenicopterus roseus | | Greek phoinix "crimson" + pteron "wing"; Latin roseus "pink".
+Andean Flamingo | Phoenicoparrus andinus | | Greek phoinix "crimson" + Latin parra "bird of omen"; "Andean".
+Siberian Crane | Leucogeranus leucogeranus | | Greek leukos "white" + geranos "crane".
+Great Bustard | Otis tarda | | Greek ōtis "bustard"; Latin tarda "slow".
+Little Bustard | Tetrax tetrax | | Greek tetrax, an ancient name for a gamebird.
+Houbara Bustard | Chlamydotis undulata | | Greek chlamys "cloak" + ōtis "bustard"; Latin undulata "wavy".
+Horned Grebe | Podiceps auritus | | Latin podex "rump" + pes "foot"; auritus "eared".
+Whooper Swan | Cygnus cygnus | | Latin cygnus "swan".
+Black-necked Swan | Cygnus melancoryphus | | "Swan"; Greek melas "black" + koryphē "head".
+Greylag Goose | Anser anser | | Latin anser "goose".
+Brant | Branta bernicla | | Old Norse brandgás "burnt goose"; bernicla from "barnacle".
+King Eider | Somateria spectabilis | | Greek sōma "body" + erion "wool"; Latin spectabilis "remarkable".
+Long-tailed Duck | Clangula hyemalis | | Latin clangor "noise"; hiemalis "of winter".
+Common Merganser | Mergus merganser | | Latin mergus "diver" + anser "goose".
+Northern Pintail | Anas acuta | | Latin anas "duck"; acuta "pointed".
+Torrent Duck | Merganetta armata | | Latin mergus "diver" + Greek nētta "duck"; Latin armata "armed".
+Muscovy Duck | Cairina moschata | | Latinized from Cairo; Latin moschata "musky".
+Great Hornbill | Buceros bicornis | | Greek bous "ox" + keras "horn"; Latin bicornis "two-horned".
+Rhinoceros Hornbill | Buceros rhinoceros | | "Ox horn"; Greek rhinokerōs "nose horn".
+Wreathed Hornbill | Rhyticeros undulatus | | Greek rhytis "wrinkle" + keras "horn"; Latin undulatus "wavy".
+Helmeted Hornbill | Rhinoplax vigil | | Greek rhis "nose" + plax "plate"; Latin vigil "watchman".
+Southern Yellow-billed Hornbill | Tockus leucomelas | | Tockus from its call; Greek leukos "white" + melas "black".
+Red-tailed Tropicbird | Phaethon rubricauda | | Phaethon, son of the sun god Helios; Latin ruber "red" + cauda "tail".
+American Avocet | Recurvirostra americana | | Latin recurvus "curved back" + rostrum "bill".
+Greater Painted-snipe | Rostratula benghalensis | | Latin rostrum "bill"; "of Bengal".
+Eurasian Woodcock | Scolopax rusticola | | Greek skolopax "woodcock"; Latin rusticola "country dweller".
+Wilson's Phalarope | Phalaropus tricolor | | Greek phalaris "coot" + pous "foot"; Latin tricolor "three-colored".
+Sunbittern | Eurypyga helias | | Greek eurys "broad" + pygē "rump"; hēlios "sun".
+Kagu | Rhynochetos jubatus | | Greek rhis "nose" + chetos "channel"; Latin jubatus "crested".
+Common Moorhen | Gallinula chloropus | | Latin gallinula "little hen"; Greek chlōros "green" + pous "foot".
+Western Swamphen | Porphyrio porphyrio | | Greek porphyriōn "purple bird".
+American Coot | Fulica americana | | Latin fulica "coot".
+Corncrake | Crex crex | | Greek krex, imitating its rasping call.
+Inaccessible Island Rail | Atlantisia rogersi | | "Of Atlantis"; honors Reverend H.M.C. Rogers.
+Guam Rail | Hypotaenidia owstoni | | Greek hypo "under" + tainia "band"; honors collector Alan Owston.
+Water Rail | Rallus aquaticus | | Latin rallus "rail"; aquaticus "of water".
+Red-legged Seriema | Cariama cristata | | Cariama from a Tupi name; Latin cristata "crested".
+Pallas's Sandgrouse | Syrrhaptes paradoxus | | Greek syrrhaptos "sewn together", for its fused toes; paradoxus "strange".
+Namaqua Sandgrouse | Pterocles namaqua | | Greek pteron "wing" + kleos "glory"; "of Namaqualand".
+Elegant Crested Tinamou | Eudromia elegans | | Greek eu "good" + dromos "runner"; Latin elegans "elegant".
+Griffon Vulture | Gyps fulvus | | Greek gyps "vulture"; Latin fulvus "tawny".
+Lappet-faced Vulture | Torgos tracheliotos | | Greek torgos "vulture"; trachēlos "neck" + ous "ear".
+Black Vulture | Coragyps atratus | | Greek korax "raven" + gyps "vulture"; Latin atratus "clothed in black".
+Eurasian Sparrowhawk | Accipiter nisus | | Latin accipiter "hawk"; Nisus, a king turned into a hawk.
+Eurasian Hobby | Falco subbuteo | | Latin falco "falcon"; sub "near" + buteo "buzzard".
+Swainson's Hawk | Buteo swainsoni | | Latin buteo "buzzard"; honors English naturalist William Swainson.
+Rough-legged Buzzard | Buteo lagopus | | "Buzzard"; Greek lagōs "hare" + pous "foot".
+Striated Caracara | Phalcoboenus australis | | Greek phalkōn "falcon" + boinos "Boeotian"; Latin australis "southern".
+Long-eared Owl | Asio otus | | Latin asio, a horned owl; Greek ōtos "eared owl".
+Spectacled Owl | Pulsatrix perspicillata | | Latin pulsare "to beat"; perspicillatus "spectacled".
+Mottled Owl | Ciccaba virgata | | Ciccaba, a coined name; Latin virgata "striped".
+Goldcrest | Regulus regulus | | Latin regulus "little king".
+Common Chaffinch | Fringilla coelebs | | Latin fringilla "finch"; coelebs "bachelor".
+Tufted Titmouse | Baeolophus bicolor | | Greek baios "small" + lophos "crest"; Latin bicolor "two-colored".
+Common Chiffchaff | Phylloscopus collybita | | Greek phyllon "leaf" + skopos "watcher"; kollybistēs "money changer".
+Southern Masked Weaver | Ploceus velatus | | Greek plokeus "weaver"; Latin velatus "veiled".
+Pin-tailed Whydah | Vidua macroura | | Latin vidua "widow"; Greek makros "long" + oura "tail".
+Long-tailed Widowbird | Euplectes progne | | Greek eu "good" + plektos "woven"; Procne, turned into a swallow in Greek myth.
+ʻIʻiwi | Drepanis coccinea | | Greek drepanē "sickle"; Latin coccineus "scarlet".
+Palila | Loxioides bailleui | | "Like Loxia", the crossbills; honors French naturalist Bailleu.
+Kauaʻi ʻŌʻō | Moho braccatus | | Moho, a Hawaiian name; Latin braccatus "wearing trousers".
+Hooded Crow | Corvus cornix | | Latin corvus "crow"; cornix "crow".
+Spotted Bowerbird | Chlamydera maculata | | Greek chlamys "cloak" + derē "neck"; Latin maculata "spotted".
+Red Bird-of-paradise | Paradisaea rubra | | Greek paradeisos "paradise"; Latin ruber "red".
+Lesser Bird-of-paradise | Paradisaea minor | | "Paradise"; Latin minor "smaller".
+Twelve-wired Bird-of-paradise | Seleucidis melanoleucus | | Seleucid dynasty; Greek melas "black" + leukos "white".
+Magnificent Riflebird | Ptiloris magnificus | | Greek ptilon "feather" + rhis "nose"; Latin magnificus "magnificent".
+Western Parotia | Parotia sefilata | | Greek parōtis "beside the ear"; Latin sex "six" + filum "thread".
+Malachite Kingfisher | Corythornis cristatus | | Greek korys "helmet" + ornis "bird"; Latin cristatus "crested".
+Scarlet Robin | Petroica boodang | | Greek petros "rock" + oikos "house"; boodang, an Aboriginal name.
+Malachite Sunbird | Nectarinia famosa | | Greek nektar "nectar"; Latin famosa "famous".
+Purple Sunbird | Cinnyris asiaticus | | Greek kinnyris, a small bird; "Asian".
+Crimson Rosella | Platycercus elegans | | Greek platys "flat" + kerkos "tail"; Latin elegans "elegant".
+Major Mitchell's Cockatoo | Lophochroa leadbeateri | | Greek lophos "crest" + chroa "color"; honors naturalist Benjamin Leadbeater.
+Kākā | Nestor meridionalis | | Nestor, a wise Greek king; Latin meridionalis "southern".
+New Zealand Fantail | Rhipidura fuliginosa | | Greek rhipis "fan" + oura "tail"; Latin fuliginosa "sooty".
+Erect-crested Penguin | Eudyptes sclateri | | "Good diver"; honors zoologist Philip Sclater.
+Snares Penguin | Eudyptes robustus | | "Good diver"; Latin robustus "strong".
+Royal Penguin | Eudyptes schlegeli | | "Good diver"; honors Hermann Schlegel.
