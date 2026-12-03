@@ -146,7 +146,39 @@ function photoCredit(a) {
   return a.ph ? ` · <a href="https://www.inaturalist.org/photos/${a.ph[2]}" target="_blank" rel="noopener">Photo: ${esc(a.ph[0])}, ${esc(a.ph[1])}</a>` : "";
 }
 function photo(a) {
-  return a.ph ? `<img class="ph" src="images/a/${a.id}.webp" alt="${esc(a.name)}" loading="lazy" decoding="async" width="88" height="88">` : "";
+  return a.ph ? `<button class="ph" data-photo="${a.id}" aria-label="Enlarge photo of ${esc(a.name)}"><img src="images/a/${a.id}.webp" alt="${esc(a.name)}" loading="lazy" decoding="async" width="88" height="88"></button>` : "";
+}
+
+// Full-screen photo viewer. Shows the saved thumbnail at once, then swaps in the
+// large iNaturalist version when online (trying the file types iNaturalist uses).
+function openPhoto(id) {
+  const a = DB.animals.find((x) => x.id === id);
+  if (!a || !a.ph) return;
+  const box = document.createElement("div");
+  box.className = "lightbox";
+  box.setAttribute("role", "dialog");
+  box.setAttribute("aria-label", `Photo of ${a.name}`);
+  box.innerHTML = `<button class="lb-close" aria-label="Close">×</button>
+    <img src="images/a/${a.id}.webp" alt="${esc(a.name)}">
+    <div class="lb-cap"><b>${esc(a.name)}</b> <i>${esc(a.sci)}</i><br>
+    <a href="https://www.inaturalist.org/photos/${a.ph[2]}" target="_blank" rel="noopener">Photo: ${esc(a.ph[0])}, ${esc(a.ph[1])}</a></div>`;
+  const img = box.querySelector("img");
+  const exts = ["jpg", "jpeg", "png"];
+  const tryNext = () => {
+    const ext = exts.shift();
+    if (!ext) return;
+    const big = new Image();
+    big.onload = () => { img.src = big.src; };
+    big.onerror = tryNext;
+    big.src = `https://inaturalist-open-data.s3.amazonaws.com/photos/${a.ph[2]}/large.${ext}`;
+  };
+  if (navigator.onLine !== false) tryNext();
+  const close = () => { box.remove(); document.removeEventListener("keydown", onKey); };
+  const onKey = (e) => { if (e.key === "Escape") close(); };
+  box.addEventListener("click", (e) => { if (!e.target.closest(".lb-cap a")) close(); });
+  document.addEventListener("keydown", onKey);
+  document.body.appendChild(box);
+  box.querySelector(".lb-close").focus();
 }
 
 function factCard(i, { hero = false, label = "", showAnimal = true } = {}) {
@@ -516,7 +548,8 @@ window.addEventListener("hashchange", route);
 document.addEventListener("click", async (e) => {
   const t = e.target.closest("button");
   if (!t) return;
-  if (t.dataset.fav) toggleFav(t.dataset.fav, t);
+  if (t.dataset.photo) openPhoto(t.dataset.photo);
+  else if (t.dataset.fav) toggleFav(t.dataset.fav, t);
   else if (t.dataset.share) {
     const f = fact(+t.dataset.share);
     const text = `${f.animal.name}: ${f.t}`;
