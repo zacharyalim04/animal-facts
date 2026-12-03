@@ -1,0 +1,40 @@
+# 🐾 Wild Facts
+
+A cute, offline-friendly iPhone web app with **2,056 animal facts about 770 animals**, sorted by category and by region and country, with a Fact of the Day.
+
+- **Today**: greeting, Fact of the Day (changes at midnight Pacific time and won't repeat until it has gone through every fact), a "Surprise me" button, a streak counter and a count of facts you've discovered
+- **Animals**: 8 categories (Mammals, Marine Mammals, Birds, Reptiles, Amphibians, Fish & Sharks, Sea Creatures, Insects & Spiders)
+- **World**: 8 regions and more than 150 countries and places
+- **Search**: any word, animal or country
+- **Saved**: your favorite facts, stored on your phone
+- **🔔**: step-by-step setup for fact notifications at 8am, 2pm and 8pm
+
+Each fact lists the organization it is credited to (National Geographic, Smithsonian, NOAA, Monterey Bay Aquarium, San Diego Zoo Wildlife Alliance, the Australian Museum, the Natural History Museum in London, the Cornell Lab of Ornithology, WWF and others). Source links search that organization's own website for the animal, so they never lead to a dead page.
+
+## Put it online (GitHub Pages, free)
+
+1. On github.com, create a new **public** repository named `animal-facts`.
+2. Push this folder to it, or use **Add file → Upload files** and drag in everything in this folder.
+3. In the repo, open **Settings → Pages**. Set **Source: Deploy from a branch**, **Branch: main**, folder **/ (root)**, then **Save**.
+4. After about a minute the app is live at `https://YOUR-USERNAME.github.io/animal-facts/`.
+
+## Install on iPhone
+
+Open that link in **Safari** → tap **Share** → **Add to Home Screen**. Open it once while you have internet. After that, every fact works offline.
+
+## Notifications at 8am, 2pm and 8pm
+
+Open the app and tap 🔔. It walks you through a 3-minute setup in Apple's Shortcuts app (one shortcut plus three Time of Day automations). Each notification is a random fact pulled from `facts.txt`.
+
+## Adding or editing facts
+
+Facts live in plain text files in `data/src/`:
+
+```
+# category: mammals
+@ Giant Panda | 🐼 | asia | China | si, wwf, natgeo
+- A fact about pandas.
+- A fact credited to a specific source. [natgeo]
+```
+
+Then run `node build.mjs` to regenerate `data/facts.json` and `facts.txt`, and push. The build also checks for duplicate facts, unknown sources and typos in region names. Phones pick up the new facts the next time they open the app online.

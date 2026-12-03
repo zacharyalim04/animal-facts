@@ -1,0 +1,252 @@
+# category: mammals
+@ Domestic Dog | 🐶 | europe, asia, africa, north-america, south-america, oceania | Worldwide | natgeo, smag, britannica
+- Dogs were domesticated from wolves at least 15,000 years ago.
+- A dog's nose print is unique, like a human fingerprint.
+- Dogs can have up to about 300 million scent receptors, compared with about 6 million in humans.
+- Dogs sweat mainly through the pads of their paws.
+- Dogs evolved a special eyebrow muscle that lets them make "puppy dog eyes" at people.
+- Puppies are born deaf and blind; their eyes open at about two weeks old.
+- The Basenji, an ancient dog breed from Central Africa, yodels instead of barking.
+
+@ Domestic Cat | 🐱 | europe, asia, africa, north-america, south-america, oceania | Worldwide, Egypt | natgeo, smag, britannica
+- Cats were first domesticated in the Near East around 10,000 years ago, probably to control mice.
+- Ancient Egyptians honored cats, and some were mummified.
+- Adult cats meow mostly to communicate with people, not with other cats.
+- A cat's whiskers are about as wide as its body, helping it judge tight spaces.
+- Cats can rotate their ears about 180 degrees.
+- Cats can't taste sweetness.
+- A group of kittens is called a kindle.
+- Cats spend up to about half of their waking hours grooming.
+
+@ Horse | 🐴 | europe, asia, north-america, south-america, oceania, africa | Worldwide, Mongolia, Kazakhstan | britannica, si
+- Horses can sleep standing up thanks to a "stay apparatus" that locks their legs.
+- Horses have the largest eyes of any land mammal.
+- Horses can't breathe through their mouths.
+- Przewalski's horse from Mongolia is the last truly wild horse breed, and it was saved from extinction in the wild. [si]
+
+@ Donkey | 🫏 | africa, asia, europe | Ethiopia, Egypt, Pakistan, Mexico | britannica
+- Donkeys were domesticated in Africa about 7,000 years ago.
+- A donkey's loud bray can be heard over 3 kilometers away.
+
+@ Cow | 🐄 | europe, asia, africa, north-america, south-america, oceania | Worldwide, India, Brazil | britannica, smag
+- Cows have one stomach with four compartments.
+- Cows spend up to about eight hours a day chewing their cud.
+- Cows have best friends and get stressed when separated from them, according to research.
+- Cows can sleep standing up but only dream when lying down.
+
+@ Domestic Pig | 🐷 | europe, asia, north-america, south-america, oceania, africa | Worldwide, China | britannica, smag
+- Pigs are considered among the smartest domestic animals and can learn to play simple video games.
+- Pigs roll in mud to cool off because they have very few sweat glands.
+- China raises about half of the world's pigs.
+
+@ Sheep | 🐑 | europe, oceania, asia, africa, south-america | New Zealand, Australia, United Kingdom, China | britannica
+- Sheep can recognize the faces of at least 50 other sheep and remember them for years.
+- New Zealand has about five sheep for every person.
+- A sheep named Shrek in New Zealand hid in caves for six years and grew a 27-kilogram fleece.
+
+@ Goat | 🐐 | europe, asia, africa | Worldwide, Morocco, India | britannica, smag
+- Goats were among the first animals domesticated, about 10,000 years ago.
+- Goats have rectangular pupils that give them a wide view to spot predators.
+- In Morocco, goats climb argan trees to eat the fruit.
+- Goats have regional "accents" in their bleats.
+
+@ Rabbit | 🐇 | europe, north-america, oceania, asia, africa | Worldwide, Spain, Australia | britannica, nhm
+- A rabbit's teeth never stop growing.
+- Happy rabbits jump and twist in the air, a move called a binky.
+- European rabbits originally came from Spain and Portugal.
+- Rabbits can see nearly 360 degrees around them.
+
+@ Guinea Pig | 🐹 | south-america | Peru, Bolivia, Ecuador | britannica
+- Guinea pigs were domesticated in the Andes thousands of years ago.
+- Happy guinea pigs jump in the air, a behavior called popcorning.
+- Guinea pigs, like humans, can't make their own vitamin C.
+
+@ Hamster | 🐹 | asia | Syria | britannica
+- Nearly all pet golden hamsters are descended from a few caught in Syria in 1930.
+- Hamsters can fill their cheek pouches until their heads look twice as wide.
+
+@ White-tailed Deer | 🦌 | north-america, south-america | United States, Canada, Mexico, Colombia | nwf, nps
+- White-tailed deer raise their white tails like a flag to warn others of danger.
+- Fawns have white spots for camouflage and almost no scent to protect them from predators.
+- A male deer's antlers can grow up to about 2.5 centimeters a day in summer.
+
+@ Elk | 🦌 | north-america, asia | United States, Canada, China, Mongolia | nps, britannica
+- Male elk "bugle" with a loud, high-pitched call in the fall.
+- Elk antlers can weigh about 18 kilograms for a pair.
+
+@ Red Deer | 🦌 | europe, asia, africa | United Kingdom, Spain, Germany, Hungary | nhm, britannica
+- The red deer is the largest native land mammal in the United Kingdom.
+- Red deer stags roar during the autumn rut to show off their strength.
+
+@ Pudú | 🦌 | south-america | Chile, Argentina, Peru, Ecuador, Colombia | sdzoo, britannica
+- The pudú is one of the smallest deer in the world, standing only about 35 to 45 centimeters tall.
+- Pudús sometimes climb fallen logs or stand on their hind legs to reach leaves.
+
+@ Musk Ox | 🐃 | polar, north-america, europe | Canada, Greenland, United States, Norway | britannica, nps
+- Musk oxen form a circle with their horns facing out to protect calves from wolves.
+- Musk ox underwool, called qiviut, is about eight times warmer than sheep's wool.
+- Musk oxen lived alongside woolly mammoths during the Ice Age.
+
+@ Arctic Fox | 🦊 | polar, north-america, europe, asia | Canada, Greenland, Iceland, Norway, Russia | natgeo, wwf
+- Arctic foxes can survive temperatures as low as -50°C.
+- Arctic fox fur changes from white in winter to brown or gray in summer.
+- Arctic foxes often follow polar bears to eat their leftovers.
+- One young Arctic fox walked about 3,500 kilometers from Norway to Canada in 76 days.
+
+@ Lemming | 🐭 | polar, north-america, europe | Norway, Canada, Finland, Russia | britannica, natgeo
+- Lemmings don't jump off cliffs; that myth was spread by a staged 1958 film.
+- Lemmings stay active all winter in tunnels under the snow.
+
+@ Arctic Hare | 🐇 | polar, north-america | Canada, Greenland | britannica
+- Arctic hares can hop on their hind legs like kangaroos.
+- Arctic hares huddle in groups to stay warm.
+
+@ Ermine | 🐾 | north-america, europe, asia, polar | United States, Canada, United Kingdom, Russia | nwf, nhm
+- Ermines, also called stoats, turn white in winter, except for a black tip on their tails.
+- Stoats do a "weasel war dance," leaping and twisting, possibly to confuse prey.
+
+@ Wolverine | 🐾 | north-america, europe, asia, polar | Canada, United States, Finland, Sweden, Russia | nps, nwf
+- Wolverines are the largest land-dwelling members of the weasel family.
+- Wolverines have huge, snowshoe-like paws and can travel dozens of kilometers a day through deep snow.
+- Wolverines can smell food buried under several meters of snow.
+
+@ North American River Otter | 🦦 | north-america | United States, Canada | nwf, nps
+- River otters slide down muddy and snowy banks, apparently for fun.
+- River otters can stay underwater for up to about eight minutes.
+
+@ Giant Otter | 🦦 | south-america | Brazil, Peru, Guyana, Bolivia, Colombia | wwf, britannica
+- Giant otters can grow up to about 1.8 meters long, the longest of all otters.
+- Giant otters are very vocal, with at least 22 different sounds.
+- Giant otters live in family groups and hunt piranhas and catfish.
+
+@ Asian Small-clawed Otter | 🦦 | asia | Indonesia, Malaysia, India, Thailand, Philippines | sdzoo
+- The Asian small-clawed otter is the smallest otter in the world.
+- Asian small-clawed otters juggle pebbles, which may help them practice handling food.
+
+@ Fishing Cat | 🐈 | asia | India, Sri Lanka, Thailand, Bangladesh | sdzoo, zsl
+- Fishing cats have partly webbed paws and dive into water to catch fish.
+- The fishing cat is the state animal of West Bengal, India.
+
+@ Sand Cat | 🐈 | africa, asia | Morocco, Algeria, Saudi Arabia, Iran | britannica, natgeo
+- Sand cats have thick fur on the soles of their feet to protect them from hot sand.
+- Sand cats can survive without drinking water, getting moisture from their prey.
+
+@ Pallas's Cat | 🐈 | asia | Mongolia, China, Russia, Nepal | britannica, natgeo
+- Pallas's cats have round pupils, unlike most small cats.
+- Pallas's cats have the longest and densest fur of any cat.
+
+@ Black-footed Cat | 🐈 | africa | South Africa, Namibia, Botswana | britannica, bbc
+- The black-footed cat is one of the smallest wild cats and one of the deadliest hunters, catching prey on about 60 percent of attempts.
+
+@ Rusty-spotted Cat | 🐈 | asia | India, Sri Lanka, Nepal | britannica
+- The rusty-spotted cat is the smallest wild cat, weighing about 1 to 1.6 kilograms.
+
+@ Siamang | 🐒 | asia | Malaysia, Indonesia, Thailand | sdzoo, britannica
+- Siamangs have a throat sac that inflates to the size of their heads to make loud calls.
+- Siamang pairs sing duets that can be heard several kilometers away.
+
+@ Lar Gibbon | 🐒 | asia | Thailand, Malaysia, Myanmar, Indonesia | britannica
+- Gibbons swing through trees at speeds up to about 55 km/h, a movement called brachiation.
+- Gibbons are the fastest and most agile of all tree-dwelling mammals.
+
+@ Capuchin Monkey | 🐒 | south-america, north-america | Brazil, Costa Rica, Panama, Colombia | natgeo, smag
+- Capuchin monkeys in Brazil have used stone tools to crack nuts for at least 3,000 years.
+- Capuchins rub ants and millipedes on their fur, possibly as natural insect repellent.
+
+@ Spider Monkey | 🐒 | south-america, north-america | Mexico, Costa Rica, Brazil, Peru, Colombia | britannica, wwf
+- Spider monkeys have a prehensile tail with a bare patch on the tip that works like a fingertip.
+- Spider monkeys have no thumbs, which helps them swing quickly through trees.
+
+@ Uakari | 🐒 | south-america | Brazil, Peru | britannica, natgeo
+- Bald uakaris have bright red faces, and the redder the face, the healthier the monkey.
+
+@ Hamadryas Baboon | 🐒 | africa, asia | Ethiopia, Somalia, Saudi Arabia, Yemen | britannica, sdzoo
+- Hamadryas baboons were sacred in ancient Egypt and associated with the god Thoth.
+- Hamadryas baboons sleep on cliffs in groups that can number in the hundreds.
+
+@ Vervet Monkey | 🐒 | africa | Kenya, South Africa, Ethiopia, Tanzania | britannica, awf
+- Vervet monkeys have different alarm calls for leopards, eagles, and snakes.
+
+@ Colobus Monkey | 🐒 | africa | Kenya, Tanzania, Uganda, Ethiopia | awf, sdzoo
+- Colobus monkeys have no thumbs or only tiny stubs.
+- Colobus babies are born completely white.
+
+@ Sifaka | 🐒 | africa | Madagascar | sdzoo, natgeo
+- Sifakas cross open ground by "dancing" sideways on their hind legs.
+- Sifakas are named after their "shee-fak" alarm call.
+
+@ Indri | 🐒 | africa | Madagascar | britannica, natgeo
+- The indri is the largest living lemur.
+- Indri families sing haunting songs with rhythm that can be heard kilometers away.
+
+@ Mouse Lemur | 🐒 | africa | Madagascar | britannica, natgeo
+- Madame Berthe's mouse lemur is the world's smallest primate, weighing about 30 grams.
+
+@ Common Vampire Bat | 🦇 | south-america, north-america | Mexico, Brazil, Argentina, Peru | britannica, natgeo
+- Vampire bats drink blood but take only about a tablespoon a night.
+- Vampire bats share blood meals with roost-mates who didn't find food.
+- Vampire bats can run and hop on the ground using their wings as front legs.
+- Vampire bat saliva contains a compound that stops blood from clotting.
+
+@ Bumblebee Bat | 🦇 | asia | Thailand, Myanmar | britannica
+- The bumblebee bat of Thailand is one of the smallest mammals, weighing about 2 grams.
+
+@ Honduran White Bat | 🦇 | north-america | Honduras, Nicaragua, Costa Rica, Panama | britannica, natgeo
+- Honduran white bats make tents by cutting leaves and huddle underneath in groups.
+- Honduran white bats are fluffy and white with yellow noses and ears.
+
+@ Hedgehog Tenrec | 🦔 | africa | Madagascar | britannica
+- Tenrecs look like hedgehogs but are more closely related to elephants and aardvarks.
+- The streaked tenrec can rub its quills together to make sounds.
+
+@ Star-nosed Mole | 🐾 | north-america | United States, Canada | britannica, nwf
+- The star-nosed mole has 22 fleshy tentacles on its nose packed with touch sensors.
+- The star-nosed mole is one of the fastest-eating mammals, eating an item in about a quarter of a second.
+- Star-nosed moles can smell underwater by blowing and re-sniffing bubbles.
+
+@ Shrew | 🐭 | europe, asia, north-america, africa | United Kingdom, United States, Kenya | nhm, britannica
+- Some shrews must eat every few hours or they starve.
+- The Etruscan shrew is one of the smallest mammals by weight, about 2 grams.
+- Some shrews shrink their skulls and brains in winter to save energy, then regrow them in spring.
+
+@ Dormouse | 🐭 | europe | United Kingdom, Germany, Italy | nhm, bbc
+- Hazel dormice can hibernate for up to about six months.
+- The word dormouse may come from a French word meaning "to sleep."
+
+@ Gerbil | 🐭 | asia, africa | Mongolia, China, Egypt | britannica
+- Mongolian gerbils thump their back feet to warn others of danger.
+
+@ Jerboa | 🐭 | africa, asia | Mongolia, China, Egypt, Libya | britannica, natgeo
+- The long-eared jerboa has ears that are about two-thirds as long as its body.
+- Jerboas hop like tiny kangaroos and can change direction instantly.
+
+@ Kangaroo Rat | 🐭 | north-america | United States, Mexico | nps
+- Kangaroo rats can go their whole lives without drinking water.
+- Kangaroo rats can leap about 2.7 meters to escape predators.
+
+@ Mara | 🐇 | south-america | Argentina | britannica
+- The Patagonian mara looks like a mix of a rabbit and a deer but is a rodent.
+- Mara pairs mate for life.
+
+@ Agouti | 🐭 | south-america, north-america | Brazil, Costa Rica, Panama, Peru | britannica
+- Agoutis are one of the few animals that can crack open Brazil nut pods, and they bury the seeds, planting new trees.
+
+@ Paca | 🐭 | south-america, north-america | Brazil, Mexico, Peru, Colombia | britannica
+- Pacas have huge cheekbones that amplify their rumbling calls.
+
+@ Bandicoot | 🐇 | oceania | Australia, Papua New Guinea | ausmus
+- Bandicoots have one of the shortest pregnancies of any mammal, about 12 days.
+- Bandicoots dig small cone-shaped holes in lawns while hunting insects.
+
+@ Wallaby | 🦘 | oceania | Australia, Papua New Guinea, New Zealand | ausmus
+- Wallabies are smaller relatives of kangaroos.
+- Rock wallabies can leap up steep rock faces with ease.
+
+@ Greater Glider | 🐿️ | oceania | Australia | ausmus
+- Greater gliders can glide up to about 100 meters between trees.
+- Greater gliders eat only eucalyptus leaves, like koalas.
+
+@ Dingo | 🐕 | oceania | Australia | ausmus, britannica
+- Dingoes have lived in Australia for at least 3,500 years.
+- Dingoes can rotate their wrists and climb trees and fences.
+- Dingoes howl rather than bark.

@@ -1,0 +1,294 @@
+# category: fish
+@ Blue Tang | 🐟 | oceans | Philippines, Indonesia, Australia, Maldives | ausmus, britannica
+- Blue tangs have sharp, scalpel-like spines near their tails for defense.
+- Young blue tangs are bright yellow and turn blue as they grow.
+
+@ Moorish Idol | 🐠 | oceans | United States, Indonesia, Philippines, Australia | britannica
+- Moorish idols have a long, trailing fin and were once believed to bring good luck.
+
+@ Humuhumunukunukuāpuaʻa | 🐠 | oceans, oceania | United States | britannica
+- The reef triggerfish called humuhumunukunukuāpuaʻa is the state fish of Hawaii.
+- Triggerfish can lock their top spine upright to wedge themselves into rock cracks.
+
+@ Napoleon Wrasse | 🐟 | oceans | Australia, Maldives, Philippines, Egypt | ausmus, wwf
+- The humphead wrasse can grow to about 2 meters long and live over 30 years.
+- Humphead wrasses are among the few animals that eat toxic crown-of-thorns starfish and boxfish.
+
+@ Cleaner Wrasse | 🐟 | oceans | Australia, Indonesia, Red Sea | ausmus, natgeo
+- Cleaner wrasses run "cleaning stations" where big fish line up to have parasites eaten off them.
+- Cleaner wrasses passed a mirror test in a 2019 study, apparently recognizing themselves.
+
+@ Giant Grouper | 🐟 | oceans | Australia, South Africa, Indonesia, United States | ausmus, britannica
+- Giant groupers can weigh over 400 kilograms and swallow small sharks whole.
+
+@ Garden Eel | 🐟 | oceans | Indonesia, Philippines, Maldives, Red Sea | britannica, mbay
+- Garden eels live in colonies, poking out of the sand like a field of grass.
+- Garden eels hide back into their burrows when they sense danger.
+
+@ Frogfish | 🐟 | oceans | Indonesia, Philippines, Australia | britannica
+- Frogfish "walk" along the seafloor using their fins like legs.
+- Frogfish can swallow prey as big as themselves in about 6 milliseconds.
+
+@ Pacific Viperfish | 🐟 | oceans | Worldwide oceans | mbari, britannica
+- Viperfish have fangs so long they don't fit inside their mouths.
+
+@ Gulper Eel | 🐟 | oceans | Worldwide oceans | mbari, smithnh
+- The gulper eel has an enormous mouth that unhinges like a pelican's pouch.
+
+@ Atlantic Wolffish | 🐟 | oceans, europe, north-america | Norway, Iceland, Canada | britannica
+- Atlantic wolffish make their own antifreeze proteins to survive icy waters.
+
+@ Antarctic Icefish | 🐟 | polar | Antarctica | antarctica, natgeo
+- Antarctic icefish have clear blood with no red blood cells.
+- Icefish make antifreeze proteins to keep their blood from freezing.
+- A huge icefish breeding colony with about 60 million nests was discovered under Antarctica's Weddell Sea in 2021.
+
+@ Weedy Seadragon | 🐉 | oceania, oceans | Australia | ausmus
+- Weedy seadragons are the marine emblem of the Australian state of Victoria.
+- Weedy seadragons sway like seaweed to hide in kelp forests.
+
+@ Pipefish | 🐟 | oceans | Worldwide oceans | britannica
+- Pipefish are long, skinny relatives of seahorses, and the males carry the eggs.
+
+@ Boxfish | 🐠 | oceans | Indonesia, Australia, Japan | britannica, ausmus
+- Boxfish have bony, box-shaped bodies that inspired a car design.
+
+@ Remora | 🐟 | oceans | Worldwide oceans | britannica, noaa
+- Remoras have a sucker on their heads that lets them hitchhike on sharks, whales, and turtles.
+
+@ Rainbow Trout | 🐟 | north-america | United States, Canada | usfws
+- Rainbow trout that migrate to the ocean are called steelhead.
+
+@ Northern Pike | 🐟 | north-america, europe, asia | Canada, United States, Sweden, Finland | britannica
+- Northern pike ambush prey with sudden bursts of speed from weedy hiding spots.
+
+@ Common Carp | 🐟 | asia, europe | China, Japan, Hungary | britannica
+- Koi are colorful carp bred in Japan, and some live for over 100 years.
+
+@ Blind Cave Fish | 🐟 | north-america | Mexico | britannica, natgeo
+- Mexican blind cavefish have lost their eyes after living in total darkness for generations.
+- Blind cavefish can sense their surroundings through water pressure changes.
+
+@ Lamprey | 🐟 | north-america, europe | United States, Canada, Portugal | usfws
+- Lampreys have no jaws, just a round sucker mouth full of teeth.
+
+@ Hagfish | 🐟 | oceans | Worldwide oceans | britannica, mbay
+- Hagfish can release huge amounts of slime in seconds to clog predators' gills.
+- Hagfish can tie themselves in knots to clean off slime or tear food.
+
+@ Sturgeon | 🐟 | europe, asia, north-america | Russia, Iran, United States, Canada | britannica, usfws
+- Sturgeons have been around since the time of the dinosaurs.
+- Beluga sturgeon can live over 100 years and weigh over 1,000 kilograms.
+
+@ Paddlefish | 🐟 | north-america, asia | United States | usfws
+- The American paddlefish uses its long snout to sense plankton's electric fields.
+
+@ Alligator Gar | 🐟 | north-america | United States, Mexico | usfws
+- Alligator gars can breathe air and live in water with very little oxygen.
+- Alligator gar eggs are poisonous to people and other animals.
+
+@ Gourami | 🐟 | asia | Thailand, Indonesia | britannica
+- Gouramis can breathe air from the surface, like their betta cousins.
+
+@ Guppy | 🐟 | south-america | Trinidad and Tobago, Venezuela, Brazil | britannica
+- Guppies give birth to live babies instead of laying eggs.
+
+@ Tilapia | 🐟 | africa | Egypt, Kenya, Uganda | britannica
+- Some tilapia mothers carry their eggs and babies in their mouths for protection.
+
+# category: sea-creatures
+@ Blue Dragon Sea Slug | 🐉 | oceans | Australia, South Africa, Worldwide oceans | ausmus, natgeo
+- The blue dragon sea slug floats upside down on the ocean surface.
+- Blue dragons eat Portuguese man o' war and store their stinging cells.
+
+@ Peacock Mantis Shrimp | 🦐 | oceans | Indonesia, Philippines, Australia | natgeo
+- The peacock mantis shrimp's club is so strong it can crack aquarium glass.
+
+@ Cleaner Shrimp | 🦐 | oceans | Indonesia, Caribbean, Red Sea | britannica
+- Cleaner shrimp climb into fishes' mouths to pick out parasites without being eaten.
+
+@ Fiddler Crab | 🦀 | north-america, asia, africa, south-america | United States, Brazil, Japan | britannica
+- Male fiddler crabs have one giant claw they wave to attract females.
+
+@ Yeti Crab | 🦀 | oceans | Worldwide oceans | britannica, natgeo
+- Yeti crabs grow bacteria on their hairy arms and wave them around to "farm" food.
+
+@ Decorator Crab | 🦀 | oceans | United States, Japan, Australia | mbay
+- Decorator crabs stick seaweed, sponges, and anemones to their shells as camouflage.
+
+@ Pom-pom Crab | 🦀 | oceans | Indonesia, United States | britannica
+- Pom-pom crabs carry tiny sea anemones in their claws like cheerleaders' pom-poms.
+
+@ Spiny Lobster | 🦞 | oceans | United States, Bahamas, Australia | noaa
+- Caribbean spiny lobsters migrate in single-file lines across the seafloor.
+
+@ Barnacle | 🦐 | oceans | Worldwide oceans | britannica, nhm
+- Barnacles are crustaceans that glue themselves headfirst to rocks and ships.
+
+@ Brittle Star | ⭐ | oceans | Worldwide oceans | mbay
+- Brittle stars move quickly by rowing with their long, flexible arms.
+
+@ Sand Dollar | ⭐ | oceans | United States, Canada, Mexico | mbay
+- Sand dollars are flat sea urchins covered in tiny moving spines.
+
+@ Christmas Tree Worm | 🌲 | oceans | Indonesia, Australia, Caribbean | noaa
+- Christmas tree worms have colorful spiral plumes that zip back into their tubes when startled.
+
+@ Sea Angel | 🐌 | oceans, polar | Worldwide oceans, Antarctica | britannica, mbari
+- Sea angels are tiny, see-through swimming snails without shells.
+
+@ Conch | 🐚 | oceans | Bahamas, Belize, United States | noaa
+- Queen conchs can make pink pearls.
+
+@ Cone Snail | 🐚 | oceans | Australia, Indonesia, Philippines | ausmus
+- Cone snails harpoon fish with venomous teeth.
+- Cone snail venom is being studied to create powerful painkillers.
+
+@ Scallop | 🐚 | oceans | Worldwide oceans | britannica
+- Scallops can have up to around 200 tiny eyes along the edge of their shells.
+- Scallops swim by clapping their shells together.
+
+@ Oyster | 🦪 | oceans | Worldwide oceans, United States, France | noaa
+- A single adult oyster can filter about 190 liters of water a day.
+- Oysters can change sex during their lives.
+
+@ Flamingo Tongue Snail | 🐚 | oceans | Caribbean, Bahamas, Belize | britannica
+- The flamingo tongue snail's bright spots are on its soft body, not its plain shell.
+
+@ Sea Spider | 🕷️ | oceans, polar | Antarctica, Worldwide oceans | britannica, natgeo
+- Sea spiders have so little body that their guts extend into their legs.
+- Sea spiders pump blood using their guts.
+
+@ By-the-wind Sailor | ⛵ | oceans | Worldwide oceans | noaa
+- By-the-wind sailors, or Velella, have a little sail that sends them drifting across the ocean.
+
+@ Salp | 🪼 | oceans | Worldwide oceans | noaa, woods
+- Salps are jelly-like animals more closely related to us than to jellyfish.
+
+# category: bugs
+@ Northern Giant Hornet | 🐝 | asia | Japan, Korea, China | britannica, natgeo
+- The northern giant hornet is the world's largest hornet, up to about 5 centimeters long.
+- Japanese honeybees defend against giant hornets by surrounding them in a ball and cooking them with body heat.
+
+@ Wasp | 🐝 | europe, north-america, asia | United Kingdom, United States | nhm
+- Paper wasps build their nests by chewing wood into a papery pulp.
+- Paper wasps can recognize each other's faces.
+
+@ Carpenter Bee | 🐝 | north-america, europe, asia | United States, Italy | nwf
+- Carpenter bees drill perfectly round tunnels in wood to make their nests.
+
+@ Mason Bee | 🐝 | north-america, europe | United States, United Kingdom | nwf, nhm
+- A single mason bee can pollinate as many flowers as about 100 honeybees.
+
+@ Caterpillar | 🐛 | europe, africa, asia, north-america, south-america, oceania | Worldwide | nhm
+- A caterpillar can grow thousands of times larger before turning into a butterfly.
+- Inside its chrysalis, a caterpillar breaks down into a kind of soup before rebuilding as a butterfly.
+
+@ Swallowtail Butterfly | 🦋 | north-america, europe, asia | United States, United Kingdom, Japan | nhm
+- Young swallowtail caterpillars look like bird droppings to avoid being eaten.
+
+@ Queen Alexandra's Birdwing | 🦋 | oceania | Papua New Guinea | nhm, britannica
+- Queen Alexandra's birdwing is the largest butterfly in the world, with a wingspan up to about 28 centimeters.
+
+@ Owl Butterfly | 🦋 | south-america, north-america | Brazil, Costa Rica, Mexico | britannica
+- Owl butterflies have huge eyespots on their wings that look like owl eyes.
+
+@ Peppered Moth | 🦋 | europe | United Kingdom | nhm
+- Peppered moths in England turned darker during the Industrial Revolution to blend in with sooty trees.
+
+@ Bogong Moth | 🦋 | oceania | Australia | ausmus, natgeo
+- Bogong moths migrate about 1,000 kilometers to cool caves in the Australian Alps, navigating partly by the stars.
+
+@ Jewel Beetle | 🪲 | asia, oceania, africa | Thailand, Australia | britannica
+- Some jewel beetles can detect forest fires from kilometers away and fly toward them to lay eggs.
+
+@ Titan Beetle | 🪲 | south-america | Brazil, Peru, Ecuador, Colombia, French Guiana | britannica, nhm
+- The titan beetle is one of the largest beetles, reaching about 16 to 17 centimeters.
+- Titan beetle jaws are strong enough to snap pencils.
+
+@ Diving Beetle | 🪲 | europe, north-america, asia | United Kingdom, United States | nhm
+- Diving beetles carry a bubble of air under their wings like a scuba tank.
+
+@ Glowworm | ✨ | oceania | New Zealand, Australia | britannica, ausmus
+- New Zealand's glowworms are fungus gnat larvae that light up caves like starry skies.
+- Glowworms hang sticky silk threads to catch insects drawn to their light.
+
+@ Ant | 🐜 | europe, africa, asia, north-america, south-america, oceania | Worldwide | natgeo, nhm
+- There are estimated to be about 20 quadrillion ants on Earth.
+- Ants leave scent trails to guide their nestmates to food.
+- Some ants farm aphids, protecting them in exchange for sweet honeydew.
+
+@ Honeypot Ant | 🐜 | oceania, north-america | Australia, United States, Mexico | ausmus
+- Honeypot ants store food in the swollen bellies of special worker ants that hang from the nest ceiling.
+
+@ Trap-jaw Ant | 🐜 | south-america, north-america, asia | Brazil, Costa Rica, United States | britannica
+- Trap-jaw ants snap their jaws shut at over 200 km/h, among the fastest movements in the animal world.
+- Trap-jaw ants can launch themselves into the air by snapping their jaws against the ground.
+
+@ Grasshopper | 🦗 | europe, africa, asia, north-america, south-america, oceania | Worldwide | nhm
+- Grasshoppers can leap about 20 times their body length.
+- Grasshoppers "sing" by rubbing their back legs against their wings.
+
+@ Katydid | 🦗 | north-america, south-america | United States, Costa Rica, Brazil | britannica
+- Some katydids look exactly like leaves, complete with fake bite marks and spots.
+
+@ Leaf Insect | 🦗 | asia, oceania | Malaysia, Indonesia, Australia | ausmus
+- Leaf insects sway like leaves in the breeze and even have patterns that look like brown spots.
+
+@ Assassin Bug | 🐞 | africa, asia, north-america | United States, Kenya | britannica
+- Some assassin bugs carry the bodies of their prey on their backs as camouflage.
+
+@ Treehopper | 🐞 | south-america, north-america | Ecuador, Costa Rica, United States | britannica, natgeo
+- Treehoppers have helmets shaped like thorns, ants, or even tiny sculptures.
+
+@ Antlion | 🐜 | africa, asia, europe, north-america | United States, South Africa | britannica
+- Antlion larvae dig cone-shaped pits in sand and wait at the bottom for ants to fall in.
+
+@ Mayfly | 🦋 | europe, north-america, asia | United States, Hungary | britannica
+- Some adult mayflies live for less than a day.
+- Mayfly swarms can be so big that they show up on weather radar.
+
+@ Tarantula | 🕷️ | north-america, south-america, africa, asia | United States, Mexico, Brazil | nwf, britannica
+- Female tarantulas can live over 30 years.
+- Tarantulas can regrow lost legs when they molt.
+
+@ Peacock Spider | 🕷️ | oceania | Australia | ausmus
+- Peacock spiders are only about 4 to 5 millimeters long.
+
+@ Trapdoor Spider | 🕷️ | oceania, north-america, asia | Australia, United States, Japan | ausmus
+- Trapdoor spiders hide in burrows with silk-hinged doors and pop out to grab passing insects.
+
+@ Spitting Spider | 🕷️ | europe, north-america, asia | United Kingdom, United States | nhm
+- Spitting spiders catch prey by spitting a zig-zag of sticky, venomous silk.
+
+@ Golden Silk Orb-weaver | 🕷️ | africa, asia, north-america, oceania | Madagascar, United States, Australia | ausmus
+- Golden silk orb-weavers spin webs that shine gold in the sunlight.
+- The Joro spider, a golden silk orb-weaver from Asia, can travel by "ballooning" on silk threads in the wind.
+
+@ Wolf Spider | 🕷️ | europe, north-america, asia, oceania | United States, United Kingdom, Australia | nwf
+- Wolf spider mothers carry their babies on their backs.
+- A wolf spider's eyes reflect light, so you can spot them at night with a flashlight.
+
+@ Camel Spider | 🕷️ | africa, asia | Egypt, Iraq, Saudi Arabia | britannica
+- Camel spiders aren't true spiders and have huge jaws that can be a third of their body length.
+
+@ Velvet Worm | 🪱 | south-america, oceania, africa, asia | Costa Rica, Australia, New Zealand, South Africa | nhm
+- Velvet worms catch prey by shooting jets of sticky slime.
+
+@ Centipede | 🐛 | europe, africa, asia, north-america, south-america, oceania | Worldwide | nhm, britannica
+- Centipedes always have an odd number of pairs of legs.
+- The Amazonian giant centipede can catch bats.
+
+@ Pill Bug | 🐛 | europe, north-america | United Kingdom, United States | nhm
+- Pill bugs are crustaceans, more closely related to shrimp than insects.
+- Pill bugs roll into a ball to protect themselves.
+
+@ Leech | 🪱 | europe, asia, north-america | United Kingdom, India, United States | britannica
+- Medicinal leeches are still used in hospitals to help restore blood flow after surgery.
+
+@+ Honeybee
+- Honeybees have five eyes: two big ones and three small ones on top of their heads.
+- Honey never really spoils if it's stored properly.
+
+@+ Monarch Butterfly
+- Monarchs use the sun as a compass to find their way to Mexico.

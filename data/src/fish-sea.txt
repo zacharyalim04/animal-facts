@@ -1,0 +1,396 @@
+# category: fish
+@ Great White Shark | 🦈 | oceans | United States, South Africa, Australia, Mexico | noaa, natgeo, oceana
+- Great white sharks can detect tiny amounts of blood in the water from far away.
+- Great whites have about 300 serrated teeth arranged in several rows.
+- Sharks constantly lose and replace teeth, going through thousands in a lifetime.
+- Great white sharks can launch their whole bodies out of the water while hunting seals, a move called breaching.
+- Great white sharks can live 70 years or more.
+- Great whites are warm-bodied, keeping parts of their bodies warmer than the surrounding water.
+- Sharks have existed for over 400 million years, longer than trees.
+
+@ Whale Shark | 🦈 | oceans | Philippines, Mexico, Australia, Maldives, Belize | noaa, wwf, natgeo
+- The whale shark is the largest fish in the world, growing up to about 18 meters.
+- Whale sharks are filter feeders that eat plankton and small fish.
+- Each whale shark has a unique pattern of spots, like a fingerprint.
+- Despite their size, whale sharks are gentle and harmless to people.
+- A whale shark's mouth can be about 1.5 meters wide.
+
+@ Hammerhead Shark | 🦈 | oceans | Ecuador, Costa Rica, Bahamas, Australia | noaa, oceana
+- A hammerhead's wide head spreads out its electrical sensors like a metal detector.
+- Scalloped hammerheads gather in schools of hundreds around Ecuador's Galápagos and Costa Rica's Cocos Island.
+- Bonnethead sharks, a type of hammerhead, eat a lot of seagrass, making them partly plant-eaters. [natgeo]
+
+@ Greenland Shark | 🦈 | polar, oceans | Greenland, Iceland, Norway, Canada | natgeo, britannica
+- Greenland sharks may live 250 to 500 years, longer than any other known vertebrate.
+- Greenland sharks swim extremely slowly, around 1 km/h.
+- Greenland sharks don't reach adulthood until they're about 150 years old.
+
+@ Tiger Shark | 🦈 | oceans | United States, Australia, Bahamas, South Africa | noaa, oceana
+- Tiger sharks are nicknamed the "garbage cans of the sea" because they'll eat almost anything.
+- Young tiger sharks have dark stripes that fade as they grow up.
+
+@ Shortfin Mako Shark | 🦈 | oceans | Worldwide oceans | noaa, oceana
+- Shortfin makos are the fastest sharks, swimming at about 70 km/h in bursts.
+- Makos can leap several meters out of the water.
+
+@ Bull Shark | 🦈 | oceans, south-america, north-america | United States, Nicaragua, Brazil, Australia | britannica, oceana
+- Bull sharks can live in both salt water and fresh water.
+- Bull sharks have been found far up rivers, including the Mississippi and Amazon.
+
+@ Zebra Shark | 🦈 | oceans, oceania, asia | Australia, Thailand, Indonesia, Maldives | ausmus
+- Young zebra sharks have stripes, but adults are covered in spots.
+
+@ Cookiecutter Shark | 🦈 | oceans | Worldwide oceans | britannica, noaa
+- Cookiecutter sharks bite round chunks out of whales, dolphins, and even submarines.
+
+@ Megamouth Shark | 🦈 | oceans | Japan, Philippines, Indonesia, United States | britannica, floridamus
+- Megamouth sharks were unknown to science until 1976, and only a few hundred have ever been seen.
+
+@ Manta Ray | 🐟 | oceans | Indonesia, Maldives, Mexico, Australia, Mozambique | noaa, natgeo
+- Giant manta rays can have a wingspan of about 7 meters.
+- Manta rays have the largest brains of any fish.
+- Manta rays visit "cleaning stations" where small fish pick parasites off them.
+- Manta rays may recognize themselves in a mirror, according to one study.
+- Manta rays do somersaults while feeding on plankton.
+
+@ Stingray | 🐟 | oceans | United States, Cayman Islands, Australia, Mexico | britannica, mbay
+- Stingrays have a barbed spine on their tails used only for defense.
+- At Stingray City in the Cayman Islands, visitors can swim with wild southern stingrays.
+
+@ Sawfish | 🐟 | oceans, oceania | Australia, United States, Brazil | noaa, ausmus
+- A sawfish's long "saw" is lined with teeth-like structures and can sense the electric fields of prey.
+- Sawfish are rays, not sharks, despite their shark-like look.
+
+@ Clownfish | 🐠 | oceans, oceania, asia | Australia, Indonesia, Philippines, Papua New Guinea | ausmus, natgeo
+- Clownfish live safely among stinging sea anemones thanks to a slimy mucus coating.
+- All clownfish are born male, and the dominant one can become female.
+- Clownfish help their anemones by cleaning them and scaring away fish that eat anemones.
+- Clownfish have been found to "count" white stripes on other fish to identify rivals. [smag]
+
+@ Ocean Sunfish | 🐟 | oceans | Worldwide oceans, Indonesia, United States, Portugal | mbay, natgeo
+- The ocean sunfish is the heaviest bony fish, weighing up to about 2,300 kilograms.
+- Ocean sunfish can lay around 300 million eggs at once, more than any other vertebrate.
+- Sunfish bask at the surface, possibly to warm up after deep dives.
+- Seabirds sometimes pick parasites off ocean sunfish lying at the surface.
+
+@ Seahorse | 🐟 | oceans | Australia, Indonesia, Philippines, United Kingdom, United States | natgeo, mbay, nhm
+- Male seahorses carry the babies and give birth.
+- Seahorses can move their eyes independently.
+- Seahorses swim upright and are among the slowest fish.
+- Seahorses don't have stomachs, so they eat almost constantly.
+- Some seahorses mate for life and greet each other every morning with a dance.
+
+@ Leafy Seadragon | 🐉 | oceania, oceans | Australia | ausmus, mbay
+- Leafy seadragons are covered in leaf-like flaps that make them look like floating seaweed.
+- Leafy seadragons live only in the waters off southern Australia.
+- Like seahorses, male seadragons carry the eggs.
+
+@ Atlantic Salmon | 🐟 | europe, north-america | Norway, Scotland, Canada, Ireland, Iceland | noaa, britannica
+- Salmon return from the ocean to the same river where they hatched to lay eggs, finding it partly by smell.
+- Salmon can leap up waterfalls about 3 meters high.
+
+@ Sockeye Salmon | 🐟 | north-america, asia | United States, Canada, Russia | noaa, nps
+- Sockeye salmon turn bright red with green heads when they return to spawn.
+- Alaska's Bristol Bay has the world's largest sockeye salmon run, with tens of millions of fish.
+- Dead salmon fertilize streamside forests with ocean nutrients.
+
+@ Swordfish | 🐟 | oceans | Worldwide oceans | noaa, britannica
+- Swordfish have special organs that heat their eyes and brains to see better in cold, deep water.
+- Swordfish use their bills to slash at prey, not to stab it.
+
+@ Sailfish | 🐟 | oceans | Mexico, Costa Rica, United States, Guatemala | britannica, natgeo
+- Sailfish are often called the fastest fish in the ocean.
+- Sailfish can change color quickly, flashing stripes while hunting.
+
+@ Atlantic Bluefin Tuna | 🐟 | oceans | Worldwide oceans, Canada, Spain, Japan | noaa, wwf
+- Bluefin tuna can weigh over 600 kilograms.
+- Bluefin tuna keep their bodies warmer than the water around them.
+- Bluefin tuna can cross the Atlantic Ocean in less than two months.
+
+@ Pufferfish | 🐡 | oceans, asia | Japan, Indonesia, Philippines, Australia | natgeo, britannica
+- Pufferfish inflate by quickly gulping water, becoming a spiky ball.
+- Many pufferfish contain tetrodotoxin, a toxin far more powerful than cyanide.
+- In Japan, pufferfish called fugu is a delicacy prepared only by specially licensed chefs.
+- Male white-spotted pufferfish draw circular "sand art" patterns on the seafloor to attract mates.
+
+@ Anglerfish | 🐟 | oceans | Worldwide oceans | mbari, natgeo
+- Deep-sea anglerfish lure prey with a glowing "fishing rod" on their heads.
+- The glow on an anglerfish's lure comes from bacteria living inside it.
+- In some anglerfish species, tiny males fuse permanently to the much larger females.
+
+@ Barreleye Fish | 🐟 | oceans | United States, Japan | mbari
+- The barreleye fish has a transparent head, and its green eyes can look up through it.
+- Barreleye fish were first filmed alive by MBARI in 2004, revealing their see-through heads.
+
+@ Blobfish | 🐟 | oceans, oceania | Australia, New Zealand | ausmus, nhm
+- Blobfish look like normal fish in the deep sea; they only look "blobby" after being brought to the surface.
+- Blobfish have jelly-like bodies that help them float above the seafloor without using much energy.
+
+@ Flying Fish | 🐟 | oceans | Barbados, Japan, Philippines, Taiwan | britannica, noaa
+- Flying fish can glide over 200 meters above the water.
+- Flying fish beat their tails on the water to extend their glides.
+- The flying fish is a national symbol of Barbados.
+
+@ Electric Eel | 🐟 | south-america | Brazil, Venezuela, Peru, Colombia, Guyana | si, natgeo
+- Electric eels can produce shocks of up to about 860 volts.
+- Electric eels aren't true eels; they're a kind of knifefish.
+- Electric eels breathe air and must come to the surface regularly.
+- Some electric eels hunt in groups, which scientists once thought they never did.
+
+@ Red-bellied Piranha | 🐟 | south-america | Brazil, Peru, Colombia, Venezuela, Bolivia | britannica, natgeo
+- Piranhas often travel in groups for protection from predators, not to attack.
+- Piranhas make barking sounds when threatened.
+- Many piranha species eat mostly plants, seeds, and insects.
+
+@ Arapaima | 🐟 | south-america | Brazil, Peru, Guyana | natgeo, britannica
+- Arapaima are among the largest freshwater fish in the world, reaching about 3 meters.
+- Arapaima breathe air and must surface every 10 to 20 minutes.
+- Arapaima scales are so tough that piranha teeth can't pierce them.
+
+@ Mekong Giant Catfish | 🐟 | asia | Thailand, Cambodia, Laos, Vietnam | natgeo, wwf
+- The Mekong giant catfish is one of the largest freshwater fish, weighing up to about 300 kilograms.
+- Mekong giant catfish have no teeth and eat algae and plants.
+
+@ Giant Freshwater Stingray | 🐟 | asia | Cambodia, Thailand, Laos | natgeo
+- A giant freshwater stingray caught in Cambodia's Mekong River in 2022 weighed about 300 kilograms, the largest freshwater fish on record.
+
+@ Lungfish | 🐟 | africa, south-america, oceania | Uganda, Kenya, Brazil, Australia | britannica, ausmus
+- African lungfish can survive dry seasons by burrowing into mud and wrapping themselves in a mucus cocoon.
+- An Australian lungfish named Granddad lived at Chicago's Shedd Aquarium for over 80 years.
+
+@ Coelacanth | 🐟 | africa, asia, oceans | Comoros, South Africa, Indonesia | natgeo, nhm
+- Coelacanths were thought to be extinct for 66 million years until one was found off South Africa in 1938.
+- Coelacanths can live about 100 years.
+- Coelacanths have fleshy, limb-like fins that move in an alternating pattern like walking.
+
+@ Archerfish | 🐟 | asia, oceania | Thailand, Indonesia, Australia, India | britannica, ausmus
+- Archerfish shoot jets of water to knock insects off leaves above the water.
+- Archerfish can recognize human faces in experiments.
+
+@ Mudskipper | 🐟 | asia, africa, oceania | Malaysia, Singapore, Australia, Nigeria | britannica, bbc
+- Mudskippers are fish that spend most of their time out of water.
+- Mudskippers breathe through their skin and the lining of their mouths when on land.
+- Mudskippers skip and jump across mudflats using their fins.
+
+@ Parrotfish | 🐠 | oceans | Maldives, Australia, Belize, Bahamas | noaa, smithnh
+- Parrotfish crunch coral and poop out fine white sand; much of the sand on tropical beaches comes from them.
+- Some parrotfish wrap themselves in a mucus "sleeping bag" at night.
+- Parrotfish can change sex and color during their lives.
+
+@ Mandarinfish | 🐠 | oceans, asia | Philippines, Indonesia, Australia | britannica
+- Mandarinfish are one of only two vertebrates known to make their own blue pigment.
+- Mandarinfish are covered in smelly mucus instead of scales.
+
+@ Lionfish | 🐠 | oceans | Philippines, Indonesia, United States, Bahamas | noaa, oceana
+- Lionfish have venomous spines that deliver a painful sting.
+- Lionfish are native to the Indo-Pacific but have invaded the Atlantic and Caribbean.
+
+@ Stonefish | 🐟 | oceans, oceania | Australia, Indonesia, Philippines | ausmus
+- The stonefish is one of the most venomous fish in the world.
+- Stonefish look exactly like rocks or coral, hiding in plain sight.
+
+@ Moray Eel | 🐍 | oceans | Worldwide oceans, Indonesia, Maldives | britannica, mbay
+- Moray eels have a second set of jaws in their throats that pull prey inside.
+- Moray eels sometimes hunt alongside groupers, which signal where prey is hiding.
+
+@ Goldfish | 🐟 | asia | China | britannica, smag
+- Goldfish were first bred from wild carp in China over a thousand years ago.
+- Goldfish can remember things for months, not just a few seconds.
+
+@ Siamese Fighting Fish | 🐟 | asia | Thailand, Cambodia, Laos, Vietnam | britannica
+- Betta fish breathe air from the surface using a special organ called the labyrinth.
+- Male betta fish build nests out of bubbles for their eggs.
+
+@ Atlantic Cod | 🐟 | europe, north-america | Norway, Iceland, Canada, United Kingdom | noaa, britannica
+- A single female cod can lay millions of eggs in a season.
+- Overfishing caused the collapse of Canada's Newfoundland cod fishery in 1992.
+
+@ Oarfish | 🐟 | oceans | Worldwide oceans, Japan, Mexico, United States | britannica, natgeo
+- The giant oarfish is the world's longest bony fish, reaching about 8 meters or more.
+- Oarfish may be the source of some sea serpent legends.
+
+@ Wolf Eel | 🐟 | north-america | United States, Canada, Russia | mbay
+- Wolf eels aren't true eels; they're a fish called a wolffish.
+- Wolf eel pairs mate for life and share a den.
+
+@ Four-eyed Fish | 🐟 | south-america | Brazil, Venezuela, Colombia | britannica
+- The four-eyed fish has eyes split in two, letting it see above and below the water at the same time.
+
+@ Pygmy Goby | 🐟 | oceans, asia | Philippines, Indonesia | britannica
+- Pygmy gobies are among the shortest-lived vertebrates, living only about two months.
+
+# category: sea-creatures
+@ Giant Pacific Octopus | 🐙 | oceans, north-america | United States, Canada, Japan, Russia | mbay, natgeo, noaa
+- Octopuses have three hearts and blue blood.
+- Octopuses have about two-thirds of their neurons in their arms.
+- The giant Pacific octopus is the largest octopus species, with arms spanning up to about 6 meters.
+- An octopus can squeeze through any opening bigger than its beak.
+- Octopuses can change color and skin texture in a fraction of a second.
+- Octopus mothers guard their eggs without eating, and usually die after they hatch.
+- Octopuses can taste with their suckers.
+
+@ Mimic Octopus | 🐙 | oceans, asia | Indonesia, Malaysia, Philippines | natgeo, britannica
+- The mimic octopus can imitate venomous animals like lionfish and sea snakes.
+
+@ Blue-ringed Octopus | 🐙 | oceans, oceania | Australia, Japan, Indonesia, Philippines | ausmus
+- Blue-ringed octopuses are small enough to fit in your hand but carry a powerful venom.
+- Blue-ringed octopuses flash bright blue rings when threatened.
+
+@ Veined Octopus | 🐙 | oceans, asia, oceania | Indonesia, Australia, Philippines | natgeo, bbc
+- Veined octopuses carry coconut shells to use as portable shelters.
+
+@ Dumbo Octopus | 🐙 | oceans | Worldwide oceans | mbari, natgeo
+- Dumbo octopuses flap ear-like fins to swim, like the cartoon elephant.
+- Dumbo octopuses live deeper than any other known octopus, down to about 7,000 meters.
+
+@ Giant Squid | 🦑 | oceans | Japan, New Zealand, Spain, Worldwide oceans | si, natgeo
+- Giant squid have the largest eyes in the animal kingdom, about the size of a dinner plate.
+- The first images of a live giant squid in the wild were taken in 2004, and the first video in 2012.
+- Giant squid can grow about 12 to 13 meters long.
+
+@ Colossal Squid | 🦑 | polar, oceans | Antarctica, New Zealand | britannica, natgeo
+- The colossal squid is the heaviest invertebrate on Earth, weighing up to about 500 kilograms.
+- Colossal squid have rotating hooks on their arms.
+- The first-ever footage of a live colossal squid in its natural habitat was captured in 2025. [natgeo]
+
+@ Vampire Squid | 🦑 | oceans | Worldwide oceans | mbari, nhm
+- Vampire squid eat "marine snow," falling bits of dead plankton and waste.
+- Vampire squid can turn themselves inside out, wrapping their webbed arms over their bodies.
+
+@ Cuttlefish | 🦑 | oceans, europe, oceania | Australia, United Kingdom, Spain, Japan | natgeo, nhm
+- Cuttlefish have W-shaped pupils.
+- Cuttlefish can pass a version of the "marshmallow test," waiting for a better snack.
+- Cuttlefish can create moving, flashing patterns on their skin to hypnotize prey.
+- Giant Australian cuttlefish gather in huge numbers each winter in South Australia to breed.
+
+@ Chambered Nautilus | 🐚 | oceans, oceania, asia | Philippines, Australia, Fiji, Indonesia | mbay, britannica
+- The chambered nautilus has existed in a similar form for hundreds of millions of years.
+- A nautilus controls its depth by adjusting gas and liquid in the chambers of its shell.
+- Nautiluses can have around 90 tentacles, which have no suckers.
+
+@ Mantis Shrimp | 🦐 | oceans | Indonesia, Australia, Philippines | natgeo, bbc
+- A mantis shrimp's punch is as fast as a bullet from a small gun.
+- Mantis shrimp have up to 16 types of color receptors, compared with our three.
+- A mantis shrimp's strike creates bubbles that collapse with a flash of light and heat.
+
+@ Pistol Shrimp | 🦐 | oceans | Worldwide oceans | britannica, natgeo
+- Pistol shrimp snap their claws so fast they create a bubble that pops with a loud bang.
+- Pistol shrimp colonies are so noisy they can interfere with submarine sonar.
+
+@ Coconut Crab | 🦀 | oceania, asia, africa | Christmas Island, Seychelles, Vanuatu, Indonesia | ausmus, britannica
+- The coconut crab is the largest land invertebrate, with legs spanning about a meter.
+- Coconut crabs can crack open coconuts with their powerful claws.
+
+@ Christmas Island Red Crab | 🦀 | oceania | Christmas Island | ausmus, natgeo
+- Every year, tens of millions of red crabs migrate from the forest to the sea on Christmas Island.
+- Christmas Island builds bridges and tunnels to help red crabs cross roads during migration.
+
+@ Japanese Spider Crab | 🦀 | oceans, asia | Japan | britannica
+- The Japanese spider crab has the longest legs of any arthropod, spanning about 3.7 meters.
+
+@ Atlantic Horseshoe Crab | 🦀 | north-america, oceans | United States, Mexico | usfws, noaa
+- Horseshoe crabs are more closely related to spiders than to crabs.
+- Horseshoe crabs have blue blood used to test medicines for bacterial contamination.
+- Horseshoe crabs have been around for over 400 million years.
+- Horseshoe crabs have 10 eyes.
+
+@ Hermit Crab | 🦀 | oceans | Worldwide oceans | mbay, nhm
+- Hermit crabs live in empty shells and move to bigger ones as they grow.
+- Hermit crabs sometimes line up by size to swap shells in a chain.
+
+@ American Lobster | 🦞 | north-america, oceans | United States, Canada | noaa, britannica
+- Lobsters taste with their legs.
+- Lobsters can live over 100 years.
+- Some rare lobsters are bright blue, about 1 in 2 million.
+
+@ Antarctic Krill | 🦐 | polar | Antarctica | antarctica, noaa
+- Antarctic krill may have the largest total weight of any wild animal species on Earth.
+- Krill swarms can be so dense they turn the ocean red or pink.
+- Krill are a main food for whales, penguins, and seals in Antarctica.
+
+@ Box Jellyfish | 🪼 | oceans, oceania | Australia, Philippines, Thailand | ausmus, noaaocean
+- Box jellyfish have 24 eyes.
+- Box jellyfish are among the most venomous animals in the world.
+- Unlike many jellyfish, box jellyfish can actively swim at several km/h.
+
+@ Lion's Mane Jellyfish | 🪼 | oceans, polar | United States, Canada, United Kingdom, Norway | noaa, britannica
+- The lion's mane jellyfish is the largest known jellyfish; its tentacles can exceed 30 meters.
+
+@ Immortal Jellyfish | 🪼 | oceans | Worldwide oceans, Italy, Japan | natgeo, amnh
+- The immortal jellyfish can turn back into a young polyp when stressed, restarting its life cycle.
+
+@ Moon Jellyfish | 🪼 | oceans | Worldwide oceans | mbay, britannica
+- Jellyfish have no brain, heart, or bones.
+- Jellyfish have existed for at least 500 million years.
+- A group of jellyfish is called a smack or a bloom.
+
+@ Portuguese Man o' War | 🪼 | oceans | Worldwide oceans | noaa, natgeo
+- The Portuguese man o' war isn't a jellyfish; it's a colony of tiny animals working together.
+- A man o' war's gas-filled float works like a sail, pushing it across the ocean.
+
+@ Comb Jelly | 🪼 | oceans | Worldwide oceans | mbay, smithnh
+- Comb jellies swim using rows of tiny beating hairs that scatter light into rainbows.
+
+@ Coral | 🪸 | oceans, oceania | Australia, Indonesia, Belize, Maldives | noaaocean, smithnh
+- Corals are animals, made of tiny creatures called polyps.
+- The Great Barrier Reef is the largest structure built by living things and can be seen from space.
+- Many corals get their colors from tiny algae living inside them.
+- Coral reefs cover less than 1 percent of the ocean floor but support about 25 percent of marine species.
+- Many corals spawn all at once on certain nights after a full moon.
+
+@ Sea Anemone | 🌺 | oceans | Worldwide oceans | mbay, nhm
+- Sea anemones are related to jellyfish and corals.
+- Some sea anemones can live for hundreds of years.
+
+@ Sea Star | ⭐ | oceans | Worldwide oceans, United States | mbay, noaaocean
+- Sea stars can regrow lost arms, and some can regrow a whole body from one arm.
+- Sea stars eat by pushing their stomachs out of their bodies onto their food.
+- Sea stars have an eye at the tip of each arm.
+- Sea stars move using hundreds of tiny tube feet powered by water.
+
+@ Crown-of-thorns Starfish | ⭐ | oceans, oceania | Australia, Indonesia, Philippines | ausmus
+- Crown-of-thorns starfish eat coral and can damage large parts of reefs during outbreaks.
+- Crown-of-thorns starfish can have up to 21 arms.
+
+@ Sea Urchin | 🦔 | oceans | Worldwide oceans | mbay, britannica
+- Sea urchins have a mouth called Aristotle's lantern with five teeth.
+- Some sea urchins carry shells and pebbles on their spines as a kind of hat.
+
+@ Sea Cucumber | 🥒 | oceans | Worldwide oceans | britannica, noaaocean
+- Some sea cucumbers shoot out sticky threads or even their organs to escape predators, then regrow them.
+- Sea cucumbers breathe through their back ends.
+
+@ Sea Pig | 🐷 | oceans | Worldwide oceans | mbari, natgeo
+- Sea pigs are deep-sea sea cucumbers that walk on tube feet across the seafloor.
+
+@ Giant Clam | 🐚 | oceans, oceania, asia | Australia, Philippines, Indonesia, Palau | britannica, ausmus
+- Giant clams can weigh over 200 kilograms and live over 100 years.
+- Giant clams farm algae inside their colorful lips for food.
+
+@ Nudibranch | 🐌 | oceans | Worldwide oceans, Indonesia, Philippines, United States | mbay, nhm
+- Nudibranchs are sea slugs famous for their dazzling colors.
+- Some nudibranchs eat stinging cells from jellyfish and use them for their own defense.
+
+@ Sea Butterfly | 🐌 | oceans, polar | Worldwide oceans, Antarctica | noaa, woods
+- Sea butterflies are tiny swimming snails that "fly" through the water with wing-like feet.
+
+@ Leaf Sheep | 🐌 | oceans, asia | Indonesia, Japan, Philippines | natgeo
+- The leaf sheep sea slug can steal chloroplasts from algae and use them for photosynthesis.
+
+@ Sponge | 🧽 | oceans | Worldwide oceans | smithnh, noaaocean
+- Sponges are some of the simplest animals and have no organs.
+- A glass sponge in the deep sea may be over 10,000 years old.
+
+@ Giant Tube Worm | 🪱 | oceans | Worldwide oceans | woods, smithnh
+- Giant tube worms live by deep-sea hydrothermal vents and have no mouth or stomach.
+- Bacteria inside giant tube worms turn chemicals from the vents into food.
+- Giant tube worms can grow over 2 meters long.
+
+@ Bobbit Worm | 🪱 | oceans | Indonesia, Australia, Philippines | britannica
+- Bobbit worms bury themselves in the seafloor and ambush fish with snapping jaws.
+
+@ Pyrosome | 🪼 | oceans | Worldwide oceans | mbari, natgeo
+- Pyrosomes are glowing colonies of tiny animals that can form tubes as long as a person.
+
+@ Siphonophore | 🪼 | oceans | Australia, Worldwide oceans | mbari, natgeo
+- A giant siphonophore seen off Western Australia in 2020 was estimated at about 45 meters, possibly the longest animal ever seen.

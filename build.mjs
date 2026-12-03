@@ -1,0 +1,163 @@
+// Builds data/facts.json (used by the app) and facts.txt (used by the iPhone
+// Shortcuts notifications) from the plain-text fact files in data/src/.
+//
+// Source file format (one file per category, e.g. data/src/mammals.txt):
+//
+//   # category: mammals
+//   @ Giant Panda | 🐼 | asia | China | sdzoo, natgeo
+//   - A fact about pandas.
+//   - Another fact. [si]          <- optional per-fact source override
+//
+// Header fields: name | emoji | region keys | countries | source keys
+//   @+ Giant Panda                 <- adds more facts to an animal defined earlier
+import { readFileSync, writeFileSync, readdirSync } from "node:fs";
+import { createHash } from "node:crypto";
+
+const SOURCES = {
+  natgeo: ["National Geographic", "nationalgeographic.com"],
+  ngkids: ["National Geographic Kids", "kids.nationalgeographic.com"],
+  si: ["Smithsonian's National Zoo & Conservation Biology Institute", "nationalzoo.si.edu"],
+  smag: ["Smithsonian Magazine", "smithsonianmag.com"],
+  sdzoo: ["San Diego Zoo Wildlife Alliance", "animals.sandiegozoo.org"],
+  mbay: ["Monterey Bay Aquarium", "montereybayaquarium.org"],
+  noaa: ["NOAA Fisheries", "fisheries.noaa.gov"],
+  noaaocean: ["NOAA Ocean Service", "oceanservice.noaa.gov"],
+  ap: ["Animal Planet", "animalplanet.com"],
+  wwf: ["World Wildlife Fund", "worldwildlife.org"],
+  bbc: ["BBC Earth & BBC Wildlife", "discoverwildlife.com"],
+  ausmus: ["Australian Museum", "australian.museum"],
+  nhm: ["Natural History Museum, London", "nhm.ac.uk"],
+  amnh: ["American Museum of Natural History", "amnh.org"],
+  cornell: ["Cornell Lab of Ornithology", "allaboutbirds.org"],
+  audubon: ["National Audubon Society", "audubon.org"],
+  usfws: ["U.S. Fish & Wildlife Service", "fws.gov"],
+  nps: ["National Park Service", "nps.gov"],
+  awf: ["African Wildlife Foundation", "awf.org"],
+  britannica: ["Encyclopaedia Britannica", "britannica.com"],
+  oceana: ["Oceana", "oceana.org"],
+  woods: ["Woods Hole Oceanographic Institution", "whoi.edu"],
+  mbari: ["Monterey Bay Aquarium Research Institute", "mbari.org"],
+  floridamus: ["Florida Museum of Natural History", "floridamuseum.ufl.edu"],
+  smithnh: ["Smithsonian National Museum of Natural History", "naturalhistory.si.edu"],
+  rspb: ["RSPB", "rspb.org.uk"],
+  zsl: ["Zoological Society of London", "zsl.org"],
+  antarctica: ["British Antarctic Survey", "bas.ac.uk"],
+  polar: ["Polar Bears International", "polarbearsinternational.org"],
+  nwf: ["National Wildlife Federation", "nwf.org"],
+};
+
+const CATEGORIES = {
+  mammals: ["Mammals", "🦁", "#ffd6a5"],
+  "marine-mammals": ["Marine Mammals", "🐋", "#a0c4ff"],
+  birds: ["Birds", "🦜", "#caffbf"],
+  reptiles: ["Reptiles", "🦎", "#d0f4de"],
+  amphibians: ["Amphibians", "🐸", "#b9fbc0"],
+  fish: ["Fish & Sharks", "🐠", "#9bf6ff"],
+  "sea-creatures": ["Sea Creatures", "🐙", "#bdb2ff"],
+  bugs: ["Insects & Spiders", "🐞", "#ffc6ff"],
+};
+
+const REGIONS = {
+  africa: ["Africa", "🌍"],
+  asia: ["Asia", "🌏"],
+  europe: ["Europe", "🏰"],
+  "north-america": ["North America", "🌎"],
+  "south-america": ["Central & South America", "🌴"],
+  oceania: ["Australia & Oceania", "🦘"],
+  polar: ["Arctic & Antarctic", "🧊"],
+  oceans: ["Oceans of the World", "🌊"],
+};
+
+const slug = (s) => s.toLowerCase().normalize("NFKD").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+const errors = [];
+const animals = [];
+const facts = [];
+const seenText = new Set();
+const seenAnimal = new Set();
+
+for (const file of readdirSync("data/src").filter((f) => f.endsWith(".txt")).sort()) {
+  const lines = readFileSync(`data/src/${file}`, "utf8").split("\n");
+  let cat = null;
+  let cur = null;
+  lines.forEach((raw, i) => {
+    const line = raw.trim();
+    const where = `${file}:${i + 1}`;
+    if (!line) return;
+    if (line.startsWith("# category:")) {
+      cat = line.split(":")[1].trim();
+      if (!CATEGORIES[cat]) errors.push(`${where} unknown category ${cat}`);
+      return;
+    }
+    if (line.startsWith("#")) return;
+    if (line.startsWith("@+")) {
+      // "@+ Name" adds more facts to an animal defined earlier.
+      const id = slug(line.slice(2).trim());
+      cur = animals.find((a) => a.id === id);
+      if (!cur) errors.push(`${where} unknown animal to extend ${id}`);
+      return;
+    }
+    if (line.startsWith("@")) {
+      const parts = line.slice(1).split("|").map((p) => p.trim());
+      if (parts.length !== 5) { errors.push(`${where} bad header`); return; }
+      const [name, emoji, regs, countries, srcs] = parts;
+      let id = slug(name);
+      if (seenAnimal.has(id)) errors.push(`${where} duplicate animal ${name}`);
+      seenAnimal.add(id);
+      const regions = regs.split(",").map((s) => s.trim()).filter(Boolean);
+      regions.forEach((r) => REGIONS[r] || errors.push(`${where} unknown region ${r}`));
+      const src = srcs.split(",").map((s) => s.trim()).filter(Boolean);
+      src.forEach((s) => SOURCES[s] || errors.push(`${where} unknown source ${s}`));
+      cur = { id, name, emoji, cat, regions, countries: countries.split(",").map((s) => s.trim()).filter(Boolean), src };
+      animals.push(cur);
+      return;
+    }
+    if (line.startsWith("-")) {
+      if (!cur) { errors.push(`${where} fact before animal`); return; }
+      let text = line.slice(1).trim();
+      let src = null;
+      const m = text.match(/\s*\[([a-z]+)\]$/);
+      if (m) {
+        src = m[1];
+        text = text.slice(0, m.index).trim();
+        if (!SOURCES[src]) errors.push(`${where} unknown source ${src}`);
+      }
+      const key = text.toLowerCase();
+      if (seenText.has(key)) errors.push(`${where} duplicate fact`);
+      seenText.add(key);
+      const id = createHash("sha1").update(cur.id + "|" + text).digest("hex").slice(0, 10);
+      facts.push({ id, a: animals.indexOf(cur), t: text, s: src });
+      return;
+    }
+    errors.push(`${where} unrecognised line: ${line.slice(0, 40)}`);
+  });
+}
+
+for (const [i, a] of animals.entries()) {
+  if (!facts.some((f) => f.a === i)) errors.push(`no facts for ${a.name}`);
+}
+if (errors.length) {
+  console.error(errors.join("\n"));
+  process.exit(1);
+}
+
+const out = {
+  version: createHash("sha1").update(JSON.stringify([animals, facts])).digest("hex").slice(0, 8),
+  sources: Object.fromEntries(Object.entries(SOURCES).map(([k, [name, domain]]) => [k, { name, domain }])),
+  categories: Object.entries(CATEGORIES).map(([id, [name, emoji, color]]) => ({ id, name, emoji, color })),
+  regions: Object.entries(REGIONS).map(([id, [name, emoji]]) => ({ id, name, emoji })),
+  animals,
+  facts: facts.map((f) => (f.s ? [f.id, f.a, f.t, f.s] : [f.id, f.a, f.t])),
+};
+writeFileSync("data/facts.json", JSON.stringify(out));
+writeFileSync(
+  "facts.txt",
+  facts.map((f) => `${animals[f.a].emoji} ${animals[f.a].name}: ${f.t}`).join("\n") + "\n",
+);
+// Bump the service worker cache name so phones pick up new facts.
+const sw = readFileSync("sw.js", "utf8").replace(/const VERSION = ".*?";/, `const VERSION = "${out.version}";`);
+writeFileSync("sw.js", sw);
+
+const byCat = {};
+animals.forEach((a, i) => { byCat[a.cat] = (byCat[a.cat] || 0) + facts.filter((f) => f.a === i).length; });
+console.log(`${animals.length} animals, ${facts.length} facts, version ${out.version}`);
+console.log(byCat);

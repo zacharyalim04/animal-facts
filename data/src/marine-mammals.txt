@@ -1,0 +1,179 @@
+# category: marine-mammals
+@ Blue Whale | 🐋 | oceans, polar | Worldwide oceans, Antarctica, Sri Lanka, United States, Chile | noaa, natgeo, wwf
+- The blue whale is the largest animal known to have ever lived, bigger than any dinosaur.
+- Blue whales can grow to about 30 meters (98 feet) long.
+- A blue whale's heart weighs about 180 kilograms (400 pounds). [noaa]
+- Blue whales eat mainly krill, and an adult can eat up to about 3.6 tonnes in a day.
+- Blue whale calls are among the loudest sounds made by any animal.
+- A baby blue whale can gain about 90 kilograms a day while nursing.
+- Blue whales filter food through baleen plates made of keratin, like fingernails.
+- A blue whale's tongue alone can weigh as much as an elephant.
+
+@ Humpback Whale | 🐋 | oceans, polar | Worldwide oceans, United States, Australia, Mexico, Dominican Republic, Antarctica | noaa, natgeo, wwf
+- Male humpback whales sing complex songs that can last for hours.
+- Humpback whale songs can spread across whole ocean basins as whales learn new tunes from each other.
+- Humpbacks blow rings of bubbles to trap fish, a technique called bubble-net feeding.
+- Humpback whales have the longest pectoral fins of any whale, up to about 5 meters.
+- Each humpback has a unique black-and-white pattern on the underside of its tail.
+- Some humpbacks migrate about 8,000 kilometers between feeding and breeding grounds.
+- Humpbacks often leap out of the water in a behavior called breaching.
+
+@ Orca | 🐬 | oceans, polar | Worldwide oceans, United States, Canada, Norway, New Zealand, Antarctica | noaa, natgeo, wwf
+- Orcas, or killer whales, are actually the largest members of the dolphin family.
+- Different orca groups have their own dialects and hunting traditions.
+- Some orcas create waves to wash seals off floating ice.
+- Orcas live in family groups called pods, often led by older females.
+- Female orcas can live into their 80s or longer.
+- Orcas are found in every ocean on Earth.
+- An orca's tall dorsal fin can be up to about 1.8 meters tall in males.
+
+@ Sperm Whale | 🐋 | oceans | Worldwide oceans, Dominica, Portugal, Japan | noaa, natgeo, woods
+- Sperm whales have the largest brains of any animal on Earth.
+- Sperm whales can dive over 1,000 meters deep and hold their breath for over an hour.
+- Sperm whales hunt giant squid in the deep sea.
+- Sperm whales communicate with patterns of clicks called codas.
+- Sperm whales sleep vertically, floating upright near the surface for short naps.
+- Moby-Dick, the famous novel, is about a white sperm whale.
+
+@ Bottlenose Dolphin | 🐬 | oceans | Worldwide oceans, United States, Australia, United Kingdom | noaa, natgeo, si
+- Bottlenose dolphins have signature whistles that work like names.
+- Dolphins sleep with one half of their brain at a time, so they can keep breathing.
+- Some bottlenose dolphins in Australia wear sea sponges on their beaks to protect them while foraging.
+- Dolphins use echolocation to find food and navigate.
+- Dolphins can remember the signature whistles of other dolphins for over 20 years.
+
+@ Narwhal | 🦄 | polar, oceans | Greenland, Canada, Norway, Russia | noaa, natgeo, wwf
+- A narwhal's "horn" is actually a long tooth that grows through its upper lip.
+- A narwhal's tusk can grow up to about 3 meters long.
+- A narwhal's tusk has millions of nerve endings and may sense changes in the water.
+- Narwhals are often called the "unicorns of the sea."
+- Narwhals can dive over 1,500 meters deep.
+- Narwhals don't have dorsal fins, which may help them swim under sea ice.
+
+@ Beluga Whale | 🐋 | polar, oceans | Canada, Russia, United States, Greenland, Norway | noaa, natgeo, wwf
+- Belugas are nicknamed "canaries of the sea" because of their chirps, whistles, and clicks.
+- Unlike most whales, belugas can turn their heads because their neck vertebrae aren't fused.
+- A beluga's bulgy forehead, called a melon, can change shape when it makes sounds.
+- Beluga calves are born gray and slowly turn white as they grow up.
+- Each summer, thousands of belugas gather in Canada's Hudson Bay.
+
+@ Gray Whale | 🐋 | oceans | United States, Mexico, Canada, Russia | noaa, natgeo
+- Gray whales make one of the longest migrations of any mammal, up to about 20,000 kilometers round-trip.
+- Gray whales feed by scooping up mud from the seafloor and filtering out tiny animals.
+- Gray whales give birth in the warm lagoons of Baja California, Mexico.
+- Some gray whales in Mexico's lagoons approach boats and let people touch them.
+
+@ Bowhead Whale | 🐋 | polar, oceans | Canada, United States, Greenland, Russia | noaa, natgeo
+- Bowhead whales may live over 200 years, longer than any other mammal.
+- Bowhead whales can break through sea ice up to about 60 centimeters thick with their heads.
+- Bowheads have the longest baleen of any whale, up to about 4 meters.
+- Bowheads have the thickest blubber of any animal, up to about 50 centimeters.
+
+@ Fin Whale | 🐋 | oceans | Worldwide oceans, United States, Iceland, Italy | noaa, britannica
+- The fin whale is the second-largest animal on Earth.
+- Fin whales are sometimes called "greyhounds of the sea" because of their speed.
+- Fin whales have an asymmetrical face: the right jaw is white and the left is dark.
+
+@ Minke Whale | 🐋 | oceans, polar | Worldwide oceans, Norway, Iceland, Antarctica | noaa, britannica
+- Minke whales are the smallest of the great whales.
+- Dwarf minke whales visit Australia's Great Barrier Reef each winter and are curious about divers. [ausmus]
+
+@ Vaquita | 🐬 | oceans, north-america | Mexico | noaa, wwf, natgeo
+- The vaquita is the world's most endangered marine mammal; 2025 surveys found only about 7 to 10 left.
+- Vaquitas live only in the northern Gulf of California in Mexico.
+- Vaquitas are the smallest porpoises, about 1.5 meters long.
+- Vaquitas have dark rings around their eyes that look like mascara.
+
+@ Amazon River Dolphin | 🐬 | south-america | Brazil, Peru, Colombia, Bolivia, Ecuador, Venezuela | wwf, natgeo
+- Amazon river dolphins, or botos, can be bright pink.
+- Botos can bend their necks and swim through flooded forests, weaving between trees.
+- Botos are the largest river dolphins in the world.
+
+@ Spinner Dolphin | 🐬 | oceans | United States, Brazil, Maldives, Egypt | noaa, britannica
+- Spinner dolphins leap out of the water and spin up to about seven times in one jump.
+- Spinner dolphins rest in shallow bays during the day and hunt in deep water at night.
+
+@ Harbor Porpoise | 🐬 | oceans, europe, north-america | United States, United Kingdom, Denmark, Canada | noaa, nhm
+- Harbor porpoises are shy and rarely leap out of the water.
+- Harbor porpoises need to eat a lot; they eat almost constantly to stay warm.
+- When harbor porpoises breathe, they make a puffing sound like a sneeze.
+
+@ Sea Otter | 🦦 | north-america, oceans | United States, Canada, Russia, Japan | mbay, noaa, usfws
+- Sea otters have the densest fur of any animal, with up to about a million hairs per square inch.
+- Sea otters hold hands or wrap themselves in kelp while sleeping so they don't drift apart.
+- Sea otters use rocks as tools to crack open shellfish, often using their bellies as a table.
+- Sea otters have a pouch of loose skin under each arm to store food and their favorite rock.
+- Sea otters eat about a quarter of their body weight in food every day.
+- Sea otters protect kelp forests by eating sea urchins that would otherwise destroy them.
+- A group of sea otters floating together is called a raft.
+
+@ West Indian Manatee | 🐾 | north-america, south-america, oceans | United States, Mexico, Belize, Brazil, Cuba | usfws, noaa, natgeo
+- Manatees are sometimes called sea cows, and their closest relatives are elephants.
+- Manatees spend up to about eight hours a day eating plants.
+- Manatees replace their teeth throughout life, with new molars moving forward like a conveyor belt.
+- Manatees in Florida gather at warm springs and power plant outflows in winter.
+- Manatees can't survive in water colder than about 20°C for long periods.
+
+@ Dugong | 🐾 | oceans, oceania, asia, africa | Australia, Indonesia, Philippines, Mozambique, United Arab Emirates | ausmus, wwf
+- Dugongs eat seagrass and are the only strictly marine plant-eating mammals.
+- Dugongs have a whale-like fluked tail, while manatees have a paddle-shaped tail.
+- Dugongs can live around 70 years.
+- Sailors' stories of mermaids may have been inspired by dugongs and manatees.
+
+@ Walrus | 🦭 | polar | Russia, United States, Canada, Greenland, Norway | noaa, wwf, natgeo
+- Both male and female walruses have long tusks.
+- Walruses use their tusks to haul themselves out of the water onto ice.
+- Walruses find clams on the seafloor using their sensitive whiskers.
+- A walrus can suck a clam out of its shell with powerful suction.
+- Walruses can sleep while floating, using air sacs in their necks like built-in pool floats.
+- Walruses turn pinkish when they lie in the sun because blood vessels in their skin widen.
+
+@ California Sea Lion | 🦭 | north-america, oceans | United States, Mexico, Canada | mbay, noaa
+- California sea lions can rotate their back flippers forward to walk on land.
+- Sea lions have small external ear flaps, while true seals don't.
+- California sea lions can swim up to about 40 km/h.
+- A California sea lion named Ronan can keep a beat and bob her head to music. [smag]
+
+@ Steller Sea Lion | 🦭 | north-america, asia, oceans | United States, Canada, Russia, Japan | noaa, britannica
+- Steller sea lions are the largest sea lions; males can weigh about 1,000 kilograms.
+- Steller sea lions roar instead of barking like California sea lions.
+
+@ Harbor Seal | 🦭 | north-america, europe, oceans | United States, Canada, United Kingdom, Netherlands, Japan | noaa, mbay
+- Harbor seals can sleep underwater, rising to the surface to breathe without waking up.
+- Harbor seal pups can swim within hours of being born.
+- Harbor seals can dive to about 500 meters.
+
+@ Northern Elephant Seal | 🦭 | north-america, oceans | United States, Mexico | noaa, mbay, nps
+- Male elephant seals have a large inflatable nose called a proboscis.
+- Elephant seals can dive over 1,500 meters deep and stay down for over an hour.
+- Elephant seals spend most of the year at sea, sleeping in short naps while diving.
+- Northern elephant seals were once thought extinct but grew from a tiny group to over 200,000.
+
+@ Leopard Seal | 🦭 | polar | Antarctica | antarctica, britannica, natgeo
+- Leopard seals are top predators in Antarctica and hunt penguins and other seals.
+- Leopard seals also filter krill out of the water with their specially shaped teeth.
+- A leopard seal once tried to "feed" penguins to photographer Paul Nicklen. [natgeo]
+
+@ Weddell Seal | 🦭 | polar | Antarctica | antarctica, britannica
+- Weddell seals live farther south than any other mammal.
+- Weddell seals use their teeth to keep breathing holes open in the sea ice.
+- Weddell seals make eerie, space-like trills and chirps under the ice.
+
+@ Harp Seal | 🦭 | polar, north-america | Canada, Greenland, Norway, Russia | noaa, britannica
+- Harp seal pups are born with fluffy white fur that helps them absorb sunlight.
+- Harp seal pups gain about 2 kilograms a day from their mother's rich milk.
+
+@ Polar Bear | 🐻‍❄️ | polar, north-america | Canada, United States, Greenland, Norway, Russia | polar, wwf, natgeo
+- Polar bear fur isn't white; each hair is transparent and hollow and reflects light.
+- Polar bears have black skin under their fur, which helps absorb the sun's heat.
+- Polar bears are classified as marine mammals because they spend so much of their life on sea ice.
+- Polar bears can smell a seal from about a kilometer away.
+- Polar bears can swim for days, covering hundreds of kilometers.
+- Polar bears have small bumps called papillae on their foot pads that help grip the ice.
+- Polar bear cubs are born in snow dens in winter and weigh only about 600 grams.
+- Canada is home to about two-thirds of the world's polar bears.
+
+@ Hawaiian Monk Seal | 🦭 | oceans, oceania | United States | noaa, usfws
+- Hawaiian monk seals live only in the Hawaiian Islands.
+- Hawaiian monk seals are among the most endangered seals in the world.
+- Hawaiian monk seals sometimes get eels stuck in their noses while hunting.
