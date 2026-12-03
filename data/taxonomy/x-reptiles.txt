@@ -1,0 +1,113 @@
+# New reptiles and amphibians (batch x10): Name | Scientific name | rank | meaning | rename
+Black-necked Spitting Cobra | Naja nigricollis | | Naja from Sanskrit nāga "snake"; Latin niger "black" + collum "neck".
+Indian Cobra | Naja naja | | From Sanskrit nāga "snake".
+Egyptian Cobra | Naja haje | | Naja from Sanskrit nāga; haje from the Arabic name for the snake.
+Cape Cobra | Naja nivea | | Latin niveus "snowy", for pale forms.
+Green Mamba | Dendroaspis angusticeps | | Greek dendron "tree" + aspis "asp"; Latin angustus "narrow" + caput "head".
+Coastal Taipan | Oxyuranus scutellatus | | Greek oxys "sharp" + ouranos "roof", for a spine on the roof of its mouth; Latin scutellatus "with small shields".
+Eastern Brown Snake | Pseudonaja textilis | | "False cobra"; Latin textilis "woven", for its scale pattern.
+Tiger Snake | Notechis scutatus | | Greek nōtos "back" + echis "viper"; Latin scutatus "shielded".
+Common Death Adder | Acanthophis antarcticus | | Greek akantha "thorn" + ophis "snake"; antarcticus "southern".
+Many-banded Krait | Bungarus multicinctus | | Bungarus from the Telugu name for kraits; Latin multi "many" + cinctus "banded".
+Russell's Viper | Daboia russelii | | Daboia from a Hindi word for "lurker"; honors Scottish naturalist Patrick Russell.
+Saw-scaled Viper | Echis carinatus | | Greek echis "viper"; Latin carinatus "keeled", for its ridged scales.
+Puff Adder | Bitis arietans | | Bitis, possibly from a local name; Latin arietans "striking like a ram".
+Rhinoceros Viper | Bitis nasicornis | | Latin nasus "nose" + cornu "horn".
+Horned Desert Viper | Cerastes cerastes | | Greek kerastēs "horned".
+Common European Adder | Vipera berus | | Latin vipera, from vivus "alive" + parere "to give birth", because it bears live young; berus, an old name for a water snake.
+Eyelash Viper | Bothriechis schlegelii | | Greek bothrion "small pit" + echis "viper"; honors German zoologist Hermann Schlegel.
+Fer-de-lance | Bothrops asper | | Greek bothros "pit" + ōps "face"; Latin asper "rough".
+Bushmaster | Lachesis muta | | Lachesis, one of the three Fates in Greek myth; Latin mutus "silent", because it has no rattle.
+Timber Rattlesnake | Crotalus horridus | | Greek krotalon "rattle"; Latin horridus "bristly, dreadful".
+Mojave Rattlesnake | Crotalus scutulatus | | "Rattle"; Latin scutulatus "diamond-patterned".
+Massasauga | Sistrurus catenatus | | Latin sistrum "rattle" + Greek oura "tail"; Latin catenatus "chained".
+Copperhead | Agkistrodon contortrix | | Greek ankistron "fishhook" + odous "tooth"; Latin contortrix "twister".
+Cottonmouth | Agkistrodon piscivorus | | "Fishhook tooth"; Latin piscis "fish" + vorare "to devour".
+Temple Pit Viper | Tropidolaemus wagleri | | Greek tropis "keel" + laimos "throat"; honors German herpetologist Johann Wagler.
+Spider-tailed Horned Viper | Pseudocerastes urarachnoides | | "False horned viper"; Greek oura "tail" + arachnē "spider".
+Boa Constrictor | Boa constrictor | | Latin boa, a large water snake; constrictor "squeezer".
+Burmese Python | Python bivittatus | | Python, the serpent slain by Apollo in Greek myth; Latin bi "two" + vittatus "striped".
+Green Tree Python | Morelia viridis | | Morelia, possibly from an Aboriginal name; Latin viridis "green".
+Carpet Python | Morelia spilota | | Greek spilōtos "spotted".
+African Rock Python | Python sebae | | Honors Dutch collector Albertus Seba.
+Rosy Boa | Lichanura orcutti | | Greek lichanos "forefinger" + oura "tail"; honors naturalist Charles Orcutt.
+Corn Snake | Pantherophis guttatus | | Greek panthēr "panther" + ophis "snake"; Latin guttatus "spotted".
+Eastern Kingsnake | Lampropeltis getula | | Greek lampros "shiny" + peltē "shield"; getula from a place name.
+Milk Snake | Lampropeltis triangulum | | "Shiny shield"; Latin triangulum "triangle".
+Eastern Coral Snake | Micrurus fulvius | | Greek mikros "small" + oura "tail"; Latin fulvus "tawny".
+Boomslang | Dispholidus typus | | Greek dis "double" + pholis "scale"; Latin typus "type". Boomslang is Afrikaans for "tree snake".
+Twig Snake | Thelotornis capensis | | Greek thēlē "nipple" + tornos "lathe"; "of the Cape".
+Mangrove Snake | Boiga dendrophila | | Boiga from a local name; Greek dendron "tree" + philos "loving".
+Rough Green Snake | Opheodrys aestivus | | Greek ophis "snake" + drys "tree"; Latin aestivus "summery".
+Black Rat Snake | Pantherophis obsoletus | | "Panther snake"; Latin obsoletus "worn, faint", for its fading pattern.
+Bullsnake | Pituophis catenifer sayi | subspecies | Greek pitys "pine" + ophis "snake"; Latin catena "chain" + ferre "to bear"; honors Thomas Say.
+Tentacled Snake | Erpeton tentaculatum | | Greek herpeton "creeping thing"; Latin tentaculum "feeler".
+Arafura File Snake | Acrochordus arafurae | | Greek akrochordōn "wart"; "of the Arafura Sea".
+Brahminy Blind Snake | Indotyphlops braminus | | "Indian blind snake"; braminus from Brahmin.
+Mexican Burrowing Python | Loxocemus bicolor | | Greek loxos "slanting" + kemos "muzzle"; Latin bicolor "two-colored".
+Sunbeam Snake | Xenopeltis unicolor | | Greek xenos "strange" + peltē "shield"; Latin unicolor "one-colored".
+Scarlet Kingsnake | Lampropeltis elapsoides | | "Shiny shield"; "like Elaps", an old coral snake genus.
+Water Monitor | Varanus salvator | | Varanus from Arabic waral "monitor lizard"; Latin salvator "savior".
+Nile Monitor | Varanus niloticus | | "Monitor of the Nile".
+Lace Monitor | Varanus varius | | Latin varius "variegated".
+Crocodile Monitor | Varanus salvadorii | | Honors Italian zoologist Tommaso Salvadori.
+Emerald Tree Monitor | Varanus prasinus | | Greek prasinos "leek-green".
+Common Chameleon | Chamaeleo chamaeleon | | Greek chamai "on the ground" + leōn "lion".
+Veiled Chameleon | Chamaeleo calyptratus | | "Ground lion"; Greek kalyptra "veil", for its tall casque.
+Parson's Chameleon | Calumma parsonii | | Calumma from Greek kalymma "hood"; honors English physician James Parson.
+Flap-necked Chameleon | Chamaeleo dilepis | | "Ground lion"; Greek di "two" + lepis "scale".
+Rhinoceros Iguana | Cyclura cornuta | | Greek kyklos "circle" + oura "tail"; Latin cornutus "horned".
+Blue Iguana | Cyclura lewisi | | "Ring-tail"; honors Bernard Lewis, a Jamaican museum curator.
+Fiji Banded Iguana | Brachylophus fasciatus | | Greek brachys "short" + lophos "crest"; Latin fasciatus "banded".
+Desert Iguana | Dipsosaurus dorsalis | | Greek dipsa "thirst" + sauros "lizard"; Latin dorsalis "of the back".
+Collared Lizard | Crotaphytus collaris | | Greek krotaphos "temple of the head"; Latin collaris "collared".
+Common Side-blotched Lizard | Uta stansburiana | | Named after Utah; honors explorer Howard Stansbury.
+Western Fence Lizard | Sceloporus occidentalis | | Greek skelos "leg" + poros "pore"; Latin occidentalis "western".
+Green Basilisk | Basiliscus plumifrons | | Greek basiliskos "little king"; Latin pluma "feather" + frons "forehead".
+Australian Water Dragon | Intellagama lesueurii | | "Intelligent agama"; honors French naturalist Charles Lesueur.
+Chinese Water Dragon | Physignathus cocincinus | | Greek physa "bellows" + gnathos "jaw"; "of Cochinchina".
+Common Agama | Agama agama | | Agama, a word from a West African language.
+Uromastyx | Uromastyx | genus | Greek oura "tail" + mastix "whip". | Spiny-tailed Lizards
+Sungazer | Smaug giganteus | | Named after Smaug, the dragon in The Hobbit; Latin giganteus "giant".
+Fire Skink | Lepidothyris fernandi | | Greek lepis "scale" + thyris "window"; honors Fernando Pó island, now Bioko.
+Prehensile-tailed Skink | Corucia zebrata | | Corucia, possibly a local name; "zebra-striped".
+Five-lined Skink | Plestiodon fasciatus | | Greek pleistos "most" + odous "tooth"; Latin fasciatus "banded".
+Sandfish | Scincus scincus | | Scincus from Greek skinkos, the ancient name for a skink.
+Mourning Gecko | Lepidodactylus lugubris | | Greek lepis "scale" + daktylos "finger"; Latin lugubris "mournful".
+New Caledonian Giant Gecko | Rhacodactylus leachianus | | Greek rhakos "rag" + daktylos "finger"; honors English zoologist William Leach.
+Madagascar Giant Day Gecko | Phelsuma grandis | | Honors Dutch physician Murk van Phelsum; Latin grandis "large".
+Kuhl's Flying Gecko | Gekko kuhli | | Gekko from Malay gekoq, imitating its call; honors German zoologist Heinrich Kuhl.
+Mediterranean House Gecko | Hemidactylus turcicus | | Greek hēmi "half" + daktylos "finger"; Latin turcicus "Turkish".
+Jaragua Sphaero | Sphaerodactylus ariasae | | Greek sphaira "ball" + daktylos "finger"; honors Yvonne Arias, a Dominican conservationist.
+Burton's Legless Lizard | Lialis burtonis | | Lialis, from a Greek word; honors English surgeon Edward Burton.
+Eastern Glass Lizard | Ophisaurus ventralis | | Greek ophis "snake" + sauros "lizard"; Latin ventralis "of the belly".
+Mexican Mole Lizard | Bipes biporus | | Latin bi "two" + pes "foot"; bi "two" + porus "pore".
+Caiman Lizard | Dracaena guianensis | | Greek drakaina "she-dragon"; "of Guiana".
+Gould's Monitor | Varanus gouldii | | Honors English naturalist John Gould.
+Black Caiman | Melanosuchus niger | | Greek melas "black" + souchos "crocodile"; Latin niger "black".
+Cuban Crocodile | Crocodylus rhombifer | | Greek krokodeilos "pebble worm"; Latin rhombus "diamond" + ferre "to bear".
+Dwarf Crocodile | Osteolaemus tetraspis | | Greek osteon "bone" + laimos "throat"; tetra "four" + aspis "shield".
+False Gharial | Tomistoma schlegelii | | Greek tomos "cutting" + stoma "mouth"; honors Hermann Schlegel.
+Orinoco Crocodile | Crocodylus intermedius | | "Pebble worm"; Latin intermedius "in between".
+Philippine Crocodile | Crocodylus mindorensis | | "Of Mindoro".
+Yacare Caiman | Caiman yacare | | Caiman and yacare from Carib and Guaraní names.
+Radiated Tortoise | Astrochelys radiata | | Greek astron "star" + chelys "tortoise"; Latin radiatus "rayed".
+Pancake Tortoise | Malacochersus tornieri | | Greek malakos "soft" + chersos "dry land"; honors German zoologist Gustav Tornier.
+Gopher Tortoise | Gopherus polyphemus | | French gaufre "honeycomb", for its burrows; Polyphemus, the cave-dwelling Cyclops of Greek myth.
+Sulcata Tortoise | Centrochelys sulcata | | Greek kentron "spike" + chelys "tortoise"; Latin sulcatus "furrowed".
+Red-footed Tortoise | Chelonoidis carbonarius | | "Tortoise-like"; Latin carbonarius "charcoal-colored".
+Ploughshare Tortoise | Astrochelys yniphora | | "Star tortoise"; Greek hynis "plough" + phoros "bearing".
+Spiny Softshell Turtle | Apalone spinifera | | Greek hapalos "soft"; Latin spina "spine" + ferre "to bear".
+Chinese Softshell Turtle | Pelodiscus sinensis | | Greek pēlos "mud" + diskos "disc"; "Chinese".
+Yangtze Giant Softshell Turtle | Rafetus swinhoei | | Rafetus, a coined name; honors English naturalist Robert Swinhoe.
+Eastern Long-necked Turtle | Chelodina longicollis | | Greek chelys "tortoise" + dinē "whirl"; Latin longus "long" + collum "neck".
+Mary River Turtle | Elusor macrurus | | Latin elusor "deceiver"; Greek makros "large" + oura "tail".
+Diamondback Terrapin | Malaclemys terrapin | | Greek malakos "soft" + klemmys "tortoise"; terrapin from an Algonquian word.
+Red-eared Slider | Trachemys scripta elegans | subspecies | Greek trachys "rough" + emys "turtle"; Latin scriptus "written", for its markings; elegans "elegant".
+Wood Turtle | Glyptemys insculpta | | Greek glyptos "carved" + emys "turtle"; Latin insculptus "engraved".
+Bog Turtle | Glyptemys muhlenbergii | | "Carved turtle"; honors botanist Gotthilf Muhlenberg.
+Spotted Turtle | Clemmys guttata | | Greek klemmys "tortoise"; Latin guttatus "spotted".
+Big-headed Turtle | Platysternon megacephalum | | Greek platys "flat" + sternon "chest"; megas "great" + kephalē "head".
+Olive Ridley Sea Turtle | Lepidochelys olivacea | | Greek lepis "scale" + chelys "turtle"; Latin olivaceus "olive-colored".
+Flatback Sea Turtle | Natator depressus | | Latin natator "swimmer"; depressus "flattened".
+European Pond Turtle | Emys orbicularis | | Greek emys "turtle"; Latin orbicularis "round".

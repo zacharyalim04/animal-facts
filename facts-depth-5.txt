@@ -1,3 +1,4 @@
+🐧 Adélie Penguin: Adélie penguins can travel over 13,000 kilometers in a year following the sea ice.
 🐧 Gentoo Penguin: Gentoo penguins are the fastest swimming penguins, reaching about 36 km/h.
 🐧 Gentoo Penguin: Gentoo penguins have bright orange-red bills and a white stripe across their heads.
 🐧 Little Penguin: Little penguins are the smallest penguins, standing only about 33 centimeters tall.
@@ -7,6 +8,7 @@
 🦅 Golden Eagle: Golden eagles can dive at speeds over 240 km/h.
 🦅 Harpy Eagle: Harpy eagles have back talons up to about 12 centimeters long, as big as a grizzly bear's claws.
 🐦 Emu: In 1932, the Australian army fought the "Great Emu War" against emus damaging crops, and the emus won.
+🐦 Emu: Emus can sprint about 50 km/h.
 🐦 Southern Cassowary: Cassowaries have a dagger-like claw up to about 12 centimeters long on each foot.
 🥝 Kiwi: Kiwi birds lay an egg that is about 20 percent of the mother's body weight.
 🦜 Kākāpō: Kākāpō may live 60 years or more.
@@ -25,6 +27,7 @@
 🐦 Wandering Albatross: The wandering albatross has the longest wingspan of any living bird, up to about 3.5 meters.
 🐦 Laysan Albatross: An albatross named Wisdom, first banded in 1956, is the oldest known wild bird and was still laying eggs in her 70s.
 🐦 Laysan Albatross: Laysan albatross pairs perform elaborate courtship dances with bill clacking and sky-pointing.
+🐦 Arctic Tern: An Arctic tern can fly over 70,000 kilometers in a single year.
 🐦 Bar-tailed Godwit: A bar-tailed godwit flew about 13,560 kilometers nonstop from Alaska to Tasmania, a world record.
 🐦 Bar-tailed Godwit: Bar-tailed godwits fly for over 10 days without stopping to eat, drink, or rest.
 🐦 Common Swift: Common swifts can stay in the air for 10 months without landing.
@@ -139,6 +142,7 @@
 🐌 Snails: The Hawaiian Islands once had over 750 species of land snails.
 🦈 Greenland Shark: Greenland sharks may live 250 to 500 years, longer than any other known vertebrate.
 🦈 Greenland Shark: Greenland sharks swim extremely slowly, around 1 km/h.
+🦈 Greenland Shark: Greenland sharks don't reach adulthood until they're about 150 years old.
 🦈 Tiger Shark: Tiger sharks are nicknamed the "garbage cans of the sea" because they'll eat almost anything.
 🦈 Tiger Shark: Young tiger sharks have dark stripes that fade as they grow up.
 🦈 Shortfin Mako Shark: Shortfin makos are the fastest sharks, swimming at about 70 km/h in bursts.
@@ -165,6 +169,8 @@
 🐟 Blobfish: Blobfish look like normal fish in the deep sea; they only look "blobby" after being brought to the surface.
 🐟 Blobfish: Blobfish have jelly-like bodies that help them float above the seafloor without using much energy.
 🐟 Flying Fish: Flying fish can glide over 200 meters above the water.
+🐟 Electric Eel: Electric eels can produce shocks of up to about 860 volts.
+🐟 Arapaima: Arapaima are among the largest freshwater fish in the world, reaching about 3 meters.
 🐟 Arapaima: Arapaima breathe air and must surface every 10 to 20 minutes.
 🐟 Mekong Giant Catfish: The Mekong giant catfish is one of the largest freshwater fish, weighing up to about 300 kilograms.
 🐟 Mekong Giant Catfish: Mekong giant catfish have no teeth and eat algae and plants.
@@ -256,6 +262,7 @@
 🐅 Amur Tiger: Amur tiger numbers dropped to around 40 in the 1940s but have since recovered to several hundred.
 🦧 Sumatran Orangutan: In 2017 scientists described a new species, the Tapanuli orangutan, also from Sumatra.
 🐒 Philippine Tarsier: Tarsiers can't move their eyes, so they rotate their heads about 180 degrees in each direction.
+🐻 Sun Bear: A sun bear's tongue can be over 20 centimeters long, perfect for licking honey and insects out of trees.
 🐫 Bactrian Camel: A thirsty camel can drink over 100 liters of water in about 10 to 15 minutes.
 🐃 Yak: Wild yaks live on the Tibetan Plateau at elevations above 4,000 meters.
 🐃 European Bison: European bison went extinct in the wild in the 1920s and were brought back from zoo animals.
@@ -310,6 +317,7 @@
 🦎 Nano-chameleon: Brookesia nana, discovered in Madagascar, may be the smallest reptile on Earth, about the size of a sunflower seed.
 🦎 Frilled Lizard: Frilled lizards open a big frill around their necks to look scary when threatened.
 🦎 Frilled Lizard: Frilled lizards can run on their back legs.
+🦎 Tuatara: Tuatara can live over 100 years.
 🦎 Leopard Gecko: Leopard geckos have eyelids, unlike most geckos.
 🦎 Leopard Gecko: Leopard geckos store fat in their thick tails.
 🦎 Basilisk Lizards: Basilisk lizards can run across water on their back legs, earning them the nickname "Jesus Christ lizard."
@@ -428,6 +436,7 @@
 🐿️ Greater Glider: Greater gliders can glide up to about 100 meters between trees.
 🐿️ Greater Glider: Greater gliders eat only eucalyptus leaves, like koalas.
 🐕 Dingo: Dingoes have lived in Australia for at least 3,500 years.
+🐦 Rock Pigeon: Homing pigeons can find their way home from over 1,000 kilometers away.
 🐦 House Sparrow: House sparrows have lived alongside people for at least 10,000 years.
 🐦 House Sparrow: House sparrows take dust baths to keep their feathers clean.
 🐦 European Starling: Starlings were brought to New York's Central Park in 1890 and spread across North America.
@@ -760,6 +769,7 @@
 🦛 Pygmy Hippopotamus: Pygmy hippos weigh around 180 to 275 kilograms.
 🦛 Pygmy Hippopotamus: A pygmy hippo calf is born weighing about 4.5 to 6 kilograms.
 🦛 Pygmy Hippopotamus: Moo Deng, a baby pygmy hippo born in 2024 at Thailand's Khao Kheow Open Zoo, became a worldwide internet star.
+🦓 Grevy's Zebra: Only around 3,000 Grevy's zebras remain in the wild.
 🐒 Bonobo: Bonobos were recognized as a separate species from chimpanzees only in 1929.
 🐾 Spotted Hyena: Spotted hyena clans can have up to about 80 members.
 🐾 Spotted Hyena: Spotted hyenas can run at about 60 kilometers per hour.
@@ -769,6 +779,7 @@
 🐾 Aardvark: An aardvark's tongue can be about 30 centimeters long.
 🐾 Aardvark: Aardvarks can travel more than 10 kilometers a night searching for food.
 🐗 Warthog: Warthogs can run at around 48 kilometers per hour.
+🐾 Fossa: Fossas can weigh up to about 10 kilograms.
 🐃 Blue Wildebeest: Wildebeest can run at about 80 kilometers per hour.
 🦌 Springbok: Springboks can run at around 88 kilometers per hour.
 🐭 Naked Mole-rat: Naked mole-rat colonies can have up to about 300 members.
@@ -779,12 +790,14 @@
 🐾 Pangolins: A pangolin's scales make up about 20 percent of its body weight.
 🐾 Pangolins: The giant pangolin is the largest pangolin, weighing up to about 33 kilograms.
 🐃 Cape Buffalo: Cape buffalo weigh up to about 900 kilograms.
+🐈 Caracal: Caracals can weigh up to about 18 kilograms.
 🐈 Serval: Servals can leap more than 2 meters into the air to catch birds.
 🐈 Serval: Servals can weigh up to about 18 kilograms.
 🐾 Rock Hyrax: Rock hyraxes live in colonies of up to about 50 animals.
 🐾 Rock Hyrax: Hyraceum built up over thousands of years has been used by scientists to study past climates.
 🐒 Mandrill: Mandrill males can weigh around 30 kilograms, about three times as much as females.
 🐒 Mandrill: Mandrill hordes in Gabon have been counted at more than 800 animals.
+🐺 Ethiopian Wolf: There are only around 500 Ethiopian wolves left in the wild.
 🐅 Amur Tiger: Amur tigers are the largest tiger subspecies, with males weighing over 200 kilograms.
 🐅 Amur Tiger: Amur tigers may roam territories of over 1,000 square kilometers.
 🐅 Amur Tiger: An Amur tiger's fur can be over 5 centimeters thick in winter.
@@ -813,14 +826,21 @@
 🐿️ Eurasian Red Squirrel: Red squirrels weigh only about 300 grams.
 🐈 Eurasian Lynx: Eurasian lynx can weigh up to about 30 kilograms.
 🐃 European Bison: European bison can weigh up to about 900 kilograms.
+🐃 European Bison: All living European bison come from only 12 animals.
 🐃 European Bison: There are now over 10,000 European bison in herds across Europe.
 🦫 Eurasian Beaver: Eurasian beavers were nearly wiped out by 1900, with only about 1,200 left.
+🦫 Eurasian Beaver: Eurasian beavers can stay underwater for up to about 15 minutes.
+🐐 Alpine Ibex: Alpine ibex live at elevations of up to about 3,300 meters.
 🐐 Alpine Ibex: Alpine ibex numbers have grown to about 50,000.
+🐾 Virginia Opossum: Baby opossums are born after only about 12 to 13 days of pregnancy.
 🦔 North American Porcupine: North American porcupines have about 30,000 quills.
+🦌 Pronghorn: Some pronghorns migrate about 240 kilometers between Grand Teton National Park and the Green River Basin in Wyoming.
 🐺 Coyote: Coyotes can run at about 65 kilometers per hour.
+🐆 Mountain Lion: Mountain lions can leap up to about 5 meters high.
 🐈 Bobcat: Bobcats can run at about 50 kilometers per hour.
 🐈 Canada Lynx: Canada lynx are listed as threatened in the lower 48 United States.
 🐇 Snowshoe Hare: Snowshoe hares can run at about 45 kilometers per hour.
+🐿️ Black-tailed Prairie Dog: Prairie dog towns can cover huge areas; one in Texas was once estimated to hold 400 million prairie dogs.
 🐿️ Eastern Chipmunk: Eastern chipmunks dig burrows that can be over 3 meters long.
 🦇 Little Brown Bat: Little brown bats weigh only about 7 to 14 grams.
 🦇 Little Brown Bat: Little brown bats can live more than 30 years, a record among small mammals.
@@ -828,6 +848,7 @@
 🐜 Giant Anteater: Giant anteaters have a body temperature of about 33°C, one of the lowest among mammals.
 🦙 Vicuña: Vicuñas live at elevations of about 3,500 to 5,000 meters in the Andes.
 🦙 Vicuña: Vicuñas were nearly hunted to extinction, with only around 6,000 left by the 1960s.
+🦙 Vicuña: Vicuña numbers have recovered to more than 400,000.
 🐒 Golden Lion Tamarin: Golden lion tamarin numbers have grown to over 4,000 thanks to reintroduction and forest corridors.
 🐒 Common Squirrel Monkey: Squirrel monkeys live in groups of up to about 500 monkeys.
 🐒 Pygmy Marmoset: Pygmy marmosets can turn their heads 180 degrees.
@@ -846,6 +867,7 @@
 🐜 Numbat: Numbats have about 50 teeth.
 🫏 Donkey: Donkeys can live 40 years or more.
 🐑 Sheep: Dolly the sheep, born in 1996, was the first mammal cloned from an adult cell.
+🦌 Pudús: Pudús are only about 35 to 45 centimeters tall at the shoulder.
 🐜 Giant Anteater: Giant anteaters have a sense of smell about 40 times stronger than a human's.
 🐘 African Forest Elephant: African forest elephants were recognized as a separate species from savanna elephants in 2021 by the IUCN.
 🦌 Sable Antelope: Male sable antelopes have huge, backward-curving horns that can grow over 1.5 meters long.
@@ -854,6 +876,7 @@
 🦌 Gemsbok: Gemsboks were introduced to New Mexico in the 1960s and 70s and now live wild there.
 🦌 Scimitar-horned Oryx: The scimitar-horned oryx was declared extinct in the wild in 2000.
 🦌 Scimitar-horned Oryx: Scimitar-horned oryxes bred in zoos have been released in Chad since 2016.
+🦌 Addax: The addax is one of the most endangered antelopes, with fewer than 100 thought to remain in the wild.
 🦌 Lesser Kudu: Lesser kudus have 11 to 15 thin white stripes on their sides.
 🦌 Lesser Kudu: Lesser kudus can leap over 2 meters high.
 🦌 Steenbok: Steenboks are small antelopes, standing about 50 centimeters tall.
@@ -861,12 +884,14 @@
 🦌 Royal Antelope: Royal antelopes weigh only about 2 to 3 kilograms.
 🦌 Royal Antelope: Royal antelopes can leap about 2.5 meters in one bound.
 🦌 Topi: Topis can run at about 70 kilometers per hour.
+🦌 Red Hartebeest: Hartebeests can run at about 70 kilometers per hour.
 🦓 Mountain Zebra: The Cape mountain zebra fell to fewer than 100 animals in the 1950s but has recovered to thousands.
 🐺 African Golden Wolf: The African golden wolf was long thought to be a jackal until DNA studies in 2015 showed it was a separate species.
 🐾 Banded Mongoose: Banded mongooses live in groups of about 20 to 40.
 🦔 Cape Porcupine: Cape porcupine quills can be up to about 50 centimeters long.
 🐇 Springhare: Springhares can leap about 2 meters in a single bound.
 🐀 Giant Pouched Rat: A landmine rat named Magawa received a gold medal for bravery in 2020 after finding over 100 mines and explosives.
+🐀 Giant Pouched Rat: Giant pouched rats can grow to about 90 centimeters long, including the tail.
 🐗 Giant Forest Hog: The giant forest hog is the largest wild pig in the world, weighing up to about 275 kilograms.
 🐗 Giant Forest Hog: Giant forest hogs were not described by Western scientists until 1904.
 🐒 Olive Baboon: Olive baboons live in troops of up to about 150 animals.
@@ -879,12 +904,18 @@
 🐃 Wild Water Buffalo: Wild water buffaloes have the widest horns of any living bovid, spanning up to about 2 meters.
 🦌 Barasingha: Barasingha in Kanha National Park recovered from about 66 animals in 1970 to over 1,000.
 🦌 Reeves's Muntjac: Reeves's muntjacs escaped from Woburn Abbey in England in the early 1900s and spread across the country.
+🦌 Père David's Deer: Père David's deer were reintroduced to China in the 1980s.
 🦌 Saola: The saola was discovered by scientists in 1992 in Vietnam.
 🫏 Kiang: Kiangs live on the Tibetan Plateau at elevations up to about 5,300 meters.
+🐎 Przewalski's Horse: Przewalski's horses went extinct in the wild in the 1960s.
 🐎 Przewalski's Horse: All living Przewalski's horses descend from about 12 to 15 animals.
 🐎 Przewalski's Horse: Przewalski's horses were reintroduced to Mongolia in the 1990s.
+🐏 Argali: Male argali horns can weigh over 20 kilograms.
 🐏 Argali: Argali horns can be about 1.9 meters long when measured along the curve.
+🦌 Tibetan Antelope: Tibetan antelope numbers fell to around 70,000 in the 1990s but have since recovered to around 300,000.
 🦌 Tibetan Antelope: Tibetan antelopes live at elevations up to 5,500 meters.
+🐈 Flat-headed Cat: Flat-headed cats weigh only about 1.5 to 2.5 kilograms.
+🦇 Sunda Colugo: Colugos can glide over 100 meters between trees.
 🐿️ Indian Giant Squirrel: Indian giant squirrels can be up to about 1 meter long, including their tails.
 🐿️ Indian Giant Squirrel: Indian giant squirrels can leap about 6 meters between trees.
 🐿️ Japanese Giant Flying Squirrel: Japanese giant flying squirrels can glide about 160 meters.
@@ -901,7 +932,9 @@
 🐁 European Water Vole: Water voles in Britain have declined by over 90 percent, partly because of escaped American minks.
 🦇 Common Pipistrelle: A single common pipistrelle can eat over 3,000 tiny insects in a night.
 🦇 Greater Horseshoe Bat: Greater horseshoe bats can live 30 years.
+🦊 Swift Fox: Swift foxes can run at around 60 kilometers per hour.
 🦊 Swift Fox: Swift foxes disappeared from Canada in the 1930s and were reintroduced from 1983.
+🦊 Island Fox: Island fox numbers on some islands fell to fewer than 100 in the late 1990s, mainly because of golden eagles.
 🦊 Island Fox: Island foxes recovered so quickly that they were removed from the endangered list in 2016.
 🐾 Ringtail: Ringtails can rotate their back feet 180 degrees to climb down rocks headfirst.
 🦦 American Mink: American minks can dive about 5 meters deep.
@@ -911,6 +944,7 @@
 🐿️ Yellow-bellied Marmot: Yellow-bellied marmots have been studied in Colorado's Rocky Mountains for more than 60 years.
 🐀 Muskrat: Muskrats can stay underwater for about 15 minutes.
 🐈 Jaguarundi: Jaguarundis make at least 13 different calls, including chirps and whistles.
+🐈 Margay: Margays can rotate their back ankles 180 degrees and run headfirst down trees.
 🐗 Mountain Tapir: Mountain tapirs live in cloud forests and grasslands up to about 4,500 meters.
 🦔 Giant Armadillo: Giant armadillos are the largest armadillos, weighing up to about 50 kilograms.
 🦔 Giant Armadillo: Giant armadillos have the most teeth of any land mammal, up to about 100.
@@ -934,6 +968,7 @@
 🐁 Brown Antechinus: Brown antechinus mothers carry up to about 10 babies on their nipples.
 🐾 Northern Hairy-nosed Wombat: The population fell to about 35 in the 1980s but has grown to over 400.
 🦔 Western Long-beaked Echidna: Attenborough's long-beaked echidna was rediscovered in 2023 after not being recorded for over 60 years.
+🦇 Grey-headed Flying Fox: Grey-headed flying foxes can fly about 50 kilometers in a night to find food.
 🐁 Mahogany Glider: Mahogany gliders were thought extinct until they were rediscovered in 1989.
 🐁 Mahogany Glider: Mahogany gliders can glide about 60 meters.
 🐺 Thylacine: The last known thylacine died at Hobart Zoo in 1936.
@@ -946,21 +981,26 @@
 🐬 Vaquita: The vaquita was only described by scientists in 1958.
 🐬 Harbor Porpoise: Harbor porpoises must eat often to stay warm, about 10 percent of their body weight daily.
 🐾 West Indian Manatee: Manatees can eat about 10 percent of their body weight in plants a day.
+🐾 West Indian Manatee: Manatees can stay underwater for about 20 minutes while resting.
 🐾 Dugong: Dugongs can live about 70 years.
 🦭 Northern Elephant Seal: Male northern elephant seals can weigh over 2,000 kilograms.
 🦭 Northern Elephant Seal: Northern elephant seals were hunted down to perhaps 100 animals in the 1890s.
+🦭 Northern Elephant Seal: Northern elephant seals now number over 200,000.
 🦭 Weddell Seal: Weddell seals can dive about 600 meters deep.
 🦭 Hawaiian Monk Seal: Hawaiian monk seals are endangered, with about 1,600 left.
 🐋 Sei Whale: Sei whales are among the fastest whales, reaching about 50 kilometers per hour.
 🐋 Sei Whale: Sei whales are endangered after heavy whaling in the 1900s.
 🐋 Bryde's Whale: Rice's whale in the Gulf of Mexico was recognized as a separate species from Bryde's whale in 2021.
+🐋 North Atlantic Right Whale: North Atlantic right whales are among the most endangered whales, with fewer than about 400 left.
 🐋 Southern Right Whale: Southern right whale calves are about 5 meters long at birth.
 🐋 Cuvier's Beaked Whale: Cuvier's beaked whales hold the record for the deepest dive by a mammal, nearly 3,000 meters.
 🐋 Cuvier's Beaked Whale: Cuvier's beaked whales hold the record for the longest dive by a mammal, about 3 hours and 42 minutes.
 🐬 Hector's Dolphin: Māui dolphins, a subspecies of Hector's dolphin, number only about 50.
 🐬 Dall's Porpoise: Dall's porpoises are among the fastest small cetaceans, reaching about 55 kilometers per hour.
+🦭 Steller's Sea Cow: Steller's sea cows were huge relatives of manatees that grew up to about 8 meters long.
 🦭 Steller's Sea Cow: Steller's sea cows were hunted to extinction within 27 years of being discovered in 1741.
 🦭 Northern Fur Seal: Northern fur seals have about 46,000 hairs per square centimeter.
+🦭 Cape Fur Seal: Cape fur seals can dive about 200 meters.
 🦭 Antarctic Fur Seal: Antarctic fur seals were hunted almost to extinction in the 1800s.
 🦭 Australian Sea Lion: Australian sea lions have an unusual breeding cycle of about 18 months.
 🦭 Southern Elephant Seal: Male southern elephant seals can weigh about 4,000 kilograms.
@@ -968,6 +1008,7 @@
 🐧 Chinstrap Penguin: Chinstrap penguins can dive about 70 meters for krill.
 🐧 Macaroni Penguin: Macaroni penguins are the most numerous penguin species, with around 6 million breeding pairs.
 🐧 Southern Rockhopper Penguin: Rockhopper penguins can jump about 1.5 meters high.
+🦅 Wedge-tailed Eagle: Wedge-tailed eagles can soar at heights of about 1,800 meters.
 🦅 White-tailed Eagle: White-tailed eagles have wingspans of up to about 2.5 meters.
 🦅 White-tailed Eagle: White-tailed eagles were wiped out in Britain and reintroduced to Scotland from 1975.
 🦅 Cinereous Vulture: Cinereous vultures have wingspans of nearly 3 meters.
@@ -982,12 +1023,14 @@
 🪶 Wood Stork: Wood storks snap their bills shut on fish in about 25 milliseconds, one of the fastest reflexes of any vertebrate.
 🪶 Wood Stork: Wood storks were moved from endangered to threatened in 2014.
 🪶 Saddle-billed Stork: Saddle-billed storks are among the tallest storks, about 1.5 meters tall.
+🪶 American White Pelican: American white pelicans have wingspans of about 2.7 meters.
 🪶 Brown Pelican: Brown pelicans were endangered because of DDT but recovered and were delisted in 2009.
 🪶 Brown Pelican: A brown pelican's pouch can hold about 11 liters of water.
 🪶 Great Cormorant: Great cormorants can dive about 30 meters deep.
 🦢 Black Swan: Europeans believed all swans were white until Dutch explorers saw black swans in 1697.
 🦢 Trumpeter Swan: Trumpeter swans fell to only about 70 known birds in the lower 48 United States in 1935.
 🪿 Barnacle Goose: Barnacle goose chicks leap from cliffs up to about 120 meters high just days after hatching.
+🪿 Nene: Nene fell to about 30 birds in the 1950s.
 🪶 Common Crane: Common cranes returned to breed in Britain in 1979 after about 400 years.
 🪶 Western Grebe: Rushing western grebes can take over 20 steps per second.
 🪶 Northern Fulmar: Northern fulmars can live over 40 years.
@@ -998,12 +1041,15 @@
 🪶 Short-tailed Albatross: A few short-tailed albatrosses were rediscovered on Japan's Torishima Island in 1951.
 🪶 Razorbill: Razorbills can dive over 100 meters deep.
 🪶 Marbled Murrelet: The first marbled murrelet nest wasn't found until 1974.
+🪶 Marbled Murrelet: Marbled murrelets fly up to about 80 kilometers inland to reach their nests.
 🪶 Red Knot: Red knots fly up to about 15,000 kilometers each way between the Arctic and southern South America.
 🪶 Pied Avocet: Pied avocets returned to breed in Britain in the 1940s after about 100 years.
+🪶 Eurasian Oystercatcher: Eurasian oystercatchers can live over 40 years.
 🪶 Long-billed Curlew: A female long-billed curlew's bill can be about 20 centimeters long.
 🪶 Piping Plover: Two piping plovers named Monty and Rose became famous for nesting in Chicago in 2019.
 🐦 Himalayan Monal: Himalayan monals live at elevations of about 2,100 to 4,500 meters.
 🐓 Red Junglefowl: Chickens were first domesticated from red junglefowl in Southeast Asia, perhaps around 3,500 years ago.
+🐦 Malleefowl: Malleefowl mounds can be about 4.5 meters wide.
 🐦 Northern Bobwhite: Northern bobwhite numbers have dropped sharply since the 1960s.
 🦚 Congo Peafowl: The Congo peafowl was identified in 1936 from two feathers found in a museum and a stuffed specimen.
 🕊️ Passenger Pigeon: Passenger pigeons were hunted to extinction by the early 1900s.
@@ -1031,6 +1077,7 @@
 🐧 Great Auk: Great auks stood about 80 centimeters tall.
 🐦 Elephant Bird: Elephant birds may have weighed over 700 kilograms, among the heaviest birds ever.
 🐦 Elephant Bird: Elephant bird eggs were about 150 times bigger than a chicken egg.
+🐦 Elephant Bird: Elephant birds went extinct about 1,000 years ago.
 🐦 Moa: The largest moa stood about 3.6 meters tall with their necks stretched up.
 🐦 Moa: Moa were hunted to extinction within about 200 years of people arriving in New Zealand.
 🐦 Somali Ostrich: The Somali ostrich was recognized as a separate species from the common ostrich in 2014.
@@ -1049,6 +1096,9 @@
 🐦 Long-tailed Tit: Long-tailed tits build domed nests from moss, lichen, and spider silk lined with up to about 2,000 feathers.
 🐦 Carolina Wren: Male Carolina wrens may sing nearly 3,000 times in a day.
 🐦 Brown Thrasher: Brown thrashers may have the largest song repertoires of any North American bird, with over 1,100 song types.
+🐦 Eastern Bluebird: Eastern bluebirds can spot insects from over 50 meters away.
+🐦 Song Thrush: Song thrush numbers have fallen in Britain since the 1970s.
+🐦 Northern Wheatear: Some northern wheatears weighing only 25 grams migrate about 30,000 kilometers a year.
 🐦 Kirtland's Warbler: Kirtland's warblers fell to about 167 singing males in 1974 and 1987.
 🐦 Kirtland's Warbler: Kirtland's warblers recovered to over 2,000 pairs and were removed from the endangered list in 2019.
 🐦 Evening Grosbeak: Evening grosbeak numbers have dropped sharply since the 1980s.
@@ -1065,3 +1115,43 @@
 🐦 Rifleman: The rifleman is New Zealand's smallest bird, weighing about 6 grams.
 🐦 Huia: The last confirmed sighting of a huia was in 1907.
 🐦 Huia: A single huia feather sold for a record price at auction in 2010.
+🐍 Egyptian Cobra: Egyptian cobras can reach over 2 meters long.
+🐍 Coastal Taipan: An antivenom for the coastal taipan was developed in 1955 after a young snake catcher died collecting one.
+🐍 Tiger Snake: Tiger snakes give birth to live young, sometimes over 60 at once.
+🐍 Saw-scaled Viper: Saw-scaled vipers are small, usually under 1 meter long.
+🐍 Puff Adder: Puff adders can give birth to over 80 young at once.
+🐍 Fer-de-lance: A female fer-de-lance can give birth to over 80 young.
+🐍 Bushmaster: The bushmaster is the longest viper in the Americas, reaching over 3 meters.
+🐍 Massasauga: Massasaugas are small rattlesnakes, usually under 1 meter long.
+🐍 Spider-tailed Horned Viper: The spider-tailed horned viper was described as a new species in 2006.
+🐍 Burmese Python: Burmese pythons are one of the largest snakes in the world, reaching over 5 meters.
+🐍 Boomslang: In 1957, herpetologist Karl Schmidt died after being bitten by a boomslang.
+🐍 Black Rat Snake: Black rat snakes can reach over 2 meters long.
+🐍 Bullsnake: Bullsnakes can reach over 2 meters long.
+🐍 Scarlet Kingsnake: Scarlet kingsnakes are small, usually under 50 centimeters.
+🦎 Water Monitor: Asian water monitors are the second-largest lizards in the world, reaching about 2 meters or more.
+🦎 Water Monitor: Water monitors are excellent swimmers and can stay underwater for up to 30 minutes.
+🦎 Crocodile Monitor: Crocodile monitors can reach over 2.5 meters long.
+🦎 Parson's Chameleon: Parson's chameleons can reach about 70 centimeters long.
+🦎 Blue Iguana: Blue iguanas fell to only about 10–25 animals in the wild in 2002.
+🦎 Blue Iguana: Breeding programs have brought blue iguanas back to over 1,000 animals.
+🦎 Blue Iguana: Blue iguanas can live for over 60 years.
+🦎 Desert Iguana: Desert iguanas can handle body temperatures up to about 47°C.
+🦎 Western Fence Lizard: A protein in western fence lizards' blood kills the bacteria that cause Lyme disease in ticks feeding on them.
+🦎 Green Basilisk: Green basilisks can swim underwater for up to 30 minutes.
+🦎 Australian Water Dragon: Australian water dragons can stay underwater for up to 90 minutes.
+🦎 Chinese Water Dragon: Chinese water dragons can stay underwater for up to 25 minutes.
+🦎 Jaragua Sphaero: The Jaragua sphaero is one of the smallest reptiles in the world, about 16 millimeters long.
+🦎 Jaragua Sphaero: The Jaragua sphaero was discovered in 2001.
+🐊 Black Caiman: Black caimans can reach over 5 meters long.
+🐊 Dwarf Crocodile: Dwarf crocodiles are the smallest crocodiles, reaching about 1.5 meters.
+🐊 Philippine Crocodile: Philippine crocodiles are small, reaching about 3 meters.
+🐊 Yacare Caiman: Yacare caimans have up to about 80 teeth.
+🐢 Radiated Tortoise: A radiated tortoise named Tu'i Malila lived to about 188 years old.
+🐢 Gopher Tortoise: Gopher tortoise burrows can be over 10 meters long.
+🐢 Gopher Tortoise: Gopher tortoise burrows shelter over 350 other species.
+🐢 Sulcata Tortoise: Sulcata tortoises can weigh over 100 kilograms.
+🐢 Yangtze Giant Softshell Turtle: Yangtze giant softshell turtles can weigh over 100 kilograms.
+🐢 Mary River Turtle: Mary River turtles were sold as pets before scientists knew they were a separate species.
+🐢 Spotted Turtle: Spotted turtles are small, reaching about 12 centimeters.
+🐢 Olive Ridley Sea Turtle: Over 100,000 olive ridleys can nest at one beach during an arribada.
