@@ -1,0 +1,78 @@
+# New amphibians (batch x11): Name | Scientific name | rank | meaning | rename
+Golden Poison Frog | Phyllobates terribilis | | Greek phyllon "leaf" + batēs "walker"; Latin terribilis "terrible".
+Strawberry Poison Frog | Oophaga pumilio | | Greek ōon "egg" + phagein "to eat", because tadpoles eat eggs; Latin pumilio "dwarf".
+Dyeing Poison Frog | Dendrobates tinctorius | | Greek dendron "tree" + batēs "walker"; Latin tinctorius "of dyeing".
+Panamanian Golden Frog | Atelopus zeteki | | Greek atelēs "incomplete" + pous "foot"; honors entomologist James Zetek.
+Harlequin Toad | Atelopus varius | | "Incomplete foot"; Latin varius "variegated".
+Mimic Poison Frog | Ranitomeya imitator | | Latin rana "frog" + Greek tomos "cutting"; Latin imitator "imitator".
+Lake Titicaca Water Frog | Telmatobius culeus | | Greek telma "pond" + bios "life"; Latin culeus "leather bag", for its baggy skin.
+Cranwell's Horned Frog | Ceratophrys cranwelli |  | Greek keras "horn" + ophrys "eyebrow"; honors Argentine collector J. Cranwell.
+White's Tree Frog | Ranoidea caerulea | | "Frog-like"; Latin caeruleus "blue", because preserved specimens turned blue. Named after surgeon John White.
+White-lipped Tree Frog | Nyctimystes infrafrenatus |  | Greek nyx "night" + mystēs "initiate"; Latin infra "below" + frenum "bridle".
+Water-holding Frog | Ranoidea platycephala | | "Frog-like"; Greek platys "flat" + kephalē "head".
+Turtle Frog | Myobatrachus gouldii | | Greek mys "mouse" + batrachos "frog"; honors John Gould.
+Gastric-brooding Frog | Rheobatrachus silus | | Greek rheos "stream" + batrachos "frog"; Latin silus "snub-nosed".
+Pouched Frog | Assa darlingtoni | | Assa, a coined name; honors American entomologist Philip Darlington.
+Archey's Frog | Leiopelma archeyi | | Greek leios "smooth" + pelma "sole"; honors New Zealand museum director Gilbert Archey.
+Malagasy Rainbow Frog | Scaphiophryne gottlebei | | Greek skaphis "spade" + phrynē "toad"; honors Gottlebe, a collector.
+Golden Mantella | Mantella aurantiaca | | Mantella, a coined name; Latin aurantiacus "orange".
+Malabar Gliding Frog | Rhacophorus malabaricus | | Greek rhakos "rag" + phoros "bearing"; "of Malabar".
+Indian Bullfrog | Hoplobatrachus tigerinus | | Greek hoplon "weapon" + batrachos "frog"; Latin tigerinus "tiger-like".
+Indian Dancing Frogs | Micrixalus | genus | Greek mikros "small" + ixalos "leaping".
+Asian Common Toad | Duttaphrynus melanostictus | | Honors Indian herpetologist Sushil Dutta + Greek phrynē "toad"; melas "black" + stiktos "spotted".
+Asian Horned Frog | Megophrys nasuta | | Greek megas "large" + ophrys "eyebrow"; Latin nasutus "large-nosed".
+Chinese Edible Frog | Hoplobatrachus rugulosus | | "Weapon frog"; Latin rugulosus "wrinkled".
+Hourglass Tree Frog | Dendropsophus ebraccatus | | Greek dendron "tree" + psophos "noise"; Latin ebraccatus "without trousers".
+Gladiator Frog | Boana rosenbergi | | Boana from a local name; honors collector W. Rosenberg.
+Waxy Monkey Tree Frog | Phyllomedusa sauvagii | | Greek phyllon "leaf" + Medusa; honors French zoologist Henri Sauvage.
+Giant Leaf Frog | Phyllomedusa bicolor | | "Leaf Medusa"; Latin bicolor "two-colored".
+Amazon Milk Frog | Trachycephalus resinifictrix | | Greek trachys "rough" + kephalē "head"; Latin resina "resin" + fictrix "maker".
+Marsupial Frog | Gastrotheca riobambae | | Greek gastēr "belly" + thēkē "case"; "of Riobamba", Ecuador.
+Long-nosed Rain Frog | Pristimantis appendiculatus |  | Greek pristis "saw" + mantis "tree frog"; Latin appendiculatus "with an appendage".
+Mutable Rain Frog | Pristimantis mutabilis | | "Saw tree frog"; Latin mutabilis "changeable".
+Túngara Frog | Engystomops pustulosus | | Greek engys "narrow" + stoma "mouth"; Latin pustulosus "pimply".
+Bornean Foot-flagging Frog | Staurois parvus |  | Greek stauros "cross"; Latin parvus "small".
+Bornean Flat-headed Frog | Barbourula kalimantanensis |  | Honors American zoologist Thomas Barbour; "of Kalimantan".
+American Toad | Anaxyrus americanus | | Greek anax "lord" + xyron "razor"; "American".
+Eastern Spadefoot | Scaphiopus holbrookii | | Greek skaphis "spade" + pous "foot"; honors zoologist John Holbrook.
+Couch's Spadefoot | Scaphiopus couchii | | "Spade foot"; honors naturalist Darius Couch.
+Pacific Tree Frog | Pseudacris regilla | | Greek pseudēs "false" + akris "locust"; Latin regilla "royal robe".
+Green Frog | Lithobates clamitans | | Greek lithos "stone" + batēs "walker"; Latin clamitans "calling out".
+Northern Leopard Frog | Lithobates pipiens | | "Stone walker"; Latin pipiens "peeping".
+California Red-legged Frog | Rana draytonii | | Latin rana "frog"; honors Joseph Drayton, an artist on a U.S. expedition.
+Crawfish Frog | Lithobates areolatus | | "Stone walker"; Latin areolatus "with small spaces".
+Coastal Tailed Frog | Ascaphus truei |  | Greek a "without" + skaphis "spade"; honors zoologist Frederick True.
+European Tree Frog | Hyla arborea | | Hyla, a companion of Heracles in Greek myth; Latin arboreus "of trees".
+Common Midwife Toad | Alytes obstetricans |  | Greek alytos "unbroken"; Latin obstetrix "midwife".
+Marsh Frog | Pelophylax ridibundus | | Greek pēlos "mud" + phylax "guard"; Latin ridibundus "laughing".
+Pool Frog | Pelophylax lessonae | | "Mud guard"; honors French naturalist René Lesson.
+Great Crested Newt | Triturus cristatus | | Triton, a sea god + Greek oura "tail"; Latin cristatus "crested".
+Smooth Newt | Lissotriton vulgaris | | Greek lissos "smooth" + Triton; Latin vulgaris "common".
+Alpine Newt | Ichthyosaura alpestris | | Greek ichthys "fish" + saura "lizard"; Latin alpestris "of the Alps".
+Marbled Newt | Triturus marmoratus | | "Triton's tail"; Latin marmoratus "marbled".
+Iberian Ribbed Newt | Pleurodeles waltl | | Greek pleura "rib" + dēlos "visible"; honors Joseph Waltl, a German naturalist.
+Alpine Salamander | Salamandra atra | | Salamandra, Greek for salamander; Latin ater "black".
+Rough-skinned Newt | Taricha granulosa | | Taricha from Greek tarichos "mummy"; Latin granulosus "grainy".
+California Newt | Taricha torosa | | "Mummy"; Latin torosus "muscular".
+Marbled Salamander | Ambystoma opacum | | Greek amblys "blunt" + stoma "mouth"; Latin opacus "shaded".
+Red Salamander | Pseudotriton ruber | | "False Triton"; Latin ruber "red".
+Eastern Red-backed Salamander | Plethodon cinereus |  | Greek plēthos "many" + odous "tooth"; Latin cinereus "ash-colored".
+Arboreal Salamander | Aneides lugubris | | Greek aneidēs "shapeless"; Latin lugubris "mournful".
+Ensatina | Ensatina eschscholtzii | | Latin ensatus "sword-shaped"; honors Johann Eschscholtz, a Baltic German naturalist.
+Northern Two-lined Salamander | Eurycea bislineata |  | Eurycea, a nymph in Greek myth; Latin bis "twice" + lineata "lined".
+Greater Siren | Siren lacertina | | Siren, a sea nymph; Latin lacertinus "lizard-like".
+Two-toed Amphiuma | Amphiuma means | | Greek amphi "both"; Latin means "going".
+European Cave Salamanders | Speleomantes | genus | Greek spēlaion "cave" + mantis "prophet".
+Lake Pátzcuaro Salamander | Ambystoma dumerilii | | "Blunt mouth"; honors French zoologist Auguste Duméril.
+Ringed Caecilian | Siphonops annulatus | | Greek siphōn "tube" + ōps "face"; Latin annulatus "ringed".
+Mexican Caecilian | Dermophis mexicanus | | Greek derma "skin" + ophis "snake"; "Mexican".
+Atretochoana | Atretochoana eiselti | | Greek atrētos "without opening" + choanē "funnel"; honors Austrian herpetologist Josef Eiselt.
+Seychelles Frog | Sooglossus sechellensis | | Greek sōos "safe" + glōssa "tongue"; "of the Seychelles".
+Hochstetter's Frog | Leiopelma hochstetteri | | "Smooth sole"; honors German geologist Ferdinand von Hochstetter.
+African Clawed Frog | Xenopus laevis | | Greek xenos "strange" + pous "foot"; Latin laevis "smooth".
+Mozambique Rain Frog | Breviceps mossambicus | | Latin brevis "short" + caput "head"; "of Mozambique".
+Desert Rain Frog | Breviceps macrops | | "Short head"; Greek makros "large" + ōps "eye".
+Banded Rubber Frog | Phrynomantis bifasciatus | | Greek phrynē "toad" + mantis "tree frog"; Latin bi "two" + fasciatus "banded".
+Marbled Snout-burrower | Hemisus marmoratus |  | Greek hēmisys "half"; Latin marmoratus "marbled".
+Kihansi Spray Toad | Nectophrynoides asperginis | | Greek nēktos "swimming" + phrynē "toad"; Latin aspergo "spray".
+False Tomato Frog | Dyscophus guineti |  | Greek dys "bad" + skopos "watcher"; honors a Mr. Guinet.

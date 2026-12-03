@@ -1,0 +1,465 @@
+# category: amphibians
+# Batch x11: new amphibians
+
+@ Golden Poison Frog | 🐸 | south-america | Colombia | natgeo, sdzoo
+- The golden poison frog may be the most poisonous animal on Earth.
+- A single golden poison frog carries enough toxin to kill about 10 people.
+- Emberá people of Colombia rubbed blowgun darts on golden poison frogs' backs.
+- Golden poison frogs raised in captivity are not poisonous, because their toxins come from wild food.
+- Golden poison frogs live only in a small area of Colombia's Pacific rainforest.
+
+@ Strawberry Poison Frog | 🐸 | north-america | Costa Rica, Panama, Nicaragua | natgeo, si
+- Strawberry poison frog mothers feed their tadpoles unfertilized eggs.
+- Strawberry poison frog mothers carry each tadpole to its own pool of water in a bromeliad.
+- Strawberry poison frogs come in over 15 color forms in Panama's Bocas del Toro islands.
+- Strawberry poison frogs are often red with blue legs, nicknamed "blue jeans frogs."
+
+@ Dyeing Poison Frog | 🐸 | south-america | Suriname, Guyana, French Guiana, Brazil | sdzoo, britannica
+- Dyeing poison frogs got their name from a legend that people used them to change parrot feather colors.
+- Dyeing poison frogs are among the largest poison frogs.
+- Dyeing poison frogs come in many colors, including yellow, blue, and black.
+- Dyeing poison frog fathers carry tadpoles on their backs to water.
+
+@ Panamanian Golden Frog | 🐸 | north-america | Panama | si, smag
+- Panamanian golden frogs wave their hands to communicate, because their streams are too loud to hear calls.
+- Panamanian golden frogs are a national symbol of Panama.
+- Panamanian golden frogs may be extinct in the wild because of chytrid fungus.
+- Panamanian golden frogs survive in captive breeding programs.
+- Panamanian golden frogs are actually toads.
+
+@ Harlequin Toad | 🐸 | north-america, south-america | Costa Rica, Panama | si, britannica
+- Harlequin toads have bright patterns of yellow, black, and red.
+- Harlequin toads were badly hit by chytrid fungus.
+- Some harlequin toad populations in Costa Rica were rediscovered after being thought extinct.
+- Harlequin toads live near fast-flowing streams.
+
+@ Mimic Poison Frog | 🐸 | south-america | Peru | natgeo, britannica
+- Mimic poison frogs copy the colors of other poison frogs in their area.
+- Mimic poison frogs were the first frogs shown to be monogamous.
+- Mimic poison frog fathers carry tadpoles to tiny pools, and mothers feed them eggs.
+- Mimic poison frogs live in the rainforests of Peru.
+
+@ Lake Titicaca Water Frog | 🐸 | south-america | Peru, Bolivia | natgeo, smag
+- Lake Titicaca water frogs have huge, baggy folds of skin to absorb oxygen from water.
+- Lake Titicaca water frogs are nicknamed "scrotum frogs."
+- Lake Titicaca water frogs almost never leave the water.
+- In 2015, over 10,000 Lake Titicaca water frogs died in a pollution event.
+
+@ Cranwell's Horned Frog | 🐸 | south-america | Argentina, Paraguay, Bolivia, Brazil | britannica
+- Cranwell's horned frogs are nicknamed "Pacman frogs" for their huge mouths.
+- Cranwell's horned frogs try to eat anything that moves past them.
+- Cranwell's horned frogs bury themselves and wait for prey.
+- Cranwell's horned frogs form cocoons of skin during dry seasons.
+
+@ White's Tree Frog | 🐸 | oceania | Australia, Papua New Guinea, Indonesia | ausmus, britannica
+- White's tree frogs are nicknamed "dumpy frogs" for their chubby appearance.
+- White's tree frogs often live in toilets and water tanks in Australia.
+- Scientists have studied chemicals in White's tree frog skin that kill bacteria.
+- White's tree frogs can live over 20 years.
+
+@ White-lipped Tree Frog | 🐸 | oceania | Australia, Papua New Guinea, Indonesia | ausmus, britannica
+- White-lipped tree frogs are the largest tree frogs in the world.
+- White-lipped tree frogs have a white stripe along their lower lips.
+- White-lipped tree frogs make barking calls.
+- White-lipped tree frogs live in rainforests of northern Queensland and New Guinea.
+
+@ Water-holding Frog | 🐸 | oceania | Australia | ausmus, britannica
+- Water-holding frogs can survive underground for years during droughts.
+- Water-holding frogs store water in their bladders and under their skin.
+- Aboriginal Australians would dig up water-holding frogs and squeeze them for drinking water.
+- Water-holding frogs form cocoons of shed skin to stay moist.
+
+@ Turtle Frog | 🐸 | oceania | Australia | ausmus, britannica
+- Turtle frogs look like small turtles without shells.
+- Turtle frogs dig forward with their front legs, unlike most burrowing frogs.
+- Turtle frogs eat termites.
+- Turtle frog eggs hatch into froglets, skipping the tadpole stage.
+
+@ Gastric-brooding Frog | 🐸 | oceania | Australia | ausmus, britannica
+- Gastric-brooding frog mothers swallowed their eggs and raised the young in their stomachs.
+- Baby gastric-brooding frogs crawled out of their mother's mouth.
+- Gastric-brooding frog mothers stopped producing stomach acid while raising their young.
+- Gastric-brooding frogs were declared extinct in the 1980s.
+- Scientists have tried to revive gastric-brooding frogs using cloning.
+
+@ Pouched Frog | 🐸 | oceania | Australia | ausmus, britannica
+- Male pouched frogs carry tadpoles in pouches on their hips.
+- Pouched frogs are about 2 centimeters long.
+- Pouched frogs live in rainforests of eastern Australia.
+- Pouched frog tadpoles develop into froglets inside the pouches.
+
+@ Archey's Frog | 🐸 | oceania | New Zealand | britannica
+- Archey's frog is one of the most evolutionarily distinct amphibians on Earth.
+- Archey's frogs have barely changed in about 200 million years.
+- Archey's frogs don't croak, and they have no eardrums.
+- Archey's frog fathers carry froglets on their backs.
+
+@ Malagasy Rainbow Frog | 🐸 | africa | Madagascar | britannica
+- Malagasy rainbow frogs have patterns of red, green, and black.
+- Malagasy rainbow frogs can climb steep rock walls.
+- Malagasy rainbow frogs live in canyons in southern Madagascar.
+- Malagasy rainbow frogs inflate their bodies when threatened.
+
+@ Golden Mantella | 🐸 | africa | Madagascar | britannica
+- Golden mantellas are bright orange poisonous frogs.
+- Golden mantellas look like poison dart frogs but aren't related.
+- Golden mantellas live in a small area of eastern Madagascar.
+- Golden mantellas get toxins from the ants they eat.
+
+@ Malabar Gliding Frog | 🐸 | asia | India | britannica
+- Malabar gliding frogs glide between trees using their webbed feet.
+- Malabar gliding frogs make foam nests above water.
+- Malabar gliding frogs live in the Western Ghats of India.
+
+@ Indian Bullfrog | 🐸 | asia | India, Pakistan, Bangladesh, Sri Lanka, Nepal | britannica
+- Male Indian bullfrogs turn bright yellow with blue vocal sacs during breeding season.
+- Indian bullfrogs are large and eat small animals, including other frogs.
+- Indian bullfrogs are invasive in Madagascar.
+- Indian bullfrogs can leap far across the water.
+
+@ Indian Dancing Frogs | 🐸 | asia | India | natgeo, britannica
+- Male Indian dancing frogs kick their legs out to the side to attract females.
+- Indian dancing frogs kick because their noisy streams make calls hard to hear.
+- Indian dancing frogs live only in the Western Ghats.
+- Fourteen new dancing frog species were described in 2014.
+
+@ Asian Common Toad | 🐸 | asia | India, China, Indonesia, Thailand, Malaysia | britannica
+- Asian common toads are invasive in Madagascar.
+- Asian common toads live in towns and cities.
+- Asian common toads have poison glands behind their heads.
+- Asian common toads breed in ponds and puddles.
+
+@ Asian Horned Frog | 🐸 | asia | Malaysia, Indonesia, Thailand, Brunei | britannica
+- Asian horned frogs have pointed "horns" above their eyes.
+- Asian horned frogs look exactly like dead leaves.
+- Asian horned frogs wait on the forest floor for prey.
+- Asian horned frog tadpoles have funnel-shaped mouths to feed from the water surface.
+
+@ Chinese Edible Frog | 🐸 | asia | China, Vietnam, Thailand, Taiwan, Cambodia | britannica
+- Chinese edible frogs are farmed in Asia for food.
+- Chinese edible frogs have wrinkled skin.
+- Chinese edible frogs live in rice paddies.
+- Chinese edible frogs are also called East Asian bullfrogs.
+
+@ Hourglass Tree Frog | 🐸 | north-america, south-america | Mexico, Costa Rica, Panama, Colombia, Ecuador | britannica
+- Hourglass tree frogs have an hourglass-shaped mark on their backs.
+- Hourglass tree frogs lay eggs on leaves above water.
+- Hourglass tree frogs are small and yellow with brown markings.
+
+@ Gladiator Frog | 🐸 | north-america, south-america | Panama, Colombia, Costa Rica | britannica
+- Male gladiator frogs have sharp spines on their thumbs for fighting.
+- Male gladiator frogs build mud pools for their eggs.
+- Male gladiator frogs fight fiercely, sometimes to the death.
+- Gladiator frogs live in Central and South America.
+
+@ Waxy Monkey Tree Frog | 🐸 | south-america | Argentina, Paraguay, Bolivia, Brazil | britannica
+- Waxy monkey tree frogs rub waxy oil over their bodies to stop drying out.
+- Waxy monkey tree frogs walk along branches rather than hopping.
+- Waxy monkey tree frogs can survive in hot, dry forests.
+- Waxy monkey tree frogs grip branches with their thumbs.
+
+@ Giant Leaf Frog | 🐸 | south-america | Brazil, Peru, Colombia, Ecuador, Bolivia | britannica
+- Giant leaf frog secretions are used in a practice called kambo by some Amazonian peoples.
+- Giant leaf frogs are also called giant monkey frogs.
+- Giant leaf frogs climb slowly through trees.
+- Giant leaf frogs lay eggs in leaf nests above water.
+
+@ Amazon Milk Frog | 🐸 | south-america | Brazil, Peru, Colombia, Ecuador, Venezuela | sdzoo, britannica
+- Amazon milk frogs release a milky white liquid when threatened.
+- Amazon milk frogs lay eggs in water-filled tree holes.
+- Amazon milk frogs have blue-green mouths.
+- Young Amazon milk frogs have more contrasting patterns than adults.
+
+@ Marsupial Frog | 🐸 | south-america | Ecuador | britannica
+- Female marsupial frogs carry eggs in pouches on their backs.
+- Marsupial frogs live in the Andes of Ecuador.
+- Marsupial frog eggs hatch as tadpoles that the mother releases into water.
+- Marsupial frogs have declined greatly in recent decades.
+
+@ Long-nosed Rain Frog | 🐸 | south-america | Ecuador, Colombia | britannica
+- Long-nosed rain frogs are nicknamed "Pinocchio frogs" for the spike on their nose.
+- Long-nosed rain frogs live in cloud forests of Ecuador and Colombia.
+- Long-nosed rain frog eggs hatch into froglets without a tadpole stage.
+- Long-nosed rain frogs are small, about 2 centimeters long.
+
+@ Mutable Rain Frog | 🐸 | south-america | Ecuador | natgeo, britannica
+- Mutable rain frogs can change their skin from smooth to spiky in minutes.
+- Mutable rain frogs were described in 2015.
+- Mutable rain frogs are nicknamed "punk rocker frogs."
+- Mutable rain frogs live in cloud forests of Ecuador.
+
+@ Túngara Frog | 🐸 | north-america, south-america | Panama, Costa Rica, Mexico, Colombia, Venezuela | si, britannica
+- Male túngara frogs make a "whine" followed by "chucks."
+- Female túngara frogs prefer males with more chucks.
+- Frog-eating bats also find túngara frogs by listening for their chucks.
+- Túngara frogs make foam nests by whipping up mucus.
+
+@ Bornean Foot-flagging Frog | 🐸 | asia | Malaysia, Brunei, Indonesia | britannica
+- Bornean foot-flagging frogs wave their legs to signal each other.
+- Bornean foot-flagging frogs live near loud waterfalls.
+- Foot-flagging frogs flash their white feet.
+- Bornean foot-flagging frogs live only on Borneo.
+
+@ Bornean Flat-headed Frog | 🐸 | asia | Indonesia | natgeo, britannica
+- The Bornean flat-headed frog is the only known frog without lungs.
+- Bornean flat-headed frogs breathe through their skin.
+- Bornean flat-headed frogs live in cold, fast streams with lots of oxygen.
+- Bornean flat-headed frogs were rediscovered in 2007 after decades.
+
+@ American Toad | 🐸 | north-america | United States, Canada | nps, britannica
+- American toads make a long, musical trill.
+- American toads have warts and poison glands.
+- American toads eat thousands of insects each summer.
+- American toads hibernate underground in winter.
+
+@ Eastern Spadefoot | 🐸 | north-america | United States | nps, britannica
+- Eastern spadefoots dig into soil with spade-like hind feet.
+- Eastern spadefoots appear after heavy rains to breed.
+- Eastern spadefoots have vertical pupils.
+- Eastern spadefoot secretions can make people sneeze.
+
+@ Couch's Spadefoot | 🐸 | north-america | United States, Mexico | nps, britannica
+- Couch's spadefoots spend most of the year buried underground.
+- Couch's spadefoot tadpoles can turn into toads in as little as 8 days.
+- Couch's spadefoots breed in rain puddles in the desert.
+- Couch's spadefoots can lose a lot of their body water and survive.
+
+@ Pacific Tree Frog | 🐸 | north-america | United States, Canada, Mexico | nps, britannica
+- Pacific tree frogs make the "ribbit" sound used in many movies.
+- Pacific tree frogs can change color between green and brown.
+- Pacific tree frogs live from Canada to Mexico.
+- The Pacific tree frog is the state amphibian of Washington.
+
+@ Green Frog | 🐸 | north-america | United States, Canada | nps, britannica
+- Green frogs make a call that sounds like a loose banjo string.
+- Green frogs are common in ponds across eastern North America.
+- Green frogs have ridges along their backs.
+- Green frogs can jump far to escape.
+
+@ Northern Leopard Frog | 🐸 | north-america | United States, Canada | nps, britannica
+- Northern leopard frogs have dark spots on green or brown skin.
+- Northern leopard frogs were widely used in science classrooms.
+- Northern leopard frogs hunt in grasslands.
+- Northern leopard frogs make a snore-like call.
+
+@ California Red-legged Frog | 🐸 | north-america | United States, Mexico | usfws, britannica
+- The California red-legged frog is believed to be the frog in Mark Twain's "The Celebrated Jumping Frog of Calaveras County."
+- California red-legged frogs are the largest native frogs in the western United States.
+- California red-legged frogs are threatened.
+- California red-legged frogs have red undersides on their legs.
+
+@ Crawfish Frog | 🐸 | north-america | United States | britannica
+- Crawfish frogs live in crayfish burrows.
+- Crawfish frogs make a loud snoring call.
+- Crawfish frogs live in prairies.
+- Crawfish frogs are declining.
+
+@ Coastal Tailed Frog | 🐸 | north-america | United States, Canada | nps, britannica
+- Male tailed frogs have a "tail" used for mating.
+- Coastal tailed frog tadpoles use their mouths to cling to rocks in fast streams.
+- Coastal tailed frogs have no vocal sacs.
+- Coastal tailed frogs belong to an ancient frog family.
+
+@ European Tree Frog | 🐸 | europe | France, Germany, Poland, Hungary, Denmark | britannica
+- European tree frogs are bright green.
+- European tree frogs make loud calls for their size.
+- European tree frogs climb in bushes and trees.
+- European tree frogs were once used as weather forecasters in Germany.
+
+@ Common Midwife Toad | 🐸 | europe | Spain, France, Germany, Belgium, Switzerland | britannica
+- Male midwife toads carry strings of eggs wrapped around their legs.
+- Male midwife toads keep eggs moist by dipping them in water.
+- Male midwife toads release tadpoles into water when they hatch.
+- Midwife toads make bell-like calls.
+
+@ Marsh Frog | 🐸 | europe, asia | Hungary, Romania, Turkey, Russia, United Kingdom | britannica
+- Marsh frogs are the largest frogs in Europe.
+- Marsh frogs make laughing calls.
+- Marsh frogs were introduced to Britain in 1935.
+- Marsh frogs have large vocal sacs.
+
+@ Pool Frog | 🐸 | europe | Sweden, Poland, Germany, Netherlands, United Kingdom | britannica
+- Pool frogs went extinct in Britain in the 1990s.
+- Pool frogs from Sweden were reintroduced to Norfolk, England.
+- Pool frogs make loud calls.
+- Pool frogs live in ponds.
+
+@ Great Crested Newt | 🐸 | europe | United Kingdom, Germany, Poland, France, Russia | rspb, britannica
+- Male great crested newts grow jagged crests in spring.
+- Great crested newts have orange bellies with black spots.
+- Great crested newts are protected in Europe.
+- Great crested newts wrap each egg in a leaf.
+
+@ Smooth Newt | 🐸 | europe | United Kingdom, Germany, France, Poland, Sweden | britannica
+- Smooth newts are the most common newts in Britain.
+- Male smooth newts grow wavy crests in spring.
+- Smooth newts live on land most of the year.
+- Smooth newts eat insects and snails.
+
+@ Alpine Newt | 🐸 | europe | Germany, Switzerland, Austria, France, Italy | britannica
+- Male alpine newts are bright blue with orange bellies.
+- Some alpine newts keep their gills as adults.
+- Alpine newts live in mountain ponds up to about 2,500 meters.
+- Alpine newts lay eggs on plants.
+
+@ Marbled Newt | 🐸 | europe | Spain, Portugal, France | britannica
+- Marbled newts have green and black marbled patterns.
+- Male marbled newts grow tall, banded crests in spring.
+- Marbled newts live in Spain, Portugal, and France.
+- Marbled newts breed in ponds.
+
+@ Iberian Ribbed Newt | 🐸 | europe, africa | Spain, Portugal, Morocco | britannica
+- Iberian ribbed newts push their sharp ribs through their skin to defend themselves.
+- Iberian ribbed newts have flown in space.
+- Iberian ribbed newts are the largest newts in Europe.
+- Iberian ribbed newts are used in scientific research.
+
+@ Alpine Salamander | 🐸 | europe | Switzerland, Austria, Italy, Germany, Slovenia | britannica
+- Alpine salamanders give birth to live young.
+- Alpine salamander pregnancies can last two to four years.
+- Alpine salamanders are completely black.
+- Alpine salamanders live in mountains up to about 2,800 meters.
+
+@ Rough-skinned Newt | 🐸 | north-america | United States, Canada | nps, britannica
+- Rough-skinned newts carry enough toxin to kill many people.
+- Common garter snakes have evolved resistance to rough-skinned newt toxins.
+- Rough-skinned newts show orange bellies when threatened.
+- In 1979, a man in Oregon died after swallowing a rough-skinned newt on a dare.
+
+@ California Newt | 🐸 | north-america | United States | nps, britannica
+- California newts have orange bellies and brown backs.
+- California newts are very poisonous.
+- California newts migrate to breeding streams after rain.
+- California newts live only in California.
+
+@ Marbled Salamander | 🐸 | north-america | United States | nps, britannica
+- Marbled salamanders have black and white bands.
+- Marbled salamanders lay eggs on dry land before rains.
+- Female marbled salamanders guard their eggs.
+- Marbled salamanders breed in autumn.
+
+@ Red Salamander | 🐸 | north-america | United States | britannica
+- Red salamanders are bright red with black spots.
+- Red salamanders live near springs and streams.
+- Red salamanders breathe through their skin because they have no lungs.
+- Red salamanders mimic poisonous red efts.
+
+@ Eastern Red-backed Salamander | 🐸 | north-america | United States, Canada | nps, britannica
+- Eastern red-backed salamanders may be the most numerous vertebrates in some northeastern forests.
+- Eastern red-backed salamanders have no lungs.
+- Eastern red-backed salamanders lay eggs on land.
+- Eastern red-backed salamanders control insect numbers in forest leaf litter.
+
+@ Arboreal Salamander | 🐸 | north-america | United States, Mexico | britannica
+- Arboreal salamanders climb trees.
+- Arboreal salamanders can jump off branches and glide like skydivers.
+- Arboreal salamanders have strong jaws and can bite.
+- Arboreal salamanders live in oak forests of California.
+
+@ Ensatina | 🐸 | north-america | United States, Canada, Mexico | britannica
+- Ensatinas form a ring of related forms around California's Central Valley.
+- At the southern end of the ring, two ensatina forms meet but rarely interbreed.
+- Ensatinas raise their tails and release a sticky white substance when threatened.
+- Ensatinas have no lungs.
+
+@ Northern Two-lined Salamander | 🐸 | north-america | United States, Canada | nps, britannica
+- Northern two-lined salamanders have two dark lines down their backs.
+- Northern two-lined salamanders live in streams.
+- Northern two-lined salamanders are small and yellow.
+- Northern two-lined salamanders have no lungs.
+
+@ Greater Siren | 🐸 | north-america | United States, Mexico | britannica
+- Greater sirens have no back legs.
+- Greater sirens can live for years buried in mud during droughts.
+- Greater sirens have feathery gills.
+- Greater sirens can reach about 1 meter long.
+
+@ Two-toed Amphiuma | 🐸 | north-america | United States | britannica
+- Two-toed amphiumas look like eels but have four tiny legs.
+- Two-toed amphiumas can reach over 1 meter long.
+- Two-toed amphiumas bite hard.
+- Two-toed amphiumas live in swamps of the southeastern United States.
+
+@ European Cave Salamanders | 🐸 | europe | Italy, France | britannica
+- European cave salamanders use their tongues to catch insects.
+- European cave salamanders live in caves and rocky areas of Italy and France.
+- European cave salamanders have no lungs.
+- European cave salamanders are among the few lungless salamanders outside the Americas.
+
+@ Lake Pátzcuaro Salamander | 🐸 | north-america | Mexico | britannica
+- Lake Pátzcuaro salamanders keep their gills for life, like axolotls.
+- Nuns in Pátzcuaro have helped save these salamanders through a breeding program.
+- Lake Pátzcuaro salamanders are critically endangered.
+- Lake Pátzcuaro salamanders are used in a traditional cough syrup.
+
+@ Ringed Caecilian | 🐸 | south-america | Brazil, Argentina, Colombia, Peru, Ecuador | britannica
+- Ringed caecilians look like large earthworms.
+- Ringed caecilian babies eat their mother's skin.
+- Ringed caecilians burrow underground.
+- Ringed caecilians are blue-gray with white rings.
+
+@ Mexican Caecilian | 🐸 | north-america | Mexico, Guatemala, Honduras, Nicaragua, Costa Rica | britannica
+- Mexican caecilians give birth to live young.
+- Baby Mexican caecilians feed on secretions inside their mother.
+- Mexican caecilians burrow in soil.
+- Mexican caecilians are legless.
+
+@ Atretochoana | 🐸 | south-america | Brazil | natgeo, britannica
+- Atretochoana is the largest lungless tetrapod.
+- Atretochoana is nicknamed the "penis snake."
+- Atretochoana lives in rivers of Brazil.
+- Atretochoana was known only from museum specimens until 2011.
+
+@ Seychelles Frog | 🐸 | africa | Seychelles | britannica
+- Seychelles frogs are among the smallest frogs in the world.
+- Seychelles frog fathers carry froglets on their backs.
+- Seychelles frogs live only on the Seychelles islands.
+- Seychelles frogs belong to an ancient family.
+
+@ Hochstetter's Frog | 🐸 | oceania | New Zealand | britannica
+- Hochstetter's frogs are New Zealand's most common native frogs.
+- Hochstetter's frogs belong to an ancient family.
+- Hochstetter's frogs live near streams.
+- Hochstetter's frogs have no eardrums.
+
+@ African Clawed Frog | 🐸 | africa | South Africa, Namibia, Botswana, Zimbabwe, Kenya | britannica
+- African clawed frogs were used for pregnancy tests in the 1940s and 1950s.
+- African clawed frogs spread chytrid fungus around the world.
+- African clawed frogs have claws on their hind feet.
+- African clawed frogs live in water and rarely leave.
+
+@ Mozambique Rain Frog | 🐸 | africa | Mozambique, South Africa, Zimbabwe, Tanzania, Malawi | britannica
+- Mozambique rain frogs inflate themselves when threatened.
+- Mozambique rain frogs burrow in soil.
+- Mozambique rain frogs come out after rain.
+- Mozambique rain frogs are round and short-legged.
+
+@ Desert Rain Frog | 🐸 | africa | South Africa, Namibia | britannica
+- Desert rain frogs make squeaky calls that sound like a toy.
+- Desert rain frogs live in sand dunes along the coast.
+- Desert rain frogs can't swim.
+- Desert rain frogs get water from fog.
+
+@ Banded Rubber Frog | 🐸 | africa | South Africa, Zimbabwe, Botswana, Tanzania, Kenya | britannica
+- Banded rubber frogs have black skin with red bands.
+- Banded rubber frogs have toxic skin.
+- Banded rubber frogs walk instead of hopping.
+- Banded rubber frogs eat ants and termites.
+
+@ Marbled Snout-burrower | 🐸 | africa | Kenya, Tanzania, South Africa, Zambia, Nigeria | britannica
+- Marbled snout-burrowers dig headfirst with their pointed snouts.
+- Female marbled snout-burrowers dig tunnels for tadpoles to reach water.
+- Marbled snout-burrowers lay eggs underground.
+- Marbled snout-burrowers are also called shovel-nosed frogs.
+
+@ Kihansi Spray Toad | 🐸 | africa | Tanzania | britannica, smag
+- Kihansi spray toads lived only in the spray zone of one waterfall in Tanzania.
+- Kihansi spray toads were declared extinct in the wild in 2009 after a dam reduced the spray.
+- Kihansi spray toads survived in U.S. zoos and have been returned to Tanzania.
+- Kihansi spray toads give birth to live young.
+
+@ False Tomato Frog | 🐸 | africa | Madagascar | britannica
+- False tomato frogs are orange-red.
+- False tomato frogs puff up when threatened.
+- False tomato frogs release sticky secretions.
+- False tomato frogs live in Madagascar's rainforests.
