@@ -5,6 +5,14 @@ const $title = document.getElementById("title");
 const $back = document.getElementById("back");
 const TZ = "America/Los_Angeles";
 
+const THEMES = [
+  { id: "savanna", name: "Savanna", note: "Golden grass, acacia shade", bar: "#f3ebdd" },
+  { id: "rainforest", name: "Rainforest", note: "Deep canopy greens", bar: "#0f261c" },
+  { id: "ocean", name: "Deep Ocean", note: "Midnight blue, coral", bar: "#071a2c" },
+  { id: "arctic", name: "Arctic", note: "Ice, snow and glacier blue", bar: "#edf2f5" },
+  { id: "nocturnal", name: "Nocturnal", note: "Moonlit, for night owls", bar: "#131118" },
+];
+
 let DB = null; // { sources, categories, regions, animals, facts }
 const store = {
   get(k, d) { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } },
@@ -16,6 +24,7 @@ let seen = new Set(store.get("seen", []));
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
 const enc = encodeURIComponent;
 const plural = (n, w) => `${n.toLocaleString()} ${w}${n === 1 ? "" : "s"}`;
+const icon = (id) => `<svg class="icon"><use href="#i-${id}"/></svg>`;
 
 function toast(msg) {
   const t = document.getElementById("toast");
@@ -24,6 +33,13 @@ function toast(msg) {
   clearTimeout(toast.t);
   toast.t = setTimeout(() => t.classList.remove("show"), 1800);
 }
+
+function applyTheme(id) {
+  const th = THEMES.find((t) => t.id === id) || THEMES[0];
+  document.documentElement.dataset.theme = th.id;
+  document.querySelector('meta[name="theme-color"]')?.setAttribute("content", th.bar);
+}
+const currentTheme = () => document.documentElement.dataset.theme || "savanna";
 
 // ---------- data helpers ----------
 const fact = (i) => {
@@ -46,8 +62,7 @@ function prepare(db) {
 }
 
 function laDate(d = new Date()) {
-  const p = new Intl.DateTimeFormat("en-CA", { timeZone: TZ, year: "numeric", month: "2-digit", day: "2-digit" }).format(d);
-  return p; // YYYY-MM-DD
+  return new Intl.DateTimeFormat("en-CA", { timeZone: TZ, year: "numeric", month: "2-digit", day: "2-digit" }).format(d);
 }
 function laHour() {
   return +new Intl.DateTimeFormat("en-US", { timeZone: TZ, hour: "numeric", hourCycle: "h23" }).format(new Date());
@@ -66,11 +81,15 @@ const randomIndex = (pool) => (pool ? pool[Math.floor(Math.random() * pool.lengt
 function markSeen(id) {
   if (!seen.has(id)) { seen.add(id); store.set("seen", [...seen]); }
 }
+function saveBtn(id) {
+  const on = favs.has(id);
+  return `<button class="chip-btn ${on ? "on" : ""}" data-fav="${id}" aria-pressed="${on}">${icon("saved")}${on ? "Saved" : "Save"}</button>`;
+}
 function toggleFav(id, btn) {
   if (favs.has(id)) { favs.delete(id); toast("Removed from Saved"); }
-  else { favs.add(id); toast("Saved 💖"); }
+  else { favs.add(id); toast("Saved"); }
   store.set("favs", [...favs]);
-  if (btn) { btn.classList.toggle("on", favs.has(id)); btn.textContent = favs.has(id) ? "💖 Saved" : "🤍 Save"; }
+  if (btn) btn.outerHTML = saveBtn(id);
 }
 function sourceLink(key, animal) {
   const s = DB.sources[key];
@@ -81,33 +100,31 @@ function sourceLine(f) {
   const keys = f.s ? [f.s] : f.animal.src;
   return `Source: ${keys.map((k) => sourceLink(k, f.animal)).join(" · ")}`;
 }
+function placeLine(a) {
+  return a.regions.map((r) => regionById(r).name).join(" · ");
+}
 
 // ---------- components ----------
 function factCard(i, { hero = false, label = "", showAnimal = true } = {}) {
   const f = fact(i);
   markSeen(f.id);
-  const fav = favs.has(f.id);
-  const btns = `
-    <div class="actions">
-      <button class="chip-btn ${fav ? "on" : ""}" data-fav="${f.id}">${fav ? "💖 Saved" : "🤍 Save"}</button>
-      <button class="chip-btn" data-share="${i}">📤 Share</button>
-    </div>`;
+  const btns = `<div class="actions">${saveBtn(f.id)}<button class="chip-btn" data-share="${i}">${icon("share")}Share</button></div>`;
+  const cat = catById(f.animal.cat);
   if (hero) {
-    return `<section class="card hero pop">
-      <span class="tag">${esc(label)}</span>
-      <div class="big">${f.animal.emoji}</div>
-      <a class="name" href="#/animal/${f.animal.id}">${esc(f.animal.name)} ›</a>
+    return `<section class="card hero fade">
+      <div class="label">${esc(label)}</div>
+      <a class="name" href="#/animal/${f.animal.id}">${esc(f.animal.name)}</a>
+      <div class="meta">${esc(cat.name)} · ${esc(placeLine(f.animal))}</div>
       <p class="text">${esc(f.t)}</p>
       <div class="src">${sourceLine(f)}</div>
       ${btns}
     </section>`;
   }
-  const cat = catById(f.animal.cat);
   return `<article class="card fact">
     ${showAnimal ? `<div class="head">
-      <div class="emoji">${f.animal.emoji}</div>
+      <span class="stamp" aria-hidden="true">${f.animal.emoji}</span>
       <div><a class="name" href="#/animal/${f.animal.id}">${esc(f.animal.name)}</a>
-      <div class="meta">${cat.emoji} ${esc(cat.name)}</div></div>
+      <div class="meta">${esc(cat.name)}</div></div>
     </div>` : ""}
     <p class="text">${esc(f.t)}</p>
     <div class="src">${sourceLine(f)}</div>
@@ -118,13 +135,12 @@ function factCard(i, { hero = false, label = "", showAnimal = true } = {}) {
 function animalRow(ai) {
   const a = DB.animals[ai];
   return `<a class="row" href="#/animal/${a.id}">
-    <span class="e">${a.emoji}</span>
+    <span class="stamp" aria-hidden="true">${a.emoji}</span>
     <span class="info"><b>${esc(a.name)}</b><small>${plural(factsOf(ai).length, "fact")} · ${esc(a.countries.slice(0, 3).join(", "))}${a.countries.length > 3 ? "…" : ""}</small></span>
-    <span class="chev">›</span></a>`;
+    <span class="chev">${icon("chev")}</span></a>`;
 }
 
 function pagedFacts(indices, pageSize = 20) {
-  // Renders a list of fact cards with a "show more" button.
   const id = "pf" + Math.random().toString(36).slice(2);
   pagedFacts.state[id] = { indices, shown: 0, pageSize };
   setTimeout(() => moreFacts(id), 0);
@@ -148,11 +164,9 @@ function moreFacts(id) {
 // ---------- views ----------
 function greeting() {
   const h = laHour();
-  if (h < 5) return ["Night owl mode 🦉", "The nocturnal animals are wide awake too."];
-  if (h < 12) return ["Good morning! ☀️", "Rise and shine like a sunbathing lizard."];
-  if (h < 17) return ["Good afternoon! 🌤️", "Perfect time for a fact break."];
-  if (h < 21) return ["Good evening! 🌙", "The fireflies are just getting started."];
-  return ["Sweet dreams soon 💤", "Did you know sea otters hold hands while they sleep?"];
+  const part = h < 5 ? "Good night" : h < 12 ? "Good morning" : h < 17 ? "Good afternoon" : "Good evening";
+  const date = new Intl.DateTimeFormat("en-US", { timeZone: TZ, weekday: "long", month: "long", day: "numeric" }).format(new Date());
+  return [part, date];
 }
 
 function isStandalone() {
@@ -172,37 +186,36 @@ function updateStreak() {
 
 const views = {
   today() {
-    const [g, sub] = greeting();
+    const [g, date] = greeting();
     const streak = updateStreak();
-    const fod = factOfDayIndex();
     const install = !isStandalone() && /iphone|ipad|ipod/i.test(navigator.userAgent)
-      ? `<div class="card"><b>📲 Put Wild Facts on your Home Screen</b>
-         <p class="muted">Tap the <b>Share</b> button in Safari, then <b>Add to Home Screen</b>. It works offline once added!</p></div>`
+      ? `<div class="card"><b>Add Wild Facts to your Home Screen</b>
+         <p class="muted" style="margin:6px 0 0">In Safari, tap <b>Share</b>, then <b>Add to Home Screen</b>. Once it's added, it works offline.</p></div>`
       : "";
     return {
       title: "Wild Facts",
       html: `
-      <div class="greet"><h2>${g}</h2><p>${sub}</p></div>
-      ${factCard(fod, { hero: true, label: "⭐ Fact of the Day" })}
-      <button class="primary" data-random>🎲 Surprise me with a fact!</button>
+      <div class="greet"><h2>${g}</h2><p>${date}</p></div>
+      ${factCard(factOfDayIndex(), { hero: true, label: "Fact of the day" })}
+      <button class="primary" data-random>${icon("shuffle")}Another fact</button>
       <div id="random-slot"></div>
       ${install}
       <div class="stats">
         <div class="card stat"><b>${DB.facts.length.toLocaleString()}</b><span>facts</span></div>
-        <div class="card stat"><b>${seen.size.toLocaleString()}</b><span>discovered</span></div>
-        <div class="card stat"><b>${streak}🔥</b><span>day streak</span></div>
+        <div class="card stat"><b>${seen.size.toLocaleString()}</b><span>read so far</span></div>
+        <div class="card stat"><b>${streak}</b><span>day streak</span></div>
       </div>
-      <h3 class="section-title">Pick a critter crew</h3>
+      <h3 class="section-title">Browse by group</h3>
       ${categoryGrid()}
-      <h3 class="section-title">Explore the world</h3>
-      <div class="chips">${DB.regions.map((r) => `<a class="chip" href="#/region/${r.id}">${r.emoji} ${esc(r.name)}</a>`).join("")}</div>
-      <a class="card row" href="#/settings"><span class="e">🔔</span><span class="info"><b>Get facts at 8am, 2pm & 8pm</b><small>Set up your daily fact notifications</small></span><span class="chev">›</span></a>
+      <h3 class="section-title">Browse by region</h3>
+      <div class="chips">${DB.regions.map((r) => `<a class="chip" href="#/region/${r.id}">${esc(r.name)}</a>`).join("")}</div>
+      <a class="card row" href="#/settings"><span class="stamp" style="filter:none">${icon("bell")}</span><span class="info"><b>Daily facts at 8am, 2pm and 8pm</b><small>Notifications, themes and more</small></span><span class="chev">${icon("chev")}</span></a>
       `,
     };
   },
 
   explore() {
-    return { title: "Animals", html: `<div class="greet"><h2>Choose your crew</h2><p>${plural(DB.animals.length, "animal")} to meet</p></div>${categoryGrid()}` };
+    return { title: "Animals", html: `<div class="greet"><h2>Animal groups</h2><p>${plural(DB.animals.length, "animal")}, ${DB.facts.length.toLocaleString()} facts</p></div>${categoryGrid()}` };
   },
 
   cat(id) {
@@ -211,12 +224,12 @@ const views = {
     const list = DB.animals.map((a, i) => i).filter((i) => DB.animals[i].cat === id).sort((x, y) => DB.animals[x].name.localeCompare(DB.animals[y].name));
     const pool = list.flatMap((i) => factsOf(i));
     return {
-      title: `${c.emoji} ${c.name}`,
+      title: c.name,
       back: true,
       html: `
-      <button class="primary" data-random="${id}" data-kind="cat">🎲 Random ${esc(c.name.toLowerCase())} fact</button>
+      <div class="greet"><h2>${esc(c.name)}</h2><p>${plural(list.length, "animal")} · ${plural(pool.length, "fact")}</p></div>
+      <button class="primary" data-random="${id}" data-kind="cat">${icon("shuffle")}Random fact</button>
       <div id="random-slot"></div>
-      <p class="muted">${plural(list.length, "animal")} · ${plural(pool.length, "fact")}</p>
       <div class="list">${list.map(animalRow).join("")}</div>`,
     };
   },
@@ -224,13 +237,13 @@ const views = {
   world() {
     return {
       title: "World",
-      html: `<div class="greet"><h2>Where in the wild?</h2><p>Pick a region, then a country</p></div>
+      html: `<div class="greet"><h2>Around the world</h2><p>Choose a region, then a country</p></div>
       <div class="grid">${DB.regions.map((r) => {
         const n = DB.animals.filter((a) => a.regions.includes(r.id)).length;
-        return `<a class="tile" href="#/region/${r.id}"><span class="e">${r.emoji}</span><b>${esc(r.name)}</b><small>${plural(n, "animal")}</small></a>`;
+        return `<a class="tile" href="#/region/${r.id}"><span class="wm" aria-hidden="true">${r.emoji}</span><b>${esc(r.name)}</b><small>${plural(n, "animal")}</small></a>`;
       }).join("")}</div>
-      <h3 class="section-title">All countries & places</h3>
-      <div class="chips" style="flex-wrap:wrap">${Object.keys(DB.countries).sort().map((c) => `<a class="chip" href="#/country/${enc(c)}">${esc(c)}</a>`).join("")}</div>`,
+      <h3 class="section-title">All countries and places</h3>
+      <div class="chips wrap">${Object.keys(DB.countries).sort().map((c) => `<a class="chip" href="#/country/${enc(c)}">${esc(c)}</a>`).join("")}</div>`,
     };
   },
 
@@ -240,14 +253,15 @@ const views = {
     const list = DB.animals.map((a, i) => i).filter((i) => DB.animals[i].regions.includes(id)).sort((x, y) => DB.animals[x].name.localeCompare(DB.animals[y].name));
     const countries = [...new Set(list.flatMap((i) => DB.animals[i].countries))].sort();
     return {
-      title: `${r.emoji} ${r.name}`,
+      title: r.name,
       back: true,
       html: `
-      <button class="primary" data-random="${id}" data-kind="region">🎲 Random fact from ${esc(r.name)}</button>
+      <div class="greet"><h2>${esc(r.name)}</h2><p>${plural(list.length, "animal")}</p></div>
+      <button class="primary" data-random="${id}" data-kind="region">${icon("shuffle")}Random fact from ${esc(r.name)}</button>
       <div id="random-slot"></div>
-      <h3 class="section-title">Countries & places</h3>
-      <div class="chips" style="flex-wrap:wrap">${countries.map((c) => `<a class="chip" href="#/country/${enc(c)}">${esc(c)}</a>`).join("")}</div>
-      <h3 class="section-title">${plural(list.length, "animal")}</h3>
+      <h3 class="section-title">Countries and places</h3>
+      <div class="chips wrap">${countries.map((c) => `<a class="chip" href="#/country/${enc(c)}">${esc(c)}</a>`).join("")}</div>
+      <h3 class="section-title">Animals</h3>
       <div class="list">${list.map(animalRow).join("")}</div>`,
     };
   },
@@ -258,12 +272,12 @@ const views = {
     if (!set) return notFound();
     const list = [...set].sort((x, y) => DB.animals[x].name.localeCompare(DB.animals[y].name));
     return {
-      title: `📍 ${name}`,
+      title: name,
       back: true,
       html: `
-      <button class="primary" data-random="${enc(name)}" data-kind="country">🎲 Random fact from ${esc(name)}</button>
+      <div class="greet"><h2>${esc(name)}</h2><p>${plural(list.length, "animal")}</p></div>
+      <button class="primary" data-random="${enc(name)}" data-kind="country">${icon("shuffle")}Random fact from ${esc(name)}</button>
       <div id="random-slot"></div>
-      <h3 class="section-title">${plural(list.length, "animal")}</h3>
       <div class="list">${list.map(animalRow).join("")}</div>`,
     };
   },
@@ -277,13 +291,15 @@ const views = {
       title: a.name,
       back: true,
       html: `
-      <section class="card animal-hero pop">
-        <div class="big">${a.emoji}</div>
+      <section class="card hero animal-hero fade">
+        <div class="label">${esc(c.name)} · ${plural(factsOf(ai).length, "fact")}</div>
         <h2>${esc(a.name)}</h2>
-        <div><a class="pill" href="#/cat/${c.id}">${c.emoji} ${esc(c.name)}</a>
-        ${a.regions.map((r) => `<a class="pill" href="#/region/${r}">${regionById(r).emoji} ${esc(regionById(r).name)}</a>`).join("")}</div>
-        <div style="margin-top:6px">${a.countries.map((n) => `<a class="pill" href="#/country/${enc(n)}">📍 ${esc(n)}</a>`).join("")}</div>
-        <p class="src" style="margin-top:12px">Read more: ${a.src.map((k) => sourceLink(k, a)).join(" · ")}</p>
+        <div class="pills">
+          <a class="pill" href="#/cat/${c.id}">${esc(c.name)}</a>
+          ${a.regions.map((r) => `<a class="pill" href="#/region/${r}">${esc(regionById(r).name)}</a>`).join("")}
+          ${a.countries.map((n) => `<a class="pill" href="#/country/${enc(n)}">${esc(n)}</a>`).join("")}
+        </div>
+        <p class="src" style="margin:14px 0 0">Read more: ${a.src.map((k) => sourceLink(k, a)).join(" · ")}</p>
       </section>
       ${factsOf(ai).map((i) => factCard(i, { showAnimal: false })).join("")}`,
     };
@@ -292,7 +308,7 @@ const views = {
   search() {
     return {
       title: "Search",
-      html: `<input class="search" id="q" type="search" placeholder="Try “octopus”, “Japan”, “hearts”…" autocomplete="off" value="${esc(store.get("lastq", ""))}">
+      html: `<input class="search" id="q" type="search" placeholder="Try octopus, Japan or hearts" autocomplete="off" value="${esc(store.get("lastq", ""))}">
       <div id="results"></div>`,
       after() {
         const q = document.getElementById("q");
@@ -309,54 +325,64 @@ const views = {
     return {
       title: "Saved",
       html: list.length
-        ? `<p class="muted">${plural(list.length, "saved fact")}</p>${pagedFacts(list)}`
-        : `<div class="empty"><span class="e">💖</span>Tap <b>Save</b> on any fact and it will live here, even offline.</div>`,
+        ? `<div class="greet"><h2>Saved facts</h2><p>${plural(list.length, "fact")}, kept on this phone</p></div>${pagedFacts(list)}`
+        : `<div class="empty"><h3>Nothing saved yet</h3>Tap Save on any fact to keep it here. Saved facts work offline.</div>`,
     };
   },
 
   settings() {
     const url = new URL("facts.txt", location.href).href;
+    const cur = currentTheme();
     return {
-      title: "Notifications",
+      title: "Settings",
       back: true,
       html: `
       <section class="card guide">
-        <h3>🔔 Fun facts at 8am, 2pm & 8pm</h3>
-        <div class="times"><div>☀️ 8:00<small>AM</small></div><div>🌤️ 2:00<small>PM</small></div><div>🌙 8:00<small>PM</small></div></div>
-        <p class="muted">iPhone web apps can't schedule their own alerts, so we use Apple's built-in <b>Shortcuts</b> app. Set it up once (about 3 minutes) and you'll get a random fact from the ${DB.facts.length.toLocaleString()}-fact bank three times a day.</p>
+        <h3>Theme</h3>
+        <p class="muted" style="margin:0 0 12px">Pick a habitat. Your choice is saved on this phone.</p>
+        <div class="themes">${THEMES.map((t) => `
+          <button class="swatch ${t.id === cur ? "on" : ""}" data-theme="${t.id}" data-pick-theme="${t.id}" aria-pressed="${t.id === cur}">
+            <span class="sky"></span><span class="dot"></span>
+            <span>${esc(t.name)}<small>${esc(t.note)}</small></span>
+          </button>`).join("")}</div>
       </section>
       <section class="card guide">
-        <h3>Step 1 · Build the shortcut</h3>
+        <h3>Daily facts at 8am, 2pm and 8pm</h3>
+        <div class="times"><div>8:00<small>morning</small></div><div>2:00<small>afternoon</small></div><div>8:00<small>evening</small></div></div>
+        <p class="muted">Web apps on iPhone can't schedule their own notifications, so this uses Apple's <b>Shortcuts</b> app. It takes about three minutes to set up, then you'll get a random fact from all ${DB.facts.length.toLocaleString()} three times a day.</p>
+      </section>
+      <section class="card guide">
+        <h3>Step 1: Build the shortcut</h3>
         <ol>
-          <li>Open the <b>Shortcuts</b> app → <b>Shortcuts</b> tab → tap <b>+</b>. Name it <b>Wild Fact</b>.</li>
+          <li>Open <b>Shortcuts</b>, go to the <b>Shortcuts</b> tab and tap <b>+</b>. Name it <b>Wild Fact</b>.</li>
           <li>Add the action <b>Get Contents of URL</b> and paste this address:
-            <code class="copybox" id="facturl">${esc(url)}</code>
-            <button class="chip-btn" data-copy="${esc(url)}">📋 Copy address</button></li>
-          <li>Add <b>Split Text</b> → set it to split by <b>New Lines</b>.</li>
-          <li>Add <b>Get Item from List</b> → change “First Item” to <b>Random Item</b>.</li>
-          <li>Add <b>Show Notification</b> → tap the text, then pick the <b>Item from List</b> variable. Change the title to <b>🐾 Wild Fact</b>.</li>
-          <li>Tap ▶︎ to test it. Allow notifications when asked.</li>
+            <code class="copybox">${esc(url)}</code>
+            <button class="chip-btn" data-copy="${esc(url)}">Copy address</button></li>
+          <li>Add <b>Split Text</b> and set it to split by <b>New Lines</b>.</li>
+          <li>Add <b>Get Item from List</b> and change “First Item” to <b>Random Item</b>.</li>
+          <li>Add <b>Show Notification</b>. Tap its text and choose the <b>Item from List</b> variable. Set the title to <b>Wild Fact</b>.</li>
+          <li>Tap ▶︎ to test it, and allow notifications when asked.</li>
         </ol>
       </section>
       <section class="card guide">
-        <h3>Step 2 · Schedule it 3 times a day</h3>
+        <h3>Step 2: Schedule it three times a day</h3>
         <ol>
-          <li>In Shortcuts, open the <b>Automation</b> tab → <b>+</b> → <b>Time of Day</b>.</li>
-          <li>Choose <b>8:00 AM</b>, <b>Daily</b>, then select <b>Run Immediately</b> and turn <b>Notify When Run</b> off.</li>
+          <li>In Shortcuts, open the <b>Automation</b> tab, tap <b>+</b> and choose <b>Time of Day</b>.</li>
+          <li>Choose <b>8:00 AM</b> and <b>Daily</b>, select <b>Run Immediately</b>, and turn off <b>Notify When Run</b>.</li>
           <li>Tap <b>Next</b> and pick your <b>Wild Fact</b> shortcut.</li>
           <li>Repeat for <b>2:00 PM</b> and <b>8:00 PM</b>.</li>
         </ol>
-        <p class="muted">Times follow your iPhone's clock. Set to Pacific time, they arrive at 8am, 2pm and 8pm PT. You need an internet connection for the notification. Everything else in the app works offline.</p>
+        <p class="muted">Times follow your iPhone's clock, so on Pacific time they arrive at 8am, 2pm and 8pm PT. Notifications need an internet connection. Everything else in the app works offline.</p>
       </section>
       <section class="card guide">
-        <h3>📚 Where the facts come from</h3>
-        <p class="muted">Each animal lists its sources. The links search that organization's own site for the animal:</p>
-        <p>${Object.values(DB.sources).map((s) => `<span class="pill">${esc(s.name)}</span>`).join(" ")}</p>
+        <h3>Sources</h3>
+        <p class="muted">Each animal lists the organizations its facts are credited to. Source links search that organization's own website for the animal.</p>
+        <div class="pills">${Object.values(DB.sources).map((s) => `<span class="pill">${esc(s.name)}</span>`).join("")}</div>
       </section>
       <section class="card guide">
-        <h3>🧹 Your data</h3>
-        <p class="muted">Saved facts, your streak and your discovered count stay on this phone only.</p>
-        <button class="chip-btn" data-reset>Reset discovered count</button>
+        <h3>Your data</h3>
+        <p class="muted">Saved facts, your streak and your reading count stay on this phone only.</p>
+        <button class="chip-btn" data-reset>Reset reading count</button>
       </section>`,
     };
   },
@@ -365,19 +391,19 @@ const views = {
 function categoryGrid() {
   return `<div class="grid">${DB.categories.map((c) => {
     const n = DB.animals.filter((a) => a.cat === c.id).length;
-    return `<a class="tile colored" style="background:${c.color}" href="#/cat/${c.id}"><span class="e">${c.emoji}</span><b>${esc(c.name)}</b><small>${plural(n, "animal")}</small></a>`;
+    return `<a class="tile" href="#/cat/${c.id}"><span class="wm" aria-hidden="true">${c.emoji}</span><b>${esc(c.name)}</b><small>${plural(n, "animal")}</small></a>`;
   }).join("")}</div>`;
 }
 
 function notFound() {
-  return { title: "Hmm…", back: true, html: `<div class="empty"><span class="e">🙈</span>We couldn't find that one.</div>` };
+  return { title: "Not found", back: true, html: `<div class="empty"><h3>Not found</h3>That page doesn't exist.</div>` };
 }
 
 function renderSearch(q) {
   const box = document.getElementById("results");
   q = q.trim().toLowerCase();
   if (q.length < 2) {
-    box.innerHTML = `<div class="empty"><span class="e">🔎</span>Search ${DB.facts.length.toLocaleString()} facts by animal, country or any word.</div>`;
+    box.innerHTML = `<div class="empty"><h3>Search ${DB.facts.length.toLocaleString()} facts</h3>Search by animal, country or any word.</div>`;
     return;
   }
   const terms = q.split(/\s+/);
@@ -388,13 +414,12 @@ function renderSearch(q) {
   });
   const factHits = DB.facts.map((f, i) => i).filter((i) => {
     const f = DB.facts[i];
-    const a = DB.animals[f[1]];
-    const hay = (f[2] + " " + a.name).toLowerCase();
+    const hay = (f[2] + " " + DB.animals[f[1]].name).toLowerCase();
     return terms.every((t) => hay.includes(t));
   });
   box.innerHTML = (animalHits.length ? `<h3 class="section-title">Animals</h3><div class="list">${animalHits.slice(0, 30).map(animalRow).join("")}</div>` : "")
     + (factHits.length ? `<h3 class="section-title">${plural(factHits.length, "fact")}</h3>${pagedFacts(factHits)}` : "")
-    + (!animalHits.length && !factHits.length ? `<div class="empty"><span class="e">🦥</span>No matches yet. Try another word!</div>` : "");
+    + (!animalHits.length && !factHits.length ? `<div class="empty"><h3>No matches</h3>Try another word.</div>` : "");
 }
 
 function debounce(fn, ms) { let t; return (...a) => { clearTimeout(t); t = setTimeout(() => fn(...a), ms); }; }
@@ -425,7 +450,7 @@ function route() {
   const tab = tabFor[name] || name;
   document.querySelectorAll(".tabs a").forEach((a) => a.classList.toggle("active", a.dataset.tab === tab));
   if (view.after) view.after();
-  if (!route.keepScroll) window.scrollTo(0, 0);
+  window.scrollTo(0, 0);
 }
 
 $back.addEventListener("click", () => (history.length > 1 ? history.back() : (location.hash = "#/today")));
@@ -437,17 +462,26 @@ document.addEventListener("click", async (e) => {
   if (t.dataset.fav) toggleFav(t.dataset.fav, t);
   else if (t.dataset.share) {
     const f = fact(+t.dataset.share);
-    const text = `${f.animal.emoji} ${f.animal.name}: ${f.t}`;
+    const text = `${f.animal.name}: ${f.t}`;
     if (navigator.share) { try { await navigator.share({ title: "Wild Fact", text }); } catch {} }
     else { await copy(text); toast("Copied to clipboard"); }
   } else if (t.hasAttribute("data-random")) {
     const pool = t.dataset.kind ? randomPool(t.dataset.kind, t.dataset.random) : null;
     const slot = document.getElementById("random-slot");
     slot.innerHTML = factCard(randomIndex(pool));
-    slot.firstElementChild.classList.add("pop");
+    slot.firstElementChild.classList.add("fade");
   } else if (t.dataset.more) moreFacts(t.dataset.more);
-  else if (t.dataset.copy) { await copy(t.dataset.copy); toast("Address copied 📋"); }
-  else if (t.hasAttribute("data-reset")) { seen = new Set(); store.set("seen", []); toast("Reset!"); }
+  else if (t.dataset.copy) { await copy(t.dataset.copy); toast("Address copied"); }
+  else if (t.dataset.pickTheme) {
+    applyTheme(t.dataset.pickTheme);
+    store.set("theme", t.dataset.pickTheme);
+    document.querySelectorAll("[data-pick-theme]").forEach((b) => {
+      const on = b.dataset.pickTheme === t.dataset.pickTheme;
+      b.classList.toggle("on", on);
+      b.setAttribute("aria-pressed", on);
+    });
+    toast(`${THEMES.find((x) => x.id === t.dataset.pickTheme).name} theme`);
+  } else if (t.hasAttribute("data-reset")) { seen = new Set(); store.set("seen", []); toast("Reading count reset"); }
 });
 
 async function copy(text) {
@@ -460,12 +494,13 @@ async function copy(text) {
 
 // ---------- boot ----------
 (async function boot() {
+  applyTheme(currentTheme());
   if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
   try {
     const res = await fetch("data/facts.json");
     DB = prepare(await res.json());
     route();
   } catch (err) {
-    $view.innerHTML = `<div class="empty"><span class="e">🙈</span>Couldn't load the facts. Check your connection and reopen the app.</div>`;
+    $view.innerHTML = `<div class="empty"><h3>Couldn't load the facts</h3>Check your connection and reopen the app.</div>`;
   }
 })();
