@@ -42,6 +42,7 @@
 🦚 Indian Peafowl: Peacocks shake their trains to make a rattling sound that peahens can feel.
 🐝 Western Honeybee: Honeybees communicate the location of flowers with a "waggle dance."
 🐝 Western Honeybee: A single worker honeybee makes only about one-twelfth of a teaspoon of honey in her lifetime.
+🐝 Western Honeybee: Honeybees can recognize human faces in experiments.
 🐝 Western Honeybee: Honey found in ancient Egyptian tombs was still edible thousands of years later.
 🦋 Monarch Butterfly: Millions of monarchs spend the winter clustered on oyamel fir trees in Mexico's mountains.
 🦋 Monarch Butterfly: No single monarch makes the full round trip; it takes several generations.
@@ -49,6 +50,7 @@
 🦋 Monarch Butterfly: The final generation of monarchs each year can live about eight months, far longer than the others.
 ✨ Fireflies: Fireflies are actually beetles, not flies.
 ✨ Fireflies: Firefly light is the most efficient light in the world, losing almost no energy as heat.
+✨ Fireflies: In Great Smoky Mountains National Park, a species of firefly flashes in sync.
 🐞 Seven-spot Ladybird: A single ladybug can eat thousands of aphids in its lifetime.
 🐞 Seven-spot Ladybird: Ladybugs release a smelly yellow fluid from their knees to deter predators.
 🐞 Seven-spot Ladybird: Ladybugs gather in huge groups to spend the winter together.
@@ -61,6 +63,7 @@
 🦈 Great White Shark: Sharks constantly lose and replace teeth, going through thousands in a lifetime.
 🦈 Great White Shark: Great white sharks can launch their whole bodies out of the water while hunting seals, a move called breaching.
 🦈 Great White Shark: Great whites are warm-bodied, keeping parts of their bodies warmer than the surrounding water.
+🦈 Whale Shark: Whale sharks are filter feeders that eat plankton and small fish.
 🦈 Whale Shark: Each whale shark has a unique pattern of spots, like a fingerprint.
 🦈 Whale Shark: Despite their size, whale sharks are gentle and harmless to people.
 🦈 Great Hammerhead: A hammerhead's wide head spreads out its electrical sensors like a metal detector.
@@ -102,6 +105,7 @@
 🐘 African Savanna Elephant: Elephant herds are led by the oldest female, called the matriarch, who remembers where to find water in droughts.
 🐘 African Savanna Elephant: Elephants use their trunks like a snorkel when swimming across deep rivers.
 🐘 African Savanna Elephant: Elephants appear to recognize themselves in a mirror, a sign of self-awareness shared by only a few animals.
+🐘 African Savanna Elephant: Researchers found that wild African elephants address each other with name-like calls.
 🦒 Giraffe: Every giraffe's coat pattern is unique, much like a human fingerprint.
 🦒 Giraffe: Giraffes need very little sleep, often resting for only short naps totaling under a few hours a day.
 🦒 Giraffe: Male giraffes fight by swinging their necks and slamming their heads together, a behavior called necking.
@@ -134,6 +138,7 @@
 🦛 Hippopotamus: The name hippopotamus comes from ancient Greek words meaning "river horse."
 🦓 Plains Zebra: No two zebras have exactly the same stripe pattern.
 🦓 Plains Zebra: Zebras have black skin underneath their black and white striped coats.
+🦓 Plains Zebra: Studies suggest zebra stripes help keep biting flies from landing on them.
 🦓 Plains Zebra: Zebra foals can stand within minutes of birth and run within about an hour.
 🦓 Plains Zebra: Zebras sleep standing up, with others in the herd keeping watch.
 🦓 Plains Zebra: Every year, hundreds of thousands of zebras join wildebeest in the Great Migration across the Serengeti and Maasai Mara.
@@ -149,6 +154,7 @@
 🦍 Western Lowland Gorilla: Gorillas beat their chests to communicate, and the sound can carry long distances through the forest.
 🦍 Mountain Gorilla: Mountain gorillas live in cloud forests on the slopes of volcanoes in Rwanda, Uganda, and the DR Congo.
 🦍 Mountain Gorilla: Mountain gorillas have thicker, longer fur than other gorillas to stay warm in the cold mountains.
+🦍 Mountain Gorilla: Each gorilla has a unique nose print that researchers use to tell individuals apart.
 🐒 Chimpanzee: Chimpanzees make and use tools, like stripping twigs to fish for termites.
 🐒 Chimpanzee: Jane Goodall's research at Gombe in Tanzania first showed the world that chimps make tools.
 🐒 Chimpanzee: Some chimpanzee groups crack nuts open using stones as hammers and anvils.
@@ -171,6 +177,7 @@
 🐼 Red Panda: Red pandas use their long, bushy tails as blankets in cold mountain weather.
 🐼 Red Panda: Like giant pandas, red pandas have an extended wrist bone that acts like a "false thumb."
 🐼 Red Panda: Red pandas spend most of their lives in trees and even sleep up high.
+🐼 Red Panda: Red pandas can lower their metabolism to save energy, similar to a sloth.
 🐅 Bengal Tiger: Tigers are the largest cats in the world.
 🐅 Bengal Tiger: No two tigers have the same stripes, and the stripes are on their skin too, not just their fur.
 🐅 Bengal Tiger: Unlike most cats, tigers enjoy water and are excellent swimmers.
@@ -221,6 +228,7 @@
 🐻 American Black Bear: During hibernation, black bears don't eat, drink, urinate, or defecate for months.
 🐻 Grizzly Bear: Grizzly bears have a large shoulder hump made of muscle that powers their digging.
 🐻 Grizzly Bear: Some grizzlies in Yellowstone feast on moths, eating tens of thousands in a day.
+🦫 North American Beaver: Beavers are the largest rodents in North America.
 🦫 North American Beaver: A beaver's front teeth never stop growing, so it must keep gnawing to wear them down.
 🦫 North American Beaver: Beavers have see-through eyelids that act like swimming goggles.
 🦫 North American Beaver: The beaver is the national animal of Canada.
@@ -258,6 +266,7 @@
 🦙 Alpaca: Alpaca fiber is warmer than sheep's wool and doesn't contain lanolin.
 🦙 Alpaca: Peru is home to most of the world's alpacas.
 🦙 Alpaca: Alpacas use communal dung piles, which makes them easy to keep clean.
+🦘 Red Kangaroo: Red kangaroos are the largest marsupials in the world.
 🦘 Red Kangaroo: Kangaroos can't easily walk backward; their big tail and long feet make shuffling in reverse very awkward.
 🦘 Red Kangaroo: A newborn kangaroo, called a joey, is about the size of a jellybean.
 🦘 Red Kangaroo: Kangaroos use their thick tails as a fifth leg when moving slowly.
@@ -294,6 +303,7 @@
 🐬 Bottlenose Dolphin: Bottlenose dolphins have signature whistles that work like names.
 🐬 Bottlenose Dolphin: Dolphins sleep with one half of their brain at a time, so they can keep breathing.
 🐬 Bottlenose Dolphin: Some bottlenose dolphins in Australia wear sea sponges on their beaks to protect them while foraging.
+🐬 Bottlenose Dolphin: Dolphins use echolocation to find food and navigate.
 🦄 Narwhal: A narwhal's "horn" is actually a long tooth that grows through its upper lip.
 🦄 Narwhal: A narwhal's tusk has millions of nerve endings and may sense changes in the water.
 🦄 Narwhal: Narwhals are often called the "unicorns of the sea."
@@ -334,6 +344,7 @@
 🐢 Galápagos Giant Tortoise: The Galápagos Islands were named after these tortoises; "galápago" is an old Spanish word for tortoise.
 🐢 Galápagos Giant Tortoise: Galápagos tortoises can go up to a year without eating or drinking.
 🐢 Galápagos Giant Tortoise: Some Galápagos tortoises have saddle-shaped shells that let them stretch their necks up to reach plants.
+🐢 Galápagos Giant Tortoise: A tortoise named Diego helped save his species by fathering hundreds of babies in a breeding program.
 🐊 American Alligator: American alligators were once endangered but have made one of the greatest recoveries of any species.
 🐊 American Alligator: Alligators can't chew; they swallow food whole or tear it into chunks.
 🐊 American Alligator: Alligator nest temperature determines whether babies are male or female.
@@ -347,6 +358,7 @@
 🦎 Panther Chameleon: Chameleons change color by adjusting tiny crystals in their skin cells.
 🦎 Panther Chameleon: A chameleon's eyes can move independently, looking in two directions at once.
 🦎 Panther Chameleon: A chameleon's tongue can shoot out at over twice its body length in a fraction of a second.
+🦎 Panther Chameleon: About half of the world's chameleon species live in Madagascar.
 🐍 King Cobra: King cobras mostly eat other snakes.
 🐍 King Cobra: King cobras are the only snakes known to build nests for their eggs.
 🐍 King Cobra: A king cobra can raise about a third of its body off the ground.
@@ -386,6 +398,7 @@
 🐄 Cow: Cows have best friends and get stressed when separated from them, according to research.
 🐄 Cow: Cows can sleep standing up but only dream when lying down.
 🐷 Domestic Pig: Pigs are considered among the smartest domestic animals and can learn to play simple video games.
+🐷 Domestic Pig: Pigs roll in mud to cool off because they have very few sweat glands.
 🐷 Domestic Pig: China raises about half of the world's pigs.
 🐑 Sheep: New Zealand has about five sheep for every person.
 🐐 Goat: Goats have rectangular pupils that give them a wide view to spot predators.
@@ -442,11 +455,13 @@
 🐾 Meerkat: Meerkat babysitters stay behind to watch the pups while the rest of the group forages.
 🦝 Raccoon: Urban raccoons have been found to be better at problem solving than rural ones.
 🦥 Brown-throated Sloth: Sloths are about three times faster in water than on land.
+🐘 African Savanna Elephant: African savanna elephants are the largest of the three living elephant species.
 🐘 African Savanna Elephant: Both male and female African savanna elephants grow tusks.
 🐘 African Savanna Elephant: An elephant's trunk is a fusion of its nose and upper lip.
 🐘 African Savanna Elephant: Elephants spray dust and mud over their backs as a sunscreen and insect repellent.
 🐘 African Savanna Elephant: Adult male elephants usually leave their family herd as teenagers and live alone or in loose bachelor groups.
 🐘 African Savanna Elephant: Male elephants go through a yearly state called musth, when their testosterone surges and they become more aggressive.
+🐘 African Savanna Elephant: During musth, a fluid called temporin streams from glands between a male elephant's eyes and ears.
 🐘 African Savanna Elephant: Elephants are often left- or right-tusked, and the tusk they use more wears down faster.
 🐘 African Savanna Elephant: An elephant's molars are replaced six times during its life, with each new set moving forward from the back of the jaw.
 🐘 African Savanna Elephant: When an elephant's last set of molars wears out in old age, it can no longer chew food properly.
@@ -472,6 +487,7 @@
 🦒 Giraffe: Oxpecker birds often ride on giraffes, picking off ticks.
 🦒 Giraffe: Giraffes are found only in Africa.
 🦒 Giraffe: A giraffe's spots help it give off heat; each patch is surrounded by a network of blood vessels.
+🦒 Giraffe: Giraffes have been listed as Vulnerable by the IUCN, and some subspecies are critically endangered.
 🦒 Giraffe: A group of giraffes is called a tower.
 🦁 Lion: Lions are the second-largest cats after tigers.
 🦁 Lion: A lion pride usually includes related females, their cubs, and a small number of adult males.
@@ -523,6 +539,7 @@
 🦛 Hippopotamus: Hippos' skin can crack in the sun if they stay out of water too long.
 🦛 Hippopotamus: Wild hippos now live in Colombia, descended from animals kept by the drug lord Pablo Escobar.
 🦛 Hippopotamus: Hippos honk and grunt to communicate, and some calls carry both above and below the water.
+🦓 Plains Zebra: Plains zebras are the most common and widespread zebra species.
 🦓 Plains Zebra: Zebras live in family groups of one stallion, several mares, and their foals.
 🦓 Plains Zebra: Zebras' stripes extend all the way around their bellies in plains zebras, unlike Grevy's zebras.
 🦓 Plains Zebra: Some plains zebras have faint brown "shadow stripes" between the black ones.
@@ -548,6 +565,7 @@
 🦏 Black Rhinoceros: Namibia has moved black rhinos to new areas to start new populations.
 🦏 Black Rhinoceros: Black rhinos have two horns, with the front one usually longer.
 🦏 Black Rhinoceros: Black rhinos can eat plants that are poisonous to many other animals, such as some euphorbias.
+🦍 Western Lowland Gorilla: Western lowland gorillas are the most numerous gorilla subspecies, but they are still critically endangered.
 🦍 Western Lowland Gorilla: Western lowland gorillas are the type most often seen in zoos.
 🦍 Western Lowland Gorilla: A gorilla troop is usually led by one silverback and includes several females and their young.
 🦍 Western Lowland Gorilla: Gorillas are mostly gentle and spend much of the day eating and resting.
@@ -732,6 +750,7 @@
 🦙 Alpaca: Alpacas were bred mainly for their soft fleece.
 🦙 Alpaca: Alpacas are descended from the wild vicuña.
 🦙 Alpaca: Alpacas have no upper front teeth, just a hard dental pad.
+🦘 Red Kangaroo: Red kangaroos are the largest marsupials alive today.
 🦘 Red Kangaroo: Female kangaroos can pause the development of an embryo until conditions improve.
 🦘 Red Kangaroo: A baby kangaroo is called a joey.
 🦘 Red Kangaroo: Male kangaroos box each other, kicking and wrestling.
@@ -776,3 +795,36 @@
 🐇 European Rabbit: Wild European rabbits live in burrow systems called warrens.
 🐹 Guinea Pig: Guinea pigs are neither pigs nor from Guinea; they come from the Andes of South America.
 🐹 Guinea Pig: Guinea pigs' teeth never stop growing.
+🐋 Blue Whale: Blue whale songs have been getting lower in pitch over the past decades.
+🐋 Blue Whale: Pygmy blue whales are a smaller subspecies found in the Indian Ocean and around Australia.
+🐋 Humpback Whale: All the males in a humpback population sing the same song, which slowly changes over time.
+🐋 Humpback Whale: Humpback whales have been seen protecting seals and other whales from orcas.
+🐋 Humpback Whale: Humpback whales can breach, leaping almost completely out of the water.
+🐋 Humpback Whale: Humpback whales fast for months while migrating and breeding.
+🐋 Humpback Whale: Humpback whales have bumps on their heads called tubercles, each with a hair follicle.
+🐋 Humpback Whale: The bumps on humpback flippers inspired more efficient wind turbine blades.
+🐋 Humpback Whale: Humpback whale numbers have recovered strongly since commercial whaling ended.
+🐬 Orca: Orcas in Argentina deliberately beach themselves to grab sea lion pups.
+🐬 Orca: Grandmother orcas help their family survive by leading them to salmon.
+🐬 Orca: Orcas have been seen hunting great white sharks off South Africa.
+🐬 Bottlenose Dolphin: Bottlenose dolphins in Laguna, Brazil, help fishermen by driving fish toward their nets.
+🐬 Bottlenose Dolphin: Bottlenose dolphin calves stay with their mothers for three to six years.
+🐬 Bottlenose Dolphin: Some bottlenose dolphins whack fish into the air with their tails.
+🦄 Narwhal: Narwhals have been filmed using their tusks to stun fish.
+🦄 Narwhal: Some narwhals grow two tusks.
+🦄 Narwhal: Female narwhals usually don't have tusks.
+🦄 Narwhal: Narwhal tusks were sold in medieval Europe as "unicorn horns."
+🦄 Narwhal: Narwhals live in the Arctic waters of Canada, Greenland, Norway, and Russia.
+🦄 Narwhal: Narwhals have no dorsal fin.
+🦦 Sea Otter: Sea otters were hunted almost to extinction for their fur.
+🦦 Sea Otter: Sea otters wrap themselves in kelp to stop drifting while they sleep.
+🦭 Walrus: Walruses can slow their heart rate to stay underwater longer.
+🦭 Walrus: Walruses can turn pink when warm because blood flows to their skin.
+🦭 Walrus: Thousands of walruses crowd onto Alaska beaches when sea ice melts.
+🦭 California Sea Lion: Male California sea lions bark constantly during the breeding season.
+🐻‍❄️ Polar Bear: Polar bears can swim for days without stopping.
+🐻‍❄️ Polar Bear: Polar bears mainly eat ringed and bearded seals.
+🐻‍❄️ Polar Bear: Polar bears wait by seal breathing holes in the ice to hunt.
+🐻‍❄️ Polar Bear: Pregnant polar bears dig snow dens where they give birth in winter.
+🐻‍❄️ Polar Bear: Polar bears are vulnerable because melting sea ice makes it harder to hunt.
+🐻‍❄️ Polar Bear: Polar bears and grizzly bears sometimes breed, producing "pizzly" or "grolar" bears.

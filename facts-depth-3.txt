@@ -26,7 +26,6 @@
 🦜 Sulphur-crested Cockatoo: Cockatoos can raise and lower their yellow crests to show how they feel.
 🦜 Sulphur-crested Cockatoo: A cockatoo named Snowball became famous for dancing to music with real rhythm.
 🐦 Laughing Kookaburra: Kookaburra families often laugh together in a chorus at dawn and dusk.
-🐦 Superb Lyrebird: Lyrebirds can imitate almost any sound, including other birds, chainsaws, and camera shutters.
 🐦 Superb Lyrebird: A male lyrebird's tail feathers can form the shape of a lyre, an ancient harp.
 🐦 Greater Bird-of-Paradise: Male birds-of-paradise perform elaborate dances to show off their feathers.
 🐦 Bee Hummingbird: Bee hummingbird eggs are about the size of a coffee bean.
@@ -53,7 +52,6 @@
 🐦 Resplendent Quetzal: Male quetzals have tail feathers up to about a meter long.
 🐦 Resplendent Quetzal: The ancient Maya and Aztecs considered quetzal feathers sacred.
 🦅 Andean Condor: The Andean condor is a national symbol of several South American countries.
-🦅 California Condor: Thanks to breeding programs, there are now hundreds of California condors.
 🦃 Wild Turkey: Wild turkeys roost in trees at night.
 🦢 Mute Swan: Swan wings make a loud throbbing sound in flight.
 🐦 Whooping Crane: People once taught young whooping cranes new migration routes by leading them with ultralight aircraft.
@@ -106,12 +104,10 @@
 🐒 Bonobo: Bonobos are known for being more peaceful than chimpanzees, often resolving tension through social bonding.
 🐾 Spotted Hyena: Spotted hyenas are skilled hunters that catch most of their own food rather than just scavenging.
 🐾 Spotted Hyena: Despite looking like dogs, hyenas are more closely related to cats and mongooses.
-🐕 African Wild Dog: African wild dogs are among the most successful hunters in Africa, catching prey on many hunts.
 🐕 African Wild Dog: Every African wild dog has a unique patchy coat pattern of black, brown, yellow, and white.
 🐕 African Wild Dog: Wild dog packs share their food and care for sick or injured members.
 🦓 Okapi: The okapi is a national symbol of the Democratic Republic of the Congo.
 🐾 Aardvark: An aardvark can eat tens of thousands of ants and termites in a single night.
-🐗 Warthog: Warthogs kneel on their padded front knees while grazing on short grass.
 🐗 Warthog: The "warts" on a warthog's face are thick pads that protect it during fights.
 🐗 Warthog: Warthogs often back into burrows tail-first so they can face out with their tusks.
 🐾 Fossa: Fossas have ankles that can rotate, letting them climb down trees headfirst.
@@ -154,7 +150,6 @@
 🐫 Bactrian Camel: Camel humps store fat, not water.
 🦏 Indian Rhinoceros: Indian rhinos have skin with folds that make them look like they're wearing armor.
 🦏 Sumatran Rhinoceros: Sumatran rhinos are covered in reddish-brown hair, making them the hairiest rhinos.
-🐾 Malayan Tapir: Malayan tapirs have a black-and-white coat that helps break up their outline in the moonlit forest.
 🦇 Indian Flying Fox: Indian flying foxes roost in huge, noisy colonies in tall trees.
 🦌 Saiga Antelope: The saiga's big, floppy nose helps filter out dust in summer and warm cold air in winter.
 🦌 Saiga Antelope: Saiga antelopes once lived alongside woolly mammoths during the Ice Age.
@@ -198,7 +193,6 @@
 🐿️ Black-tailed Prairie Dog: Prairie dogs greet each other with a "kiss," touching their front teeth together.
 🐿️ Eastern Chipmunk: Chipmunks can carry several nuts at once in their stretchy cheek pouches.
 🦇 Little Brown Bat: A single little brown bat can eat hundreds of mosquito-sized insects in an hour.
-🦇 Little Brown Bat: White-nose syndrome, a fungal disease, has killed millions of bats in North America.
 🐜 Giant Anteater: Baby anteaters ride on their mother's back, with stripes that line up to hide them.
 🦙 Vicuña: The vicuña is Peru's national animal and appears on its coat of arms.
 🐻 Spectacled Bear: Spectacled bears get their name from pale markings around their eyes that look like glasses.
@@ -210,7 +204,6 @@
 🦝 Coatis: Coatis are raccoon relatives with long, flexible snouts for sniffing out food.
 🦝 Coatis: Coatis hold their striped tails straight up while walking.
 🦝 Coatis: Female coatis live in groups called bands, while adult males usually live alone.
-🐆 Ocelot: Only a small number of ocelots survive in the United States, in southern Texas.
 🐆 Ocelot: Ocelots are excellent swimmers and climbers.
 🐆 Ocelot: Every ocelot has a unique coat pattern.
 🐺 Maned Wolf: Despite its name, the maned wolf isn't a wolf or a fox; it's in a group of its own.
@@ -232,8 +225,11 @@
 🐋 Sperm Whale: Sperm whales have the largest brains of any animal on Earth.
 🐋 Sperm Whale: Sperm whales sleep vertically, floating upright near the surface for short naps.
 🐋 Gray Whale: Some gray whales in Mexico's lagoons approach boats and let people touch them.
+🐋 Minke Whale: Minke whales are the smallest of the great whales.
+🐋 Minke Whale: Dwarf minke whales visit Australia's Great Barrier Reef each winter and are curious about divers.
 🐬 Amazon River Dolphin: Amazon river dolphins, or botos, can be bright pink.
 🐬 Harbor Porpoise: Harbor porpoises are shy and rarely leap out of the water.
+🐬 Harbor Porpoise: Harbor porpoises need to eat a lot; they eat almost constantly to stay warm.
 🐬 Harbor Porpoise: When harbor porpoises breathe, they make a puffing sound like a sneeze.
 🐾 West Indian Manatee: Manatees replace their teeth throughout life, with new molars moving forward like a conveyor belt.
 🐾 Dugong: Dugongs eat seagrass and are the only strictly marine plant-eating mammals.
@@ -243,6 +239,7 @@
 🦭 Harbor Seal: Harbor seal pups can swim within hours of being born.
 🦭 Leopard Seal: Leopard seals are top predators in Antarctica and hunt penguins and other seals.
 🦭 Weddell Seal: Weddell seals use their teeth to keep breathing holes open in the sea ice.
+🦭 Harp Seal: Harp seal pups are born with fluffy white fur that helps them absorb sunlight.
 🦭 Hawaiian Monk Seal: Hawaiian monk seals sometimes get eels stuck in their noses while hunting.
 🐢 Leatherback Sea Turtle: Leatherbacks have a rubbery shell instead of a hard one.
 🐢 Loggerhead Sea Turtle: Loggerheads have big heads and strong jaws for crushing crabs and clams.
@@ -264,7 +261,6 @@
 🪱 Caecilians: Some caecilian babies feed on a special skin layer that their mothers grow for them.
 🪱 Caecilians: Most caecilians live underground and are rarely seen.
 🐹 Golden Hamster: Hamsters can fill their cheek pouches until their heads look twice as wide.
-🦌 Pudús: Pudús sometimes climb fallen logs or stand on their hind legs to reach leaves.
 🦊 Arctic Fox: Arctic fox fur changes from white in winter to brown or gray in summer.
 🦊 Arctic Fox: Arctic foxes often follow polar bears to eat their leftovers.
 🐇 Arctic Hare: Arctic hares huddle in groups to stay warm.
@@ -282,9 +278,7 @@
 🐕 Dingo: Dingoes howl rather than bark.
 🐦 European Starling: Starlings in a murmuration react to their seven nearest neighbors, which keeps the flock in sync.
 🦅 Osprey: Ospreys turn fish headfirst in their talons to make them more aerodynamic.
-🦅 Osprey: An osprey's outer toe can swivel backward to help grip slippery fish.
 🦅 Turkey Vulture: Turkey vultures have extremely strong stomach acid that kills dangerous germs.
-🦅 Lammergeier: Bearded vultures paint their feathers orange by bathing in iron-rich mud.
 🐟 Antarctic Icefish: Antarctic icefish have clear blood with no red blood cells.
 🦛 Pygmy Hippopotamus: Pygmy hippos' heads are rounder and their legs longer, relative to their size, than common hippos'.
 🦓 Grevy's Zebra: Grevy's zebras can go up to five days without water.
@@ -324,7 +318,6 @@
 🦊 Fennec Fox: Fennec foxes dig dens in sand that can have several entrances.
 🐾 Pangolins: Pangolins close their ears and nostrils to keep ants out while feeding.
 🐾 Pangolins: Pangolins have poor eyesight and find food mainly by smell.
-🐃 Cape Buffalo: Oxpeckers often ride on buffalo to eat ticks.
 🐈 Caracal: Caracals were once trained in Iran and India to catch birds.
 🐈 Caracal: Caracals are sometimes called desert lynx, but they are not true lynxes.
 🐈 Serval: Servals can hunt in tall grass and wetlands.
@@ -335,7 +328,6 @@
 🦡 Honey Badger: Honey badgers dig burrows for shelter, sometimes several in one territory.
 🦡 Honey Badger: Honey badgers are mostly solitary.
 🐾 Rock Hyrax: Rock hyrax males sing complex songs.
-🐒 Mandrill: Mandrills eat fruit, seeds, insects, and small animals.
 🐒 Mandrill: Mandrills are vulnerable because of hunting and forest loss.
 🦌 Bongo: Bongos are the largest forest antelopes.
 🦌 Bongo: Bongos eat clay and burnt wood for minerals.
@@ -374,7 +366,6 @@
 🐃 Yak: Yak milk is made into butter, cheese, and butter tea in Tibet.
 🐆 Clouded Leopard: Clouded leopards are among the smallest big cats.
 🐆 Clouded Leopard: Clouded leopards are vulnerable because of deforestation.
-🐕 Dhole: Dholes are endangered, with only a few thousand adults left.
 🐕 Dhole: Dholes have reddish coats and bushy, black-tipped tails.
 🐕 Dhole: Dholes have only two molars in each side of the lower jaw, unlike most dogs.
 🐕 Dhole: In India, dholes sometimes drive tigers off their kills.
@@ -394,7 +385,6 @@
 🐃 European Bison: European bison are browsers and eat leaves and bark as well as grass.
 🐃 European Bison: European bison have been released in Romania, Germany, and the United Kingdom.
 🦫 Eurasian Beaver: Beavers have transparent eyelids that act like goggles underwater.
-🦫 Eurasian Beaver: Beavers' flat, scaly tails store fat and help them steer.
 🦫 Eurasian Beaver: Beavers slap their tails on the water to warn others of danger.
 🦫 Eurasian Beaver: Beavers eat bark, twigs, and water plants.
 🐿️ Alpine Marmot: Alpine marmots live in family groups in burrows.
@@ -442,7 +432,6 @@
 🐆 Ocelot: Ocelot fur patterns are unique to each cat.
 🐺 Maned Wolf: Maned wolves are the tallest wild canids, with very long legs.
 🐺 Maned Wolf: Maned wolves live in the grasslands of central South America.
-🐺 Maned Wolf: Maned wolves raise a black mane on their shoulders when threatened.
 🐺 Maned Wolf: Maned wolves are mostly solitary.
 🐾 South American Tapir: South American tapirs have a short mane on their necks.
 🐾 Nine-banded Armadillo: Nine-banded armadillos have spread from Mexico into much of the southern United States.
@@ -466,7 +455,6 @@
 🦦 Asian Small-clawed Otter: Asian small-clawed otters have short claws that don't extend past their finger pads.
 🦔 Short-beaked Echidna: Echidnas have long, sticky tongues for eating ants and termites.
 🦔 Short-beaked Echidna: Echidnas blow mucus bubbles from their noses to cool down.
-🐾 Quokka: Quokkas are small wallabies.
 🐾 Quokka: Rottnest Island was named "rat's nest" by a Dutch explorer who mistook quokkas for rats.
 🐿️ Sugar Glider: Sugar gliders live in groups and mark members with their scent.
 🐜 Numbat: Numbat mothers don't have true pouches.
@@ -501,7 +489,6 @@
 🦌 Lesser Kudu: Lesser kudus can live without drinking water, getting moisture from leaves.
 🦌 Steenbok: Steenboks lie flat on the ground to hide when danger is near.
 🦌 Royal Antelope: Royal antelopes are so shy they are rarely seen in the wild.
-🦌 Topi: Topis have glossy reddish coats with dark patches on their legs and faces.
 🦌 Topi: Topi bulls sometimes fake alarm snorts to stop females from leaving their territory.
 🦌 Red Hartebeest: Hartebeests have long faces and horns shaped like brackets.
 🦌 Red Hartebeest: Hartebeests have sloping backs because their shoulders are higher than their hips.
@@ -529,7 +516,6 @@
 🐇 Springhare: Springhares hop on their back legs like small kangaroos.
 🐇 Springhare: Springhares dig burrows and plug the entrances with soil.
 🐀 Giant Pouched Rat: The rats are light enough that they don't set off the mines.
-🐀 Golden-rumped Sengi: The golden-rumped sengi lives only in coastal forests of Kenya.
 🐀 Golden-rumped Sengi: The golden patch on a sengi's rump has thick skin that may protect it from predator bites.
 🐗 Red River Hog: Red river hogs have bright orange coats and tufted ears.
 🐗 Red River Hog: Red river hogs have a white stripe running along their backs.
@@ -599,7 +585,6 @@
 🦊 Corsac Fox: Corsac foxes live in the steppes and semi-deserts of Central Asia.
 🦊 Corsac Fox: Corsac foxes are more social than most foxes and sometimes share dens.
 🦊 Corsac Fox: Corsac foxes can go long periods without drinking.
-🐈 Marbled Cat: Marbled cats are rarely seen and very little is known about them.
 🐈 Asian Golden Cat: Asian golden cats are about twice the size of a house cat.
 🐈 Asian Golden Cat: In parts of Thailand, the Asian golden cat is called the "fire cat."
 🐈 Leopard Cat: The leopard cat is the most widespread small wild cat in Asia.
@@ -634,13 +619,9 @@
 🐃 Lowland Anoa: Anoas are the smallest wild cattle in the world.
 🐃 Lowland Anoa: Anoas are endangered.
 🐃 Tamaraw: Tamaraws have V-shaped horns that grow straight back.
-🦏 Javan Rhinoceros: The Javan rhino is one of the rarest large mammals on Earth.
-🦏 Javan Rhinoceros: All remaining Javan rhinos live in Ujung Kulon National Park on Java.
 🦏 Javan Rhinoceros: Javan rhinos have one horn, and females often have just a bump.
 🐒 Western Hoolock Gibbon: Hoolock gibbons are the only apes found in India.
 🐒 Red-shanked Douc: Red-shanked doucs have red legs, white forearms, gray bodies, and golden faces.
-🐒 Rhesus Macaque: The Rh factor in human blood types is named after rhesus macaques.
-🐒 Crab-eating Macaque: Some crab-eating macaques in Thailand use stones to crack open shellfish.
 🐒 Crab-eating Macaque: Crab-eating macaques at Uluwatu Temple in Bali steal items from tourists and trade them back for food.
 🐒 Celebes Crested Macaque: Celebes crested macaques are critically endangered.
 🐀 Pyrenean Desman: Pyrenean desmans use their snouts as snorkels.
@@ -665,7 +646,6 @@
 🦊 Gray Fox: Gray foxes have a black stripe running down the top of their tails.
 🦊 Kit Fox: Kit foxes are the smallest foxes in North America.
 🦊 Kit Fox: Kit foxes use several dens and switch between them often.
-🦊 Kit Fox: The San Joaquin kit fox of California is endangered.
 🦊 Swift Fox: Swift foxes are about the size of a house cat.
 🦊 Island Fox: Island foxes are descended from gray foxes that reached the islands thousands of years ago.
 🐾 American Marten: American martens spend much of their time in trees.
@@ -714,7 +694,6 @@
 🐾 Silky Anteater: Silky anteaters stand on their back legs and hold their claws by their faces to defend themselves.
 🐾 Southern Tamandua: Southern tamanduas have black "vests" on their pale fur.
 🐾 Southern Tamandua: Southern tamanduas have prehensile tails for climbing.
-🦥 Hoffmann's Two-toed Sloth: Two-toed sloths eat leaves, fruit, and sometimes insects.
 🦥 Pygmy Three-toed Sloth: Pygmy three-toed sloths live only on Isla Escudo de Veraguas, a small island off Panama.
 🦥 Pygmy Three-toed Sloth: Pygmy three-toed sloths are critically endangered.
 🦥 Pygmy Three-toed Sloth: Pygmy three-toed sloths are smaller than their mainland relatives, an example of island dwarfism.
@@ -746,7 +725,6 @@
 🦘 Musky Rat-kangaroo: Musky rat-kangaroos are active during the day, unusual for kangaroo relatives.
 🦘 Musky Rat-kangaroo: Musky rat-kangaroos often have twins, unlike most kangaroos.
 🦘 Woylie: Woylies carry nesting material curled in their tails.
-🦘 Long-nosed Potoroo: Long-nosed potoroos dig for underground fungi, roots, and insects.
 🦘 Long-nosed Potoroo: A single potoroo can dig thousands of small holes a year, helping turn over the soil.
 🦘 Long-nosed Potoroo: Long-nosed potoroos live in dense undergrowth.
 🐾 Common Brushtail Possum: Common brushtail possums often live in roofs of Australian houses.
@@ -758,7 +736,6 @@
 🐁 Honey Possum: Honey possums are important pollinators of plants such as banksias.
 🐁 Feathertail Glider: Feathertail gliders have flat tails fringed with stiff hairs like a feather.
 🐁 Feathertail Glider: Feathertail gliders have grooved toe pads that let them climb glass.
-🐁 Leadbeater's Possum: Leadbeater's possums live only in the mountain ash forests of Victoria's Central Highlands.
 🐾 Striped Possum: Striped possums have an extra-long fourth finger for pulling grubs out of wood, like the aye-aye.
 🐁 Fat-tailed Dunnart: Fat-tailed dunnarts store fat in their tails for times when food is scarce.
 🐁 Fat-tailed Dunnart: Fat-tailed dunnarts eat insects and spiders.
@@ -775,3 +752,78 @@
 🦔 Lowland Streaked Tenrec: Lowland streaked tenrecs are the only mammals known to stridulate.
 🦔 Lowland Streaked Tenrec: Lowland streaked tenrecs can detach their spines into a predator.
 🐺 Thylacine: Thylacines could open their jaws very wide.
+🐋 Beluga Whale: Belugas can swim backward.
+🐋 Beluga Whale: Belugas live in Arctic and sub-Arctic waters.
+🐋 Bowhead Whale: Bowhead whales sing a huge variety of songs, like a jazz improvisation.
+🐋 Minke Whale: Minke whales make a sound nicknamed the "boing."
+🐬 Vaquita: Vaquitas are the smallest porpoises in the world.
+🐬 Vaquita: Vaquitas are killed when they get tangled in illegal gillnets set for a fish called the totoaba.
+🐬 Amazon River Dolphin: Amazon river dolphins are the largest river dolphins.
+🐬 Amazon River Dolphin: Amazon river dolphins can be bright pink, especially adult males.
+🐬 Amazon River Dolphin: Amazon river dolphins swim through flooded forests during the rainy season.
+🐬 Amazon River Dolphin: In local legends, Amazon river dolphins turn into handsome men at night.
+🐬 Amazon River Dolphin: Amazon river dolphins are endangered.
+🐬 Spinner Dolphin: Spinner dolphins in Hawaii are protected from people approaching too closely.
+🐬 Harbor Porpoise: Harbor porpoises are among the smallest marine mammals.
+🐬 Harbor Porpoise: Harbor porpoises have spade-shaped teeth, unlike dolphins' cone-shaped teeth.
+🐾 West Indian Manatee: Boat strikes are one of the biggest dangers to Florida manatees.
+🐾 Dugong: Shark Bay in Western Australia has one of the world's largest dugong populations.
+🐾 Dugong: Dugongs dig up whole seagrass plants, leaving trails on the seafloor.
+🦭 Steller Sea Lion: The western population of Steller sea lions is endangered.
+🦭 Leopard Seal: Leopard seals have huge jaws that can open very wide.
+🦭 Weddell Seal: Weddell seals can hold their breath for over an hour.
+🦭 Weddell Seal: Weddell seals make eerie, otherworldly underwater calls.
+🦭 Harp Seal: Harp seal pups lose their white coats after about two weeks.
+🦭 Harp Seal: Harp seals get their name from the harp-shaped markings on adults' backs.
+🐋 Bryde's Whale: Bryde's whales have three ridges on top of their heads.
+🐋 North Atlantic Right Whale: Each right whale's callosity pattern is unique and used to identify it.
+🐋 Southern Right Whale: Southern right whales sometimes "sail" by raising their tails into the wind.
+🐋 Southern Right Whale: Southern right whales gather to breed at Península Valdés in Argentina.
+🐋 Pygmy Right Whale: Pygmy right whales are the last living members of a whale family once thought extinct.
+🐋 Cuvier's Beaked Whale: Military sonar has been linked to strandings of Cuvier's beaked whales.
+🐋 Pilot Whales: Pilot whales live in tight family groups and sometimes strand together in large numbers.
+🐬 False Killer Whale: False killer whales are large dolphins that look a bit like orcas.
+🐬 Risso's Dolphin: Risso's dolphins get paler and more scarred with age, sometimes looking almost white.
+🐬 Short-beaked Common Dolphin: Common dolphins have an hourglass pattern of yellow and gray on their sides.
+🐬 Short-beaked Common Dolphin: Common dolphins often ride the bow waves of ships.
+🐬 Dusky Dolphin: Dusky dolphins are famous for acrobatic leaps and flips.
+🐬 Dusky Dolphin: Dusky dolphins have no prominent beak.
+🐬 Hector's Dolphin: Hector's dolphins have rounded dorsal fins shaped like Mickey Mouse's ear.
+🐬 Irrawaddy Dolphin: Irrawaddy dolphins live in coastal waters and in rivers such as the Mekong and Irrawaddy.
+🐬 Irrawaddy Dolphin: Irrawaddy dolphins have rounded heads with no beak.
+🐬 Irrawaddy Dolphin: Irrawaddy dolphins in Myanmar cooperate with fishermen, driving fish toward their nets.
+🐬 Ganges River Dolphin: The Ganges river dolphin is India's national aquatic animal.
+🐬 Ganges River Dolphin: Ganges river dolphins are endangered.
+🐬 Atlantic Spotted Dolphin: Atlantic spotted dolphins are born without spots and develop them as they age.
+🐬 Commerson's Dolphin: Commerson's dolphins are black and white, like tiny orcas.
+🐬 Commerson's Dolphin: Commerson's dolphins live around the tip of South America and the Kerguelen Islands.
+🐬 Dall's Porpoise: Fast-swimming Dall's porpoises make a "rooster tail" spray of water.
+🐬 Dall's Porpoise: Dall's porpoises live in the North Pacific.
+🐬 Finless Porpoises: Finless porpoises have no dorsal fin, just a ridge of bumpy skin.
+🐬 Finless Porpoises: Finless porpoises have rounded heads and smiling faces.
+🐬 Finless Porpoises: Finless porpoises live in coastal waters and some rivers in Asia.
+🦭 Amazonian Manatee: Amazonian manatees have no fingernails on their flippers.
+🦭 Steller's Sea Cow: Steller's sea cows lived around the Commander Islands in the Bering Sea.
+🦭 Steller's Sea Cow: Steller's sea cows ate kelp and had no teeth.
+🦭 Cape Fur Seal: Cape fur seals breed in huge colonies along the coasts of Namibia and South Africa.
+🦭 Cape Fur Seal: Cape fur seals are the largest fur seals.
+🦭 Antarctic Fur Seal: Antarctic fur seals now number in the millions.
+🦭 Antarctic Fur Seal: Some Antarctic fur seals are pale cream, called blondes.
+🦭 Galápagos Sea Lion: Galápagos sea lions are the smallest sea lions.
+🦭 Galápagos Sea Lion: Galápagos sea lions are endangered.
+🦭 Australian Sea Lion: Australian sea lions are endangered.
+🦭 Hooded Seal: Male hooded seals inflate a red balloon-like sac out of one nostril to impress females.
+🦭 Hooded Seal: Hooded seal pups nurse for only about four days, the shortest of any mammal.
+🦭 Ringed Seal: Ringed seals are the most common seals in the Arctic.
+🦭 Ringed Seal: The Saimaa ringed seal lives only in Finland's Lake Saimaa.
+🦭 Crabeater Seal: Many crabeater seals have scars from leopard seal attacks.
+🦭 Southern Elephant Seal: Southern elephant seals are the largest seals in the world.
+🦭 Ross Seal: Ross seals are the least-known seals in Antarctica.
+🦭 Ross Seal: Ross seals have the largest eyes relative to body size of any seal.
+🦭 Baikal Seal: Baikal seals live in Lake Baikal in Siberia, the world's deepest lake.
+🦭 Baikal Seal: Nobody knows for sure how Baikal seals reached Lake Baikal.
+🦭 Baikal Seal: Baikal seals are among the smallest true seals.
+🦭 Mediterranean Monk Seal: Mediterranean monk seals often rest in sea caves.
+🦭 Mediterranean Monk Seal: Mediterranean monk seals are slowly returning to some Greek islands.
+🦦 Marine Otter: Marine otters are the smallest marine mammals in the world.
+🦦 Marine Otter: Marine otters are endangered.

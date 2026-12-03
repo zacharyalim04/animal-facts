@@ -1,0 +1,35 @@
+# New marine mammals (batch x06): Name | Scientific name | rank | meaning | rename
+Sei Whale | Balaenoptera borealis | | Latin balaena "whale" + Greek pteron "fin"; borealis "northern". Sei comes from the Norwegian word for pollock, which arrives with the whales.
+Bryde's Whale | Balaenoptera brydei | | Named after Johan Bryde, a Norwegian whaling pioneer in South Africa.
+North Atlantic Right Whale | Eubalaena glacialis | | Greek eu "true" + Latin balaena "whale"; glacialis "icy".
+Southern Right Whale | Eubalaena australis | | "True whale"; Latin australis "southern".
+Pygmy Right Whale | Caperea marginata | | Latin capero "wrinkle", for its ear bones; marginata "bordered", for the dark edge of its baleen.
+Cuvier's Beaked Whale | Ziphius cavirostris | | Greek xiphos "sword"; Latin cavus "hollow" + rostrum "beak".
+Pilot Whale | Globicephala | genus | Latin globus "ball" + Greek kephalē "head". | Pilot Whales
+False Killer Whale | Pseudorca crassidens | | Greek pseudēs "false" + orca; Latin crassus "thick" + dens "tooth".
+Risso's Dolphin | Grampus griseus | | Grampus comes from the Old French grapois, "big fish"; Latin griseus "gray". Named in English after naturalist Antoine Risso.
+Short-beaked Common Dolphin | Delphinus delphis | | From the Greek delphis, "dolphin", related to delphys, "womb", perhaps for its "fish with a womb".
+Dusky Dolphin | Lagenorhynchus obscurus | | Greek lagēnos "flask" + rhynchos "beak"; Latin obscurus "dark".
+Hector's Dolphin | Cephalorhynchus hectori | | Greek kephalē "head" + rhynchos "beak"; honors James Hector, a New Zealand scientist.
+Irrawaddy Dolphin | Orcaella brevirostris | | "Little orca"; Latin brevis "short" + rostrum "beak".
+Ganges River Dolphin | Platanista gangetica | | Platanista was Pliny's name for a Ganges dolphin; "of the Ganges".
+Atlantic Spotted Dolphin | Stenella frontalis | | Greek stenos "narrow"; Latin frontalis "of the forehead".
+Commerson's Dolphin | Cephalorhynchus commersonii | | Honors French naturalist Philibert Commerson.
+Dall's Porpoise | Phocoenoides dalli | | "Like a porpoise"; honors American naturalist William Healey Dall.
+Finless Porpoise | Neophocaena | genus | Greek neos "new" + phōkaina "porpoise". | Finless Porpoises
+Amazonian Manatee | Trichechus inunguis | | Greek thrix "hair" + echō "to have"; Latin inunguis "without nails".
+Steller's Sea Cow | Hydrodamalis gigas | | Greek hydōr "water" + damalis "heifer"; gigas "giant".
+Northern Fur Seal | Callorhinus ursinus | | Greek kallos "beauty" + rhis "nose"; Latin ursinus "bear-like".
+Cape Fur Seal | Arctocephalus pusillus | | Greek arktos "bear" + kephalē "head"; Latin pusillus "very small", based on a young specimen.
+Antarctic Fur Seal | Arctocephalus gazella | | Named after the German ship SMS Gazelle, which collected the first specimen.
+Galápagos Sea Lion | Zalophus wollebaeki | | Greek za "very" + lophos "crest"; honors Norwegian zoologist Alf Wollebæk.
+Australian Sea Lion | Neophoca cinerea | | Greek neos "new" + phōkē "seal"; Latin cinereus "ash-gray".
+Hooded Seal | Cystophora cristata | | Greek kystis "bladder" + phoros "carrying"; Latin cristata "crested".
+Bearded Seal | Erignathus barbatus | | Greek eri "very" + gnathos "jaw"; Latin barbatus "bearded".
+Ringed Seal | Pusa hispida | | Pusa from an Inuit name; Latin hispida "bristly".
+Crabeater Seal | Lobodon carcinophaga | | Greek lobos "lobe" + odous "tooth"; karkinos "crab" + phagein "to eat".
+Southern Elephant Seal | Mirounga leonina | | Mirounga from an Aboriginal Australian name; Latin leonina "lion-like".
+Ross Seal | Ommatophoca rossii | | Greek omma "eye" + phōkē "seal"; honors British explorer James Clark Ross.
+Baikal Seal | Pusa sibirica | | "Seal of Siberia".
+Mediterranean Monk Seal | Monachus monachus | | Greek monachos "monk", perhaps for its hooded look.
+Marine Otter | Lontra felina | | Lontra from the Italian for "otter"; Latin felina "cat-like".
