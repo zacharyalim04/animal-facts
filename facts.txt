@@ -11882,3 +11882,163 @@
 🐟 Banjo Catfish: Banjo catfish bury in sand.
 🐟 Banjo Catfish: Banjo catfish look like leaves.
 🐟 Banjo Catfish: Banjo catfish carry eggs on their bellies.
+🐸 Pickerel Frog: Pickerel frogs have square spots.
+🐸 Pickerel Frog: Pickerel frog skin secretions irritate predators.
+🐸 Pickerel Frog: Pickerel frogs have orange thighs.
+🐸 Pickerel Frog: Pickerel frogs snore.
+🐸 Cuban Tree Frog: Cuban tree frogs are invasive in Florida.
+🐸 Cuban Tree Frog: Cuban tree frogs eat native frogs.
+🐸 Cuban Tree Frog: Cuban tree frogs hide in toilets.
+🐸 Cuban Tree Frog: Cuban tree frogs are the largest tree frogs in North America.
+🐸 Edible Frog: Edible frogs are hybrids of pool frogs and marsh frogs.
+🐸 Edible Frog: Edible frogs are eaten in France.
+🐸 Edible Frog: Edible frogs are green.
+🐸 Edible Frog: Edible frogs croak loudly.
+🐸 Moor Frog: Male moor frogs turn blue in spring.
+🐸 Moor Frog: Moor frogs stay blue for only a few days.
+🐸 Moor Frog: Moor frogs live in bogs.
+🐸 Moor Frog: Moor frogs breed early.
+🐸 Green Toad: Green toads have green spots.
+🐸 Green Toad: Green toads live in dry places.
+🐸 Green Toad: Green toads trill.
+🐸 Green Toad: Green toads tolerate salty water.
+🐸 Great Plains Toad: Great Plains toads have green blotches.
+🐸 Great Plains Toad: Great Plains toads have loud trills.
+🐸 Great Plains Toad: Great Plains toads breed after rains.
+🐸 Great Plains Toad: Great Plains toads dig burrows.
+🐸 Houston Toad: Houston toads are endangered.
+🐸 Houston Toad: Houston toads live in pine forests.
+🐸 Houston Toad: Houston toads were among the first amphibians listed as endangered in the US.
+🐸 Houston Toad: Houston toads live in sandy soil.
+🐸 Wyoming Toad: Wyoming toads were thought extinct.
+🐸 Wyoming Toad: Wyoming toads live near Laramie.
+🐸 Wyoming Toad: Wyoming toads survive through captive breeding.
+🐸 Wyoming Toad: Wyoming toads are critically endangered.
+🐸 Palmate Newt: Male palmate newts have webbed back feet.
+🐸 Palmate Newt: Male palmate newts grow thread tails.
+🐸 Palmate Newt: Palmate newts live in acid pools.
+🐸 Palmate Newt: Palmate newts are small.
+🦎 Long-tailed Salamander: Long-tailed salamanders have very long tails.
+🦎 Long-tailed Salamander: Long-tailed salamanders are orange.
+🦎 Long-tailed Salamander: Long-tailed salamanders live in caves.
+🦎 Long-tailed Salamander: Long-tailed salamanders have no lungs.
+🐸 Mountain Chicken Frog: Mountain chicken frogs were eaten like chicken.
+🐸 Mountain Chicken Frog: Mountain chicken frogs are among the largest frogs.
+🐸 Mountain Chicken Frog: Mountain chicken frogs were nearly wiped out by chytrid fungus.
+🐸 Mountain Chicken Frog: Mountain chicken frog parents feed eggs to tadpoles.
+🐸 Sonoran Desert Toad: Sonoran Desert toads make a psychoactive toxin.
+🐸 Sonoran Desert Toad: Sonoran Desert toads can poison dogs.
+🐸 Sonoran Desert Toad: Sonoran Desert toads stay underground most of the year.
+🐸 Sonoran Desert Toad: Sonoran Desert toads are large.
+🐸 Western Toad: Western toads walk instead of hop.
+🐸 Western Toad: Western toads have white back stripes.
+🐸 Western Toad: Western toads live in mountains.
+🐸 Western Toad: Western toads are declining.
+🐸 Fowler's Toad: Fowler's toads cry like sheep.
+🐸 Fowler's Toad: Fowler's toads have three warts per spot.
+🐸 Fowler's Toad: Fowler's toads live on beaches.
+🐸 Fowler's Toad: Fowler's toads play dead.
+🐸 Southern Toad: Southern toads have head ridges.
+🐸 Southern Toad: Southern toads trill.
+🐸 Southern Toad: Southern toads live in sandy areas.
+🐸 Southern Toad: Southern toads eat insects.
+🐸 Oak Toad: Oak toads are North America's smallest toads.
+🐸 Oak Toad: Oak toads peep like chicks.
+🐸 Oak Toad: Oak toads are active by day.
+🐸 Oak Toad: Oak toads live in pine forests.
+🐸 Barking Tree Frog: Barking tree frogs bark.
+🐸 Barking Tree Frog: Barking tree frogs are large tree frogs.
+🐸 Barking Tree Frog: Barking tree frogs burrow in sand.
+🐸 Barking Tree Frog: Barking tree frogs have spots.
+🐸 Squirrel Tree Frog: Squirrel tree frogs chatter like squirrels.
+🐸 Squirrel Tree Frog: Squirrel tree frogs call before rain.
+🐸 Squirrel Tree Frog: Squirrel tree frogs change color.
+🐸 Squirrel Tree Frog: Squirrel tree frogs live near houses.
+🐸 Pine Barrens Tree Frog: Pine Barrens tree frogs have purple stripes.
+🐸 Pine Barrens Tree Frog: Pine Barrens tree frogs live in New Jersey bogs.
+🐸 Pine Barrens Tree Frog: Pine Barrens tree frogs honk.
+🐸 Pine Barrens Tree Frog: Pine Barrens tree frogs are rare.
+🐸 Northern Cricket Frog: Northern cricket frogs click like pebbles.
+🐸 Northern Cricket Frog: Northern cricket frogs can leap far.
+🐸 Northern Cricket Frog: Northern cricket frogs are tiny.
+🐸 Northern Cricket Frog: Northern cricket frogs are declining.
+🐸 Mink Frog: Mink frogs smell like mink.
+🐸 Mink Frog: Mink frogs live in cold lakes.
+🐸 Mink Frog: Mink frogs sound like hammering.
+🐸 Mink Frog: Mink frogs are green.
+🐸 Carpenter Frog: Carpenter frogs sound like hammers.
+🐸 Carpenter Frog: Carpenter frogs live in bogs.
+🐸 Carpenter Frog: Carpenter frogs have stripes.
+🐸 Carpenter Frog: Carpenter frogs tolerate acidic water.
+🐸 Gopher Frog: Gopher frogs live in gopher tortoise burrows.
+🐸 Gopher Frog: Gopher frogs snore.
+🐸 Gopher Frog: Gopher frogs cover eyes when threatened.
+🐸 Gopher Frog: Gopher frogs are declining.
+🐸 Dusky Gopher Frog: Dusky gopher frogs are critically endangered.
+🐸 Dusky Gopher Frog: Dusky gopher frogs live in Mississippi.
+🐸 Dusky Gopher Frog: Dusky gopher frogs were in a Supreme Court case.
+🐸 Dusky Gopher Frog: Dusky gopher frogs cover their eyes when threatened.
+🐸 Oregon Spotted Frog: Oregon spotted frogs have upturned eyes.
+🐸 Oregon Spotted Frog: Oregon spotted frogs live in marshes.
+🐸 Oregon Spotted Frog: Oregon spotted frogs are threatened.
+🐸 Oregon Spotted Frog: Oregon spotted frogs lay eggs in groups.
+🐸 Cascades Frog: Cascades frogs live in mountain meadows.
+🐸 Cascades Frog: Cascades frogs have black spots.
+🐸 Cascades Frog: Cascades frogs breed in snowmelt.
+🐸 Cascades Frog: Cascades frogs are declining.
+🐸 Agile Frog: Agile frogs leap about 2 meters.
+🐸 Agile Frog: Agile frogs have long legs.
+🐸 Agile Frog: Agile frogs live in woods.
+🐸 Agile Frog: Agile frogs breed early.
+🐸 Iberian Frog: Iberian frogs live in mountain streams.
+🐸 Iberian Frog: Iberian frogs are brown.
+🐸 Iberian Frog: Iberian frogs are small.
+🐸 Iberian Frog: Iberian frogs are vulnerable.
+🐸 Common Spadefoot: Common spadefoots smell like garlic.
+🐸 Common Spadefoot: Common spadefoots dig backward.
+🐸 Common Spadefoot: Common spadefoots have vertical pupils.
+🐸 Common Spadefoot: Common spadefoots have large tadpoles.
+🐸 Painted Frog: Painted frogs have disc-shaped tongues.
+🐸 Painted Frog: Painted frogs have stripes.
+🐸 Painted Frog: Painted frogs live in Malta.
+🐸 Painted Frog: Painted frogs can't stick out their tongues.
+🦎 Jefferson Salamander: Jefferson salamanders are named after Jefferson College.
+🦎 Jefferson Salamander: Jefferson salamanders migrate to ponds in early spring.
+🦎 Jefferson Salamander: Jefferson salamanders have long toes.
+🦎 Jefferson Salamander: Jefferson salamanders form all-female hybrids.
+🦎 Blue-spotted Salamander: Blue-spotted salamanders have blue spots.
+🦎 Blue-spotted Salamander: Blue-spotted salamanders lash their tails.
+🦎 Blue-spotted Salamander: Blue-spotted salamanders breed in pools.
+🦎 Blue-spotted Salamander: Blue-spotted salamanders live in forests.
+🦎 Four-toed Salamander: Four-toed salamanders have four toes on back feet.
+🦎 Four-toed Salamander: Four-toed salamanders nest in moss.
+🦎 Four-toed Salamander: Four-toed salamanders drop their tails.
+🦎 Four-toed Salamander: Four-toed salamanders are small.
+🦎 Slimy Salamander: Slimy salamanders make sticky slime.
+🦎 Slimy Salamander: Slimy salamander slime is hard to wash off.
+🦎 Slimy Salamander: Slimy salamanders have no lungs.
+🦎 Slimy Salamander: Slimy salamanders have white spots.
+🦎 Red Hills Salamander: Red Hills salamanders live only in Alabama.
+🦎 Red Hills Salamander: Red Hills salamanders live in burrows.
+🦎 Red Hills Salamander: Red Hills salamanders are Alabama's state amphibian.
+🦎 Red Hills Salamander: Red Hills salamanders are threatened.
+🦎 Black-bellied Salamander: Black-bellied salamanders have black bellies.
+🦎 Black-bellied Salamander: Black-bellied salamanders live in streams.
+🦎 Black-bellied Salamander: Black-bellied salamanders have no lungs.
+🦎 Black-bellied Salamander: Black-bellied salamanders are large.
+🦎 Seal Salamander: Seal salamanders are named for their seal-like movements.
+🦎 Seal Salamander: Seal salamanders live in streams.
+🦎 Seal Salamander: Seal salamanders have no lungs.
+🦎 Seal Salamander: Seal salamanders hide under rocks.
+🦎 Cave Salamander: Cave salamanders live in caves.
+🦎 Cave Salamander: Cave salamanders are orange.
+🦎 Cave Salamander: Cave salamanders climb.
+🦎 Cave Salamander: Cave salamanders have no lungs.
+🦎 Spring Salamander: Spring salamanders eat other salamanders.
+🦎 Spring Salamander: Spring salamanders live in springs.
+🦎 Spring Salamander: Spring salamanders are salmon-colored.
+🦎 Spring Salamander: Spring salamanders have no lungs.
+🦎 Coastal Giant Salamander: Coastal giant salamanders bark.
+🦎 Coastal Giant Salamander: Coastal giant salamanders are large.
+🦎 Coastal Giant Salamander: Coastal giant salamanders eat mice.
+🦎 Coastal Giant Salamander: Coastal giant salamanders live in forests.

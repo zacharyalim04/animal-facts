@@ -912,6 +912,7 @@
 🐾 Aardvark: Aardvarks can travel more than 10 kilometers a night searching for food.
 🐗 Warthog: Warthogs can run at around 48 kilometers per hour.
 🐒 Aye-aye: Aye-ayes were once thought to be rodents because of their teeth.
+🐒 Aye-aye: Aye-ayes have large ears that can hear grubs moving inside wood.
 🐒 Aye-aye: Aye-ayes also use their thin finger to scoop out coconut flesh and nectar.
 🐾 Fossa: Fossas can weigh up to about 10 kilograms.
 🦌 Gerenuk: Gerenuks can live without drinking water at all.
@@ -930,6 +931,7 @@
 🐾 Pangolins: The giant pangolin is the largest pangolin, weighing up to about 33 kilograms.
 🐾 Pangolins: Pangolins mark their territory with urine, feces, and a smelly gland secretion.
 🐃 Cape Buffalo: Cape buffalo weigh up to about 900 kilograms.
+🐃 Cape Buffalo: Cape buffalo have been seen chasing and attacking lions.
 🐈 Caracal: Caracals can weigh up to about 18 kilograms.
 🐈 Serval: Servals can leap more than 2 meters into the air to catch birds.
 🐈 Serval: Servals eat mainly rodents, but also birds, frogs, and insects.
@@ -1249,6 +1251,7 @@
 🐀 Water Opossum: The water opossum is the only living marsupial adapted to life in water.
 🦘 Eastern Grey Kangaroo: Eastern grey kangaroos are the second-largest marsupials after red kangaroos.
 🦘 Eastern Grey Kangaroo: Eastern grey kangaroos can reach about 64 kilometers per hour.
+🦘 Yellow-footed Rock-wallaby: Yellow-footed rock-wallabies have striped tails with yellow and brown rings.
 🦘 Yellow-footed Rock-wallaby: Yellow-footed rock-wallabies can jump about 4 meters.
 🐾 Common Brushtail Possum: Brushtail possums were introduced to New Zealand in 1837 and are now a major pest there.
 🐁 Honey Possum: Honey possums weigh only about 7 to 10 grams.
@@ -1304,6 +1307,7 @@
 🐋 Sei Whale: Sei whales are endangered after heavy whaling in the 1900s.
 🐋 Sei Whale: Sei whales skim the surface to feed on tiny crustaceans.
 🐋 Bryde's Whale: Rice's whale in the Gulf of Mexico was recognized as a separate species from Bryde's whale in 2021.
+🐋 Bryde's Whale: Bryde's whales in Thailand feed by opening their mouths at the surface and waiting for fish to swim in.
 🐋 North Atlantic Right Whale: North Atlantic right whales are among the most endangered whales, with fewer than about 400 left.
 🐋 North Atlantic Right Whale: Right whales got their name because whalers thought they were the "right" whale to hunt: slow, close to shore, and floating when killed.
 🐋 Southern Right Whale: Southern right whale numbers have recovered to over 10,000.
@@ -1334,6 +1338,7 @@
 🐧 Macaroni Penguin: Macaroni penguins are the most numerous penguin species, with around 6 million breeding pairs.
 🐧 Southern Rockhopper Penguin: Rockhopper penguins can jump about 1.5 meters high.
 🐧 Fiordland Penguin: Fiordland penguins swim thousands of kilometers to the Southern Ocean after breeding.
+🦅 Northern Goshawk: Goshawks were prized by medieval nobles for falconry.
 🦅 Black Kite: Black kites in Australia have been seen spreading fires by carrying burning sticks.
 🦅 Swallow-tailed Kite: Swallow-tailed kites eat and drink while flying.
 🦅 Wedge-tailed Eagle: Wedge-tailed eagles can soar at heights of about 1,800 meters.
@@ -1368,6 +1373,7 @@
 🦢 Trumpeter Swan: Trumpeter swans fell to only about 70 known birds in the lower 48 United States in 1935.
 🪿 Barnacle Goose: Barnacle goose chicks leap from cliffs up to about 120 meters high just days after hatching.
 🪿 Nene: Nene fell to about 30 birds in the 1950s.
+🪿 Egyptian Goose: Egyptian geese have become common in parts of Europe after escaping from parks.
 🪶 Common Crane: Common cranes returned to breed in Britain in 1979 after about 400 years.
 🪶 Demoiselle Crane: The demoiselle crane is the smallest crane species.
 🪶 Western Grebe: Rushing western grebes can take over 20 steps per second.
@@ -1460,6 +1466,7 @@
 🐦 Eurasian Blue Tit: Blue tits can see ultraviolet patterns on each other's crowns.
 🐦 Eurasian Blue Tit: Blue tit parents may make over 1,000 feeding trips a day to their chicks.
 🐦 Long-tailed Tit: Long-tailed tits build domed nests from moss, lichen, and spider silk lined with up to about 2,000 feathers.
+🐦 Bearded Reedling: Bearded reedlings are also called bearded tits, though they aren't tits.
 🐦 Carolina Wren: Male Carolina wrens may sing nearly 3,000 times in a day.
 🐦 Gray Catbird: Gray catbirds are named for their cat-like mewing call.
 🐦 Gray Catbird: Gray catbirds can sing for up to about 10 minutes without stopping.
@@ -1549,7 +1556,9 @@
 🦎 Green Basilisk: Green basilisks can swim underwater for up to 30 minutes.
 🦎 Australian Water Dragon: Australian water dragons can stay underwater for up to 90 minutes.
 🦎 Chinese Water Dragon: Chinese water dragons can stay underwater for up to 25 minutes.
+🦎 Sandfish: Sandfish skinks have special scales that reduce friction in sand.
 🦎 Jaragua Sphaero: The Jaragua sphaero is one of the smallest reptiles in the world, about 16 millimeters long.
+🦎 Jaragua Sphaero: The Jaragua sphaero can curl up on a coin.
 🦎 Jaragua Sphaero: The Jaragua sphaero was discovered in 2001.
 🐊 Black Caiman: Black caimans can reach over 5 meters long.
 🐊 Cuban Crocodile: Cuban crocodiles may have hunted giant sloths in the past.
@@ -1573,6 +1582,7 @@
 🐢 European Pond Turtle: European pond turtles hibernate in mud.
 🐸 Golden Poison Frog: A single golden poison frog carries enough toxin to kill about 10 people.
 🐸 Golden Poison Frog: Golden poison frogs raised in captivity are not poisonous, because their toxins come from wild food.
+🐸 Strawberry Poison Frog: Strawberry poison frog mothers carry each tadpole to its own pool of water in a bromeliad.
 🐸 Strawberry Poison Frog: Strawberry poison frogs come in over 15 color forms in Panama's Bocas del Toro islands.
 🐸 Panamanian Golden Frog: Panamanian golden frogs survive in captive breeding programs.
 🐸 Harlequin Toad: Harlequin toads were badly hit by chytrid fungus.
@@ -1625,6 +1635,7 @@
 🐸 Northern Two-lined Salamander: Northern two-lined salamanders have two dark lines down their backs.
 🐸 Greater Siren: Greater sirens can reach about 1 meter long.
 🐸 Two-toed Amphiuma: Two-toed amphiumas can reach over 1 meter long.
+🐸 Ringed Caecilian: Ringed caecilians look like large earthworms.
 🐸 Mexican Caecilian: Baby Mexican caecilians feed on secretions inside their mother.
 🐸 Atretochoana: Atretochoana was known only from museum specimens until 2011.
 🐸 Seychelles Frog: Seychelles frogs are among the smallest frogs in the world.
@@ -1636,6 +1647,7 @@
 🦈 Basking Shark: A basking shark can filter about 2,000 tons of water an hour.
 🦈 Goblin Shark: Goblin sharks belong to a family that's about 125 million years old.
 🦈 Frilled Shark: Frilled sharks have about 300 needle-like teeth in rows of three-pointed teeth.
+🦈 Blacktip Reef Shark: Blacktip reef sharks have black tips on their fins.
 🦈 Pacific Sleeper Shark: Pacific sleeper sharks can reach about 7 meters long.
 🦈 Swell Shark: Swell sharks live in kelp forests of California.
 🐟 Reef Manta Ray: Reef manta rays can reach about 5 meters wide.
@@ -1754,6 +1766,7 @@
 🐌 Lettuce Sea Slug: Lettuce sea slugs have frilly green bodies.
 🐌 Lettuce Sea Slug: Lettuce sea slugs keep chloroplasts from algae they eat.
 🐌 Eastern Emerald Elysia: Eastern emerald elysia steal chloroplasts from algae and can photosynthesize.
+🐌 Chitons: Chitons have eight shell plates.
 🐌 Triton's Trumpet: Triton's trumpets can reach about 50 centimeters long.
 🐌 Scaly-foot Snail: Scaly-foot snails live on hydrothermal vents.
 🐚 Geoduck: Geoducks can live over 160 years.
@@ -1833,6 +1846,7 @@
 🦟 Biting Midges: Biting midges are tiny.
 🐝 Fig Wasps: Each fig species has its own wasp.
 🐝 European Hornet: European hornets fly at night.
+🐝 Cuckoo Wasps: Cuckoo wasps curl into balls.
 🐝 Giant Ichneumon Wasps: Giant ichneumon wasps find larvae inside trees.
 🐝 Wallace's Giant Bee: Wallace's giant bee was rediscovered in 2019.
 🐝 Asian Hornet: Asian hornets arrived in France around 2004.
@@ -2055,6 +2069,7 @@
 🐦 Greater Painted-snipe: Greater painted-snipes live in marshes.
 🐦 Eurasian Woodcock: Eurasian woodcocks can see almost 360 degrees around them.
 🐦 Eurasian Woodcock: Eurasian woodcocks are well camouflaged.
+🐦 Corncrake: Corncrakes have declined in Britain.
 🐦 Corncrake: Corncrakes migrate to Africa.
 🐦 Inaccessible Island Rail: Inaccessible Island rails weigh about 35 grams.
 🐦 Namaqua Sandgrouse: Namaqua sandgrouse can fly over 50 kilometers to drink.
@@ -2122,6 +2137,7 @@
 🐟 Pacific Sardine: Pacific sardine numbers rise and fall with ocean temperatures.
 🐟 Cobia: Cobia are farmed in Asia.
 🐟 Greater Amberjack: Greater amberjacks can reach about 1.9 meters.
+🐟 Permit: Permit eat crabs.
 🐟 Red Snapper: Red snapper can live over 50 years.
 🐟 Nassau Grouper: Nassau groupers can live about 30 years.
 🐟 Oriental Sweetlips: Oriental sweetlips have stripes and spots.
@@ -2130,6 +2146,7 @@
 🐟 Convict Surgeonfish: Convict surgeonfish graze in schools.
 🐟 Pennant Bannerfish: Pennant bannerfish eat plankton.
 🐟 Blue-green Chromis: Blue-green chromis eat plankton.
+🐟 Maroon Clownfish: Maroon clownfish have spines on their cheeks.
 🐟 Spotted Mandarin: Spotted mandarins eat tiny crustaceans.
 🐟 Yellowfin Goatfish: Yellowfin goatfish school.
 🐟 Red-lipped Batfish: Red-lipped batfish have bright red lips.
@@ -2197,6 +2214,7 @@
 🐝 Black-and-yellow Mud Dauber: Mud daubers rarely sting.
 🐝 European Beewolf: European beewolves keep antibiotic bacteria.
 🐝 Sawflies: Sawfly larvae look like caterpillars.
+🐝 Sawflies: Sawflies don't sting.
 🐝 Gall Wasps: Gall wasp larvae live inside galls.
 🐝 Fairyflies: Fairyflies lay eggs in other insects' eggs.
 🐝 Africanized Honey Bee: Africanized honey bees escaped from a Brazilian lab in 1957.
@@ -2211,6 +2229,7 @@
 🐍 West African Gaboon Viper: West African Gaboon vipers were once treated as a subspecies of the Gaboon viper.
 🐍 Habu: Habu live on Okinawa and the Amami Islands.
 🐍 Habu: Habu can reach about 2.4 meters long.
+🐍 Malayan Pit Viper: Malayan pit vipers lay eggs and guard them.
 🐍 Hundred-pacer: Hundred-pacers were named from a legend that a bite victim could walk only 100 paces.
 🐍 Pygmy Rattlesnake: Pygmy rattlesnakes are under about 60 centimeters long.
 🐍 Woma Python: Woma pythons eat reptiles.
@@ -2224,6 +2243,7 @@
 🐍 Beaked Sea Snake: Beaked sea snakes cause most sea snake bites.
 🦎 Short-tailed Monitor: Short-tailed monitors are about 20 centimeters long.
 🦎 Mertens' Water Monitor: Mertens' water monitors eat fish and crabs.
+🦎 Gold Tegu: Gold tegus live in forests.
 🦎 Common Wall Lizard: Common wall lizards are invasive in Ohio.
 🦎 Italian Wall Lizard: Italian wall lizards evolved new gut valves in 36 years on an island.
 🦎 Secret Toadhead Agama: Secret toadhead agamas live in deserts.
@@ -2277,6 +2297,7 @@
 🐚 Giant Pacific Chiton: Giant Pacific chitons can live 40 years.
 🪼 Venus's Girdle: Venus's girdles can be over 1 meter long.
 🪱 Flatworm: Marine flatworms are colorful.
+🧽 Carnivorous Harp Sponge: Carnivorous harp sponges are shaped like harps.
 🧽 Carnivorous Harp Sponge: Carnivorous harp sponges catch crustaceans with hooks.
 🧽 Carnivorous Harp Sponge: Carnivorous harp sponges were discovered in 2012.
 🪸 Mushroom Coral: Mushroom corals are single polyps.
@@ -2330,6 +2351,7 @@
 🐂 Kouprey: Koupreys were described in 1937.
 🐫 Wild Bactrian Camel: Wild Bactrian camels are a separate species from domestic camels.
 🐗 Chacoan Peccary: Chacoan peccaries were known only from fossils until 1975.
+🐒 Geoffroy's Spider Monkey: Geoffroy's spider monkeys have grasping tails.
 🐒 Yellow Baboon: Yellow baboons at Amboseli are among the best-studied primates.
 🐒 Diana Monkey: Diana monkeys warn other species of predators.
 🐒 Sooty Mangabey: Sooty mangabeys carry a virus related to HIV-2 without getting sick.
@@ -2352,6 +2374,7 @@
 🦉 Oriental Bay Owl: Oriental bay owls are related to barn owls.
 🐟 Peruvian Anchoveta: Peruvian anchoveta support the world's largest single-species fishery.
 🐟 Peruvian Anchoveta: Peruvian anchoveta feed on plankton.
+🐟 Eulachon: Eulachon are called candlefish.
 🐟 Ling: Ling can reach 2 meters.
 🐟 Spanish Mackerel: Spanish mackerel eat small fish.
 🐟 King Mackerel: King mackerel are long.
@@ -2359,6 +2382,7 @@
 🐟 Bluefish: Bluefish bite swimmers.
 🐟 Yellowtail Amberjack: Yellowtail amberjacks are strong.
 🐟 Ladyfish: Ladyfish have eel-like larvae.
+🐟 Red Drum: Red drum make drumming sounds.
 🐟 Black Drum: Black drum can live 60 years.
 🐟 Sheepshead: Sheepshead eat barnacles.
 🐟 Emperor Red Snapper: Emperor red snapper juveniles hide among sea urchins.
@@ -2374,3 +2398,11 @@
 🐟 Chinese Paddlefish: Chinese paddlefish could reach 7 meters.
 🐟 Common Barbel: Common barbel eggs are poisonous.
 🐟 Blue Catfish: Blue catfish can weigh over 50 kilograms.
+🐸 Houston Toad: Houston toads are endangered.
+🐸 Houston Toad: Houston toads were among the first amphibians listed as endangered in the US.
+🐸 Sonoran Desert Toad: Sonoran Desert toads make a psychoactive toxin.
+🐸 Western Toad: Western toads live in mountains.
+🐸 Agile Frog: Agile frogs leap about 2 meters.
+🦎 Four-toed Salamander: Four-toed salamanders nest in moss.
+🦎 Red Hills Salamander: Red Hills salamanders are Alabama's state amphibian.
+🦎 Spring Salamander: Spring salamanders have no lungs.

@@ -51,6 +51,7 @@
 🐦 Atlantic Puffin: Puffins return to the same burrow with the same partner year after year.
 🐦 Atlantic Puffin: Iceland is home to the largest Atlantic puffin colonies in the world.
 🐦 Atlantic Puffin: Puffins are nicknamed "sea parrots" and "clowns of the sea."
+🐦 Arctic Tern: Arctic terns see more daylight than any other animal because they chase summer at both poles.
 🐦‍⬛ Common Raven: Ravens can solve complex puzzles and plan for the future.
 🐦‍⬛ Common Raven: Ravens have been seen sliding down snowy roofs, apparently for fun.
 🐦‍⬛ Common Raven: Ravens can imitate human words and other animal sounds.
@@ -260,6 +261,7 @@
 🐒 Ring-tailed Lemur: Male ring-tailed lemurs hold "stink fights," waving scented tails at their rivals.
 🐒 Ring-tailed Lemur: Ring-tailed lemur groups are led by females.
 🐒 Ring-tailed Lemur: A ring-tailed lemur's tail has about 13 black and white rings and is longer than its body.
+🐒 Aye-aye: After finding a grub, the aye-aye gnaws a hole in the wood and fishes it out with its special finger.
 🐾 Fossa: The fossa is Madagascar's largest native predator.
 🦊 Fennec Fox: Fennec foxes have furry feet that protect them from hot sand.
 🐾 Pangolins: Pangolins are the only mammals covered in scales.
@@ -1542,6 +1544,7 @@
 🐢 Spiny Softshell Turtle: Spiny softshell turtles have leathery shells instead of hard ones.
 🐢 Eastern Long-necked Turtle: Eastern long-necked turtles eat fish, frogs, and insects.
 🐢 Diamondback Terrapin: Diamondback terrapins have diamond-shaped rings on their shells.
+🐢 Spotted Turtle: Spotted turtles live in wetlands.
 🐢 Olive Ridley Sea Turtle: Olive ridley sea turtles nest in Odisha, India.
 🐢 Flatback Sea Turtle: Flatback sea turtles have flat shells.
 🐢 European Pond Turtle: European pond turtles are the most widespread turtles in Europe.
@@ -1641,6 +1644,7 @@
 🐟 Coho Salmon: Coho salmon leap waterfalls.
 🐟 Grayling: Graylings smell like thyme.
 🐟 Tench: Tench are nicknamed "doctor fish" from a myth that their slime heals other fish.
+🐟 Koi: Koi were bred from carp in Japan.
 🐟 Grass Carp: Grass carp are one of the most farmed fish in the world.
 🐟 Asian Arowana: Asian arowanas are among the most expensive aquarium fish in the world.
 🐟 Asian Arowana: Male Asian arowanas carry eggs in their mouths.
@@ -2305,6 +2309,7 @@
 🦅 Sharp-shinned Hawk: Female sharp-shinned hawks are much bigger than males.
 🦅 Red-shouldered Hawk: Red-shouldered hawks eat frogs and snakes.
 🦅 Hawaiian Hawk: Hawaiian hawks were a symbol of royalty.
+🦅 Montagu's Harrier: Montagu's harriers nest in wheat fields.
 🦅 White-bellied Sea Eagle: White-bellied sea eagles have white bellies.
 🦅 Eastern Imperial Eagle: Eastern imperial eagles are vulnerable.
 🦅 Steppe Eagle: Steppe eagles are endangered.
@@ -2375,3 +2380,30 @@
 🐟 Flathead Catfish: Flathead catfish eat live fish.
 🐟 Blue Catfish: Blue catfish are invasive in Chesapeake Bay.
 🐟 Banjo Catfish: Banjo catfish look like leaves.
+🐸 Pickerel Frog: Pickerel frogs have orange thighs.
+🐸 Moor Frog: Moor frogs breed early.
+🐸 Wyoming Toad: Wyoming toads were thought extinct.
+🐸 Palmate Newt: Male palmate newts grow thread tails.
+🐸 Palmate Newt: Palmate newts are small.
+🐸 Sonoran Desert Toad: Sonoran Desert toads are large.
+🐸 Oak Toad: Oak toads are active by day.
+🐸 Squirrel Tree Frog: Squirrel tree frogs change color.
+🐸 Northern Cricket Frog: Northern cricket frogs are tiny.
+🐸 Mink Frog: Mink frogs are green.
+🐸 Gopher Frog: Gopher frogs snore.
+🐸 Dusky Gopher Frog: Dusky gopher frogs live in Mississippi.
+🐸 Dusky Gopher Frog: Dusky gopher frogs were in a Supreme Court case.
+🐸 Oregon Spotted Frog: Oregon spotted frogs lay eggs in groups.
+🐸 Agile Frog: Agile frogs breed early.
+🐸 Iberian Frog: Iberian frogs live in mountain streams.
+🐸 Painted Frog: Painted frogs can't stick out their tongues.
+🦎 Blue-spotted Salamander: Blue-spotted salamanders have blue spots.
+🦎 Blue-spotted Salamander: Blue-spotted salamanders breed in pools.
+🦎 Blue-spotted Salamander: Blue-spotted salamanders live in forests.
+🦎 Four-toed Salamander: Four-toed salamanders drop their tails.
+🦎 Four-toed Salamander: Four-toed salamanders are small.
+🦎 Slimy Salamander: Slimy salamanders make sticky slime.
+🦎 Red Hills Salamander: Red Hills salamanders live in burrows.
+🦎 Black-bellied Salamander: Black-bellied salamanders have black bellies.
+🦎 Spring Salamander: Spring salamanders eat other salamanders.
+🦎 Coastal Giant Salamander: Coastal giant salamanders eat mice.

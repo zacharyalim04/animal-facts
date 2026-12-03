@@ -9,7 +9,6 @@
 🦜 African Grey Parrot: African grey parrots are among the best talkers of all birds.
 🦜 Sulphur-crested Cockatoo: Sulphur-crested cockatoos in Sydney have learned to open trash bins, and the trick spread between neighborhoods.
 🐦 Laughing Kookaburra: Kookaburras are giant kingfishers, but they rarely eat fish.
-🐦 Arctic Tern: Arctic terns see more daylight than any other animal because they chase summer at both poles.
 🐦 Australian Magpie: Australian magpies have one of the most complex songs of any bird.
 🐦 Northern Cardinal: Female cardinals sing too, often from the nest.
 🐦 Blue Jay: Blue jays aren't actually blue; their feathers scatter light to look blue.
@@ -57,7 +56,6 @@
 🦓 Okapi: The okapi is a national symbol of the Democratic Republic of the Congo.
 🐾 Aardvark: Abandoned aardvark burrows become homes for many other animals, including warthogs and porcupines.
 🐗 Warthog: Warthogs run with their thin tails sticking straight up like an antenna.
-🐒 Aye-aye: After finding a grub, the aye-aye gnaws a hole in the wood and fishes it out with its special finger.
 🐾 Fossa: Fossas mainly hunt lemurs and can chase them through the trees.
 🐾 Fossa: Though it looks like a small cougar, the fossa is related to mongooses.
 🐃 Blue Wildebeest: Most wildebeest calves are born within a few weeks of each other, which helps more of them survive predators.
@@ -543,7 +541,6 @@
 🪶 Dalmatian Pelican: The Dalmatian pelican is the largest pelican.
 🪶 Australian Pelican: Australian pelicans flock to desert lakes like Kati Thanda-Lake Eyre when they fill with water.
 🪶 Australian Pelican: Australian pelicans are found across Australia.
-🪶 Flightless Cormorant: The flightless cormorant is the only cormorant that cannot fly.
 🪶 Flightless Cormorant: Flightless cormorants dive to catch eels and octopuses.
 🪶 Great Cormorant: Great cormorants hold their wings out to dry after diving.
 🪶 Anhinga: Anhingas are sometimes called "water turkeys."
@@ -865,7 +862,6 @@
 🦎 Eastern Glass Lizard: Glass lizards can break off their tails when grabbed.
 🦎 Gould's Monitor: Gould's monitors eat insects, birds, and small mammals.
 🐊 Black Caiman: Black caimans nearly disappeared because of hunting for their skins.
-🐊 Orinoco Crocodile: Orinoco crocodiles are among the largest crocodiles in the Americas.
 🐊 Orinoco Crocodile: Orinoco crocodiles live in the Orinoco River basin.
 🐊 Philippine Crocodile: Philippine crocodiles are critically endangered.
 🐊 Yacare Caiman: Jaguars in the Pantanal hunt yacare caimans.
@@ -889,7 +885,6 @@
 🐢 Bog Turtle: Bog turtles are the smallest turtles in North America.
 🐢 Bog Turtle: Bog turtles have orange patches on their heads.
 🐢 Bog Turtle: Bog turtles are threatened.
-🐢 Spotted Turtle: Spotted turtles live in wetlands.
 🐢 Big-headed Turtle: Big-headed turtles have long tails.
 🐢 Big-headed Turtle: Big-headed turtles live in mountain streams.
 🐢 Flatback Sea Turtle: Flatback sea turtles nest only in Australia.
@@ -1004,7 +999,6 @@
 🐟 Atlantic Halibut: Atlantic halibut are endangered from overfishing.
 🐟 European Plaice: European plaice lie on their left side.
 🐟 Peacock Flounder: Peacock flounders hide in sand.
-🐟 Common Sole: Common sole feed at night.
 🐟 American Shad: American shad swim up rivers to spawn.
 🐟 American Shad: American shad can hear ultrasound, which helps them avoid dolphins.
 🐟 American Shad: American shad were an important food for early Americans.
@@ -1071,7 +1065,6 @@
 🐟 Brown Trout: Brown trout are popular with fly fishermen.
 🐟 Grayling: Graylings live in clean, fast rivers.
 🐟 Tench: Tench live in still ponds.
-🐟 Koi: Koi were bred from carp in Japan.
 🐟 Pacu: Pacus are related to piranhas.
 🐟 Pacu: Pacus help spread tree seeds.
 🐟 Payara: Payara have holes in their upper jaws for their fangs.
@@ -2273,7 +2266,6 @@
 🦅 Brahminy Kite: Brahminy kites scavenge in harbors.
 🦅 Hen Harrier: Male hen harriers do sky dances.
 🦅 Hen Harrier: Hen harriers nest on moors.
-🦅 Montagu's Harrier: Montagu's harriers nest in wheat fields.
 🦅 Montagu's Harrier: Montagu's harriers are slender.
 🦅 Short-toed Snake Eagle: Short-toed snake eagles eat snakes.
 🦅 Short-toed Snake Eagle: Short-toed snake eagles hover.
@@ -2375,3 +2367,43 @@
 🐟 Flathead Catfish: Flathead catfish have flat heads.
 🐟 Blue Catfish: Blue catfish are the largest North American catfish.
 🐟 Banjo Catfish: Banjo catfish bury in sand.
+🐸 Cuban Tree Frog: Cuban tree frogs hide in toilets.
+🐸 Edible Frog: Edible frogs are hybrids of pool frogs and marsh frogs.
+🐸 Moor Frog: Moor frogs stay blue for only a few days.
+🐸 Moor Frog: Moor frogs live in bogs.
+🐸 Green Toad: Green toads live in dry places.
+🐸 Great Plains Toad: Great Plains toads breed after rains.
+🐸 Great Plains Toad: Great Plains toads dig burrows.
+🐸 Wyoming Toad: Wyoming toads are critically endangered.
+🦎 Long-tailed Salamander: Long-tailed salamanders are orange.
+🦎 Long-tailed Salamander: Long-tailed salamanders live in caves.
+🐸 Mountain Chicken Frog: Mountain chicken frogs were eaten like chicken.
+🐸 Mountain Chicken Frog: Mountain chicken frogs are among the largest frogs.
+🐸 Mountain Chicken Frog: Mountain chicken frogs were nearly wiped out by chytrid fungus.
+🐸 Western Toad: Western toads walk instead of hop.
+🐸 Southern Toad: Southern toads have head ridges.
+🐸 Oak Toad: Oak toads peep like chicks.
+🐸 Barking Tree Frog: Barking tree frogs bark.
+🐸 Barking Tree Frog: Barking tree frogs are large tree frogs.
+🐸 Barking Tree Frog: Barking tree frogs burrow in sand.
+🐸 Pine Barrens Tree Frog: Pine Barrens tree frogs live in New Jersey bogs.
+🐸 Pine Barrens Tree Frog: Pine Barrens tree frogs are rare.
+🐸 Mink Frog: Mink frogs live in cold lakes.
+🐸 Carpenter Frog: Carpenter frogs live in bogs.
+🐸 Gopher Frog: Gopher frogs live in gopher tortoise burrows.
+🐸 Gopher Frog: Gopher frogs cover eyes when threatened.
+🐸 Gopher Frog: Gopher frogs are declining.
+🐸 Dusky Gopher Frog: Dusky gopher frogs are critically endangered.
+🐸 Dusky Gopher Frog: Dusky gopher frogs cover their eyes when threatened.
+🐸 Oregon Spotted Frog: Oregon spotted frogs have upturned eyes.
+🐸 Cascades Frog: Cascades frogs breed in snowmelt.
+🐸 Agile Frog: Agile frogs have long legs.
+🐸 Iberian Frog: Iberian frogs are brown.
+🐸 Common Spadefoot: Common spadefoots dig backward.
+🐸 Painted Frog: Painted frogs have stripes.
+🐸 Painted Frog: Painted frogs live in Malta.
+🦎 Jefferson Salamander: Jefferson salamanders have long toes.
+🦎 Black-bellied Salamander: Black-bellied salamanders are large.
+🦎 Spring Salamander: Spring salamanders are salmon-colored.
+🦎 Coastal Giant Salamander: Coastal giant salamanders bark.
+🦎 Coastal Giant Salamander: Coastal giant salamanders live in forests.

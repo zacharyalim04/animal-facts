@@ -1,0 +1,41 @@
+# New amphibians (batch x30): Name | Scientific name | rank | meaning
+Pickerel Frog | Lithobates palustris | | Latin "of marshes".
+Cuban Tree Frog | Osteopilus septentrionalis | | Greek "bone cap"; Latin "northern".
+Edible Frog | Pelophylax esculentus | | Latin "edible".
+Moor Frog | Rana arvalis | | Latin "of fields".
+Green Toad | Bufotes viridis | | Latin "green".
+Great Plains Toad | Anaxyrus cognatus | | Latin "related".
+Houston Toad | Anaxyrus houstonensis | | "of Houston".
+Wyoming Toad | Anaxyrus baxteri | | Honors Baxter.
+Palmate Newt | Lissotriton helveticus | | Latin "Swiss".
+Long-tailed Salamander | Eurycea longicauda | | Latin "long-tailed".
+Mountain Chicken Frog | Leptodactylus fallax | | Greek "slender finger"; Latin "deceptive".
+Sonoran Desert Toad | Incilius alvarius | | Latin; honors Alvarez.
+Western Toad | Anaxyrus boreas | | Greek "north wind".
+Fowler's Toad | Anaxyrus fowleri | | Honors Fowler.
+Southern Toad | Anaxyrus terrestris | | Latin "of land".
+Oak Toad | Anaxyrus quercicus | | Latin "of oaks".
+Barking Tree Frog | Dryophytes gratiosus | | Latin "pleasing".
+Squirrel Tree Frog | Dryophytes squirellus | | "squirrel".
+Pine Barrens Tree Frog | Dryophytes andersonii | | Honors Anderson.
+Northern Cricket Frog | Acris crepitans | | Greek "locust"; Latin "rattling".
+Mink Frog | Lithobates septentrionalis | | Latin "northern".
+Carpenter Frog | Lithobates virgatipes | | Latin "striped foot".
+Gopher Frog | Lithobates capito | | Latin "big-headed".
+Dusky Gopher Frog | Lithobates sevosus | | Latin "Sevosa".
+Oregon Spotted Frog | Rana pretiosa | | Latin "precious".
+Cascades Frog | Rana cascadae | | "of the Cascades".
+Agile Frog | Rana dalmatina | | "of Dalmatia".
+Iberian Frog | Rana iberica | | "Iberian".
+Common Spadefoot | Pelobates fuscus | | Greek "mud walker"; Latin "dark".
+Painted Frog | Discoglossus pictus | | Greek "disk tongue"; Latin "painted".
+Jefferson Salamander | Ambystoma jeffersonianum | | Honors Thomas Jefferson.
+Blue-spotted Salamander | Ambystoma laterale | | Latin "of the side".
+Four-toed Salamander | Hemidactylium scutatum | | Greek "half finger"; Latin "shielded".
+Slimy Salamander | Plethodon glutinosus | | Latin "gluey".
+Red Hills Salamander | Phaeognathus hubrichti | | Greek "dusky jaw"; honors Hubricht.
+Black-bellied Salamander | Desmognathus quadramaculatus | | Greek "ligament jaw"; "four-spotted".
+Seal Salamander | Desmognathus monticola | | Latin "mountain-dweller".
+Cave Salamander | Eurycea lucifuga | | Latin "light-fleeing".
+Spring Salamander | Gyrinophilus porphyriticus | | Greek "tadpole-loving"; "purple".
+Coastal Giant Salamander | Dicamptodon tenebrosus | | Greek "doubly bent tooth"; Latin "dark".
