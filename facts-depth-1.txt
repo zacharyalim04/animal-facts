@@ -873,6 +873,7 @@
 🐒 Ring-tailed Lemur: Lemurs have a "toilet claw" on the second toe of each foot for grooming.
 🐒 Ring-tailed Lemur: Lemurs have a "toothcomb" of narrow lower front teeth that they use to groom fur.
 🐒 Ring-tailed Lemur: Ring-tailed lemurs eat fruit, leaves, flowers, and tamarind pods.
+🐒 Aye-aye: In some parts of Madagascar, aye-ayes are seen as an omen of bad luck, and some are killed on sight.
 🐒 Aye-aye: Aye-ayes have a small extra digit, called a pseudothumb, on each wrist.
 🦊 Fennec Fox: Fennec foxes are nocturnal to avoid the desert heat.
 🦊 Fennec Fox: The fennec fox is the national animal of Algeria.
@@ -1276,6 +1277,7 @@
 🦄 Narwhal: Narwhals live in the Arctic waters of Canada, Greenland, Norway, and Russia.
 🦄 Narwhal: Narwhals have no dorsal fin.
 🐋 Gray Whale: Gray whales are covered in barnacles and whale lice.
+🐋 Gray Whale: The western gray whale near Russia is endangered.
 🐋 Fin Whale: Fin whale calls are so low that humans can barely hear them.
 🐋 Minke Whale: Minke whales have a white band on each flipper.
 🐬 Spinner Dolphin: Spinner dolphins often travel in groups of hundreds.
@@ -1290,6 +1292,7 @@
 🦭 California Sea Lion: California sea lions famously crowd onto Pier 39 in San Francisco.
 🦭 California Sea Lion: A California sea lion named Ronan could keep a musical beat, surprising scientists.
 🦭 California Sea Lion: Male California sea lions bark constantly during the breeding season.
+🦭 Northern Elephant Seal: Elephant seals get their name from the male's large, trunk-like nose.
 🐻‍❄️ Polar Bear: Polar bears can swim for days without stopping.
 🐻‍❄️ Polar Bear: Polar bears mainly eat ringed and bearded seals.
 🐻‍❄️ Polar Bear: Polar bears wait by seal breathing holes in the ice to hunt.
@@ -1306,6 +1309,7 @@
 🐬 Hector's Dolphin: Hector's dolphins are among the smallest dolphins in the world.
 🐬 Commerson's Dolphin: Commerson's dolphins can swim upside down.
 🐬 Finless Porpoises: The Yangtze finless porpoise is critically endangered.
+🦭 Amazonian Manatee: Amazonian manatees fast during the dry season when water levels drop.
 🦭 Northern Fur Seal: Northern fur seals spend most of their lives at sea.
 🦭 Hooded Seal: Male hooded seals also inflate a black hood on their heads.
 🦭 Bearded Seal: Bearded seals have long, thick whiskers that look like a mustache.
@@ -1342,7 +1346,9 @@
 🪶 Black Heron: The shade from a black heron's wings attracts fish and cuts glare on the water.
 🪶 Boat-billed Heron: Boat-billed herons hunt at night with their large eyes.
 🪶 Scarlet Ibis: Scarlet ibises roost by the thousands in mangroves at Caroni Swamp in Trinidad.
+🪶 Sacred Ibis: Ancient Egyptians worshipped the sacred ibis as a symbol of the god Thoth.
 🪶 Roseate Spoonbill: Roseate spoonbills get their pink color from their diet, like flamingos.
+🪶 Eurasian Spoonbill: Eurasian spoonbills feel for prey with their bills rather than looking.
 🪶 Eurasian Spoonbill: Eurasian spoonbills nest in colonies.
 🪶 Saddle-billed Stork: Saddle-billed storks hunt fish, frogs, and crabs in wetlands.
 🪶 Black Stork: Black storks have glossy black feathers with a green and purple sheen.
@@ -1458,6 +1464,7 @@
 🐦 Rainbow Pitta: Rainbow pittas have black heads and bodies with green backs and bright blue wing patches.
 🐍 Green Mamba: Green mambas are shy and usually flee rather than bite.
 🐍 Green Mamba: Green mambas are bright green with a pale yellow belly.
+🐍 Common Death Adder: Although they look like vipers, death adders are related to cobras.
 🐍 Many-banded Krait: Krait venom attacks the nerves, and bites can be nearly painless at first.
 🐍 Many-banded Krait: Many-banded kraits are one of the most venomous snakes in Asia.
 🐍 Puff Adder: Puff adders inflate their bodies and hiss loudly when threatened.
@@ -1725,6 +1732,7 @@
 🐅 Saber-toothed Cat: Over 2,000 Smilodon fossils have been found at the La Brea Tar Pits.
 🐅 Saber-toothed Cat: Smilodon is the state fossil of California.
 🐅 Saber-toothed Cat: Smilodon was not closely related to modern tigers.
+🦥 Giant Ground Sloth: Charles Darwin collected giant ground sloth fossils in Argentina.
 🦔 Glyptodon: Early humans may have used glyptodon shells as shelters.
 🦘 Giant Short-faced Kangaroo: Procoptodon had a single large toe on each foot.
 🐘 Deinotherium: Deinotherium lived alongside early humans.
@@ -2037,6 +2045,7 @@
 🐢 Northern River Terrapin: Northern river terrapins are critically endangered.
 🐢 Northern River Terrapin: Northern river terrapins live in mangroves.
 🐢 Twist-necked Turtle: Twist-necked turtles walk more than swim.
+🐢 Twist-necked Turtle: Twist-necked turtles fold their necks sideways.
 🐢 Giant South American River Turtle: Giant South American river turtle hatchlings call to their mothers.
 🐢 Giant South American River Turtle: Giant South American river turtles live in the Amazon.
 🐢 Yellow-spotted River Turtle: Yellow-spotted river turtles live in the Amazon.
@@ -2087,3 +2096,19 @@
 🦇 Tube-nosed Fruit Bat: Tube-nosed fruit bats have tube-shaped nostrils.
 🦇 Tube-nosed Fruit Bat: Tube-nosed fruit bats roost alone.
 🦔 Lesser Hedgehog Tenrec: Lesser hedgehog tenrecs climb.
+🐙 Algae Octopus: Algae octopuses walk on two arms.
+🦑 Strawberry Squid: Strawberry squid have one big eye and one small eye.
+🐚 Geography Cone: Geography cone venom has killed people.
+🐚 Textile Cone: Textile cones eat other snails.
+🐚 Tiger Cowrie: Tiger cowries cover their shells with their mantle.
+🐚 Goose Barnacle: Goose barnacles are eaten in Spain.
+⭐ Blue Linckia: Blue linckias are bright blue.
+🥒 Leopard Sea Cucumber: Leopard sea cucumbers live on reefs.
+🪼 Spotted Lagoon Jelly: Spotted lagoon jellies grow algae inside them.
+🪼 Atlantic Sea Nettle: Atlantic sea nettles sting.
+🪼 Flower Hat Jelly: Flower hat jellies have glowing tentacles.
+🪱 Flatworm: Marine flatworms are very thin.
+🧽 Carnivorous Harp Sponge: Carnivorous harp sponges live in the deep sea.
+🪸 Black Coral: Black corals are used in jewelry.
+🌸 Bubble-tip Anemone: Bubble-tip anemones have bubble tips.
+🌸 Giant Green Anemone: Giant green anemones eat mussels.

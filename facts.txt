@@ -10439,3 +10439,130 @@
 🦔 Lesser Hedgehog Tenrec: Lesser hedgehog tenrecs hibernate.
 🦔 Lesser Hedgehog Tenrec: Lesser hedgehog tenrecs climb.
 🦔 Lesser Hedgehog Tenrec: Lesser hedgehog tenrecs are kept as pets.
+🐙 Day Octopus: Day octopuses hunt during the day.
+🐙 Day Octopus: Day octopuses flash patterns to confuse prey.
+🐙 Day Octopus: Day octopuses are called he'e in Hawaii.
+🐙 Day Octopus: Day octopuses hunt with groupers.
+🐙 Algae Octopus: Algae octopuses walk on two arms.
+🐙 Algae Octopus: Algae octopuses look like rolling seaweed.
+🐙 Algae Octopus: Algae octopuses hunt on land briefly at low tide.
+🐙 Algae Octopus: Algae octopuses are small.
+🐙 Flapjack Octopus: Flapjack octopuses flatten like pancakes.
+🐙 Flapjack Octopus: Flapjack octopuses have ear-like fins.
+🐙 Flapjack Octopus: Flapjack octopuses live in the deep sea.
+🐙 Flapjack Octopus: Flapjack octopuses inspired the character Pearl in Finding Nemo.
+🦑 Strawberry Squid: Strawberry squid have one big eye and one small eye.
+🦑 Strawberry Squid: Strawberry squid are covered in light organs.
+🦑 Strawberry Squid: Strawberry squid are red.
+🦑 Broadclub Cuttlefish: Broadclub cuttlefish pulse dark bands across their bodies to hypnotize prey.
+🦑 Broadclub Cuttlefish: Broadclub cuttlefish are the second-largest cuttlefish.
+🦑 Broadclub Cuttlefish: Broadclub cuttlefish live on reefs.
+🦑 Broadclub Cuttlefish: Broadclub cuttlefish mimic mangrove leaves.
+🦑 Pharaoh Cuttlefish: Pharaoh cuttlefish mimic hermit crabs.
+🦑 Pharaoh Cuttlefish: Pharaoh cuttlefish are fished for food.
+🦑 Pharaoh Cuttlefish: Pharaoh cuttlefish live in the Red Sea.
+🦑 Pharaoh Cuttlefish: Pharaoh cuttlefish change color.
+🐚 Geography Cone: Geography cones are the most venomous cone snails.
+🐚 Geography Cone: Geography cones release insulin to slow fish.
+🐚 Geography Cone: Geography cone venom has killed people.
+🐚 Geography Cone: Geography cones have map-like patterns.
+🐚 Textile Cone: Textile cones have patterns like woven cloth.
+🐚 Textile Cone: Textile cones eat other snails.
+🐚 Textile Cone: Textile cones are venomous.
+🐚 Textile Cone: Textile cone shell patterns follow math rules.
+🐚 Tiger Cowrie: Tiger cowries have glossy spotted shells.
+🐚 Tiger Cowrie: Tiger cowries cover their shells with their mantle.
+🐚 Tiger Cowrie: Cowrie shells were used as money.
+🐚 Tiger Cowrie: Tiger cowries live on reefs.
+🐚 Giant Pacific Chiton: Giant Pacific chitons are the largest chitons.
+🐚 Giant Pacific Chiton: Giant Pacific chitons look like meatloaf.
+🐚 Giant Pacific Chiton: Giant Pacific chitons have hidden shell plates.
+🐚 Giant Pacific Chiton: Giant Pacific chitons can live 40 years.
+🐚 Zebra Mussel: Zebra mussels are invasive in the Great Lakes.
+🐚 Zebra Mussel: Zebra mussels clog water pipes.
+🐚 Zebra Mussel: Zebra mussels arrived in ship ballast water.
+🐚 Zebra Mussel: Zebra mussels filter water.
+🦪 Pacific Oyster: Pacific oysters are the most farmed oysters.
+🦪 Pacific Oyster: Pacific oysters came from Japan.
+🦪 Pacific Oyster: Pacific oysters change sex.
+🦪 Pacific Oyster: Pacific oysters filter water.
+🐚 Lion's Paw Scallop: Lion's paw scallops have knobby shells.
+🐚 Lion's Paw Scallop: Lion's paw scallops are prized by collectors.
+🐚 Lion's Paw Scallop: Lion's paw scallops live in the Atlantic.
+🐚 Lion's Paw Scallop: Lion's paw scallops are red.
+🐚 Electric Flame Scallop: Electric flame scallops flash light.
+🐚 Electric Flame Scallop: The flashing comes from reflective silica beads.
+🐚 Electric Flame Scallop: Electric flame scallops have red tentacles.
+🐚 Electric Flame Scallop: Electric flame scallops aren't true scallops.
+🦀 Sponge Crab: Sponge crabs wear sponges as hats.
+🦀 Sponge Crab: Sponge crabs trim sponges to fit.
+🦀 Sponge Crab: Sponge crabs hold sponges with their back legs.
+🦀 Sponge Crab: Sponge crabs are hairy.
+🐚 Goose Barnacle: Goose barnacles were once thought to grow into geese.
+🐚 Goose Barnacle: Goose barnacles hang from stalks.
+🐚 Goose Barnacle: Goose barnacles are eaten in Spain.
+🐚 Goose Barnacle: Goose barnacles attach to floating debris.
+🐚 Acorn Barnacle: Acorn barnacles glue themselves upside down to rocks.
+🐚 Acorn Barnacle: Acorn barnacles kick food into their mouths with legs.
+🐚 Acorn Barnacle: Acorn barnacles close up at low tide.
+🐚 Acorn Barnacle: Acorn barnacles have very long penises for their size.
+⭐ Chocolate Chip Sea Star: Chocolate chip sea stars have dark knobs like chocolate chips.
+⭐ Chocolate Chip Sea Star: Chocolate chip sea stars live in seagrass.
+⭐ Chocolate Chip Sea Star: Chocolate chip sea stars are popular in aquariums.
+⭐ Chocolate Chip Sea Star: Chocolate chip sea stars eat sponges.
+⭐ Blue Linckia: Blue linckias are bright blue.
+⭐ Blue Linckia: Blue linckias can regrow from one arm.
+⭐ Blue Linckia: Blue linckias live on reefs.
+⭐ Blue Linckia: Blue linckias have long arms.
+🥒 Leopard Sea Cucumber: Leopard sea cucumbers have spots.
+🥒 Leopard Sea Cucumber: Leopard sea cucumbers shoot sticky threads.
+🥒 Leopard Sea Cucumber: Leopard sea cucumbers clean sand.
+🥒 Leopard Sea Cucumber: Leopard sea cucumbers live on reefs.
+🪼 Spotted Lagoon Jelly: Spotted lagoon jellies grow algae inside them.
+🪼 Spotted Lagoon Jelly: Spotted lagoon jellies live in Palau's Jellyfish Lake.
+🪼 Spotted Lagoon Jelly: Spotted lagoon jellies follow the Sun.
+🪼 Spotted Lagoon Jelly: Spotted lagoon jellies have mild stings.
+🪼 Atlantic Sea Nettle: Atlantic sea nettles swarm in Chesapeake Bay.
+🪼 Atlantic Sea Nettle: Atlantic sea nettles sting.
+🪼 Atlantic Sea Nettle: Atlantic sea nettles eat comb jellies.
+🪼 Atlantic Sea Nettle: Atlantic sea nettles are white.
+🪼 Flower Hat Jelly: Flower hat jellies have glowing tentacles.
+🪼 Flower Hat Jelly: Flower hat jellies sting.
+🪼 Flower Hat Jelly: Flower hat jellies eat fish.
+🪼 Flower Hat Jelly: Flower hat jellies rest on the seafloor.
+🪼 Sea Gooseberry: Sea gooseberries are comb jellies.
+🪼 Sea Gooseberry: Sea gooseberries have two long tentacles.
+🪼 Sea Gooseberry: Sea gooseberries shimmer with rainbow colors.
+🪼 Sea Gooseberry: Sea gooseberries don't sting.
+🪼 Venus's Girdle: Venus's girdles are ribbon-shaped comb jellies.
+🪼 Venus's Girdle: Venus's girdles can be over 1 meter long.
+🪼 Venus's Girdle: Venus's girdles shimmer.
+🪼 Venus's Girdle: Venus's girdles swim by wiggling.
+🪱 Flatworm: Marine flatworms are colorful.
+🪱 Flatworm: Marine flatworms fence with their penises.
+🪱 Flatworm: Marine flatworms are very thin.
+🪱 Flatworm: Marine flatworms glide.
+🧽 Carnivorous Harp Sponge: Carnivorous harp sponges are shaped like harps.
+🧽 Carnivorous Harp Sponge: Carnivorous harp sponges catch crustaceans with hooks.
+🧽 Carnivorous Harp Sponge: Carnivorous harp sponges were discovered in 2012.
+🧽 Carnivorous Harp Sponge: Carnivorous harp sponges live in the deep sea.
+🪸 Elkhorn Coral: Elkhorn coral has branches like elk antlers.
+🪸 Elkhorn Coral: Elkhorn coral is critically endangered.
+🪸 Elkhorn Coral: Elkhorn coral grows fast.
+🪸 Elkhorn Coral: Elkhorn coral protects coasts from waves.
+🪸 Mushroom Coral: Mushroom corals don't attach to rocks.
+🪸 Mushroom Coral: Mushroom corals can move slowly.
+🪸 Mushroom Coral: Mushroom corals are single polyps.
+🪸 Mushroom Coral: Mushroom corals flip themselves over.
+🪸 Black Coral: Black corals have black skeletons.
+🪸 Black Coral: Black corals can live over 4,000 years.
+🪸 Black Coral: Black corals are used in jewelry.
+🪸 Black Coral: Black corals are often white or red when alive.
+🌸 Bubble-tip Anemone: Bubble-tip anemones have bubble tips.
+🌸 Bubble-tip Anemone: Bubble-tip anemones host clownfish.
+🌸 Bubble-tip Anemone: Bubble-tip anemones can split in two.
+🌸 Bubble-tip Anemone: Bubble-tip anemones sting.
+🌸 Giant Green Anemone: Giant green anemones get green color from algae.
+🌸 Giant Green Anemone: Giant green anemones live in tide pools.
+🌸 Giant Green Anemone: Giant green anemones eat mussels.
+🌸 Giant Green Anemone: Giant green anemones can live over 80 years.

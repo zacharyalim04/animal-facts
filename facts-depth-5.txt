@@ -1063,6 +1063,7 @@
 🦌 Lesser Kudu: Lesser kudus have 11 to 15 thin white stripes on their sides.
 🦌 Lesser Kudu: Lesser kudus can leap over 2 meters high.
 🦌 Steenbok: Steenboks are small antelopes, standing about 50 centimeters tall.
+🦌 Steenbok: Steenboks rarely need to drink water.
 🦌 Royal Antelope: The royal antelope is the smallest antelope in the world, about 25 centimeters tall at the shoulder.
 🦌 Royal Antelope: Royal antelopes weigh only about 2 to 3 kilograms.
 🦌 Royal Antelope: Royal antelopes can leap about 2.5 meters in one bound.
@@ -1078,6 +1079,7 @@
 🐾 Banded Mongoose: Banded mongooses live in groups of about 20 to 40.
 🐾 Banded Mongoose: Banded mongooses smash hard eggs and millipedes by throwing them against rocks.
 🐾 Dwarf Mongoose: Dwarf mongooses are the smallest carnivores in Africa.
+🦔 Cape Porcupine: Cape porcupines are the largest porcupines in the world.
 🦔 Cape Porcupine: Cape porcupine quills can be up to about 50 centimeters long.
 🐇 Springhare: Springhares are rodents, not hares.
 🐇 Springhare: Springhares can leap about 2 meters in a single bound.
@@ -1214,6 +1216,7 @@
 🐁 Leadbeater's Possum: Leadbeater's possum was thought to be extinct until it was rediscovered in 1961.
 🐾 Eastern Quoll: Eastern quolls disappeared from mainland Australia in the 1960s but survived in Tasmania.
 🐾 Eastern Quoll: Eastern quolls were reintroduced to the mainland in 2018.
+🐾 Eastern Quoll: Eastern quolls eat insects, small mammals, and fruit.
 🐁 Brown Antechinus: Antechinuses are marsupials, not mice.
 🐁 Brown Antechinus: Brown antechinus mothers carry up to about 10 babies on their nipples.
 🐁 Fat-tailed Dunnart: Fat-tailed dunnarts are tiny carnivorous marsupials.
@@ -1226,6 +1229,7 @@
 🐾 Northern Hairy-nosed Wombat: The population fell to about 35 in the 1980s but has grown to over 400.
 🦔 Western Long-beaked Echidna: Attenborough's long-beaked echidna was rediscovered in 2023 after not being recorded for over 60 years.
 🦇 Grey-headed Flying Fox: Grey-headed flying foxes can fly about 50 kilometers in a night to find food.
+🦇 Ghost Bat: Ghost bats eat other bats, birds, frogs, and lizards.
 🐁 Mahogany Glider: Mahogany gliders were thought extinct until they were rediscovered in 1989.
 🐁 Mahogany Glider: Mahogany gliders can glide about 60 meters.
 🐺 Thylacine: The thylacine, or Tasmanian tiger, was a carnivorous marsupial with dog-like looks and striped back.
@@ -1235,6 +1239,7 @@
 🐺 Thylacine: Scientists have sequenced the thylacine genome from museum specimens.
 🐬 Orca: Orcas off Spain and Portugal have been ramming and damaging boat rudders since 2020.
 🐬 Orca: In 2018, an orca named Tahlequah carried her dead calf for 17 days.
+🐋 Sperm Whale: Sperm whale clans have their own coda dialects.
 🐋 Beluga Whale: A beluga named NOC was recorded mimicking human speech.
 🐋 Gray Whale: A gray whale was seen in the Mediterranean Sea in 2021, far from its usual range.
 🐋 Bowhead Whale: Harpoon tips from the 1800s have been found in living bowhead whales.
@@ -1329,6 +1334,7 @@
 🪶 Razorbill: Razorbills can dive over 100 meters deep.
 🪶 Marbled Murrelet: The first marbled murrelet nest wasn't found until 1974.
 🪶 Marbled Murrelet: Marbled murrelets fly up to about 80 kilometers inland to reach their nests.
+🪶 South Polar Skua: South polar skuas dive-bomb people who get near their nests.
 🪶 Red Knot: Red knots fly up to about 15,000 kilometers each way between the Arctic and southern South America.
 🪶 Red Knot: Red knots shrink their digestive organs before long flights.
 🪶 Pied Avocet: Pied avocets returned to breed in Britain in the 1940s after about 100 years.
@@ -1373,6 +1379,7 @@
 🐦 Belted Kingfisher: Belted kingfishers dig nesting tunnels up to about 2 meters into riverbanks.
 🐦 Toco Toucan: A toucan's bill is light because it's made of keratin over a spongy bone structure.
 🐦 Ivory-billed Woodpecker: Disputed sightings since 2004 have kept hope alive that ivory-billed woodpeckers still exist.
+🐦 Eurasian Wryneck: Wrynecks are woodpeckers that can't drill holes.
 🐧 Great Auk: The last known pair of great auks was killed on an island off Iceland in 1844.
 🐧 Great Auk: Great auks stood about 80 centimeters tall.
 🐦 Elephant Bird: Elephant birds may have weighed over 700 kilograms, among the heaviest birds ever.
@@ -1610,6 +1617,7 @@
 🦑 Bigfin Squids: Bigfin squids can reach about 8 meters long.
 🦑 Ram's Horn Squid: Ram's horn squid have light organs.
 🦐 Sexy Shrimp: Sexy shrimp are tiny, about 1.5 centimeters long.
+🦐 Sexy Shrimp: Sexy shrimp have orange and white patterns.
 🦐 Northern Krill: Northern krill glow blue.
 🦐 Northern Krill: Northern krill swim up at night to feed.
 🦐 Northern Krill: Northern krill are eaten by whales.
@@ -1734,6 +1742,7 @@
 🐌 Giant African Land Snail: Giant African land snails eat over 500 plants.
 🐌 Roman Snail: Roman snails can live over 30 years.
 🐌 Leopard Slug: Leopard slugs can reach about 20 centimeters.
+🦣 American Mastodon: Mastodon teeth had cone-shaped cusps for chewing twigs and leaves.
 🦣 American Mastodon: Mastodons disappeared about 11,000 years ago.
 🦣 Columbian Mammoth: Columbian mammoths were bigger than woolly mammoths, standing about 4 meters at the shoulder.
 🦏 Woolly Rhinoceros: Woolly rhinoceroses had a front horn over 1 meter long.
@@ -1904,6 +1913,7 @@
 🐦 Hesperornis: Hesperornis lived about 80 million years ago.
 🐧 Kumimanu: Kumimanu was a giant penguin weighing about 150 kilograms.
 🐧 Kumimanu: Kumimanu lived about 57 million years ago.
+🐧 Kumimanu: Kumimanu means "monster bird" in Māori.
 🐦 Lesser Rhea: Male lesser rheas incubate eggs from several females in one nest.
 🐦 Lesser Rhea: Darwin realized the lesser rhea was a new species only after eating one for dinner.
 🐦 Eurasian Bittern: Male Eurasian bitterns make booming calls that can be heard about 5 kilometers away.
@@ -1913,7 +1923,10 @@
 🦆 King Eider: King eiders dive deeper than 40 meters.
 🦆 Long-tailed Duck: Long-tailed ducks can dive deeper than about 60 meters.
 🦆 Long-tailed Duck: Long-tailed ducks molt several times a year.
+🐦 Greater Painted-snipe: Greater painted-snipes live in marshes.
 🐦 Eurasian Woodcock: Eurasian woodcocks can see almost 360 degrees around them.
+🐦 Eurasian Woodcock: Eurasian woodcocks are well camouflaged.
+🐦 Corncrake: Corncrakes migrate to Africa.
 🐦 Inaccessible Island Rail: Inaccessible Island rails weigh about 35 grams.
 🐦 Namaqua Sandgrouse: Namaqua sandgrouse can fly over 50 kilometers to drink.
 🦅 Swainson's Hawk: Swainson's hawks migrate about 20,000 kilometers round trip to Argentina.
@@ -1926,6 +1939,7 @@
 🐦 Kauaʻi ʻŌʻō: The Kauaʻi ʻŌʻō was last heard in 1987.
 🐦 Twelve-wired Bird-of-paradise: Male twelve-wired birds-of-paradise have 12 wire-like feathers.
 🦜 Major Mitchell's Cockatoo: Major Mitchell's cockatoos can live over 80 years.
+🐧 Erect-crested Penguin: Erect-crested penguins are endangered.
 🐟 Smalltooth Sawfish: Smalltooth sawfish were the first marine fish listed as endangered in the United States, in 2003.
 🐟 Atlantic Sturgeon: Atlantic sturgeon can live about 60 years.
 🐟 Beluga Sturgeon: Beluga sturgeon are among the largest freshwater fish, with records over 1,500 kilograms.
@@ -1993,6 +2007,8 @@
 🪲 Longhorn Beetles: There are over 35,000 longhorn beetle species.
 🪲 Giant Fijian Longhorn Beetle: Giant Fijian longhorn beetles can reach about 15 centimeters.
 🪲 Harlequin Beetle: Harlequin beetle larvae bore into fig trees.
+🪲 Asian Longhorned Beetle: Asian longhorned beetles kill maple trees.
+🪲 Coconut Rhinoceros Beetle: Coconut rhinoceros beetles kill coconut palms.
 🪲 Green June Beetle: Green June beetle larvae crawl on their backs.
 🪲 Green June Beetle: Green June beetles eat fruit.
 🪲 Figeater Beetle: Figeater larvae crawl on their backs.
@@ -2042,6 +2058,7 @@
 🐍 Pygmy Rattlesnake: Pygmy rattlesnakes are under about 60 centimeters long.
 🐍 Amethystine Python: Amethystine pythons can reach about 5 meters.
 🐍 Dumeril's Boa: Dumeril's boas live in Madagascar.
+🐍 Rainbow Boa: Rainbow boas hunt at night.
 🐍 Ringneck Snake: Ringneck snakes eat salamanders.
 🐍 Smooth Green Snake: Smooth green snakes eat insects.
 🐍 Dice Snake: Dice snakes live near water.
@@ -2086,3 +2103,11 @@
 🦇 Golden-capped Fruit Bat: Golden-capped fruit bats have wingspans of about 1.7 meters.
 🐭 Northern Short-tailed Shrew: Northern short-tailed shrews use echolocation.
 🦔 Lesser Hedgehog Tenrec: Lesser hedgehog tenrecs hibernate.
+🦑 Strawberry Squid: Strawberry squid are covered in light organs.
+🐚 Giant Pacific Chiton: Giant Pacific chitons can live 40 years.
+🪼 Venus's Girdle: Venus's girdles can be over 1 meter long.
+🧽 Carnivorous Harp Sponge: Carnivorous harp sponges catch crustaceans with hooks.
+🧽 Carnivorous Harp Sponge: Carnivorous harp sponges were discovered in 2012.
+🪸 Mushroom Coral: Mushroom corals are single polyps.
+🪸 Black Coral: Black corals can live over 4,000 years.
+🌸 Giant Green Anemone: Giant green anemones can live over 80 years.

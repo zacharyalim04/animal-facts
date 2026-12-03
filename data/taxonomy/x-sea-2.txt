@@ -1,0 +1,33 @@
+# New sea creatures (batch x22): Name | Scientific name | rank | meaning
+Day Octopus | Octopus cyanea | | Greek kyaneos "dark blue".
+Algae Octopus | Abdopus aculeatus | | Latin "prickly".
+Flapjack Octopus | Opisthoteuthis californiana | | Greek opisthe "behind" + teuthis "squid".
+Strawberry Squid | Histioteuthis heteropsis | | Greek histion "sail" + teuthis; "different eyes".
+Broadclub Cuttlefish | Sepia latimanus | | Latin "broad hand".
+Pharaoh Cuttlefish | Sepia pharaonis | | "of the pharaohs".
+Geography Cone | Conus geographus | | Latin conus "cone"; "geographic".
+Textile Cone | Conus textile | | Latin "woven".
+Tiger Cowrie | Cypraea tigris | | Greek Kypris, Aphrodite; Latin "tiger".
+Giant Pacific Chiton | Cryptochiton stelleri | | Greek kryptos "hidden" + chiton; honors Steller.
+Zebra Mussel | Dreissena polymorpha | | Honors Dreissens; Greek "many shapes".
+Pacific Oyster | Magallana gigas | | Honors Magellan; "giant".
+Lion's Paw Scallop | Nodipecten nodosus | | Latin nodus "knob" + pecten "comb".
+Electric Flame Scallop | Ctenoides ales | | Greek ktenos "comb"; Latin "winged".
+Sponge Crab | Dromiidae | family | Greek dromios "runner".
+Goose Barnacle | Lepas anatifera | | Greek lepas "limpet"; Latin "duck-bearing".
+Acorn Barnacle | Semibalanus balanoides | | Latin semi "half" + Greek balanos "acorn".
+Chocolate Chip Sea Star | Protoreaster nodosus | | Greek protos "first" + aster; Latin "knobby".
+Blue Linckia | Linckia laevigata | | Honors Linck; Latin "smooth".
+Leopard Sea Cucumber | Bohadschia argus | | Honors Bohadsch; Greek Argus, many-eyed giant.
+Spotted Lagoon Jelly | Mastigias papua | | Greek mastix "whip"; "of Papua".
+Atlantic Sea Nettle | Chrysaora quinquecirrha | | Latin "five-curled".
+Flower Hat Jelly | Olindias formosus | | Latin "beautiful".
+Sea Gooseberry | Pleurobrachia pileus | | Greek pleura "side" + brachion "arm".
+Venus's Girdle | Cestum veneris | | Latin cestus "belt"; "of Venus".
+Flatworm | Pseudocerotidae | family | Greek pseudo "false" + keras "horn".
+Carnivorous Harp Sponge | Chondrocladia lyra | | Greek chondros "cartilage" + klados "branch"; "lyre".
+Elkhorn Coral | Acropora palmata | | Latin "hand-shaped".
+Mushroom Coral | Fungiidae | family | Latin fungus "mushroom".
+Black Coral | Antipatharia | order | Greek anti "against" + pathos "disease".
+Bubble-tip Anemone | Entacmaea quadricolor | | Greek entakmaios; Latin "four-colored".
+Giant Green Anemone | Anthopleura xanthogrammica | | Greek anthos "flower" + pleura; xanthos "yellow" + gramma "line".

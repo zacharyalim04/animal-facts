@@ -187,7 +187,6 @@
 🐾 Aardvark: Aardvarks have excellent hearing thanks to their long, rabbit-like ears.
 🐗 Warthog: Male warthogs have larger facial "warts" than females.
 🐗 Warthog: Warthogs can go months without drinking in the dry season.
-🐒 Aye-aye: In some parts of Madagascar, aye-ayes are seen as an omen of bad luck, and some are killed on sight.
 🐾 Fossa: Female fossas go through a temporary stage when they look like males.
 🐾 Fossa: Fossas are listed as Vulnerable because of forest loss.
 🐾 Fossa: Fossas have semi-retractable claws, like cats.
@@ -441,6 +440,7 @@
 🐒 Emperor Tamarin: Emperor tamarins have long, white mustaches.
 🦌 Huemul: The huemul appears on Chile's coat of arms.
 🦌 Marsh Deer: Marsh deer have stretchy skin between their hooves that helps them walk on soft mud.
+🦌 Marsh Deer: Marsh deer are vulnerable.
 🐁 Monito del Monte: The monito del monte is called a "living fossil" because its lineage is very old.
 🦘 Eastern Grey Kangaroo: Eastern grey kangaroos are common on golf courses in eastern Australia.
 🦘 Common Wallaroo: Wallaroos have a large black nose pad.
@@ -467,7 +467,6 @@
 🐋 Sperm Whale: Sperm whales are the largest toothed predators on Earth.
 🐋 Sperm Whale: Sperm whales only have teeth in their lower jaws.
 🐋 Beluga Whale: Belugas gather by the thousands in estuaries such as Canada's Churchill River in summer.
-🐋 Gray Whale: The western gray whale near Russia is endangered.
 🐋 Bowhead Whale: Bowhead whales live in Arctic waters all year.
 🐋 Fin Whale: Fin whales are nicknamed "greyhounds of the sea."
 🐬 Amazon River Dolphin: Amazon river dolphins are the largest river dolphins.
@@ -477,7 +476,6 @@
 🐬 Amazon River Dolphin: In local legends, Amazon river dolphins turn into handsome men at night.
 🐾 West Indian Manatee: Manatees have fingernails on their flippers, like elephants' toenails.
 🦭 Steller Sea Lion: Steller sea lions roar rather than bark.
-🦭 Northern Elephant Seal: Elephant seals get their name from the male's large, trunk-like nose.
 🦭 Northern Elephant Seal: Elephant seals sleep only about two hours a day at sea, in short naps during dives.
 🦭 Leopard Seal: Leopard seals have been seen trying to "feed" penguins to photographers.
 🦭 Harp Seal: Harp seals get their name from the harp-shaped markings on adults' backs.
@@ -499,7 +497,6 @@
 🐬 Finless Porpoises: Finless porpoises have rounded heads and smiling faces.
 🦭 Amazonian Manatee: Amazonian manatees are the only manatees that live only in fresh water.
 🦭 Amazonian Manatee: Amazonian manatees have no fingernails on their flippers.
-🦭 Amazonian Manatee: Amazonian manatees fast during the dry season when water levels drop.
 🦭 Steller's Sea Cow: Steller's sea cows ate kelp and had no teeth.
 🦭 Northern Fur Seal: Male northern fur seals are about five times heavier than females.
 🦭 Cape Fur Seal: Cape fur seals breed in huge colonies along the coasts of Namibia and South Africa.
@@ -559,9 +556,7 @@
 🪶 Great Egret: Outrage over plume hunting helped launch the bird conservation movement and the National Audubon Society.
 🪶 Black Heron: Black herons have yellow feet, nicknamed "golden slippers."
 🪶 Grey Heron: Grey herons fly with their necks pulled back in an S-shape.
-🪶 Sacred Ibis: Ancient Egyptians worshipped the sacred ibis as a symbol of the god Thoth.
 🪶 Sacred Ibis: Sacred ibises no longer live in Egypt.
-🪶 Eurasian Spoonbill: Eurasian spoonbills feel for prey with their bills rather than looking.
 🪶 Jabiru: The jabiru is the tallest flying bird in South and Central America.
 🪶 Saddle-billed Stork: Male saddle-billed storks have brown eyes and females have yellow eyes.
 🪶 Brown Pelican: Brown pelicans plunge-dive headfirst from the air to catch fish.
@@ -828,7 +823,6 @@
 🐍 Coastal Taipan: Coastal taipans strike several times rapidly and then let go of their prey.
 🐍 Tiger Snake: Tiger snakes living on islands are often larger and darker than mainland ones.
 🐍 Tiger Snake: Some island tiger snakes feed almost entirely on seabird chicks.
-🐍 Common Death Adder: Although they look like vipers, death adders are related to cobras.
 🐍 Common Death Adder: Death adders lie buried in leaves and wait for prey to come close.
 🐍 Russell's Viper: Russell's vipers often live near farms where they hunt rats.
 🐍 Saw-scaled Viper: Saw-scaled vipers are thought to cause more human deaths than any other snake group in the world.
@@ -1394,7 +1388,6 @@
 🐂 Aurochs: Breeders in Europe are trying to recreate aurochs-like cattle.
 🦓 Quagga: Quaggas had stripes only on their front half.
 🦥 Giant Ground Sloth: Megatherium could stand on its hind legs to reach leaves.
-🦥 Giant Ground Sloth: Charles Darwin collected giant ground sloth fossils in Argentina.
 🦛 Diprotodon: Diprotodons were plant-eaters related to wombats.
 🦛 Diprotodon: Diprotodons lived alongside early Aboriginal Australians.
 🐘 Deinotherium: Deinotherium was one of the largest elephant relatives.
@@ -2006,7 +1999,6 @@
 🐢 Angulate Tortoise: Angulate tortoises lay single eggs.
 🐢 Angulate Tortoise: Angulate tortoises drink through their noses.
 🐢 Roti Island Snake-necked Turtle: Roti Island snake-necked turtles have long necks.
-🐢 Twist-necked Turtle: Twist-necked turtles fold their necks sideways.
 🐢 Twist-necked Turtle: Twist-necked turtles live in puddles.
 🐢 Giant South American River Turtle: Giant South American river turtles nest together on sandbanks.
 🐊 Morelet's Crocodile: Morelet's crocodiles live in freshwater.
@@ -2086,3 +2078,37 @@
 🐭 Northern Short-tailed Shrew: Northern short-tailed shrews have venomous saliva.
 🐭 Northern Short-tailed Shrew: Northern short-tailed shrews eat worms.
 🦔 Lesser Hedgehog Tenrec: Lesser hedgehog tenrecs are kept as pets.
+🐙 Day Octopus: Day octopuses hunt during the day.
+🐙 Day Octopus: Day octopuses hunt with groupers.
+🐙 Algae Octopus: Algae octopuses are small.
+🐙 Flapjack Octopus: Flapjack octopuses flatten like pancakes.
+🐙 Flapjack Octopus: Flapjack octopuses have ear-like fins.
+🦑 Broadclub Cuttlefish: Broadclub cuttlefish pulse dark bands across their bodies to hypnotize prey.
+🦑 Pharaoh Cuttlefish: Pharaoh cuttlefish mimic hermit crabs.
+🦑 Pharaoh Cuttlefish: Pharaoh cuttlefish change color.
+🐚 Geography Cone: Geography cones are the most venomous cone snails.
+🐚 Textile Cone: Textile cone shell patterns follow math rules.
+🐚 Tiger Cowrie: Tiger cowries have glossy spotted shells.
+🐚 Tiger Cowrie: Cowrie shells were used as money.
+🐚 Tiger Cowrie: Tiger cowries live on reefs.
+🐚 Zebra Mussel: Zebra mussels filter water.
+🦪 Pacific Oyster: Pacific oysters came from Japan.
+🐚 Lion's Paw Scallop: Lion's paw scallops live in the Atlantic.
+🐚 Electric Flame Scallop: Electric flame scallops flash light.
+🐚 Electric Flame Scallop: Electric flame scallops have red tentacles.
+🦀 Sponge Crab: Sponge crabs wear sponges as hats.
+🐚 Acorn Barnacle: Acorn barnacles glue themselves upside down to rocks.
+🐚 Acorn Barnacle: Acorn barnacles kick food into their mouths with legs.
+🐚 Acorn Barnacle: Acorn barnacles have very long penises for their size.
+⭐ Chocolate Chip Sea Star: Chocolate chip sea stars have dark knobs like chocolate chips.
+⭐ Chocolate Chip Sea Star: Chocolate chip sea stars are popular in aquariums.
+⭐ Blue Linckia: Blue linckias can regrow from one arm.
+🥒 Leopard Sea Cucumber: Leopard sea cucumbers have spots.
+🥒 Leopard Sea Cucumber: Leopard sea cucumbers shoot sticky threads.
+🪼 Atlantic Sea Nettle: Atlantic sea nettles eat comb jellies.
+🪼 Sea Gooseberry: Sea gooseberries don't sting.
+🪼 Venus's Girdle: Venus's girdles swim by wiggling.
+🪸 Elkhorn Coral: Elkhorn coral grows fast.
+🪸 Mushroom Coral: Mushroom corals can move slowly.
+🌸 Bubble-tip Anemone: Bubble-tip anemones can split in two.
+🌸 Bubble-tip Anemone: Bubble-tip anemones sting.
