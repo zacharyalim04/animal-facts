@@ -1,3 +1,4 @@
+🐧 Galápagos Penguin: The Galápagos penguin is the only penguin that lives naturally north of the equator.
 🦅 Harpy Eagle: Harpy eagles snatch sloths and monkeys from rainforest trees.
 🦅 Philippine Eagle: The Philippine eagle is one of the largest and most powerful eagles in the world.
 🦅 Philippine Eagle: The Philippine eagle is the national bird of the Philippines.
@@ -9,6 +10,7 @@
 🦜 African Grey Parrot: African grey parrots are among the best talkers of all birds.
 🦜 Sulphur-crested Cockatoo: Sulphur-crested cockatoos in Sydney have learned to open trash bins, and the trick spread between neighborhoods.
 🐦 Laughing Kookaburra: Kookaburras are giant kingfishers, but they rarely eat fish.
+🐦 Satin Bowerbird: Male satin bowerbirds build stick structures called bowers to impress females.
 🐦 Arctic Tern: Arctic terns see more daylight than any other animal because they chase summer at both poles.
 🐦 Australian Magpie: Australian magpies have one of the most complex songs of any bird.
 🐦 Northern Cardinal: Female cardinals sing too, often from the nest.
@@ -21,9 +23,13 @@
 🦢 Mute Swan: Mute swans are among the heaviest flying birds.
 🦢 Mute Swan: In the UK, the monarch holds a traditional claim to unmarked mute swans on open water.
 🦢 Mute Swan: Swan wings make a loud throbbing sound in flight.
+🐦 Red-crowned Crane: Red-crowned cranes are a symbol of luck and long life in Japan.
+🐦 Red-crowned Crane: Red-crowned cranes perform beautiful dances with leaps, bows, and wing flaps.
 🐦 Black-capped Chickadee: The more "dee" notes in a chickadee's call, the more dangerous the threat.
 🐦 Black-capped Chickadee: Chickadees grow new brain cells each fall to help remember their hidden food.
 🐦 Blue-footed Booby: Bluer feet signal a healthier booby.
+🐦 Northern Gannet: Gannets have air sacs in their faces and chests that cushion the impact when they dive.
+🐦 Hoopoe: Hoopoe nestlings can spray foul-smelling liquid at predators.
 🐦 Greater Roadrunner: To warm up on cold mornings, roadrunners expose a patch of dark skin on their back to the sun.
 🐦 Common Cuckoo: A cuckoo chick often pushes its host's eggs out of the nest.
 🐝 Bumblebees: Bumblebees have been seen rolling small balls, apparently for play.
@@ -173,6 +179,8 @@
 🐦 European Starling: Huge flocks of starlings swirl together in amazing shapes called murmurations.
 🦅 Osprey: Ospreys turn fish headfirst in their talons to make them more aerodynamic.
 🦅 Turkey Vulture: Turkey vultures pee on their own legs to cool off.
+🐦 Sociable Weaver: Sociable weavers build giant apartment nests that can house hundreds of birds.
+🦆 Common Eider: In Iceland, people collect eider down from nests after the ducklings leave, without harming the birds.
 🐟 Mexican Tetra: Blind cavefish can sense their surroundings through water pressure changes.
 🐟 Hagfish: Hagfish can release huge amounts of slime in seconds to clog predators' gills.
 🐿️ Groundhog: On Groundhog Day, a groundhog named Punxsutawney Phil "predicts" whether spring will come early.
@@ -193,7 +201,6 @@
 🐾 Spotted Hyena: Spotted hyenas can chase prey for several kilometers.
 🐕 African Wild Dog: African wild dogs are endangered, with only a few thousand adults left.
 🐕 African Wild Dog: Wild dog packs let pups eat first at a kill.
-🐕 African Wild Dog: African wild dogs have large, round ears that help them hear and lose heat.
 🦓 Okapi: Okapis are endangered because of habitat loss and hunting.
 🦓 Okapi: The Okapi Wildlife Reserve is a UNESCO World Heritage Site.
 🐾 Aardvark: Aardvarks have excellent hearing thanks to their long, rabbit-like ears.
@@ -252,6 +259,7 @@
 🦊 Raccoon Dog: Raccoon dogs often live in pairs and raise pups together.
 🐾 Binturong: Binturongs help spread the seeds of strangler figs.
 🐾 Binturong: Binturongs can rotate their back feet backward to climb down trees headfirst.
+🦌 Lesser Mouse-deer: Male mouse-deer use their tusks to fight rivals.
 🦡 Eurasian Badger: A single badger can eat hundreds of earthworms in a night.
 🦡 Eurasian Badger: Badgers have black-and-white striped faces.
 🐿️ Eurasian Red Squirrel: Red squirrels build nests called dreys out of twigs and leaves.
@@ -262,7 +270,6 @@
 🐿️ Alpine Marmot: Alpine marmots live in family groups in burrows.
 🐿️ Alpine Marmot: Alpine marmots eat grasses, herbs, and flowers.
 🐐 Alpine Ibex: Alpine ibex horns have ridges that can show their age.
-🐹 Common Hamster: Intensive farming has caused common hamster numbers to drop sharply.
 🐾 Pine Marten: Pine martens eat small mammals, birds, eggs, and fruit.
 🐾 Pine Marten: Pine martens are mostly nocturnal.
 🦦 Eurasian Otter: Eurasian otters are found across Europe, Asia, and North Africa.
@@ -343,7 +350,6 @@
 🐗 Red River Hog: Red river hogs have bright orange coats and tufted ears.
 🐗 Red River Hog: Red river hogs can be good swimmers.
 🦌 Water Chevrotain: Water chevrotains dive underwater and stay submerged to escape predators.
-🦌 Water Chevrotain: Water chevrotains are one of the most primitive living hoofed animals.
 🐒 Black-and-white Ruffed Lemur: Black-and-white ruffed lemurs usually give birth to twins or triplets.
 🐒 De Brazza's Monkey: De Brazza's monkeys freeze motionless for hours to avoid predators.
 🐒 De Brazza's Monkey: De Brazza's monkeys usually live near rivers and swamps.
@@ -593,7 +599,6 @@
 🪶 Red-footed Booby: Red-footed boobies nest in trees, unlike most boobies.
 🪶 Red-footed Booby: Red-footed boobies catch flying fish in midair.
 🪶 Red-billed Tropicbird: Red-billed tropicbirds have two very long white tail streamers.
-🪶 Red-billed Tropicbird: Red-billed tropicbirds plunge-dive for fish and squid.
 🪶 Red-billed Tropicbird: Red-billed tropicbirds nest in cliff holes.
 🪶 Black-legged Kittiwake: Kittiwakes nest on tiny cliff ledges.
 🪶 Ivory Gull: Ivory gulls live in the high Arctic all year.
@@ -893,7 +898,6 @@
 🐢 Diamondback Terrapin: Diamondback terrapins were once so popular in soup that they nearly disappeared.
 🐢 Red-eared Slider: Red-eared sliders have red stripes behind their eyes.
 🐢 Red-eared Slider: Red-eared sliders slide off logs into water when scared.
-🐢 Red-eared Slider: Red-eared sliders are one of the most common pet turtles.
 🐢 Wood Turtle: Wood turtles stomp the ground to bring up earthworms.
 🐢 Wood Turtle: Wood turtles have sculpted shells with pyramid-like scales.
 🐢 Bog Turtle: Bog turtles are the smallest turtles in North America.
@@ -1043,7 +1047,6 @@
 🐟 Plainfin Midshipman: Plainfin midshipman humming has kept houseboat owners awake in California.
 🐟 Black Swallower: Black swallowers can swallow fish twice their length.
 🐟 Black Swallower: Black swallowers live in deep water.
-🐟 Fangtooth: Fangtooths have the largest teeth for body size of any fish.
 🐟 Stoplight Loosejaw: Stoplight loosejaws use chlorophyll from food to see red light.
 🐟 Lanternfishes: Lanternfishes have glowing spots.
 🐟 Oscar: Oscars are popular aquarium fish.
@@ -1087,10 +1090,10 @@
 🐟 Somalian Cavefish: Somalian cavefish live in underground water.
 🐟 Mosquitofish: Mosquitofish give birth to live young.
 🐟 Mosquitofish: Mosquitofish are invasive in many countries.
-🐟 Green Swordtail: Green swordtails give birth to live young.
 🐟 Mummichog: Mummichogs were the first fish in space.
 🐟 Mummichog: Mummichogs can survive in polluted water.
 🐟 Burbot: Burbot spawn under ice in winter.
+🐟 Polar Cod: Polar cod are key food for seals and whales.
 🐙 Common Octopus: Common octopuses can change color and skin texture in a fraction of a second.
 🐙 Coconut Octopus: Coconut octopuses were among the first invertebrates seen using tools.
 🐙 Coconut Octopus: Coconut octopuses live on sandy seafloors in the Indo-Pacific.
@@ -1356,7 +1359,6 @@
 🐒 Golden Bamboo Lemur: Golden bamboo lemurs eat enough cyanide daily to kill a human.
 🐒 Golden Bamboo Lemur: Golden bamboo lemurs are critically endangered.
 🐒 Mongoose Lemur: Mongoose lemurs switch between day and night activity.
-🐹 Tree Hyraxes: Tree hyraxes live in trees.
 🐀 Giant Golden Mole: Giant golden moles are endangered.
 🐀 Cape Golden Mole: Cape golden moles eat insects.
 🐀 Hispaniolan Solenodon: Hispaniolan solenodons are venomous.
@@ -1400,7 +1402,6 @@
 🦕 Ankylosaurus: Ankylosaurus was about the size of a bus.
 🦕 Ankylosaurus: Even Ankylosaurus eyelids had armor.
 🦕 Parasaurolophus: Parasaurolophus had a long, hollow head crest.
-🦖 Deinonychus: Deinonychus had a large sickle claw on each foot.
 🦖 Deinonychus: Deinonychus inspired the Velociraptors in Jurassic Park.
 🦖 Microraptor: Microraptor had feathered wings on its arms and legs.
 🦖 Microraptor: Microraptor had shiny black feathers.
@@ -1528,7 +1529,6 @@
 🐦 Magnificent Riflebird: Magnificent riflebirds have shiny blue throats.
 🐦 Magnificent Riflebird: Magnificent riflebirds live in rainforests.
 🐦 Scarlet Robin: Scarlet robins aren't related to European robins.
-🐦 Malachite Sunbird: Male malachite sunbirds are shiny green.
 🐦 Purple Sunbird: Male purple sunbirds are shiny purple.
 🐦 Purple Sunbird: Purple sunbirds build hanging nests.
 🦜 Crimson Rosella: Young crimson rosellas are green.
@@ -1996,7 +1996,6 @@
 🐭 Northern Short-tailed Shrew: Northern short-tailed shrews have venomous saliva.
 🐭 Northern Short-tailed Shrew: Northern short-tailed shrews eat worms.
 🦔 Lesser Hedgehog Tenrec: Lesser hedgehog tenrecs are kept as pets.
-🐙 Day Octopus: Day octopuses hunt during the day.
 🐙 Day Octopus: Day octopuses hunt with groupers.
 🐙 Algae Octopus: Algae octopuses are small.
 🐙 Flapjack Octopus: Flapjack octopuses flatten like pancakes.
@@ -2094,6 +2093,7 @@
 🐦 Short-tailed Shearwater: Short-tailed shearwaters nest in burrows in Tasmania.
 🐦 Short-tailed Shearwater: Short-tailed shearwaters arrive on almost the same date each year.
 🐦 European Storm Petrel: European storm petrels visit colonies only at night.
+🐦 Southern Giant Petrel: Southern giant petrels are large.
 🐦 Light-mantled Albatross: Light-mantled albatrosses have white eye-rings.
 🐦 Light-mantled Albatross: Light-mantled albatrosses breed every two years.
 🐦 Light-mantled Albatross: Light-mantled albatrosses dive for squid.
@@ -2207,6 +2207,7 @@
 🦌 Pampas Deer: Pampas deer live in grasslands.
 🦌 Pampas Deer: Pampas deer are threatened.
 🦌 Red Brocket: Red brockets live in forests.
+🦌 Javan Mouse-deer: Javan mouse-deer live on Java.
 🐫 Wild Bactrian Camel: Wild Bactrian camels live in the Gobi Desert.
 🐗 Pygmy Hog: Pygmy hogs are the smallest wild pigs.
 🐗 Pygmy Hog: Pygmy hogs live in Assam.
@@ -2276,7 +2277,6 @@
 🦅 Eastern Imperial Eagle: Eastern imperial eagles nest in tall lone trees.
 🦅 Booted Eagle: Booted eagles come in pale and dark forms.
 🦅 Black-and-chestnut Eagle: Black-and-chestnut eagles eat monkeys.
-🦅 Black-and-chestnut Eagle: Black-and-chestnut eagles are endangered.
 🦅 White-backed Vulture: White-backed vultures die from poisoned carcasses.
 🦅 White-backed Vulture: White-backed vultures gather at kills.
 🦅 Hooded Vulture: Hooded vultures blush when excited.

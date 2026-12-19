@@ -33,6 +33,7 @@
 🐦 Emu: Emu eggs are a beautiful dark green color.
 🐦 Southern Cassowary: Cassowaries are important seed spreaders for rainforest trees.
 🦜 Kākāpō: Kākāpō are nocturnal and have a sweet, musty smell.
+🦜 Budgerigar: Wild budgerigars fly around the Australian outback in flocks that can number in the thousands.
 🐦 Greater Bird-of-Paradise: Early European traders received bird-of-paradise skins without feet, which led to the myth they never landed.
 🦩 American Flamingo: Flamingos are pink because of pigments in the algae and shrimp they eat.
 🦩 American Flamingo: Flamingos eat with their heads upside down, filtering food from the water.
@@ -40,6 +41,7 @@
 🦩 American Flamingo: Flamingo chicks are born gray or white and take a few years to turn pink.
 🦩 American Flamingo: A group of flamingos is called a flamboyance.
 🦩 American Flamingo: The bend in a flamingo's leg that looks like a backward knee is actually its ankle.
+🦩 Lesser Flamingo: Lesser flamingos breed mainly at Lake Natron in Tanzania, a lake so salty and caustic few predators go there.
 🐦 Ruby-throated Hummingbird: Ruby-throated hummingbirds fly nonstop across the Gulf of Mexico during migration.
 🐦 Ruby-throated Hummingbird: Hummingbirds can beat their wings over 50 times per second.
 🐦 Ruby-throated Hummingbird: Hummingbirds are the only birds that can fly backward.
@@ -67,6 +69,7 @@
 🦚 Indian Peafowl: Peacocks shake their trains to make a rattling sound that peahens can feel.
 🐦 Magnificent Frigatebird: Male frigatebirds inflate a giant red throat pouch like a balloon to attract females.
 🐦 Magnificent Frigatebird: Frigatebirds can stay aloft for weeks over the ocean.
+🐦 Hoopoe: The hoopoe is the national bird of Israel.
 🐝 Western Honeybee: Honeybees communicate the location of flowers with a "waggle dance."
 🐝 Western Honeybee: To make about half a kilogram of honey, bees visit around 2 million flowers.
 🐝 Western Honeybee: A single worker honeybee makes only about one-twelfth of a teaspoon of honey in her lifetime.
@@ -631,6 +634,7 @@
 🐔 Chicken: Mother hens "talk" to their chicks while they're still inside the egg.
 🐔 Chicken: Chickens can recognize over 100 different faces of other chickens.
 🦅 Turkey Vulture: Turkey vultures find dead animals by smell, which is rare among birds.
+🐦 Common Murre: Murre chicks leap off cliffs before they can fly and are raised at sea by their fathers.
 🐦 Common Ostrich: Ostriches use their wings like rudders to change direction while running.
 🐦 Common Ostrich: Ostriches don't need to drink often; they get much of their water from plants.
 🐦 Common Ostrich: A single kick from an ostrich is strong enough to hurt a lion.
@@ -975,7 +979,6 @@
 🐕 Dhole: Dholes hunt deer, wild pigs, and sometimes larger prey like gaur.
 🦊 Raccoon Dog: Raccoon dogs bark less than other canines and make more whining sounds.
 🐾 Binturong: Binturongs are vulnerable because of habitat loss.
-🦌 Lesser Mouse-deer: Male mouse-deer use their tusks to fight rivals.
 🦊 Red Fox: Red foxes can be red, silver, black, or a mix called "cross" foxes.
 🦊 Red Fox: Red foxes can run at about 50 kilometers per hour.
 🦊 Red Fox: Red foxes have vertical pupils like cats.
@@ -1656,7 +1659,6 @@
 🐟 Green Swordtail: Green swordtails are popular aquarium fish.
 🐟 Mummichog: Mummichogs can survive out of water for hours.
 🐟 Burbot: Burbot have a single whisker on their chins.
-🐟 Polar Cod: Polar cod are key food for seals and whales.
 🐙 Glass Octopus: Glass octopuses are almost completely see-through.
 🐙 Argonaut: Female argonauts make paper-thin shells to hold their eggs.
 🐙 Seven-arm Octopus: Seven-arm octopuses have jelly-like bodies.
@@ -2209,7 +2211,6 @@
 🐦 Blackburnian Warbler: Blackburnian warblers have orange throats.
 🦆 Little Grebe: Little grebes are called dabchicks.
 🦆 Red-throated Loon: Red-throated loons fly to sea to fish.
-🐦 Southern Giant Petrel: Southern giant petrels are large.
 🐦 Southern Giant Petrel: Some southern giant petrels are white.
 🐦 Masked Booby: Masked boobies have black masks.
 🐦 Striated Heron: Striated herons crouch.
@@ -2286,7 +2287,6 @@
 🦌 Key Deer: Key deer are the smallest deer in North America.
 🦌 Red Brocket: Red brockets eat fruit.
 🦌 Red Brocket: Red brockets live alone.
-🦌 Javan Mouse-deer: Javan mouse-deer live on Java.
 🐫 Wild Bactrian Camel: Wild Bactrian camels are critically endangered.
 🐗 Bushpig: Bushpigs dig for roots.
 🐗 Visayan Warty Pig: Visayan warty pigs have warts.

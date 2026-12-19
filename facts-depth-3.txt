@@ -1,5 +1,6 @@
 🐧 King Penguin: King penguin colonies can number in the hundreds of thousands.
 🐧 Adélie Penguin: Male Adélie penguins give pebbles to females to help build nests, and sometimes steal pebbles from neighbors.
+🐧 Gentoo Penguin: Gentoo penguins have bright orange-red bills and a white stripe across their heads.
 🐧 African Penguin: African penguins have pink patches above their eyes that help them stay cool.
 🐧 African Penguin: Each African penguin has a unique pattern of black spots on its chest.
 🐧 African Penguin: At Boulders Beach in South Africa, African penguins nest right next to a popular swimming beach.
@@ -18,6 +19,7 @@
 🦜 Scarlet Macaw: The scarlet macaw is the national bird of Honduras.
 🦜 Sulphur-crested Cockatoo: Cockatoos can raise and lower their yellow crests to show how they feel.
 🦜 Sulphur-crested Cockatoo: A cockatoo named Snowball became famous for dancing to music with real rhythm.
+🐦 Satin Bowerbird: Satin bowerbirds decorate their bowers with blue objects, including bottle caps and straws.
 🐦 Bee Hummingbird: Bee hummingbird eggs are about the size of a coffee bean.
 🐦 Wandering Albatross: Albatrosses can glide for hours without flapping their wings.
 🐦 Wandering Albatross: Some albatrosses fly around the entire Southern Ocean in a few weeks.
@@ -28,6 +30,7 @@
 🐦‍⬛ American Crow: Crows sometimes gather around a dead crow, which may help them learn about danger.
 🐦‍⬛ American Crow: American crows have been seen using tools and dropping nuts onto roads.
 🐦‍⬛ New Caledonian Crow: New Caledonian crows make hooked tools from twigs to pull grubs out of logs.
+🐦‍⬛ Eurasian Magpie: Eurasian magpies are one of the few birds that may recognize themselves in a mirror.
 🐦 Australian Magpie: Australian magpies swoop at people who come near their nests in spring.
 🐦 Australian Magpie: Australian magpies have been seen helping each other remove tracking devices.
 🐦 Blue Jay: Blue jays help spread oak trees by burying acorns.
@@ -43,9 +46,9 @@
 🐦 Woodpeckers: A woodpecker's tongue wraps around its skull when not in use.
 🐦 Black-capped Chickadee: Chickadees hide thousands of seeds and remember where they put them.
 🐦 Common Cuckoo: Common cuckoos lay their eggs in other birds' nests, tricking them into raising the chick.
+🐦 Marabou Stork: Marabou storks have a pink, inflatable throat pouch.
 🦋 Blue Morpho Butterfly: Blue morpho wings aren't actually blue; tiny scales reflect light to create the color.
 🦋 Atlas Moth: The tips of an atlas moth's wings look like snake heads to scare predators.
-🐜 Leafcutter Ants: Leafcutter ants were farming fungus millions of years before humans started agriculture.
 🐜 Leafcutter Ants: A leafcutter colony can have millions of ants.
 🪲 Dung Beetles: Dung beetles can navigate using the Milky Way at night.
 🪲 Dung Beetles: Ancient Egyptians honored dung beetles, called scarabs, as symbols of the sun god.
@@ -175,6 +178,7 @@
 🐾 Star-nosed Mole: Star-nosed moles can smell underwater by blowing and re-sniffing bubbles.
 🐦 European Starling: Starlings in a murmuration react to their seven nearest neighbors, which keeps the flock in sync.
 🦅 Turkey Vulture: Turkey vultures have extremely strong stomach acid that kills dangerous germs.
+🐦 Common Murre: Common murre eggs are pointy, which may help them stay put on narrow cliff ledges.
 🐦 Oilbird: Oilbirds are the only nocturnal fruit-eating birds in the world.
 🐟 Bluestreak Cleaner Wrasse: Cleaner wrasses run "cleaning stations" where big fish line up to have parasites eaten off them.
 🐟 Antarctic Icefish: Antarctic icefish have clear blood with no red blood cells.
@@ -187,6 +191,7 @@
 🐒 Bonobo: Bonobos have pink lips and dark faces, and their hair often parts down the middle.
 🐒 Bonobo: Bonobos often hold hands, hug, and kiss.
 🐾 Spotted Hyena: Hyenas can digest bones, skin, and even teeth; only hair and hooves are left in their droppings.
+🐕 African Wild Dog: African wild dogs have large, round ears that help them hear and lose heat.
 🦓 Okapi: An okapi's tongue is long enough to lick its own eyelids.
 🐾 Aardvark: Aardvarks close their nostrils while digging to keep out dust and insects.
 🐾 Aardvark: Aardvarks have teeth without enamel, made of tubes of dentine.
@@ -248,6 +253,7 @@
 🐐 Alpine Ibex: Male ibex fight by rearing up and clashing horns.
 🐹 Common Hamster: Wild common hamsters are critically endangered.
 🐹 Common Hamster: Common hamsters have black bellies, unusual for mammals.
+🐹 Common Hamster: Intensive farming has caused common hamster numbers to drop sharply.
 🐒 Barbary Macaque: Barbary macaques are endangered.
 🐾 Pine Marten: Pine martens make dens in tree holes and old bird nests.
 🐾 Virginia Opossum: Opossums are partly resistant to snake venom.
@@ -305,7 +311,6 @@
 🦌 Roan Antelope: Roan antelopes need tall grass and avoid areas that are heavily grazed.
 🦌 Gemsbok: Gemsboks dig for roots and tubers to get water.
 🦌 Scimitar-horned Oryx: Scimitar-horned oryxes can survive without water for months, getting moisture from plants.
-🦌 Addax: Addaxes live in the Sahara, one of the harshest places on Earth.
 🦌 Common Waterbuck: Waterbucks' skin produces a greasy, musky substance that may repel predators.
 🦌 Nyala: Nyalas often follow baboons and monkeys to eat the leaves and fruit they drop.
 🦌 Nyala: Male nyalas show off by raising their white crests and walking slowly around each other.
@@ -324,6 +329,7 @@
 🐗 Red River Hog: Red river hogs have a white stripe running along their backs.
 🐗 Giant Forest Hog: Giant forest hogs have big swollen cheek pads below their eyes.
 🦌 Water Chevrotain: Water chevrotains are small, deer-like animals with white spots and stripes.
+🦌 Water Chevrotain: Water chevrotains are one of the most primitive living hoofed animals.
 🐒 Red Ruffed Lemur: Red ruffed lemurs live only on the Masoala Peninsula of Madagascar.
 🐒 Red Ruffed Lemur: Red ruffed lemurs are critically endangered.
 🐒 Red Ruffed Lemur: Red ruffed lemurs are important seed spreaders and pollinators.
@@ -584,16 +590,15 @@
 🪶 Sooty Shearwater: Sooty shearwater chicks are harvested by Māori as "muttonbirds" or tītī.
 🪶 Wilson's Storm Petrel: Wilson's storm petrels are about the size of a sparrow, yet live at sea.
 🪶 Wilson's Storm Petrel: Wilson's storm petrels breed in Antarctica and migrate to the North Atlantic.
-🪶 Black-browed Albatross: Black-browed albatrosses have dark "eyebrows" that give them a stern look.
 🪶 Short-tailed Albatross: Short-tailed albatross numbers have grown to several thousand.
 🪶 Short-tailed Albatross: Short-tailed albatrosses have bright pink bills.
 🪶 Red-billed Tropicbird: Red-billed tropicbirds can barely walk and push themselves along on their bellies.
+🪶 Red-billed Tropicbird: Red-billed tropicbirds plunge-dive for fish and squid.
 🪶 European Herring Gull: Herring gulls are more likely to grab food that people have touched.
 🪶 Black-legged Kittiwake: Kittiwake chicks are born knowing to stay still, as their nests are so narrow.
 🪶 Black-legged Kittiwake: Kittiwakes nesting on buildings in Newcastle, England, are the world's farthest-inland colony.
 🪶 Ivory Gull: Ivory gulls are pure white with black legs.
 🪶 Common Tern: Common terns dive-bomb people who come near their nests.
-🪶 Sooty Tern: Sooty terns can stay airborne for years without landing on water or land.
 🪶 Sooty Tern: Sooty terns nest in colonies of up to millions of birds.
 🪶 Sooty Tern: Sooty terns are also called "wideawakes" for their loud calls.
 🪶 Horned Puffin: Horned puffins have bright yellow and red bills in summer.
@@ -655,7 +660,6 @@
 🦜 Cockatiel: Male cockatiels are better singers and whistlers than females.
 🦜 Night Parrot: Night parrots live in spinifex grassland in Australia's deserts.
 🦜 Orange-bellied Parrot: Captive breeding and releases have increased orange-bellied parrot numbers.
-🐦 Smooth-billed Ani: Smooth-billed anis often follow cattle to catch insects.
 🐦 European Nightjar: European nightjars have huge mouths for catching moths in flight.
 🐦 European Nightjar: An old myth claimed nightjars drank milk from goats, giving them the name goatsucker.
 🐦 Common Poorwill: The Hopi name for the poorwill means "the sleeping one."
@@ -791,8 +795,6 @@
 🐍 Black-necked Spitting Cobra: Black-necked spitting cobras are widespread across sub-Saharan Africa.
 🐍 Common Death Adder: Death adders wiggle the worm-like tips of their tails to lure prey.
 🐍 Many-banded Krait: Many-banded kraits hunt at night and often feed on other snakes.
-🐍 Russell's Viper: Russell's vipers hiss very loudly when threatened.
-🐍 Saw-scaled Viper: Saw-scaled vipers make a hissing sound by rubbing their jagged scales together.
 🐍 Puff Adder: Puff adders rely on camouflage and stay still when people pass by.
 🐍 Horned Desert Viper: Horned desert vipers bury themselves in sand, leaving only their eyes and horns showing.
 🐍 Horned Desert Viper: Horned desert vipers move by sidewinding over loose sand.
@@ -856,7 +858,6 @@
 🐊 Philippine Crocodile: Philippine crocodiles are protected by local communities.
 🐢 Gopher Tortoise: The gopher tortoise is the state reptile of Florida.
 🐢 Sulcata Tortoise: Sulcata tortoises dig burrows to escape the heat.
-🐢 Sulcata Tortoise: Sulcata tortoises live along the southern edge of the Sahara.
 🐢 Red-footed Tortoise: Red-footed tortoises have red scales on their legs.
 🐢 Red-footed Tortoise: Red-footed tortoises live in forests and savannas of South America.
 🐢 Spiny Softshell Turtle: Spiny softshell turtles bury themselves in sand.
@@ -864,6 +865,7 @@
 🐢 Mary River Turtle: Mary River turtles live only in the Mary River of Queensland.
 🐢 Diamondback Terrapin: The diamondback terrapin is the mascot of the University of Maryland.
 🐢 Red-eared Slider: Red-eared sliders are invasive around the world because pets were released.
+🐢 Red-eared Slider: Red-eared sliders are one of the most common pet turtles.
 🐢 Wood Turtle: Wood turtles can find their way back to their home areas.
 🐢 Big-headed Turtle: Big-headed turtles can climb trees and rocks.
 🐢 Olive Ridley Sea Turtle: Olive ridley sea turtles are the most common sea turtles.
@@ -921,7 +923,6 @@
 🐸 Marbled Salamander: Marbled salamanders breed in autumn.
 🐸 Red Salamander: Red salamanders are bright red with black spots.
 🐸 Red Salamander: Red salamanders breathe through their skin because they have no lungs.
-🐸 Eastern Red-backed Salamander: Eastern red-backed salamanders control insect numbers in forest leaf litter.
 🐸 Arboreal Salamander: Arboreal salamanders can jump off branches and glide like skydivers.
 🐸 Ensatina: Ensatinas form a ring of related forms around California's Central Valley.
 🐸 Ensatina: Ensatinas raise their tails and release a sticky white substance when threatened.
@@ -1030,6 +1031,7 @@
 🐟 Marine Hatchetfish: Marine hatchetfish have glowing bellies to hide their shadows.
 🐟 Marine Hatchetfish: Marine hatchetfish live in deep water.
 🐟 Black Swallower: Black swallowers have stretchy stomachs.
+🐟 Fangtooth: Fangtooths have the largest teeth for body size of any fish.
 🐟 Fangtooth: Fangtooths are small.
 🐟 Stoplight Loosejaw: Stoplight loosejaws make red light that most deep-sea animals can't see.
 🐟 Stoplight Loosejaw: Stoplight loosejaws live in deep water.
@@ -1042,7 +1044,6 @@
 🐟 Freshwater Angelfish: Freshwater angelfish are popular pets.
 🐟 Discus: Discus are round and flat.
 🐟 Discus: Discus live in the Amazon.
-🐟 Neon Tetra: Neon tetras live in blackwater streams.
 🐟 Clown Loach: Clown loaches have orange and black bands.
 🐟 Bristlenose Catfish: Male bristlenose catfish have bushy tentacles on their faces.
 🐟 Corydoras: Corydoras catfish can breathe air through their guts.
@@ -1077,6 +1078,7 @@
 🐟 Somalian Cavefish: Somalian cavefish are blind.
 🐟 Mosquitofish: Mosquitofish were introduced around the world to control mosquitoes.
 🐟 Green Swordtail: Male green swordtails have sword-like tail extensions.
+🐟 Green Swordtail: Green swordtails give birth to live young.
 🐟 Turquoise Killifish: Turquoise killifish live in temporary ponds.
 🐟 Turquoise Killifish: Turquoise killifish eggs survive dry seasons buried in mud.
 🐟 Turquoise Killifish: Turquoise killifish are studied to understand aging.
@@ -1205,7 +1207,6 @@
 🦋 Death's-head Hawkmoth: Death's-head hawkmoths have a skull-like pattern on their backs.
 🦋 Death's-head Hawkmoth: A death's-head hawkmoth appeared on the poster for "The Silence of the Lambs."
 🦋 Hummingbird Hawk-moth: Hummingbird hawk-moths hover in front of flowers like hummingbirds.
-🦋 Puss Moth: Puss moth caterpillars spray formic acid.
 🦋 Puss Moth: Adult puss moths are fluffy and white.
 🦋 Southern Flannel Moth: Southern flannel moth stings are among the most painful of any caterpillar.
 🦋 Garden Tiger Moth: Garden tiger moths have orange hind wings with blue spots.
@@ -1227,7 +1228,6 @@
 🪲 Whirligig Beetles: Whirligig beetles spin in circles on water.
 🪲 Rove Beetles: Rove beetles are the largest beetle family.
 🪲 Golden Tortoise Beetle: Golden tortoise beetles can change color.
-🪲 Violin Beetle: Violin beetles live in rainforests.
 🪲 Sacred Scarab: Sacred scarabs roll dung balls.
 🪲 Sacred Scarab: Ancient Egyptians linked scarabs with the sun god Khepri.
 🪲 Sacred Scarab: Scarab amulets were placed in Egyptian tombs.
@@ -1354,7 +1354,6 @@
 🐆 Asiatic Cheetah: Asiatic cheetahs survive only in Iran.
 🐆 Asiatic Cheetah: Asiatic cheetahs once lived from India to Arabia.
 🐆 Asiatic Cheetah: Asiatic cheetahs are critically endangered.
-🦁 Barbary Lion: Barbary lions fought in Roman arenas.
 🐆 King Cheetah: King cheetahs are caused by a rare gene.
 🐅 White Bengal Tiger: White tigers are very rare in the wild.
 🐒 Gee's Golden Langur: Gee's golden langurs live in Assam and Bhutan.
@@ -1378,6 +1377,7 @@
 🐒 Sportive Lemurs: Sportive lemurs are nocturnal.
 🐒 Sportive Lemurs: Sportive lemurs raise their fists like boxers.
 🐹 Bush Hyrax: Bush hyraxes live in rocks.
+🐹 Tree Hyraxes: Tree hyraxes live in trees.
 🐹 Tree Hyraxes: Tree hyraxes eat leaves.
 🐀 Giant Golden Mole: Giant golden moles are the largest golden moles.
 🐀 Cape Golden Mole: Cape golden moles are blind.
@@ -1421,6 +1421,7 @@
 🦕 Pachycephalosaurus: Pachycephalosaurus had bumps around its dome.
 🦕 Pachycephalosaurus: Pachycephalosaurus lived alongside T. rex.
 🦕 Iguanodon: Iguanodon had thumb spikes.
+🦖 Deinonychus: Deinonychus had a large sickle claw on each foot.
 🦖 Microraptor: Microraptor could glide or fly.
 🦖 Oviraptor: Oviraptor was wrongly accused of stealing eggs.
 🦖 Oviraptor: Oviraptor fossils show adults sitting on their own nests.
@@ -1539,6 +1540,7 @@
 🐦 Malachite Kingfisher: Malachite kingfishers are tiny and colorful.
 🐦 Malachite Kingfisher: Malachite kingfishers dive for fish.
 🐦 Scarlet Robin: Scarlet robins live in forests.
+🐦 Malachite Sunbird: Male malachite sunbirds are shiny green.
 🐦 Malachite Sunbird: Malachite sunbirds live in mountains.
 🦜 Crimson Rosella: Crimson rosellas are red and blue.
 🦜 Kākā: Kākā are forest parrots of New Zealand.
@@ -1638,7 +1640,6 @@
 🐟 Sixline Wrasse: Sixline wrasses are small.
 🐟 Bicolor Angelfish: Bicolor angelfish live in groups.
 🐟 Regal Angelfish: Regal angelfish are hard to keep.
-🐟 Powder Blue Tang: Powder blue tangs graze algae.
 🐟 Powder Blue Tang: Powder blue tangs have tail spines.
 🐟 Unicornfishes: Some unicornfishes have horns on their foreheads.
 🐟 Convict Surgeonfish: Convict surgeonfish are called manini in Hawaii.
@@ -1646,7 +1647,6 @@
 🐟 Foxface Rabbitfish: Foxface rabbitfish eat algae.
 🐟 Foxface Rabbitfish: Foxface rabbitfish change color at night.
 🐟 Longnose Butterflyfish: Longnose butterflyfish pick food from cracks.
-🐟 Longnose Butterflyfish: Longnose butterflyfish are yellow.
 🐟 Pennant Bannerfish: Pennant bannerfish look like Moorish idols.
 🐟 Pennant Bannerfish: Pennant bannerfish swim in groups.
 🐟 Garibaldi: The garibaldi is California's state marine fish.
@@ -2009,6 +2009,7 @@
 🦇 Disk-winged Bat: Disk-winged bats roost in rolled leaves.
 🐭 Northern Short-tailed Shrew: Northern short-tailed shrews store food.
 🦔 Lesser Hedgehog Tenrec: Lesser hedgehog tenrecs look like hedgehogs.
+🐙 Day Octopus: Day octopuses hunt during the day.
 🐙 Day Octopus: Day octopuses flash patterns to confuse prey.
 🐙 Day Octopus: Day octopuses are called he'e in Hawaii.
 🐙 Algae Octopus: Algae octopuses hunt on land briefly at low tide.
@@ -2260,7 +2261,6 @@
 🐒 Greater Bamboo Lemur: Greater bamboo lemurs eat cyanide-rich bamboo.
 🦅 Red-shouldered Hawk: Red-shouldered hawks live in wet woods.
 🦅 Ferruginous Hawk: Ferruginous hawks have feathered legs.
-🦅 Ferruginous Hawk: Ferruginous hawks eat prairie dogs.
 🦅 Galápagos Hawk: Galápagos hawks are fearless of people.
 🦅 Galápagos Hawk: Galápagos hawks eat iguanas.
 🦅 Mississippi Kite: Mississippi kites eat insects in flight.
@@ -2284,6 +2284,7 @@
 🦅 Ornate Hawk-eagle: Ornate hawk-eagles have crests.
 🦅 Ornate Hawk-eagle: Ornate hawk-eagles have striped bellies.
 🦅 Black-and-chestnut Eagle: Black-and-chestnut eagles live in the Andes.
+🦅 Black-and-chestnut Eagle: Black-and-chestnut eagles are endangered.
 🦅 White-backed Vulture: White-backed vultures nest in trees.
 🦅 Hooded Vulture: Hooded vultures live in towns.
 🦅 Palm-nut Vulture: Palm-nut vultures are mostly vegetarian.
@@ -2372,7 +2373,6 @@
 🐟 Asp: Asps strike at the surface.
 🐟 Flathead Catfish: Flathead catfish are invasive in the east.
 🐟 Blue Catfish: Blue catfish have forked tails.
-🐟 Banjo Catfish: Banjo catfish are shaped like banjos.
 🐸 Pickerel Frog: Pickerel frogs have square spots.
 🐸 Cuban Tree Frog: Cuban tree frogs are invasive in Florida.
 🐸 Moor Frog: Male moor frogs turn blue in spring.
