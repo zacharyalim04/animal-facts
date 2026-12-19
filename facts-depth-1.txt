@@ -144,6 +144,8 @@
 🐡 Pufferfish: Male white-spotted pufferfish draw circular "sand art" patterns on the seafloor to attract mates.
 🐠 Parrotfish: Parrotfish crunch coral and poop out fine white sand; much of the sand on tropical beaches comes from them.
 🐠 Parrotfish: Parrotfish can change sex and color during their lives.
+🐠 Mandarinfish: Mandarinfish are covered in smelly mucus instead of scales.
+🐟 Goldfish: Goldfish were first bred from wild carp in China over a thousand years ago.
 🐙 Giant Pacific Octopus: Octopuses have three hearts and blue blood.
 🐙 Giant Pacific Octopus: Octopuses have about two-thirds of their neurons in their arms.
 🐙 Giant Pacific Octopus: An octopus can squeeze through any opening bigger than its beak.
@@ -657,6 +659,7 @@
 🐢 Green Sea Turtle: Green sea turtles can sleep underwater for several hours.
 🦎 Axolotl: Axolotls come in several colors in captivity, including pink, gold, and black.
 🦎 Axolotl: Wild axolotls are usually dark brown or greenish with gold speckles.
+🐉 Weedy Seadragon: Weedy seadragons are the marine emblem of the Australian state of Victoria.
 🐜 Ants: There are estimated to be about 20 quadrillion ants on Earth.
 🐜 Ants: Ants leave scent trails to guide their nestmates to food.
 🐜 Ants: Some ants farm aphids, protecting them in exchange for sweet honeydew.
@@ -1431,7 +1434,6 @@
 🦜 Palm Cockatoo: Male palm cockatoos drum on hollow trees with sticks they shape themselves.
 🦜 Swift Parrot: Swift parrots feed on eucalyptus nectar.
 🦜 Orange-bellied Parrot: Orange-bellied parrots migrate across Bass Strait each year.
-🦜 Lear's Macaw: Lear's macaws live only in a small area of Bahia, Brazil.
 🐦 Great Blue Turaco: Great blue turacos eat mostly fruit and leaves.
 🐦 Smooth-billed Ani: Several ani females lay eggs in one communal nest.
 🐦 Eastern Whip-poor-will: Eastern whip-poor-wills lay eggs directly on leaf litter.
@@ -1458,7 +1460,6 @@
 🐦 White Bellbird: Male white bellbirds have a long, black wattle hanging from their bills.
 🐦 Screaming Piha: The screaming piha's call sounds like "pee-pee-yo."
 🐦 Scissor-tailed Flycatcher: Scissor-tailed flycatchers have extremely long, forked tails.
-🐦 Red-backed Shrike: Red-backed shrikes keep "larders" of insects and lizards impaled on thorns.
 🐦 Willie Wagtail: Some Aboriginal Australian groups saw the willie wagtail as a bird that gossips and tells secrets.
 🐦 Eurasian Jay: Eurasian jays sometimes let ants crawl over their feathers, a behavior called anting.
 🐦 Western Jackdaw: Jackdaws have pale gray eyes that stand out against their dark feathers.
@@ -1534,7 +1535,6 @@
 🦎 Flap-necked Chameleon: Flap-necked chameleons can quickly turn dark when threatened.
 🦎 Common Agama: Common agamas are often seen on walls in West African towns.
 🦎 Sungazer: Sungazers are named for sitting in front of their burrows facing the sun.
-🦎 Fire Skink: Fire skinks burrow in leaf litter.
 🦎 Fire Skink: Fire skinks eat insects and worms.
 🦎 Prehensile-tailed Skink: Prehensile-tailed skinks eat only plants.
 🦎 Sandfish: Sandfish skinks dive into sand to escape heat and predators.

@@ -48,17 +48,22 @@
 🕷️ Jumping Spiders: Peacock spiders from Australia dance and wave colorful flaps to attract mates.
 🕷️ Sydney Funnel-web Spider: The Australian Reptile Park milks funnel-web spiders to make antivenom.
 🐌 Snails: Some snails can sleep for up to three years when the weather is too dry.
+🦈 Tiger Shark: Tiger sharks are nicknamed the "garbage cans of the sea" because they'll eat almost anything.
+🦈 Bull Shark: Bull sharks have been found far up rivers, including the Mississippi and Amazon.
 🐟 Ocean Sunfish: Seabirds sometimes pick parasites off ocean sunfish lying at the surface.
 🐟 Sockeye Salmon: Alaska's Bristol Bay has the world's largest sockeye salmon run, with tens of millions of fish.
 🐟 Sockeye Salmon: Dead salmon fertilize streamside forests with ocean nutrients.
+🐟 Indo-Pacific Sailfish: Sailfish can change color quickly, flashing stripes while hunting.
+🐟 Blobfish: Blobfish look like normal fish in the deep sea; they only look "blobby" after being brought to the surface.
 🐟 Flying Fish: Flying fish beat their tails on the water to extend their glides.
 🐟 Flying Fish: The flying fish is a national symbol of Barbados.
 🐟 Electric Eel: Electric eels breathe air and must come to the surface regularly.
-🐟 Arapaima: Arapaima scales are so tough that piranha teeth can't pierce them.
 🐟 West Indian Ocean Coelacanth: Coelacanths have fleshy, limb-like fins that move in an alternating pattern like walking.
 🐟 Mudskippers: Mudskippers are fish that spend most of their time out of water.
 🐟 Mudskippers: Mudskippers breathe through their skin and the lining of their mouths when on land.
 🐠 Red Lionfish: Lionfish are native to the Indo-Pacific but have invaded the Atlantic and Caribbean.
+🐟 Reef Stonefish: The stonefish is one of the most venomous fish in the world.
+🐟 Atlantic Cod: A single female cod can lay millions of eggs in a season.
 🐙 Blue-ringed Octopuses: Blue-ringed octopuses flash bright blue rings when threatened.
 🦑 Colossal Squid: Colossal squid have rotating hooks on their arms.
 🐚 Chambered Nautilus: A nautilus controls its depth by adjusting gas and liquid in the chambers of its shell.
@@ -146,7 +151,6 @@
 🐾 West Indian Manatee: Manatees spend up to about eight hours a day eating plants.
 🦭 Harbor Seal: Harbor seal pups can swim within hours of being born.
 🦭 Harp Seal: Harp seal pups are born with fluffy white fur that helps them absorb sunlight.
-🦭 Hawaiian Monk Seal: Hawaiian monk seals sometimes get eels stuck in their noses while hunting.
 🐢 Leatherback Sea Turtle: Leatherbacks have a rubbery shell instead of a hard one.
 🐢 Leatherback Sea Turtle: Leatherbacks eat jellyfish and have backward-pointing spines in their throats to keep them from slipping out.
 🐢 Loggerhead Sea Turtle: Florida beaches host one of the largest loggerhead nesting populations in the world.
@@ -193,8 +197,13 @@
 🦅 Turkey Vulture: Turkey vultures pee on their own legs to cool off.
 🐦 Sociable Weaver: Sociable weavers build giant apartment nests that can house hundreds of birds.
 🦆 Common Eider: In Iceland, people collect eider down from nests after the ducklings leave, without harming the birds.
+🐟 Blue Tang: Young blue tangs are bright yellow and turn blue as they grow.
+🐟 Napoleon Wrasse: Humphead wrasses are among the few animals that eat toxic crown-of-thorns starfish and boxfish.
+🐟 Garden Eels: Garden eels hide back into their burrows when they sense danger.
+🐉 Weedy Seadragon: Weedy seadragons sway like seaweed to hide in kelp forests.
 🐟 Mexican Tetra: Blind cavefish can sense their surroundings through water pressure changes.
 🐟 Hagfish: Hagfish can release huge amounts of slime in seconds to clog predators' gills.
+🐟 Alligator Gar: Alligator gar eggs are poisonous to people and other animals.
 🐿️ Groundhog: On Groundhog Day, a groundhog named Punxsutawney Phil "predicts" whether spring will come early.
 🐿️ Groundhog: Groundhogs are good swimmers and climbers.
 🐾 Black-footed Ferret: Black-footed ferrets eat mostly prairie dogs and live in their burrows.
@@ -220,13 +229,11 @@
 🐗 Warthog: Warthogs can go months without drinking in the dry season.
 🐾 Fossa: Female fossas go through a temporary stage when they look like males.
 🐾 Fossa: Fossas are listed as Vulnerable because of forest loss.
-🦌 Gerenuk: Gerenuks use their long, narrow muzzles to pluck leaves between thorns.
 🐃 Blue Wildebeest: Wildebeest follow the rains to find fresh grass.
 🐃 Blue Wildebeest: Wildebeest can smell rain from long distances.
 🦌 Springbok: Herds of millions of springboks once migrated across southern Africa, called treks.
 🐭 Naked Mole-rat: Naked mole-rats are almost cold-blooded and can't regulate their body temperature well.
 🐭 Naked Mole-rat: Naked mole-rats very rarely get cancer.
-🐭 Naked Mole-rat: Naked mole-rats have very poor eyesight and rely on touch through sensitive hairs.
 🦊 Fennec Fox: Fennec foxes' thick coats keep them warm during cold desert nights.
 🐃 Cape Buffalo: Female buffalo seem to "vote" on which way the herd should move by standing and facing their chosen direction.
 🐃 Cape Buffalo: Cape buffalo have never been domesticated.
@@ -379,7 +386,6 @@
 🦌 Reeves's Muntjac: The Indian muntjac has the lowest chromosome number of any mammal, with only six or seven chromosomes.
 🦌 Chinese Water Deer: England is home to a significant share of the world's Chinese water deer.
 🦌 Chinese Water Deer: Chinese water deer are good swimmers.
-🦌 Saola: The saola is nicknamed the "Asian unicorn" because it is so rarely seen.
 🐐 Himalayan Tahr: Himalayan tahrs can climb steep cliffs with ease.
 🐐 Himalayan Tahr: Himalayan tahrs have rubbery hooves that grip smooth rocks.
 🦊 Corsac Fox: Corsac foxes live in the steppes and semi-deserts of Central Asia.
@@ -677,9 +683,9 @@
 🦜 Swift Parrot: Swift parrots migrate across the sea between Tasmania and mainland Australia.
 🦜 Swift Parrot: Sugar gliders introduced to Tasmania prey on swift parrot nests.
 🦜 Carolina Parakeet: Carolina parakeets ate cocklebur seeds, which are toxic to many animals.
+🦜 Lear's Macaw: Lear's macaws live only in a small area of Bahia, Brazil.
 🦜 Lear's Macaw: Lear's macaws eat mostly licuri palm nuts.
 🦜 Puerto Rican Amazon: The Puerto Rican amazon is the only native parrot left in Puerto Rico.
-🦜 Puerto Rican Amazon: Puerto Rican amazons are green with a red forehead.
 🐦 Smooth-billed Ani: Smooth-billed anis are cuckoos that live in groups and share a nest.
 🐦 Eastern Whip-poor-will: Eastern whip-poor-wills time their nesting with the full moon, when hunting is easier.
 🐦 Chimney Swift: Chimney swifts build nests of twigs glued together with their saliva.
@@ -709,6 +715,7 @@
 🐦 Red-capped Manakin: Red-capped manakins snap their wings to make loud clicking sounds.
 🐦 Three-wattled Bellbird: Three-wattled bellbird calls can be heard over a kilometer away.
 🐦 Screaming Piha: The screaming piha's whistle is one of the most famous sounds of the Amazon rainforest.
+🐦 Red-backed Shrike: Red-backed shrikes keep "larders" of insects and lizards impaled on thorns.
 🐦 Red-backed Shrike: Red-backed shrikes migrate from Europe to southern Africa.
 🐦 Fork-tailed Drongo: Fork-tailed drongos give false alarm calls to scare meerkats and steal their food.
 🐦 Willie Wagtail: Willie wagtails fearlessly attack eagles, snakes, and even people near their nests.
@@ -770,7 +777,6 @@
 🐦 Woodpecker Finch: Woodpecker finches trim their tools to the right length.
 🐦 Vampire Ground Finch: Vampire ground finches live only on two remote Galápagos islands.
 🐦 Vampire Ground Finch: Vampire ground finches probably started by eating parasites off boobies.
-🐦 Red-winged Blackbird: Red-winged blackbirds are among the most abundant birds in North America.
 🐦 Red-winged Blackbird: Male red-winged blackbirds fiercely defend their territories, even attacking people.
 🐦 Bobolink: Male bobolinks are black underneath and white and yellow on top, like a tuxedo worn backward.
 🐦 Bobolink: Bobolinks nest in hayfields and grasslands.
@@ -849,7 +855,6 @@
 🐍 Eastern Coral Snake: The rhyme "red touch yellow, kills a fellow" only works for coral snakes in the United States.
 🐍 Eastern Coral Snake: Coral snakes belong to the same family as cobras.
 🐍 Boomslang: Boomslangs have huge eyes and excellent eyesight.
-🐍 Boomslang: Boomslang venom stops blood from clotting.
 🐍 Mangrove Snake: Mangrove snakes have mild venom and are back-fanged.
 🐍 Black Rat Snake: Black rat snakes can climb straight up tree trunks.
 🐍 Black Rat Snake: Black rat snakes are excellent mouse catchers on farms.
@@ -877,6 +882,7 @@
 🦎 Common Agama: Male agamas lose their bright colors at night or when they lose a fight.
 🦎 Common Agama: Common agamas do push-ups to show off.
 🦎 Spiny-tailed Lizards: Spiny-tailed lizards get most of their water from food.
+🦎 Fire Skink: Fire skinks burrow in leaf litter.
 🦎 Prehensile-tailed Skink: Prehensile-tailed skinks are the largest skinks in the world.
 🦎 Five-lined Skink: Young five-lined skinks have bright blue tails.
 🦎 Mourning Gecko: Mourning geckos spread across the Pacific islands.
@@ -1129,7 +1135,6 @@
 🦐 Skunk Cleaner Shrimp: Skunk cleaner shrimp have a white stripe on their backs.
 🦐 Skunk Cleaner Shrimp: Skunk cleaner shrimp are both male and female.
 🦐 Supergiant Amphipod: Supergiant amphipods are related to tiny beach hoppers.
-🦐 Giant Isopod: Giant isopods are relatives of pill bugs.
 🦐 Giant Isopod: Giant isopods scavenge dead animals.
 🦐 Tongue-eating Louse: Tongue-eating lice destroy a fish's tongue and replace it.
 🦀 Atlantic Blue Crab: Atlantic blue crabs have paddle-like back legs for swimming.
@@ -1525,7 +1530,6 @@
 🐦 Pin-tailed Whydah: Pin-tailed whydahs are invasive in California.
 🐦 ʻIʻiwi: ʻIʻiwi are bright red Hawaiian honeycreepers.
 🐦 Kauaʻi ʻŌʻō: Kauaʻi ʻŌʻō had yellow leg feathers.
-🐦 Hooded Crow: Hooded crows drop shellfish on rocks.
 🐦 Spotted Bowerbird: Spotted bowerbirds decorate bowers with white and green objects.
 🐦 Spotted Bowerbird: Spotted bowerbirds steal shiny objects.
 🐦 Red Bird-of-paradise: Male red birds-of-paradise have two long ribbon tail wires.
@@ -1643,7 +1647,6 @@
 🐟 Foxface Rabbitfish: Foxface rabbitfish have fox-like faces.
 🐟 Raccoon Butterflyfish: Raccoon butterflyfish have raccoon-like masks.
 🐟 Raccoon Butterflyfish: Raccoon butterflyfish feed at night.
-🐟 Garibaldi: Garibaldis are bright orange.
 🐟 Garibaldi: Male garibaldis tend algae gardens for nests.
 🐟 Blue-green Chromis: Blue-green chromis hover above coral.
 🐟 Domino Damselfish: Domino damselfish have three white spots.
@@ -1861,7 +1864,6 @@
 🐍 Central American Indigo Snake: Central American indigo snakes are long.
 🐍 Dice Snake: Dice snakes eat fish.
 🐍 Dice Snake: Dice snakes play dead.
-🐍 Oriental Rat Snake: Oriental rat snakes are fast.
 🐍 Oriental Rat Snake: Oriental rat snakes can puff up their necks.
 🐍 Red-tailed Green Rat Snake: Red-tailed green rat snakes are green with gray tails.
 🐍 Red-tailed Green Rat Snake: Red-tailed green rat snakes eat birds.
@@ -2227,7 +2229,6 @@
 🐒 King Colobus: King colobus eat leaves.
 🐒 Silvery Lutung: Silvery lutungs live in mangroves.
 🐒 Francois' Langur: Francois' langurs are endangered.
-🐒 Guinea Baboon: Guinea baboons live in tolerant groups.
 🐒 Pig-tailed Macaque: Pig-tailed macaques are trained to pick coconuts.
 🐒 Pig-tailed Macaque: Pig-tailed macaques live in forests.
 🐒 Pig-tailed Macaque: Pig-tailed macaques raid palm plantations.
@@ -2309,7 +2310,6 @@
 🦉 Powerful Owl: Powerful owls are Australia's largest owls.
 🦉 Powerful Owl: Powerful owls live in Melbourne and Sydney parks.
 🦉 Southern Boobook: Southern boobooks live in cities.
-🦉 Oriental Bay Owl: Oriental bay owls live in forests.
 🐟 Rainbow Smelt: Rainbow smelt smell like cucumbers.
 🐟 Rainbow Smelt: Rainbow smelt are invasive in the Great Lakes.
 🐟 Pacific Cod: Pacific cod have chin barbels.

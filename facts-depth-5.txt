@@ -130,35 +130,24 @@
 🦈 Greenland Shark: Greenland sharks may live 250 to 500 years, longer than any other known vertebrate.
 🦈 Greenland Shark: Greenland sharks swim extremely slowly, around 1 km/h.
 🦈 Greenland Shark: Greenland sharks don't reach adulthood until they're about 150 years old.
-🦈 Tiger Shark: Tiger sharks are nicknamed the "garbage cans of the sea" because they'll eat almost anything.
-🦈 Tiger Shark: Young tiger sharks have dark stripes that fade as they grow up.
 🦈 Shortfin Mako Shark: Shortfin makos are the fastest sharks, swimming at about 70 km/h in bursts.
-🦈 Shortfin Mako Shark: Makos can leap several meters out of the water.
-🦈 Bull Shark: Bull sharks can live in both salt water and fresh water.
-🦈 Bull Shark: Bull sharks have been found far up rivers, including the Mississippi and Amazon.
 🦈 Zebra Shark: Young zebra sharks have stripes, but adults are covered in spots.
 🦈 Cookiecutter Shark: Cookiecutter sharks bite round chunks out of whales, dolphins, and even submarines.
 🦈 Megamouth Shark: Megamouth sharks were unknown to science until 1976, and only a few hundred have ever been seen.
 🐟 Stingrays: Stingrays have a barbed spine on their tails used only for defense.
 🐟 Stingrays: At Stingray City in the Cayman Islands, visitors can swim with wild southern stingrays.
 🐟 Sawfishes: A sawfish's long "saw" is lined with teeth-like structures and can sense the electric fields of prey.
-🐟 Sawfishes: Sawfish are rays, not sharks, despite their shark-like look.
 🐟 Ocean Sunfish: The ocean sunfish is the heaviest bony fish, weighing up to about 2,300 kilograms.
 🐟 Ocean Sunfish: Ocean sunfish can lay around 300 million eggs at once, more than any other vertebrate.
 🐟 Atlantic Salmon: Salmon return from the ocean to the same river where they hatched to lay eggs, finding it partly by smell.
 🐟 Atlantic Salmon: Salmon can leap up waterfalls about 3 meters high.
 🐟 Swordfish: Swordfish have special organs that heat their eyes and brains to see better in cold, deep water.
 🐟 Swordfish: Swordfish use their bills to slash at prey, not to stab it.
-🐟 Indo-Pacific Sailfish: Sailfish are often called the fastest fish in the ocean.
-🐟 Indo-Pacific Sailfish: Sailfish can change color quickly, flashing stripes while hunting.
 🐟 Atlantic Bluefin Tuna: Bluefin tuna can weigh over 600 kilograms.
 🐡 Pufferfish: Many pufferfish contain tetrodotoxin, a toxin far more powerful than cyanide.
 🐟 Anglerfish: The glow on an anglerfish's lure comes from bacteria living inside it.
 🐟 Anglerfish: In some anglerfish species, tiny males fuse permanently to the much larger females.
-🐟 Barreleye Fish: The barreleye fish has a transparent head, and its green eyes can look up through it.
 🐟 Barreleye Fish: Barreleye fish were first filmed alive by MBARI in 2004, revealing their see-through heads.
-🐟 Blobfish: Blobfish look like normal fish in the deep sea; they only look "blobby" after being brought to the surface.
-🐟 Blobfish: Blobfish have jelly-like bodies that help them float above the seafloor without using much energy.
 🐟 Flying Fish: Flying fish can glide over 200 meters above the water.
 🐟 Electric Eel: Electric eels can produce shocks of up to about 860 volts.
 🐟 Electric Eel: Electric eels aren't true eels; they're a kind of knifefish.
@@ -167,7 +156,6 @@
 🐟 Arapaima: Arapaima are among the largest freshwater fish in the world, reaching about 3 meters.
 🐟 Arapaima: Arapaima breathe air and must surface every 10 to 20 minutes.
 🐟 Mekong Giant Catfish: The Mekong giant catfish is one of the largest freshwater fish, weighing up to about 300 kilograms.
-🐟 Mekong Giant Catfish: Mekong giant catfish have no teeth and eat algae and plants.
 🐟 Giant Freshwater Stingray: A giant freshwater stingray caught in Cambodia's Mekong River in 2022 weighed about 300 kilograms, the largest freshwater fish on record.
 🐟 Lungfish: An Australian lungfish named Granddad lived at Chicago's Shedd Aquarium for over 80 years.
 🐟 West Indian Ocean Coelacanth: Coelacanths were thought to be extinct for 66 million years until one was found off South Africa in 1938.
@@ -175,19 +163,9 @@
 🐟 Archerfish: Archerfish can recognize human faces in experiments.
 🐟 Mudskippers: Mudskippers skip and jump across mudflats using their fins.
 🐠 Mandarinfish: Mandarinfish are one of only two vertebrates known to make their own blue pigment.
-🐠 Mandarinfish: Mandarinfish are covered in smelly mucus instead of scales.
-🐟 Reef Stonefish: The stonefish is one of the most venomous fish in the world.
-🐟 Reef Stonefish: Stonefish look exactly like rocks or coral, hiding in plain sight.
-🐍 Moray Eels: Moray eels have a second set of jaws in their throats that pull prey inside.
-🐍 Moray Eels: Moray eels sometimes hunt alongside groupers, which signal where prey is hiding.
-🐟 Goldfish: Goldfish were first bred from wild carp in China over a thousand years ago.
-🐟 Goldfish: Goldfish can remember things for months, not just a few seconds.
 🐟 Siamese Fighting Fish: Betta fish breathe air from the surface using a special organ called the labyrinth.
-🐟 Siamese Fighting Fish: Male betta fish build nests out of bubbles for their eggs.
-🐟 Atlantic Cod: A single female cod can lay millions of eggs in a season.
 🐟 Atlantic Cod: Overfishing caused the collapse of Canada's Newfoundland cod fishery in 1992.
 🐟 Giant Oarfish: The giant oarfish is the world's longest bony fish, reaching about 8 meters or more.
-🐟 Giant Oarfish: Oarfish may be the source of some sea serpent legends.
 🐟 Wolf Eel: Wolf eels aren't true eels; they're a fish called a wolffish.
 🐟 Wolf Eel: Wolf eel pairs mate for life and share a den.
 🐟 Four-eyed Fish: The four-eyed fish has eyes split in two, letting it see above and below the water at the same time.
@@ -296,6 +274,7 @@
 🐾 Virginia Opossum: Opossums have 50 teeth, more than any other North American land mammal.
 🦨 Striped Skunk: Skunks can spray their smelly defense up to about 3 meters with good aim.
 🦔 North American Porcupine: A porcupine can have around 30,000 quills.
+🦔 North American Porcupine: Porcupine quills have tiny backward barbs that help them stick in an attacker.
 🦌 Pronghorn: Pronghorns are the fastest land animals in the Americas, reaching about 88 km/h (55 mph).
 🦌 Pronghorn: Scientists think pronghorn speed evolved to escape the extinct American cheetah.
 🐆 Mountain Lion: The mountain lion, also called the cougar, puma, or panther, holds a record for the most common names of any animal.
@@ -556,26 +535,18 @@
 🦎 Tiger Salamander: Tiger salamanders are among the largest land salamanders in the world.
 🦎 Spotted Salamander: Algae live inside spotted salamander eggs and even inside the cells of embryos.
 🦎 Texas Blind Salamander: The Texas blind salamander lives in underground water in caves and has no working eyes.
-🐟 Blue Tang: Blue tangs have sharp, scalpel-like spines near their tails for defense.
-🐟 Blue Tang: Young blue tangs are bright yellow and turn blue as they grow.
 🐠 Moorish Idol: Moorish idols have a long, trailing fin and were once believed to bring good luck.
 🐠 Reef Triggerfish: The reef triggerfish called humuhumunukunukuāpuaʻa is the state fish of Hawaii.
 🐠 Reef Triggerfish: Triggerfish can lock their top spine upright to wedge themselves into rock cracks.
 🐟 Napoleon Wrasse: The humphead wrasse can grow to about 2 meters long and live over 30 years.
-🐟 Napoleon Wrasse: Humphead wrasses are among the few animals that eat toxic crown-of-thorns starfish and boxfish.
 🐟 Bluestreak Cleaner Wrasse: Cleaner wrasses passed a mirror test in a 2019 study, apparently recognizing themselves.
 🐟 Giant Grouper: Giant groupers can weigh over 400 kilograms and swallow small sharks whole.
-🐟 Garden Eels: Garden eels live in colonies, poking out of the sand like a field of grass.
-🐟 Garden Eels: Garden eels hide back into their burrows when they sense danger.
-🐟 Frogfish: Frogfish "walk" along the seafloor using their fins like legs.
 🐟 Frogfish: Frogfish can swallow prey as big as themselves in about 6 milliseconds.
 🐟 Pacific Viperfish: Viperfish have fangs so long they don't fit inside their mouths.
 🐟 Gulper Eel: The gulper eel has an enormous mouth that unhinges like a pelican's pouch.
 🐟 Atlantic Wolffish: Atlantic wolffish make their own antifreeze proteins to survive icy waters.
 🐟 Antarctic Icefish: Icefish make antifreeze proteins to keep their blood from freezing.
 🐟 Antarctic Icefish: A huge icefish breeding colony with about 60 million nests was discovered under Antarctica's Weddell Sea in 2021.
-🐉 Weedy Seadragon: Weedy seadragons are the marine emblem of the Australian state of Victoria.
-🐉 Weedy Seadragon: Weedy seadragons sway like seaweed to hide in kelp forests.
 🐟 Pipefish: Pipefish are long, skinny relatives of seahorses, and the males carry the eggs.
 🐠 Boxfish: Boxfish have bony, box-shaped bodies that inspired a car design.
 🐟 Remoras: Remoras have a sucker on their heads that lets them hitchhike on sharks, whales, and turtles.
@@ -583,11 +554,8 @@
 🐟 Northern Pike: Northern pike ambush prey with sudden bursts of speed from weedy hiding spots.
 🐟 Common Carp: Koi are colorful carp bred in Japan, and some live for over 100 years.
 🐟 Lampreys: Lampreys have no jaws, just a round sucker mouth full of teeth.
-🐟 Sturgeons: Sturgeons have been around since the time of the dinosaurs.
 🐟 Sturgeons: Beluga sturgeon can live over 100 years and weigh over 1,000 kilograms.
 🐟 American Paddlefish: The American paddlefish uses its long snout to sense plankton's electric fields.
-🐟 Alligator Gar: Alligator gars can breathe air and live in water with very little oxygen.
-🐟 Alligator Gar: Alligator gar eggs are poisonous to people and other animals.
 🐟 Gouramis: Gouramis can breathe air from the surface, like their betta cousins.
 🐟 Guppy: Guppies give birth to live babies instead of laying eggs.
 🐟 Nile Tilapia: Some tilapia mothers carry their eggs and babies in their mouths for protection.
@@ -898,6 +866,7 @@
 🐻 American Black Bear: The teddy bear was named after President Theodore Roosevelt, who refused to shoot a tied-up black bear in 1902.
 🐻 Grizzly Bear: Grizzly bears can eat up to around 40,000 moth larvae a day in the Rocky Mountains.
 🐾 Virginia Opossum: Baby opossums are born after only about 12 to 13 days of pregnancy.
+🦨 Striped Skunk: Great horned owls are among the few predators that regularly hunt skunks.
 🦨 Striped Skunk: Skunks eat insects, grubs, small rodents, and eggs.
 🦔 North American Porcupine: North American porcupines have about 30,000 quills.
 🦔 North American Porcupine: Porcupines are the second-largest rodents in North America after beavers.
@@ -960,6 +929,7 @@
 🫏 Donkey: Donkeys can live 40 years or more.
 🐑 Sheep: Dolly the sheep, born in 1996, was the first mammal cloned from an adult cell.
 🐇 European Rabbit: European rabbits were introduced to Australia in 1859 and spread across the continent.
+🐹 Golden Hamster: Golden hamsters are endangered in the wild.
 🦌 Pudús: Pudús are only about 35 to 45 centimeters tall at the shoulder.
 🐜 Giant Anteater: Giant anteaters have a sense of smell about 40 times stronger than a human's.
 🐘 African Forest Elephant: African forest elephants were recognized as a separate species from savanna elephants in 2021 by the IUCN.
@@ -1048,6 +1018,7 @@
 🐈 Marbled Cat: Marbled cats have long, bushy tails, sometimes as long as their bodies.
 🐈 Asian Golden Cat: Asian golden cats hunt rodents, birds, and small deer.
 🐈 Flat-headed Cat: Flat-headed cats weigh only about 1.5 to 2.5 kilograms.
+🦦 Smooth-coated Otter: Smooth-coated otters live in family groups that hunt fish together.
 🦇 Sunda Colugo: Colugos can glide over 100 meters between trees.
 🦇 Sunda Colugo: Colugos are also called flying lemurs, but they are not lemurs and they don't fly.
 🦇 Sunda Colugo: Colugos are among the closest living relatives of primates.
@@ -1125,6 +1096,7 @@
 🦔 Giant Armadillo: Giant armadillo burrows are used by more than 20 other species.
 🦔 Southern Three-banded Armadillo: The Brazilian three-banded armadillo was the mascot of the 2014 World Cup in Brazil.
 🐾 Southern Tamandua: Southern tamanduas can eat around 9,000 ants a day.
+🦥 Hoffmann's Two-toed Sloth: Two-toed sloths are more active at night than three-toed sloths.
 🦥 Hoffmann's Two-toed Sloth: Two-toed sloths have only five to seven neck vertebrae, while most mammals have seven.
 🐀 Degu: Degus are among the few rodents active during the day.
 🐀 Degu: Degus can see ultraviolet light.
@@ -1135,6 +1107,7 @@
 🐒 Northern Muriqui: Northern muriquis are critically endangered, with fewer than 1,000 left.
 🐒 Night Monkeys: Night monkeys are the only truly nocturnal monkeys.
 🐒 White-faced Saki: White-faced sakis can leap about 10 meters between trees.
+🐒 Cotton-top Tamarin: Cotton-top tamarins have a crest of long white hair on their heads.
 🐒 Cotton-top Tamarin: Cotton-top tamarins are critically endangered.
 🐒 Cotton-top Tamarin: Cotton-top tamarins have more than 30 different calls.
 🦌 Huemul: Huemuls are endangered, with only about 1,500 left.
@@ -1263,6 +1236,7 @@
 🪶 Brown Pelican: A brown pelican's pouch can hold about 11 liters of water.
 🪶 Australian Pelican: The Australian pelican has the longest bill of any living bird, up to about 50 centimeters.
 🪶 Great Cormorant: Great cormorants can dive about 30 meters deep.
+🦆 Hooded Merganser: Hooded mergansers nest in tree holes.
 🦢 Black Swan: Black swans are native to Australia.
 🦢 Black Swan: Europeans believed all swans were white until Dutch explorers saw black swans in 1697.
 🦢 Trumpeter Swan: Trumpeter swans fell to only about 70 known birds in the lower 48 United States in 1935.
@@ -1271,6 +1245,7 @@
 🪿 Egyptian Goose: Egyptian geese have become common in parts of Europe after escaping from parks.
 🪶 Common Crane: Common cranes returned to breed in Britain in 1979 after about 400 years.
 🪶 Demoiselle Crane: The demoiselle crane is the smallest crane species.
+🪶 Comb-crested Jacana: Comb-crested jacanas have very long toes that let them walk on lily pads.
 🪶 Western Grebe: Rushing western grebes can take over 20 steps per second.
 🪶 Northern Fulmar: Northern fulmars can live over 40 years.
 🪶 Manx Shearwater: A Manx shearwater was recorded as at least 50 years old, flying an estimated 8 million kilometers in its life.
@@ -1299,6 +1274,7 @@
 🐓 Red Junglefowl: Chickens were first domesticated from red junglefowl in Southeast Asia, perhaps around 3,500 years ago.
 🐦 Helmeted Guineafowl: Helmeted guineafowl have a bony casque on top of their heads.
 🐦 Helmeted Guineafowl: Helmeted guineafowl eat ticks and are kept on farms to control them.
+🐦 Malleefowl: Male malleefowl check the mound's temperature with their bills and adjust it by adding or removing sand.
 🐦 Malleefowl: Malleefowl mounds can be about 4.5 meters wide.
 🐦 Northern Bobwhite: Northern bobwhite numbers have dropped sharply since the 1960s.
 🦚 Congo Peafowl: The Congo peafowl was identified in 1936 from two feathers found in a museum and a stuffed specimen.
@@ -1313,6 +1289,7 @@
 🦜 Blue-and-yellow Macaw: Blue-and-yellow macaws eat clay from riverbanks, which may help with sodium or neutralize toxins.
 🦜 Blue-and-yellow Macaw: Blue-and-yellow macaws can live over 50 years.
 🦜 Eclectus Parrot: Male and female eclectus parrots look so different they were once thought to be separate species.
+🦜 Palm Cockatoo: Each male palm cockatoo has his own drumming style.
 🦜 Night Parrot: Night parrots were not photographed alive until 2013.
 🦜 Orange-bellied Parrot: Orange-bellied parrots fell to fewer than 20 wild birds in 2016.
 🦜 Carolina Parakeet: Carolina parakeets went extinct in the early 1900s.
@@ -1321,6 +1298,7 @@
 🦜 Puerto Rican Amazon: Puerto Rican amazons fell to only 13 birds in 1975.
 🦜 Puerto Rican Amazon: Hurricane Maria in 2017 killed many wild Puerto Rican amazons.
 🐦 Great Blue Turaco: Turacos have unique copper-based pigments in their feathers, found in no other birds.
+🐦 Smooth-billed Ani: Smooth-billed anis have huge, ridged black bills.
 🐦 Common Poorwill: The common poorwill is the only bird known to hibernate.
 🐦 Common Poorwill: Poorwills can stay in torpor for weeks in winter.
 🐦 Eastern Whip-poor-will: One whip-poor-will was recorded calling over 1,000 times without stopping.
@@ -1498,9 +1476,11 @@
 🐸 Golden Poison Frog: Golden poison frogs raised in captivity are not poisonous, because their toxins come from wild food.
 🐸 Strawberry Poison Frog: Strawberry poison frog mothers carry each tadpole to its own pool of water in a bromeliad.
 🐸 Strawberry Poison Frog: Strawberry poison frogs come in over 15 color forms in Panama's Bocas del Toro islands.
+🐸 Panamanian Golden Frog: Panamanian golden frogs may be extinct in the wild because of chytrid fungus.
 🐸 Panamanian Golden Frog: Panamanian golden frogs survive in captive breeding programs.
 🐸 Harlequin Toad: Harlequin toads were badly hit by chytrid fungus.
 🐸 Harlequin Toad: Some harlequin toad populations in Costa Rica were rediscovered after being thought extinct.
+🐸 Lake Titicaca Water Frog: Lake Titicaca water frogs are nicknamed "scrotum frogs."
 🐸 Lake Titicaca Water Frog: In 2015, over 10,000 Lake Titicaca water frogs died in a pollution event.
 🐸 Cranwell's Horned Frog: Cranwell's horned frogs form cocoons of skin during dry seasons.
 🐸 White's Tree Frog: Scientists have studied chemicals in White's tree frog skin that kill bacteria.
@@ -1591,6 +1571,7 @@
 🐟 Pacific Bluefin Tuna: A Pacific bluefin tuna sold for about $3.1 million in Tokyo in 2019.
 🐟 Pacific Bluefin Tuna: Pacific bluefin tuna can weigh over 450 kilograms.
 🐟 Humphead Parrotfish: Humphead parrotfish eat about 5 tons of coral a year each.
+🐟 Copperband Butterflyfish: Copperband butterflyfish have long snouts.
 🐟 Copperband Butterflyfish: Copperband butterflyfish eat aiptasia anemones.
 🐟 Yellowhead Jawfish: Male yellowhead jawfish carry eggs in their mouths.
 🐟 Pygmy Seahorse: Pygmy seahorses are smaller than 2 centimeters.
@@ -1611,9 +1592,11 @@
 🐟 Black Dragonfish: Female black dragonfish have long chin barbels with glowing tips.
 🐟 Mariana Snailfish: Mariana snailfish live deeper than almost any other fish, over 8,000 meters.
 🐟 Mariana Snailfish: Mariana snailfish were described in 2017.
+🐟 Clown Loach: Clown loaches live in rivers of Borneo and Sumatra.
 🐟 Wels Catfish: Wels catfish can reach about 2.7 meters long.
 🐟 Channel Catfish: Channel catfish feed at night.
 🐟 Elephantnose Fish: Elephantnose fish use electric fields to sense their surroundings.
+🐟 Northern Snakehead: Northern snakeheads are invasive in the United States.
 🐟 Yellow Perch: Yellow perch are common in the Great Lakes.
 🐟 Brook Trout: Brook trout have worm-like markings on their backs.
 🐟 Coho Salmon: Coho salmon turn red when spawning.
@@ -1690,6 +1673,7 @@
 🐌 Spanish Dancer: Spanish dancers can reach about 40 centimeters long.
 🐌 Sea Hares: Sea hares release purple ink.
 🐌 Sea Hares: Sea hares were used to study memory.
+🐌 Sea Hares: Sea hares eat seaweed.
 🐌 Lettuce Sea Slug: Lettuce sea slugs have frilly green bodies.
 🐌 Lettuce Sea Slug: Lettuce sea slugs keep chloroplasts from algae they eat.
 🐌 Eastern Emerald Elysia: Eastern emerald elysia steal chloroplasts from algae and can photosynthesize.
@@ -1715,6 +1699,7 @@
 🦋 Peacock Butterfly: Peacock butterflies hibernate as adults in sheds and hollow trees.
 🦋 Small Tortoiseshell: Small tortoiseshells hibernate as adults.
 🦋 Mourning Cloak: Mourning cloaks can live about 10 to 11 months, among the longest of any butterfly.
+🦋 Large Blue: Large blue caterpillars trick red ants into carrying them into their nests.
 🦋 Large Blue: Large blue caterpillars eat ant larvae inside the nest.
 🦋 Large Blue: The large blue went extinct in Britain in 1979 and was reintroduced from Sweden.
 🦋 Postman Butterfly: Postman butterflies eat pollen.
@@ -1793,6 +1778,8 @@
 🕷️ Huntsman Spiders: Giant huntsman spiders have leg spans of about 30 centimeters.
 🕷️ Golden Wheel Spider: Golden wheel spiders roll at about 44 turns per second.
 🕷️ Golden Wheel Spider: Golden wheel spiders live in the Namib Desert.
+🕷️ Bolas Spiders: Bolas spiders look like bird droppings.
+🕷️ Crab Spiders: Crab spiders can change color.
 🕷️ Ogre-faced Spider: Ogre-faced spiders hunt at night.
 🕷️ Ant-mimic Spiders: Ant-mimic spiders avoid predators.
 🕷️ Pirate Spiders: Pirate spiders don't spin webs.
@@ -1873,6 +1860,7 @@
 🐒 Tonkin Snub-nosed Monkey: Fewer than about 250 Tonkin snub-nosed monkeys remain.
 🐒 Yunnan Snub-nosed Monkey: Yunnan snub-nosed monkeys live higher than any other primate except humans.
 🐒 Javan Slow Loris: Javan slow lorises lick venom from glands on their arms.
+🐒 Allen's Swamp Monkey: Allen's swamp monkeys live in swamps.
 🐒 Kipunji: The kipunji was discovered in 2003.
 🐒 Kipunji: Kipunjis make a honk-bark call.
 🐒 Kipunji: The kipunji was the first new monkey genus found in Africa in over 80 years.
@@ -2031,6 +2019,7 @@
 🐦 Red Bird-of-paradise: Male red birds-of-paradise have red plumes.
 🐦 Twelve-wired Bird-of-paradise: Male twelve-wired birds-of-paradise have 12 wire-like feathers.
 🐦 Twelve-wired Bird-of-paradise: Twelve-wired birds-of-paradise live in swamps.
+🐦 Malachite Kingfisher: Malachite kingfishers have blue crests.
 🐦 Scarlet Robin: Scarlet robins pounce on insects.
 🦜 Major Mitchell's Cockatoo: Major Mitchell's cockatoos can live over 80 years.
 🐧 Erect-crested Penguin: Erect-crested penguins have upright yellow crests.
@@ -2064,6 +2053,7 @@
 🐟 Piraíba: Piraíba are among the largest catfish, reaching about 3.6 meters.
 🐟 Piraíba: Piraíba can weigh over 200 kilograms.
 🐟 Walking Catfish: Walking catfish can survive in muddy water.
+🐟 Harlequin Rasbora: Harlequin rasboras lay eggs under leaves.
 🐟 Olympic Mudminnow: Olympic mudminnows live only in Washington State.
 🐟 Amazon Molly: Amazon mollies need sperm from other species to start their eggs.
 🐟 Amazon Molly: Amazon mollies are clones of their mothers.
@@ -2078,10 +2068,12 @@
 🐟 Taimen: Taimen can live over 50 years.
 🐟 Huchen: Huchens can reach about 1.5 meters long.
 🐟 Lake Trout: Lake trout can live over 60 years.
+🐟 Golden Trout: Golden trout are bright gold and red.
 🐟 Muskellunge: Muskellunge are called "fish of 10,000 casts."
 🐟 Muskellunge: Muskellunge can reach about 1.8 meters long.
 🐟 Zander: Zander hunt at dusk.
 🐟 Zander: Zander are popular food fish.
+🐟 Gudgeon: Gudgeon have whiskers.
 🐟 European Bullhead: Male bullheads guard eggs.
 🐟 Baikal Oilfish: Baikal oilfish are about 40% fat.
 🐟 Atlantic Menhaden: Atlantic menhaden filter plankton.
@@ -2128,6 +2120,7 @@
 🦋 Hercules Moth: Female Hercules moths have wingspans of about 27 centimeters.
 🦋 Madagascan Sunset Moth: Madagascan sunset moths have rainbow-colored wings.
 🦋 Madagascan Sunset Moth: Madagascan sunset moth colors come from light, not pigment.
+🪲 Atlas Beetle: Male atlas beetles wrestle.
 🪲 Elephant Beetle: Elephant beetles can reach about 12 centimeters.
 🪲 Actaeon Beetle: Actaeon beetle larvae can weigh over 200 grams.
 🪲 Longhorn Beetles: Longhorn beetle larvae bore into wood.
@@ -2247,11 +2240,13 @@
 🐀 Bushy-tailed Cloud Rat: Bushy-tailed cloud rats were rediscovered in 2012.
 🐀 Bosavi Woolly Rat: Bosavi woolly rats were discovered in a volcano crater.
 🐀 Bosavi Woolly Rat: Bosavi woolly rats are about 80 centimeters long.
+🐭 Lesser Egyptian Jerboa: Lesser Egyptian jerboas get water from food.
 🐭 Lesser Egyptian Jerboa: Lesser Egyptian jerboas can leap about 3 meters.
 🐭 Long-eared Jerboa: Long-eared jerboas were first filmed in 2007.
 🐭 Pocket Mouse: Pocket mice don't drink.
 🐭 Mountain Beaver: Mountain beavers are the most primitive living rodents.
 🐿️ Prevost's Squirrel: Prevost's squirrels eat fruit.
+🐿️ Japanese Dwarf Flying Squirrel: Japanese dwarf flying squirrels have huge eyes.
 🐿️ Red Giant Flying Squirrel: Red giant flying squirrels can glide about 75 meters.
 🐿️ Hoary Marmot: Hoary marmots hibernate up to 8 months.
 🐿️ Arctic Ground Squirrel: Arctic ground squirrels cool their bodies below freezing in hibernation.
@@ -2312,6 +2307,7 @@
 🐦 Hadada Ibis: Hadada ibises are named for their loud calls.
 🦆 Common Shelduck: Common shelducks nest in rabbit burrows.
 🦆 Common Shelduck: Common shelducks molt in the Wadden Sea.
+🦆 Eurasian Teal: Eurasian teals are the smallest dabbling ducks.
 🦆 Eurasian Wigeon: Eurasian wigeons whistle.
 🦆 Ruddy Duck: Ruddy ducks were removed from the UK.
 🐈 Oncilla: Oncillas look like tiny jaguars.
@@ -2340,6 +2336,7 @@
 🐂 Kouprey: Koupreys were described in 1937.
 🦌 Taruca: Tarucas are endangered.
 🦌 Javan Mouse-deer: Javan mouse-deer are tiny.
+🐫 Wild Bactrian Camel: Wild Bactrian camels drink salty water.
 🐫 Wild Bactrian Camel: Wild Bactrian camels are a separate species from domestic camels.
 🐗 Chacoan Peccary: Chacoan peccaries were known only from fossils until 1975.
 🐒 Geoffroy's Spider Monkey: Geoffroy's spider monkeys have grasping tails.
@@ -2359,6 +2356,7 @@
 🐒 Fat-tailed Dwarf Lemur: Fat-tailed dwarf lemurs were the first tropical primates found to hibernate.
 🦅 Hawaiian Hawk: Hawaiian hawks are called io.
 🦅 Black-winged Kite: Black-winged kites have red eyes.
+🦅 Black-winged Kite: Black-winged kites eat mice.
 🦅 Mississippi Kite: Mississippi kites migrate to South America.
 🦅 Spanish Imperial Eagle: Spanish imperial eagles recovered from about 30 pairs.
 🦅 Tawny Eagle: Tawny eagles live on savannas.
@@ -2369,6 +2367,7 @@
 🦉 Australian Masked Owl: Australian masked owls screech.
 🦉 Oriental Bay Owl: Oriental bay owls are related to barn owls.
 🐟 Peruvian Anchoveta: Peruvian anchoveta support the world's largest single-species fishery.
+🐟 Peruvian Anchoveta: Peruvian anchoveta crash during El Niño.
 🐟 Peruvian Anchoveta: Peruvian anchoveta feed on plankton.
 🐟 Eulachon: Eulachon are called candlefish.
 🐟 Ling: Ling can reach 2 meters.
@@ -2390,6 +2389,7 @@
 🐟 Shortnose Sturgeon: Shortnose sturgeon live in rivers.
 🐟 White Sturgeon: White sturgeon can live over 100 years.
 🐟 White Sturgeon: White sturgeon can reach 6 meters.
+🐟 Sterlet: Sterlets are small sturgeons.
 🐟 Sterlet: Sterlets live in the Danube.
 🐟 Sterlet: Sterlets were served to Russian tsars.
 🐟 Chinese Paddlefish: Chinese paddlefish were declared extinct in 2022.
