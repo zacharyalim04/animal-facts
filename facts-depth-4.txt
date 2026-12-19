@@ -165,6 +165,7 @@
 🐾 Wolverine: Wolverines can smell food buried under several meters of snow.
 🦦 Asian Small-clawed Otter: Asian small-clawed otters juggle pebbles, which may help them practice handling food.
 🐾 Star-nosed Mole: The star-nosed mole is one of the fastest-eating mammals, eating an item in about a quarter of a second.
+🐭 Kangaroo Rats: Kangaroo rats can go their whole lives without drinking water.
 🐕 Dingo: Dingoes can rotate their wrists and climb trees and fences.
 🐕 Dingo: Dingoes howl rather than bark.
 🐦 Rock Pigeon: Pigeons carried important messages during both World Wars, and some received medals.
@@ -200,6 +201,7 @@
 🐾 Pangolins: Pangolins have poor eyesight and find food mainly by smell.
 🐃 Cape Buffalo: Cape buffalo can't go long without water and usually stay within reach of rivers or waterholes.
 🐃 Cape Buffalo: Oxpeckers often ride on buffalo to eat ticks.
+🐈 Caracal: Caracals were once trained in Iran and India to catch birds.
 🦡 Honey Badger: Honey badgers dig burrows for shelter, sometimes several in one territory.
 🐾 Rock Hyrax: Rock hyraxes have a sentry that calls out alarms when predators approach.
 🐾 Rock Hyrax: Rock hyraxes can go a long time without drinking.
@@ -280,7 +282,6 @@
 🐾 Wolverine: Wolverines need deep spring snow to dig their dens.
 🦦 North American River Otter: River otter pups have to be taught to swim.
 🦦 Asian Small-clawed Otter: Asian small-clawed otters use their nimble paws to catch crabs and shellfish.
-🦦 Asian Small-clawed Otter: Asian small-clawed otters make at least a dozen different calls.
 🦔 Short-beaked Echidna: A baby echidna is called a puggle.
 🦔 Short-beaked Echidna: Echidnas can dig straight down into the ground to escape danger.
 🐾 Quokka: Quokkas are small wallabies.
@@ -300,6 +301,7 @@
 🐘 African Forest Elephant: Forest elephants help forests store more carbon by thinning out small trees and favoring big ones.
 🦌 Gemsbok: Gemsboks can go weeks without drinking water.
 🦌 Scimitar-horned Oryx: Hundreds of scimitar-horned oryxes now roam wild again in Chad's Ouadi Rimé-Ouadi Achim reserve.
+🦌 Scimitar-horned Oryx: Some historians think oryxes seen from the side, with one horn hiding the other, inspired the unicorn legend.
 🦌 Addax: Addaxes have wide, flat hooves that help them walk on soft sand.
 🦌 Addax: Addaxes can go almost indefinitely without drinking, getting water from plants.
 🦌 Addax: Addaxes have twisted, spiral horns.
@@ -355,6 +357,7 @@
 🦌 Chital: Chital often follow langur monkeys, eating fruit they drop and listening for their alarm calls.
 🦌 Chital: Chital are the most common deer in India's forests.
 🦌 Barasingha: The name barasingha means "twelve-tined" for the many points on the male's antlers.
+🦌 Chinese Water Deer: Male Chinese water deer have long, fang-like tusks that earned them the nickname "vampire deer."
 🦌 Saola: Saolas have two long, nearly straight horns.
 🫏 Kiang: Kiangs have a reddish-brown coat that turns darker and thicker in winter.
 🐏 Argali: Argali are the largest wild sheep in the world.
@@ -523,7 +526,6 @@
 🦅 Snail Kite: Snail kites eat almost nothing but apple snails.
 🦅 Snail Kite: In Florida, snail kites are endangered.
 🦅 White-tailed Eagle: White-tailed eagles are nicknamed "flying barn doors."
-🦅 Egyptian Vulture: Egyptian vultures have yellow faces and white feathers.
 🦅 Egyptian Vulture: Egyptian vultures are endangered.
 🦅 Cinereous Vulture: Cinereous vultures build huge stick nests in trees.
 🦅 Merlin: Merlins are small, fast falcons that hunt songbirds.
@@ -677,6 +679,7 @@
 🐦 Collared Aracari: Collared aracaris tuck their tails over their backs to fit in roost holes.
 🐦 Collared Aracari: Collared aracaris have a red band across their yellow bellies.
 🐦 Emerald Toucanet: Emerald toucanets often nest in old woodpecker holes.
+🐦 Emerald Toucanet: Emerald toucanets make a barking call.
 🐦 Pileated Woodpecker: Pileated woodpeckers are the largest common woodpeckers in North America.
 🐦 Pileated Woodpecker: Pileated woodpeckers dig large rectangular holes in trees to find carpenter ants.
 🐦 Northern Flicker: Northern flickers often feed on the ground, eating ants.
@@ -693,7 +696,6 @@
 🐦 Somali Ostrich: Somali ostriches live in the Horn of Africa.
 🐦 King of Saxony Bird-of-paradise: The head plumes of the King of Saxony bird-of-paradise look like strings of blue enamel flags.
 🐦 Superb Bird-of-paradise: Male superb birds-of-paradise spread a black cape into an oval shape with a blue "smiley face."
-🐦 Superb Bird-of-paradise: Male superb birds-of-paradise dance around females in a bouncing display.
 🐦 Club-winged Manakin: Male club-winged manakins make a violin-like note by vibrating their wing feathers.
 🐦 Club-winged Manakin: Club-winged manakins have solid wing bones, unlike most birds' hollow bones.
 🐦 Three-wattled Bellbird: Young three-wattled bellbirds learn their songs, which change over time.
@@ -778,6 +780,7 @@
 🐦 White-winged Chough: White-winged choughs live in groups that kidnap young birds from other groups to increase their own size.
 🐦 Rifleman: Riflemen were named after the green uniforms of colonial riflemen.
 🐦 North Island Saddleback: Saddlebacks are loud and noisy forest birds.
+🐦 Hihi: Hihi are the only birds known to mate face to face.
 🐦 Hihi: Hihi are the only members of their bird family.
 🐦 Huia: The huia was an extinct New Zealand bird where males and females had very different bills.
 🐦 New Zealand Bellbird: The Māori name for the bellbird is korimako.
@@ -883,6 +886,7 @@
 🦎 New Caledonian Giant Gecko: New Caledonian giant geckos are the largest geckos in the world.
 🦎 New Caledonian Giant Gecko: New Caledonian giant geckos eat insects, fruit, and nectar.
 🦎 Madagascar Giant Day Gecko: Day geckos lick their eyes to clean them.
+🦎 Madagascar Giant Day Gecko: Day geckos drink nectar from flowers.
 🦎 Kuhl's Flying Gecko: Kuhl's flying geckos have webbed feet.
 🦎 Burton's Legless Lizard: Burton's legless lizards can make squeaking sounds.
 🦎 Eastern Glass Lizard: Glass lizards are legless lizards that look like snakes.
@@ -978,7 +982,6 @@
 🐸 Lake Pátzcuaro Salamander: Lake Pátzcuaro salamanders keep their gills for life, like axolotls.
 🐸 Seychelles Frog: Seychelles frog fathers carry froglets on their backs.
 🐸 Seychelles Frog: Seychelles frogs live only on the Seychelles islands.
-🐸 Hochstetter's Frog: Hochstetter's frogs belong to an ancient family.
 🐸 African Clawed Frog: African clawed frogs have claws on their hind feet.
 🐸 Mozambique Rain Frog: Mozambique rain frogs burrow in soil.
 🐸 Desert Rain Frog: Desert rain frogs make squeaky calls that sound like a toy.
@@ -994,7 +997,6 @@
 🦈 Whitetip Reef Shark: Whitetip reef sharks rest in caves during the day.
 🦈 Nurse Shark: Nurse sharks suck prey out of holes with strong suction.
 🦈 Tawny Nurse Shark: Tawny nurse sharks suck in octopus and fish.
-🦈 Tawny Nurse Shark: Tawny nurse sharks live on reefs of the Indian and Pacific oceans.
 🦈 Epaulette Shark: Epaulette sharks can survive with very little oxygen for hours.
 🦈 Epaulette Shark: Epaulette sharks have big black spots on their sides that look like eyes.
 🦈 Epaulette Shark: Epaulette sharks live on Australia's Great Barrier Reef.
@@ -1046,7 +1048,6 @@
 🐟 Sarcastic Fringehead: Sarcastic fringeheads open their huge mouths to fight.
 🐟 Lumpsucker: Male lumpsuckers guard eggs.
 🐟 Lumpsucker: Lumpsuckers are round and lumpy.
-🐟 Pinecone Fish: Pinecone fish live in caves.
 🐟 Neon Goby: Neon gobies are tiny.
 🐟 Yellow Watchman Goby: Yellow watchman gobies are yellow.
 🐟 Northern Clingfish: Northern clingfish stick to rocks with suction cups.
@@ -1349,7 +1350,6 @@
 🦓 Quagga: The Quagga Project in South Africa breeds zebras to look like quaggas.
 🦥 Giant Ground Sloth: Megatherium was about the size of an elephant.
 🦥 Giant Ground Sloth: Megatherium had huge claws.
-🦔 Glyptodon: Glyptodons were giant armadillo relatives the size of a small car.
 🦏 Elasmotherium: Elasmotherium had a huge dome on its forehead.
 🐘 Deinotherium: Deinotherium had tusks that curved downward from its lower jaw.
 🦥 Jefferson's Ground Sloth: Jefferson thought Megalonyx was a giant lion.
@@ -1532,7 +1532,6 @@
 🐧 Royal Penguin: Royal penguins breed only on Macquarie Island.
 🐧 Royal Penguin: Royal penguins were once boiled for oil.
 🐧 Royal Penguin: Royal penguins live in huge colonies.
-🐟 Smalltooth Sawfish: Smalltooth sawfish are rays, not sharks.
 🐟 Atlantic Sturgeon: Atlantic sturgeon were nearly wiped out by caviar fishing.
 🐟 Lake Sturgeon: Lake sturgeon gather to spawn in Wisconsin's Wolf River.
 🐟 Australian Lungfish: Australian lungfish live in Queensland rivers.
@@ -1561,6 +1560,7 @@
 🐟 Harlequin Rasbora: Harlequin rasboras lay eggs under leaves.
 🐟 Harlequin Rasbora: Harlequin rasboras swim in schools.
 🐟 Harlequin Rasbora: Harlequin rasboras live in blackwater streams.
+🐟 Pearl Gourami: Pearl gouramis make croaking sounds.
 🐟 Kissing Gourami: Kissing gouramis are farmed for food.
 🐟 Climbing Perch: Climbing perch breathe air.
 🐟 Climbing Perch: Climbing perch are invasive in Australia's Torres Strait.
@@ -1761,6 +1761,7 @@
 🦗 Leafhoppers: Leafhoppers flick tiny balls of brochosomes over their bodies.
 🦗 Leafhoppers: Leafhoppers spread plant diseases.
 🦗 Planthoppers: Planthoppers feed on sap.
+🪲 Mealybugs: Mealybugs feed on sap.
 🦟 Whiteflies: Whiteflies feed on leaves.
 🦟 Whiteflies: Whiteflies live on leaf undersides.
 🦟 Psyllids: Psyllids spread citrus disease.
@@ -1979,12 +1980,12 @@
 🐇 Mountain Hare: Mountain hares live in Scotland.
 🐇 Pygmy Rabbit: Pygmy rabbits eat sagebrush.
 🐇 Pygmy Rabbit: Pygmy rabbits are endangered in Washington.
-🐇 Amami Rabbit: Amami rabbits live on two islands in Japan.
 🐇 Amami Rabbit: Amami rabbits are endangered.
 🐇 Riverine Rabbit: Riverine rabbits live in the Karoo.
 🐇 Desert Cottontail: Desert cottontails have white tails.
 🐇 Desert Cottontail: Desert cottontails eat cactus.
 🦇 Indiana Bat: Indiana bats have been hit hard by white-nose syndrome.
+🦇 Hairy-legged Vampire Bat: Hairy-legged vampire bats drink bird blood.
 🦇 Hairy-legged Vampire Bat: Hairy-legged vampire bats have hairy legs.
 🦇 Yellow-winged Bat: Yellow-winged bats have yellow wings.
 🦇 Large Flying Fox: Large flying foxes eat fruit.
@@ -2009,7 +2010,6 @@
 🐚 Goose Barnacle: Goose barnacles were once thought to grow into geese.
 🐚 Goose Barnacle: Goose barnacles hang from stalks.
 🐚 Goose Barnacle: Goose barnacles attach to floating debris.
-🐚 Acorn Barnacle: Acorn barnacles close up at low tide.
 ⭐ Chocolate Chip Sea Star: Chocolate chip sea stars eat sponges.
 ⭐ Blue Linckia: Blue linckias live on reefs.
 🪼 Spotted Lagoon Jelly: Spotted lagoon jellies follow the Sun.
@@ -2215,7 +2215,6 @@
 🐗 Visayan Warty Pig: Visayan warty pigs live on two islands.
 🐒 Black Howler Monkey: Black howler monkeys eat leaves.
 🐒 Geoffroy's Spider Monkey: Geoffroy's spider monkeys have no thumbs.
-🐒 Black-bearded Saki: Black-bearded sakis have bushy tails.
 🐒 Tufted Capuchin: Tufted capuchins are smart.
 🐒 Black Lion Tamarin: Black lion tamarins have golden rumps.
 🐒 Goeldi's Monkey: Goeldi's monkeys eat fungi.
@@ -2255,7 +2254,6 @@
 🦅 Red-shouldered Hawk: Red-shouldered hawks have red shoulders.
 🦅 Broad-winged Hawk: Over a million broad-winged hawks pass Veracruz each fall.
 🦅 Ferruginous Hawk: Ferruginous hawks have rusty backs.
-🦅 Black-winged Kite: Black-winged kites have red eyes.
 🦅 Black-winged Kite: Black-winged kites hover like kestrels.
 🦅 Black-winged Kite: Black-winged kites eat mice.
 🦅 Western Marsh Harrier: Western marsh harriers nest in reedbeds.
@@ -2301,6 +2299,7 @@
 🦉 Southern Boobook: Southern boobooks eat insects.
 🦉 Morepork: Moreporks call "more-pork."
 🦉 Morepork: Moreporks are New Zealand's only native owl still living.
+🦉 Australian Masked Owl: Australian masked owls have heart-shaped faces.
 🦉 Australian Masked Owl: Australian masked owls screech.
 🦉 Oriental Bay Owl: Oriental bay owls have V-shaped faces.
 🐟 European Sprat: European sprats are small herring relatives.
@@ -2406,4 +2405,5 @@
 🦎 Seal Salamander: Seal salamanders have no lungs.
 🦎 Seal Salamander: Seal salamanders hide under rocks.
 🦎 Cave Salamander: Cave salamanders are orange.
+🦎 Cave Salamander: Cave salamanders climb.
 🦎 Spring Salamander: Spring salamanders live in springs.

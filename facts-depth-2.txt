@@ -163,10 +163,13 @@
 🦊 Arctic Fox: Arctic foxes often follow polar bears to eat their leftovers.
 🐾 Ermine: Ermines, also called stoats, turn white in winter, except for a black tip on their tails.
 🦦 Asian Small-clawed Otter: The Asian small-clawed otter is the smallest otter in the world.
+🐈 Fishing Cat: Fishing cats have partly webbed paws and dive into water to catch fish.
+🐈 Sand Cat: Sand cats can survive without drinking water, getting moisture from their prey.
 🦇 Common Vampire Bat: Vampire bats drink blood but take only about a tablespoon a night.
 🦇 Common Vampire Bat: Vampire bats share blood meals with roost-mates who didn't find food.
 🦇 Common Vampire Bat: Vampire bats can run and hop on the ground using their wings as front legs.
 🦇 Common Vampire Bat: Vampire bat saliva contains a compound that stops blood from clotting.
+🦇 Honduran White Bat: Honduran white bats are fluffy and white with yellow noses and ears.
 🐦 European Starling: Huge flocks of starlings swirl together in amazing shapes called murmurations.
 🦅 Osprey: Ospreys turn fish headfirst in their talons to make them more aerodynamic.
 🦅 Turkey Vulture: Turkey vultures pee on their own legs to cool off.
@@ -175,6 +178,7 @@
 🐿️ Groundhog: On Groundhog Day, a groundhog named Punxsutawney Phil "predicts" whether spring will come early.
 🐿️ Groundhog: Groundhogs are good swimmers and climbers.
 🐾 Black-footed Ferret: Black-footed ferrets eat mostly prairie dogs and live in their burrows.
+🐾 Pink Fairy Armadillo: The pink fairy armadillo "swims" through sand.
 🐟 European Eel: European eels travel thousands of kilometers to spawn in the Sargasso Sea.
 🐟 European Eel: No one has ever seen European eels spawn in the wild.
 🦛 Pygmy Hippopotamus: Pygmy hippos are endangered, with only a few thousand left in the wild.
@@ -192,13 +196,11 @@
 🐕 African Wild Dog: African wild dogs have large, round ears that help them hear and lose heat.
 🦓 Okapi: Okapis are endangered because of habitat loss and hunting.
 🦓 Okapi: The Okapi Wildlife Reserve is a UNESCO World Heritage Site.
-🐾 Aardvark: Aardvarks close their nostrils while digging to keep out dust and insects.
 🐾 Aardvark: Aardvarks have excellent hearing thanks to their long, rabbit-like ears.
 🐗 Warthog: Male warthogs have larger facial "warts" than females.
 🐗 Warthog: Warthogs can go months without drinking in the dry season.
 🐾 Fossa: Female fossas go through a temporary stage when they look like males.
 🐾 Fossa: Fossas are listed as Vulnerable because of forest loss.
-🐾 Fossa: Fossas have semi-retractable claws, like cats.
 🦌 Gerenuk: Gerenuks use their long, narrow muzzles to pluck leaves between thorns.
 🐃 Blue Wildebeest: Wildebeest follow the rains to find fresh grass.
 🐃 Blue Wildebeest: Wildebeest can smell rain from long distances.
@@ -846,7 +848,6 @@
 🦎 Nile Monitor: Nile monitors are strong swimmers and climbers.
 🦎 Lace Monitor: Lace monitors climb trees to raid bird nests.
 🦎 Lace Monitor: Lace monitors are also called tree goannas.
-🦎 Crocodile Monitor: Crocodile monitors have long, curved teeth.
 🦎 Emerald Tree Monitor: Emerald tree monitors eat insects and small animals in the trees.
 🦎 Common Chameleon: Common chameleons are slow-moving and catch insects with their long tongues.
 🦎 Veiled Chameleon: Veiled chameleons change color with mood.
@@ -1108,7 +1109,6 @@
 🦑 Flamboyant Cuttlefish: Flamboyant cuttlefish flash purple, yellow, and white colors.
 🦑 Ram's Horn Squid: Ram's horn squid swim head down.
 🦐 Skeleton Shrimps: Skeleton shrimps look like tiny praying mantises.
-🦐 Peppermint Shrimp: Peppermint shrimp clean fish.
 🦐 Sexy Shrimp: Sexy shrimp live among anemones.
 🦐 Skunk Cleaner Shrimp: Skunk cleaner shrimp clean parasites and dead skin from fish.
 🦐 Skunk Cleaner Shrimp: Skunk cleaner shrimp even clean inside fish mouths.
@@ -1448,7 +1448,6 @@
 🐦 Black-crowned Night Heron: Black-crowned night herons hunt mostly at night.
 🐦 Black-crowned Night Heron: Black-crowned night herons are among the most widespread herons in the world.
 🐦 Eurasian Bittern: Eurasian bitterns point their bills to the sky to blend in with reeds.
-🐦 Eurasian Bittern: Eurasian bitterns sway with reeds in the wind.
 🐦 Glossy Ibis: Glossy ibises are the most widespread ibises in the world.
 🐦 Glossy Ibis: Glossy ibises probe mud with curved bills.
 🐦 Glossy Ibis: Glossy ibises nest in colonies with herons.
@@ -1468,6 +1467,7 @@
 🦆 King Eider: Male king eiders have orange knobs on their foreheads.
 🦆 King Eider: King eiders breed on Arctic tundra.
 🦆 King Eider: King eiders gather in huge flocks at sea.
+🦆 Common Merganser: Common merganser chicks ride on their mothers' backs.
 🦆 Torrent Duck: Torrent ducks swim in fast mountain rivers.
 🦆 Muscovy Duck: Muscovy ducks were domesticated in South America.
 🐦 Great Hornbill: Female great hornbills seal themselves inside tree holes to nest.
@@ -1922,7 +1922,6 @@
 🐢 Angulate Tortoise: Angulate tortoises lay single eggs.
 🐢 Angulate Tortoise: Angulate tortoises drink through their noses.
 🐢 Roti Island Snake-necked Turtle: Roti Island snake-necked turtles have long necks.
-🐢 Twist-necked Turtle: Twist-necked turtles live in puddles.
 🐢 Giant South American River Turtle: Giant South American river turtles nest together on sandbanks.
 🐊 Morelet's Crocodile: Morelet's crocodiles live in freshwater.
 🐊 Morelet's Crocodile: Morelet's crocodiles build nest mounds.
@@ -2402,6 +2401,7 @@
 🐸 Painted Frog: Painted frogs have stripes.
 🐸 Painted Frog: Painted frogs live in Malta.
 🦎 Jefferson Salamander: Jefferson salamanders have long toes.
+🦎 Blue-spotted Salamander: Blue-spotted salamanders breed in pools.
 🦎 Four-toed Salamander: Four-toed salamanders drop their tails.
 🦎 Black-bellied Salamander: Black-bellied salamanders are large.
 🦎 Spring Salamander: Spring salamanders are salmon-colored.

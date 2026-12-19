@@ -456,12 +456,6 @@
 🐇 Arctic Hare: Arctic hares can hop on their hind legs like kangaroos.
 🦦 Giant Otter: Giant otters can grow up to about 1.8 meters long, the longest of all otters.
 🦦 Giant Otter: Giant otters are very vocal, with at least 22 different sounds.
-🐈 Fishing Cat: Fishing cats have partly webbed paws and dive into water to catch fish.
-🐈 Fishing Cat: The fishing cat is the state animal of West Bengal, India.
-🐈 Sand Cat: Sand cats have thick fur on the soles of their feet to protect them from hot sand.
-🐈 Sand Cat: Sand cats can survive without drinking water, getting moisture from their prey.
-🐈 Pallas's Cat: Pallas's cats have round pupils, unlike most small cats.
-🐈 Pallas's Cat: Pallas's cats have the longest and densest fur of any cat.
 🐈 Black-footed Cat: The black-footed cat is one of the smallest wild cats and one of the deadliest hunters, catching prey on about 60 percent of attempts.
 🐈 Rusty-spotted Cat: The rusty-spotted cat is the smallest wild cat, weighing about 1 to 1.6 kilograms.
 🐒 Siamang: Siamangs have a throat sac that inflates to the size of their heads to make loud calls.
@@ -484,8 +478,6 @@
 🐒 Indri: Indri families sing haunting songs with rhythm that can be heard kilometers away.
 🐒 Mouse Lemurs: Madame Berthe's mouse lemur is the world's smallest primate, weighing about 30 grams.
 🦇 Bumblebee Bat: The bumblebee bat of Thailand is one of the smallest mammals, weighing about 2 grams.
-🦇 Honduran White Bat: Honduran white bats make tents by cutting leaves and huddle underneath in groups.
-🦇 Honduran White Bat: Honduran white bats are fluffy and white with yellow noses and ears.
 🦔 Tenrecs: Tenrecs look like hedgehogs but are more closely related to elephants and aardvarks.
 🦔 Tenrecs: The streaked tenrec can rub its quills together to make sounds.
 🐾 Star-nosed Mole: The star-nosed mole has 22 fleshy tentacles on its nose packed with touch sensors.
@@ -495,7 +487,6 @@
 🐭 Mongolian Gerbil: Mongolian gerbils thump their back feet to warn others of danger.
 🐭 Jerboas: The long-eared jerboa has ears that are about two-thirds as long as its body.
 🐭 Jerboas: Jerboas hop like tiny kangaroos and can change direction instantly.
-🐭 Kangaroo Rats: Kangaroo rats can go their whole lives without drinking water.
 🐭 Kangaroo Rats: Kangaroo rats can leap about 2.7 meters to escape predators.
 🐇 Patagonian Mara: The Patagonian mara looks like a mix of a rabbit and a deer but is a rodent.
 🐇 Patagonian Mara: Mara pairs mate for life.
@@ -775,8 +766,6 @@
 🦭 Grey Seal: About a third of the world's grey seals breed around the coasts of Britain.
 🦌 Svalbard Reindeer: Svalbard reindeer are short and chunky, with stubby legs to save heat in the High Arctic.
 🐿️ Groundhog: Groundhogs are marmots and hibernate for months each winter.
-🐐 Mountain Goat: Mountain goats have hooves with rough pads that grip steep cliffs like climbing shoes.
-🐐 Mountain Goat: Mountain goats aren't true goats; they're related to antelopes and sheep.
 🐏 Bighorn Sheep: Bighorn rams crash their horns together at about 32 km/h.
 🐏 Bighorn Sheep: A bighorn ram's horns can weigh about 14 kilograms, more than all the bones in its body.
 🦡 American Badger: American badgers can dig fast enough to disappear underground in minutes.
@@ -791,7 +780,6 @@
 🦙 Guanaco: Guanacos are wild ancestors of llamas and live in Patagonia and the Andes.
 🐕 Bush Dog: Bush dogs have partly webbed feet and are excellent swimmers.
 🐾 Pink Fairy Armadillo: The pink fairy armadillo is the smallest armadillo, about 13 centimeters long.
-🐾 Pink Fairy Armadillo: The pink fairy armadillo "swims" through sand.
 🐭 Plains Viscacha: Plains viscachas pile sticks, bones, and other objects on their burrow entrances.
 🐾 Spotted-tailed Quoll: Quolls are spotted marsupial predators and the largest are about the size of a house cat.
 🦇 Lesser Short-tailed Bat: New Zealand's lesser short-tailed bat forages on the ground, crawling with its folded wings.
@@ -1009,6 +997,7 @@
 🦦 North American River Otter: River otters can dive to about 18 meters.
 🦦 Giant Otter: A giant otter can eat about 3 to 4 kilograms of fish a day.
 🦦 Asian Small-clawed Otter: Asian small-clawed otters live in family groups of up to about 15.
+🦦 Asian Small-clawed Otter: Asian small-clawed otters make at least a dozen different calls.
 🦔 Short-beaked Echidna: Echidnas have spines made of keratin.
 🦔 Short-beaked Echidna: Echidnas can live for 45 years or more.
 🐿️ Sugar Glider: Sugar gliders glow pink under ultraviolet light.
@@ -1297,6 +1286,7 @@
 🦅 Wedge-tailed Eagle: Wedge-tailed eagles can soar at heights of about 1,800 meters.
 🦅 White-tailed Eagle: White-tailed eagles have wingspans of up to about 2.5 meters.
 🦅 White-tailed Eagle: White-tailed eagles were wiped out in Britain and reintroduced to Scotland from 1975.
+🦅 Egyptian Vulture: Egyptian vultures have yellow faces and white feathers.
 🦅 Cinereous Vulture: Cinereous vultures have wingspans of nearly 3 meters.
 🦅 American Kestrel: Kestrels can see ultraviolet light, which may help them track the urine trails of voles.
 🦉 Eurasian Eagle-owl: Eurasian eagle-owls have wingspans of up to about 1.9 meters.
@@ -1405,6 +1395,7 @@
 🐦 Somali Ostrich: The Somali ostrich was recognized as a separate species from the common ostrich in 2014.
 🐦 King of Saxony Bird-of-paradise: Male King of Saxony birds-of-paradise have two head plumes up to about 50 centimeters long, twice their body length.
 🐦 Superb Bird-of-paradise: In 2018, scientists showed that the Vogelkop superb bird-of-paradise is a separate species.
+🐦 Superb Bird-of-paradise: Male superb birds-of-paradise dance around females in a bouncing display.
 🐦 Club-winged Manakin: Club-winged manakins shake their wings over 100 times a second.
 🐦 White Bellbird: The white bellbird has the loudest bird call ever recorded, at about 125 decibels.
 🐦 Screaming Piha: Screaming piha calls can reach about 116 decibels.
@@ -1600,6 +1591,7 @@
 🐸 Mexican Caecilian: Baby Mexican caecilians feed on secretions inside their mother.
 🐸 Atretochoana: Atretochoana was known only from museum specimens until 2011.
 🐸 Seychelles Frog: Seychelles frogs are among the smallest frogs in the world.
+🐸 Hochstetter's Frog: Hochstetter's frogs belong to an ancient family.
 🐸 African Clawed Frog: African clawed frogs were used for pregnancy tests in the 1940s and 1950s.
 🐸 Kihansi Spray Toad: Kihansi spray toads were declared extinct in the wild in 2009 after a dam reduced the spray.
 🦈 Blue Shark: A female blue shark can give birth to over 100 pups at once.
@@ -1609,6 +1601,7 @@
 🦈 Goblin Shark: Goblin sharks belong to a family that's about 125 million years old.
 🦈 Frilled Shark: Frilled sharks have about 300 needle-like teeth in rows of three-pointed teeth.
 🦈 Blacktip Reef Shark: Blacktip reef sharks have black tips on their fins.
+🦈 Tawny Nurse Shark: Tawny nurse sharks live on reefs of the Indian and Pacific oceans.
 🦈 Pacific Sleeper Shark: Pacific sleeper sharks can reach about 7 meters long.
 🦈 Swell Shark: Swell sharks live in kelp forests of California.
 🐟 Reef Manta Ray: Reef manta rays can reach about 5 meters wide.
@@ -1639,6 +1632,7 @@
 🐟 Flashlight Fish: Flashlight fish get their light from bacteria.
 🐟 Pinecone Fish: Pinecone fish have glowing organs on their jaws.
 🐟 Pinecone Fish: Pinecone fish get their light from bacteria.
+🐟 Pinecone Fish: Pinecone fish live in caves.
 🐟 Neon Goby: Neon gobies clean parasites off larger fish.
 🐟 Northern Clingfish: Northern clingfish can hold up to about 150 times their own weight.
 🐟 Atlantic Midshipman: Atlantic midshipman are named for spots that resemble uniform buttons.
@@ -1862,6 +1856,7 @@
 🦓 Quagga: The last quagga died in Amsterdam Zoo in 1883.
 🦓 Quagga: The quagga was the first extinct animal to have its DNA studied, in 1984.
 🦓 Quagga: DNA showed the quagga was a type of plains zebra.
+🦔 Glyptodon: Glyptodons were giant armadillo relatives the size of a small car.
 🦔 Glyptodon: A glyptodon's shell was made of over 1,000 bony plates.
 🦔 Glyptodon: Glyptodons died out about 10,000 years ago.
 🦛 Diprotodon: Diprotodon was the largest marsupial that ever lived, about the size of a hippo.
@@ -2063,6 +2058,7 @@
 🐧 Erect-crested Penguin: Erect-crested penguins are endangered.
 🐧 Snares Penguin: Snares penguins nest in forests.
 🐟 Smalltooth Sawfish: Smalltooth sawfish were the first marine fish listed as endangered in the United States, in 2003.
+🐟 Smalltooth Sawfish: Smalltooth sawfish are rays, not sharks.
 🐟 Atlantic Sturgeon: Atlantic sturgeon can live about 60 years.
 🐟 Atlantic Sturgeon: Atlantic sturgeon leap high out of rivers.
 🐟 Beluga Sturgeon: Beluga sturgeon are among the largest freshwater fish, with records over 1,500 kilograms.
@@ -2274,6 +2270,7 @@
 🐿️ Gunnison's Prairie Dog: Gunnison's prairie dogs hibernate.
 🐿️ Utah Prairie Dog: Utah prairie dogs hibernate.
 🐇 Antelope Jackrabbit: Antelope jackrabbits run fast.
+🐇 Amami Rabbit: Amami rabbits live on two islands in Japan.
 🐇 Riverine Rabbit: Riverine rabbits are critically endangered.
 🐇 Hispid Hare: Hispid hares live in tall grass.
 🦇 Indiana Bat: Indiana bats hibernate in clusters.
@@ -2285,6 +2282,7 @@
 🦔 Lesser Hedgehog Tenrec: Lesser hedgehog tenrecs hibernate.
 🦑 Strawberry Squid: Strawberry squid are covered in light organs.
 🐚 Giant Pacific Chiton: Giant Pacific chitons can live 40 years.
+🐚 Acorn Barnacle: Acorn barnacles close up at low tide.
 🪼 Venus's Girdle: Venus's girdles can be over 1 meter long.
 🪱 Flatworm: Marine flatworms are colorful.
 🧽 Carnivorous Harp Sponge: Carnivorous harp sponges are shaped like harps.
@@ -2349,6 +2347,7 @@
 🐫 Wild Bactrian Camel: Wild Bactrian camels are a separate species from domestic camels.
 🐗 Chacoan Peccary: Chacoan peccaries were known only from fossils until 1975.
 🐒 Geoffroy's Spider Monkey: Geoffroy's spider monkeys have grasping tails.
+🐒 Black-bearded Saki: Black-bearded sakis have bushy tails.
 🐒 Yellow Baboon: Yellow baboons at Amboseli are among the best-studied primates.
 🐒 Diana Monkey: Diana monkeys warn other species of predators.
 🐒 Sooty Mangabey: Sooty mangabeys carry a virus related to HIV-2 without getting sick.
@@ -2362,6 +2361,7 @@
 🐒 Fat-tailed Dwarf Lemur: Fat-tailed dwarf lemurs hibernate up to 7 months.
 🐒 Fat-tailed Dwarf Lemur: Fat-tailed dwarf lemurs were the first tropical primates found to hibernate.
 🦅 Hawaiian Hawk: Hawaiian hawks are called io.
+🦅 Black-winged Kite: Black-winged kites have red eyes.
 🦅 Mississippi Kite: Mississippi kites migrate to South America.
 🦅 Spanish Imperial Eagle: Spanish imperial eagles recovered from about 30 pairs.
 🦅 Tawny Eagle: Tawny eagles live on savannas.

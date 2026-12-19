@@ -169,6 +169,9 @@
 🐹 Golden Hamster: Hamsters can fill their cheek pouches until their heads look twice as wide.
 🦦 North American River Otter: River otters slide down muddy and snowy banks, apparently for fun.
 🦦 Giant Otter: Giant otters live in family groups and hunt piranhas and catfish.
+🐈 Pallas's Cat: Pallas's cats have round pupils, unlike most small cats.
+🐈 Pallas's Cat: Pallas's cats have the longest and densest fur of any cat.
+🦇 Honduran White Bat: Honduran white bats make tents by cutting leaves and huddle underneath in groups.
 🐾 Star-nosed Mole: Star-nosed moles can smell underwater by blowing and re-sniffing bubbles.
 🐦 European Starling: Starlings in a murmuration react to their seven nearest neighbors, which keeps the flock in sync.
 🦅 Turkey Vulture: Turkey vultures have extremely strong stomach acid that kills dangerous germs.
@@ -178,11 +181,14 @@
 🐟 Hagfish: Hagfish can tie themselves in knots to clean off slime or tear food.
 🐚 Cone Snails: Cone snails harpoon fish with venomous teeth.
 🐚 Cone Snails: Cone snail venom is being studied to create powerful painkillers.
+🐐 Mountain Goat: Mountain goats have hooves with rough pads that grip steep cliffs like climbing shoes.
+🐐 Mountain Goat: Mountain goats aren't true goats; they're related to antelopes and sheep.
 🦓 Grevy's Zebra: Grevy's zebras' braying calls sound a bit like a donkey's.
 🐒 Bonobo: Bonobos have pink lips and dark faces, and their hair often parts down the middle.
 🐒 Bonobo: Bonobos often hold hands, hug, and kiss.
 🐾 Spotted Hyena: Hyenas can digest bones, skin, and even teeth; only hair and hooves are left in their droppings.
 🦓 Okapi: An okapi's tongue is long enough to lick its own eyelids.
+🐾 Aardvark: Aardvarks close their nostrils while digging to keep out dust and insects.
 🐾 Aardvark: Aardvarks have teeth without enamel, made of tubes of dentine.
 🐾 Aardvark: Aardvarks eat a type of wild cucumber called the aardvark cucumber, and help spread its seeds.
 🐗 Warthog: Warthogs often use old aardvark burrows instead of digging their own.
@@ -191,6 +197,7 @@
 🐾 Fossa: Fossas are found only in Madagascar.
 🐾 Fossa: A fossa's tail is almost as long as its body.
 🐾 Fossa: Fossas are mostly solitary and hunt both day and night.
+🐾 Fossa: Fossas have semi-retractable claws, like cats.
 🦌 Gerenuk: Gerenuks have longer necks than other gazelles.
 🐃 Blue Wildebeest: Thousands of wildebeest drown or are caught by crocodiles each year while crossing the Mara River.
 🐃 Blue Wildebeest: Both male and female wildebeest have curved horns.
@@ -198,7 +205,6 @@
 🦌 Springbok: Springboks can survive without drinking for long periods.
 🐭 Naked Mole-rat: Naked mole-rats have colony-specific dialects of chirps.
 🐾 Pangolins: Pangolins close their ears and nostrils to keep ants out while feeding.
-🐈 Caracal: Caracals were once trained in Iran and India to catch birds.
 🐈 Caracal: Caracals are sometimes called desert lynx, but they are not true lynxes.
 🐈 Serval: Servals can hunt in tall grass and wetlands.
 🐈 Serval: Some servals are black all over.
@@ -299,7 +305,6 @@
 🦌 Roan Antelope: Roan antelopes need tall grass and avoid areas that are heavily grazed.
 🦌 Gemsbok: Gemsboks dig for roots and tubers to get water.
 🦌 Scimitar-horned Oryx: Scimitar-horned oryxes can survive without water for months, getting moisture from plants.
-🦌 Scimitar-horned Oryx: Some historians think oryxes seen from the side, with one horn hiding the other, inspired the unicorn legend.
 🦌 Addax: Addaxes live in the Sahara, one of the harshest places on Earth.
 🦌 Common Waterbuck: Waterbucks' skin produces a greasy, musky substance that may repel predators.
 🦌 Nyala: Nyalas often follow baboons and monkeys to eat the leaves and fruit they drop.
@@ -340,7 +345,6 @@
 🦌 Barasingha: Barasingha are also called swamp deer.
 🦌 Reeves's Muntjac: Muntjacs are also called barking deer because of their loud, dog-like barks.
 🦌 Chinese Water Deer: Chinese water deer have no antlers.
-🦌 Chinese Water Deer: Male Chinese water deer have long, fang-like tusks that earned them the nickname "vampire deer."
 🦌 Chinese Water Deer: Chinese water deer can have up to six fawns at a time, more than any other deer.
 🦌 Père David's Deer: The last herd was kept in the Imperial Hunting Park near Beijing, and most were lost in floods and the Boxer Rebellion.
 🦌 Père David's Deer: Père David's deer have wide hooves and love water.
@@ -677,7 +681,6 @@
 🐦 Toco Toucan: The toco toucan is the largest toucan.
 🐦 Collared Aracari: Collared aracaris roost together in tree holes, sometimes five or six at once.
 🐦 Emerald Toucanet: Emerald toucanets are small, bright green toucans.
-🐦 Emerald Toucanet: Emerald toucanets make a barking call.
 🐦 Pileated Woodpecker: Pileated woodpecker holes provide shelter for owls, ducks, and bats.
 🐦 Northern Flicker: Northern flickers have yellow or red feather shafts in their wings.
 🐦 Red-headed Woodpecker: Red-headed woodpeckers catch insects in flight, unusual for woodpeckers.
@@ -782,7 +785,6 @@
 🐦 North Island Kōkako: Kōkako have blue wattles and sing hauntingly beautiful songs.
 🐦 North Island Kōkako: Kōkako pairs sing duets that can last over an hour.
 🐦 Hihi: Hihi, or stitchbirds, are nectar-feeding birds found only in New Zealand.
-🐦 Hihi: Hihi are the only birds known to mate face to face.
 🐦 New Zealand Bellbird: New Zealand bellbirds feed on nectar and pollinate native plants.
 🐦 Weka: Weka are curious and bold around people.
 🐍 Black-necked Spitting Cobra: Venom in the eyes causes intense pain and can lead to blindness if not washed out.
@@ -818,6 +820,7 @@
 🦎 Lace Monitor: Lace monitors are Australia's second-largest lizards.
 🦎 Crocodile Monitor: Crocodile monitors may be the longest lizards in the world, with tails much longer than their bodies.
 🦎 Crocodile Monitor: Crocodile monitors live in trees and use their long tails for balance.
+🦎 Crocodile Monitor: Crocodile monitors have long, curved teeth.
 🦎 Emerald Tree Monitor: Emerald tree monitors live in the rainforests of New Guinea.
 🦎 Veiled Chameleon: Veiled chameleons live in mountain regions of Yemen and Saudi Arabia.
 🦎 Veiled Chameleon: Veiled chameleons are popular pets.
@@ -841,7 +844,6 @@
 🦎 Five-lined Skink: Female five-lined skinks guard their eggs.
 🦎 Sandfish: Sandfish skinks live in Saharan deserts.
 🦎 Madagascar Giant Day Gecko: Madagascar giant day geckos are bright green with red spots.
-🦎 Madagascar Giant Day Gecko: Day geckos drink nectar from flowers.
 🦎 Mediterranean House Gecko: Mediterranean house geckos make chirping sounds.
 🦎 Burton's Legless Lizard: Burton's legless lizards eat other lizards.
 🦎 Eastern Glass Lizard: Glass lizards have eyelids and ear openings, unlike snakes.
@@ -1099,6 +1101,7 @@
 🦐 Banded Coral Shrimp: Banded coral shrimp have long white antennae.
 🦐 Peppermint Shrimp: Peppermint shrimp have red stripes.
 🦐 Peppermint Shrimp: Peppermint shrimp can be both male and female.
+🦐 Peppermint Shrimp: Peppermint shrimp clean fish.
 🦐 Giant Isopod: A giant isopod in a Japanese aquarium went over five years without eating.
 🦐 Tongue-eating Louse: Tongue-eating lice are isopods.
 🦐 Copepods: Copepods have one eye.
@@ -1461,6 +1464,7 @@
 🐦 Green Heron: Green herons drop bait like bread or insects on the water to lure fish.
 🐦 Green Heron: Green herons are one of the few tool-using birds.
 🐦 Black-crowned Night Heron: Black-crowned night herons have red eyes.
+🐦 Eurasian Bittern: Eurasian bitterns sway with reeds in the wind.
 🐦 American Bittern: American bitterns make a gulping "pump-er-lunk" call.
 🐦 American Bittern: American bitterns live in marshes.
 🦩 Greater Flamingo: Greater flamingos get their pink color from carotenoids in their food.
@@ -1573,7 +1577,6 @@
 🐟 Harlequin Rasbora: Harlequin rasboras have a black triangle patch.
 🐟 Pearl Gourami: Male pearl gouramis build bubble nests.
 🐟 Pearl Gourami: Pearl gouramis breathe air.
-🐟 Pearl Gourami: Pearl gouramis make croaking sounds.
 🐟 Kissing Gourami: Kissing gouramis press their lips together.
 🐟 Kissing Gourami: Kissing gourami "kisses" are actually contests.
 🐟 Kissing Gourami: Kissing gouramis scrape algae.
@@ -1783,7 +1786,6 @@
 🦗 Leafhoppers: Leafhoppers feed on sap.
 🦗 Planthoppers: Planthopper nymphs have gears on their legs.
 🦗 Planthoppers: Planthopper nymphs have waxy tails.
-🪲 Mealybugs: Mealybugs feed on sap.
 🪲 Mealybugs: Mealybugs are pests.
 🦟 Whiteflies: Whiteflies are tiny white insects.
 🦟 Psyllids: Psyllids are jumping plant lice.
@@ -1946,6 +1948,7 @@
 🐢 Painted Terrapin: Painted terrapins are critically endangered.
 🐢 Roti Island Snake-necked Turtle: Roti Island snake-necked turtles live on one island.
 🐢 Twist-necked Turtle: Twist-necked turtles have very flat shells.
+🐢 Twist-necked Turtle: Twist-necked turtles live in puddles.
 🐢 Yellow-spotted River Turtle: Yellow-spotted river turtles have yellow spots on their heads.
 🐢 Yellow-spotted River Turtle: Yellow-spotted river turtles filter food from water.
 🐊 Siamese Crocodile: Siamese crocodiles are farmed for leather.
@@ -2001,7 +2004,6 @@
 🦇 Eastern Red Bat: Eastern red bats have red fur.
 🦇 Eastern Red Bat: Eastern red bats can have up to four pups.
 🦇 Indiana Bat: Indiana bats roost under bark.
-🦇 Hairy-legged Vampire Bat: Hairy-legged vampire bats drink bird blood.
 🦇 Tent-making Bat: Tent-making bats have white stripes.
 🦇 Tube-nosed Fruit Bat: Tube-nosed fruit bats eat fruit.
 🦇 Disk-winged Bat: Disk-winged bats roost in rolled leaves.
@@ -2313,7 +2315,6 @@
 🦉 Northern Hawk Owl: Northern hawk owls perch on treetops.
 🦉 Southern Boobook: Southern boobooks are Australia's smallest owls.
 🦉 Morepork: Moreporks eat weta.
-🦉 Australian Masked Owl: Australian masked owls have heart-shaped faces.
 🦉 Australian Masked Owl: Australian masked owls nest in tree hollows.
 🦉 Oriental Bay Owl: Oriental bay owls are rarely seen.
 🐟 European Sprat: European sprats are canned as brisling.
@@ -2404,6 +2405,5 @@
 🦎 Red Hills Salamander: Red Hills salamanders are threatened.
 🦎 Black-bellied Salamander: Black-bellied salamanders live in streams.
 🦎 Black-bellied Salamander: Black-bellied salamanders have no lungs.
-🦎 Cave Salamander: Cave salamanders climb.
 🦎 Cave Salamander: Cave salamanders have no lungs.
 🦎 Coastal Giant Salamander: Coastal giant salamanders are large.
