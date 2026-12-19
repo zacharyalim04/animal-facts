@@ -158,6 +158,7 @@
 🦑 Colossal Squid: The first-ever footage of a live colossal squid in its natural habitat was captured in 2025.
 🦑 Vampire Squid: Vampire squid eat "marine snow," falling bits of dead plankton and waste.
 🦑 Vampire Squid: Vampire squid can turn themselves inside out, wrapping their webbed arms over their bodies.
+🦑 Common Cuttlefish: Giant Australian cuttlefish gather in huge numbers each winter in South Australia to breed.
 🐚 Chambered Nautilus: Nautiluses can have around 90 tentacles, which have no suckers.
 🦐 Mantis Shrimp: Mantis shrimp have up to 16 types of color receptors, compared with our three.
 🦐 Mantis Shrimp: A mantis shrimp's strike creates bubbles that collapse with a flash of light and heat.
@@ -300,6 +301,7 @@
 🐬 Vaquita: The vaquita is the world's most endangered marine mammal; 2025 surveys found only about 7 to 10 left.
 🐬 Vaquita: Vaquitas are the smallest porpoises, about 1.5 meters long.
 🐬 Amazon River Dolphin: Botos can bend their necks and swim through flooded forests, weaving between trees.
+🐾 West Indian Manatee: Manatees are sometimes called sea cows, and their closest relatives are elephants.
 🐾 West Indian Manatee: Manatees can't survive in water colder than about 20°C for long periods.
 🐾 Dugong: Dugongs can live around 70 years.
 🦭 Steller Sea Lion: Steller sea lions are the largest sea lions; males can weigh about 1,000 kilograms.
@@ -595,10 +597,6 @@
 🐈 Iberian Lynx: Thanks to conservation, the Iberian lynx population reached a record 2,663 in 2025.
 🐈 Iberian Lynx: Iberian lynx eat mostly rabbits.
 🐐 Chamois: Chamois can leap about 2 meters high and 6 meters far on steep mountain slopes.
-🐗 Wild Boar: Wild boars are the ancestors of domestic pigs.
-🐗 Wild Boar: Wild boar piglets have striped coats for camouflage.
-🐇 European Hare: Hares "box" in spring; it's usually a female fending off an eager male.
-🐇 European Hare: Unlike rabbits, baby hares are born with fur and open eyes.
 🦌 Fallow Deer: Fallow deer stags have wide, flat antlers shaped like a hand.
 🦭 Grey Seal: About a third of the world's grey seals breed around the coasts of Britain.
 🦌 Svalbard Reindeer: Svalbard reindeer are short and chunky, with stubby legs to save heat in the High Arctic.
@@ -610,8 +608,6 @@
 🐾 Black-footed Ferret: In 2020, a black-footed ferret named Elizabeth Ann became the first U.S. endangered species to be cloned.
 🐾 Fisher: Fishers are among the few predators that regularly eat porcupines.
 🐺 Mexican Gray Wolf: The Mexican gray wolf is the rarest subspecies of gray wolf in North America.
-🐇 Volcano Rabbit: The volcano rabbit lives only on the slopes of a few volcanoes near Mexico City.
-🐇 Volcano Rabbit: The volcano rabbit has tiny round ears and squeaks like a pika.
 🐾 Baird's Tapir: Baird's tapir is the national animal of Belize, where it's called the "mountain cow."
 🐈 Andean Mountain Cat: The Andean mountain cat is one of the rarest cats in the Americas.
 🦙 Guanaco: Guanacos are wild ancestors of llamas and live in Patagonia and the Andes.
@@ -1131,6 +1127,7 @@
 🦭 Australian Sea Lion: Australian sea lions have an unusual breeding cycle of about 18 months.
 🦭 Crabeater Seal: Crabeater seals don't eat crabs; they eat mostly krill.
 🦭 Crabeater Seal: Crabeater seals have teeth with lobes that work like a sieve to strain krill.
+🦭 Crabeater Seal: Crabeater seals are thought to be the most numerous seals in the world.
 🦭 Southern Elephant Seal: Male southern elephant seals can weigh about 4,000 kilograms.
 🦭 Southern Elephant Seal: Southern elephant seals can dive over 2,000 meters.
 🦭 Southern Elephant Seal: Southern elephant seals are used by scientists to collect ocean data with sensors glued to their heads.
@@ -1142,6 +1139,7 @@
 🐧 Fiordland Penguin: Fiordland penguins swim thousands of kilometers to the Southern Ocean after breeding.
 🦅 Northern Goshawk: Goshawks were prized by medieval nobles for falconry.
 🦅 Black Kite: Black kites in Australia have been seen spreading fires by carrying burning sticks.
+🦅 Snail Kite: Snail kites eat almost nothing but apple snails.
 🦅 Swallow-tailed Kite: Swallow-tailed kites eat and drink while flying.
 🦅 Wedge-tailed Eagle: Wedge-tailed eagles can soar at heights of about 1,800 meters.
 🦅 White-tailed Eagle: White-tailed eagles have wingspans of up to about 2.5 meters.
@@ -1523,6 +1521,7 @@
 🐟 Pacific Bluefin Tuna: A Pacific bluefin tuna sold for about $3.1 million in Tokyo in 2019.
 🐟 Pacific Bluefin Tuna: Pacific bluefin tuna can weigh over 450 kilograms.
 🐟 Humphead Parrotfish: Humphead parrotfish eat about 5 tons of coral a year each.
+🐟 Clown Triggerfish: Clown triggerfish are aggressive.
 🐟 Copperband Butterflyfish: Copperband butterflyfish have long snouts.
 🐟 Copperband Butterflyfish: Copperband butterflyfish eat aiptasia anemones.
 🐟 Yellowhead Jawfish: Male yellowhead jawfish carry eggs in their mouths.
@@ -1545,6 +1544,7 @@
 🐟 Black Dragonfish: Female black dragonfish have long chin barbels with glowing tips.
 🐟 Mariana Snailfish: Mariana snailfish live deeper than almost any other fish, over 8,000 meters.
 🐟 Mariana Snailfish: Mariana snailfish were described in 2017.
+🐟 Freshwater Angelfish: Freshwater angelfish have triangle-shaped bodies.
 🐟 Clown Loach: Clown loaches live in rivers of Borneo and Sumatra.
 🐟 Wels Catfish: Wels catfish can reach about 2.7 meters long.
 🐟 Channel Catfish: Channel catfish feed at night.

@@ -224,6 +224,7 @@
 🦌 Arabian Oryx: Arabian oryx can sense rain from far away and travel toward it.
 🦌 Sitatunga: Sitatungas have long, splayed hooves for walking through swamps.
 🦌 Common Eland: Male elands make a clicking sound when they walk.
+🐇 European Hare: Unlike rabbits, baby hares are born with fur and open eyes.
 🐐 Mountain Goat: Mountain goats have hooves with rough pads that grip steep cliffs like climbing shoes.
 🐐 Mountain Goat: Mountain goats aren't true goats; they're related to antelopes and sheep.
 🐟 Silver Arowana: Arowanas can leap out of the water to snatch insects and even birds from branches.
@@ -488,6 +489,7 @@
 🐀 Water Opossum: Male water opossums also have a pouch, which protects their genitals while swimming.
 🦘 Eastern Grey Kangaroo: Eastern grey kangaroos live in large groups called mobs.
 🦘 Musky Rat-kangaroo: Musky rat-kangaroos hop on all four legs instead of just the back two.
+🦘 Woylie: Woylies carry nesting material curled in their tails.
 🦘 Long-nosed Potoroo: A single potoroo can dig thousands of small holes a year, helping turn over the soil.
 🐁 Honey Possum: Honey possums have brush-tipped tongues for collecting nectar.
 🐁 Honey Possum: Male honey possums produce the longest sperm of any mammal.
@@ -955,6 +957,7 @@
 🐸 Marbled Salamander: Marbled salamanders breed in autumn.
 🐸 Red Salamander: Red salamanders are bright red with black spots.
 🐸 Arboreal Salamander: Arboreal salamanders can jump off branches and glide like skydivers.
+🐸 Arboreal Salamander: Arboreal salamanders live in oak forests of California.
 🐸 Ensatina: Ensatinas form a ring of related forms around California's Central Valley.
 🐸 Ensatina: Ensatinas raise their tails and release a sticky white substance when threatened.
 🐸 Two-toed Amphiuma: Two-toed amphiumas look like eels but have four tiny legs.
@@ -1315,7 +1318,6 @@
 🐝 Giant Ichneumon Wasps: Giant ichneumon wasps have long egg-laying tubes.
 🐝 Giant Ichneumon Wasps: Giant ichneumon wasps don't sting people.
 🐝 Sweat Bees: Sweat bees lick sweat for salt.
-🐝 Sweat Bees: Sweat bees are important pollinators.
 🐝 Orchid Bees: Male orchid bees collect perfumes.
 🐝 Stingless Bees: Stingless bees can't sting.
 🐝 Stingless Bees: Stingless bees make honey.
@@ -1934,7 +1936,6 @@
 🦎 Great Desert Skink: Great desert skinks are vulnerable.
 🐢 Common Musk Turtle: Common musk turtles are called "stinkpots."
 🐢 Ornate Box Turtle: Ornate box turtles live in prairies.
-🐢 Blanding's Turtle: Blanding's turtles are endangered.
 🐢 Northern Map Turtle: Northern map turtles eat snails and mussels.
 🐢 Smooth Softshell Turtle: Smooth softshell turtles bury in sand.
 🐢 Asian Forest Tortoise: Asian forest tortoises guard their nests.
@@ -2082,7 +2083,7 @@
 🐦 Pine Grosbeak: Pine grosbeaks are large finches.
 🐦 Pine Grosbeak: Pine grosbeaks are tame.
 🐦 House Finch: Male house finches get red from food.
-🐦 Western Meadowlark: Western meadowlarks sing flutelike songs.
+🐦 Red Bishop: Red bishops nest in colonies.
 🐦 Great-tailed Grackle: Great-tailed grackles spread north.
 🐦 Great-tailed Grackle: Great-tailed grackles make loud calls.
 🐦 Yellow-headed Blackbird: Yellow-headed blackbirds have yellow heads.
@@ -2238,7 +2239,6 @@
 🐒 Tibetan Macaque: Tibetan macaques are the largest macaques.
 🐒 Tibetan Macaque: Tibetan macaques hold up babies to make friends.
 🐒 Tibetan Macaque: Tibetan macaques live on Mount Huangshan.
-🐒 Talapoin: Talapoins live near rivers.
 🐒 Grey-cheeked Mangabey: Grey-cheeked mangabeys have shaggy capes.
 🐒 Grey-cheeked Mangabey: Grey-cheeked mangabeys whoop.
 🐒 Sooty Mangabey: Sooty mangabeys are gray.

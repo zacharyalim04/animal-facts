@@ -70,7 +70,6 @@
 🐟 Goldfish: Goldfish can remember things for months, not just a few seconds.
 🐟 Wolf Eel: Wolf eel pairs mate for life and share a den.
 🦑 Common Cuttlefish: Cuttlefish can create moving, flashing patterns on their skin to hypnotize prey.
-🦑 Common Cuttlefish: Giant Australian cuttlefish gather in huge numbers each winter in South Australia to breed.
 🦀 Christmas Island Red Crab: Every year, tens of millions of red crabs migrate from the forest to the sea on Christmas Island.
 🪼 Australian Box Jellyfish: Unlike many jellyfish, box jellyfish can actively swim at several km/h.
 🪼 Portuguese Man o' War: The Portuguese man o' war isn't a jellyfish; it's a colony of tiny animals working together.
@@ -156,7 +155,6 @@
 🐋 Gray Whale: Some gray whales in Mexico's lagoons approach boats and let people touch them.
 🐬 Amazon River Dolphin: Botos are the largest river dolphins in the world.
 🐬 Harbor Porpoise: When harbor porpoises breathe, they make a puffing sound like a sneeze.
-🐾 West Indian Manatee: Manatees are sometimes called sea cows, and their closest relatives are elephants.
 🦭 Steller Sea Lion: Steller sea lions roar instead of barking like California sea lions.
 🦭 Northern Elephant Seal: Elephant seals spend most of the year at sea, sleeping in short naps while diving.
 🐢 Loggerhead Sea Turtle: Loggerheads have big heads and strong jaws for crushing crabs and clams.
@@ -220,6 +218,8 @@
 🦋 Mayflies: Some adult mayflies live for less than a day.
 🐛 Centipedes: Centipedes always have an odd number of pairs of legs.
 🐾 Indian Grey Mongoose: Mongooses are famous for fighting cobras, relying on speed and thick fur.
+🐗 Wild Boar: Wild boar piglets have striped coats for camouflage.
+🐇 Volcano Rabbit: The volcano rabbit lives only on the slopes of a few volcanoes near Mexico City.
 🐦 White Stork: White storks often nest on rooftops and church towers.
 🐟 Silver Arowana: Arowana fathers carry their eggs and babies in their mouths.
 🐒 Bonobo: Bonobos are slightly more slender than chimpanzees and have longer legs.
@@ -542,7 +542,6 @@
 🦭 Bearded Seal: Bearded seals feed on the seafloor, finding clams and crabs with their whiskers.
 🦭 Bearded Seal: Bearded seals are a favorite prey of polar bears.
 🦭 Ringed Seal: Ringed seals give birth in snow caves on the ice.
-🦭 Crabeater Seal: Crabeater seals are thought to be the most numerous seals in the world.
 🦭 Ross Seal: Ross seals are the least-known seals in Antarctica.
 🦭 Ross Seal: Ross seals make strange siren-like calls.
 🦭 Baikal Seal: Baikal seals live in Lake Baikal in Siberia, the world's deepest lake.
@@ -556,7 +555,6 @@
 🐧 Fiordland Penguin: Fiordland penguins have yellow eyebrow stripes.
 🦅 Harris's Hawk: Harris's hawks hunt in cooperative groups, unusual for birds of prey.
 🦅 Common Buzzard: Common buzzards soar in circles on rising warm air.
-🦅 Snail Kite: Snail kites eat almost nothing but apple snails.
 🦅 Snail Kite: In Florida, snail kites are endangered.
 🦅 White-tailed Eagle: White-tailed eagles are nicknamed "flying barn doors."
 🦅 Egyptian Vulture: Egyptian vultures are endangered.
@@ -1055,7 +1053,6 @@
 🐟 Humphead Parrotfish: Humphead parrotfish are the largest parrotfish.
 🐟 Yellow Tang: Most yellow tangs in aquariums came from Hawaii.
 🐟 Yellow Tang: Yellow tangs eat algae on reefs.
-🐟 Clown Triggerfish: Clown triggerfish are aggressive.
 🐟 Picasso Triggerfish: Picasso triggerfish have patterns that look like abstract art.
 🐟 Copperband Butterflyfish: Copperband butterflyfish have orange bands.
 🐟 Emperor Angelfish: Young emperor angelfish have blue and white rings.
@@ -1089,7 +1086,6 @@
 🐟 Mariana Snailfish: Mariana snailfish have soft, jelly-like bodies.
 🐟 Telescopefish: Telescopefish can swallow large prey.
 🐟 Telescopefish: Telescopefish live in deep water.
-🐟 Freshwater Angelfish: Freshwater angelfish have triangle-shaped bodies.
 🐟 Freshwater Angelfish: Freshwater angelfish live in the Amazon.
 🐟 Neon Tetra: Neon tetras swim in schools.
 🐟 Neon Tetra: Neon tetras live in blackwater streams.
@@ -1310,6 +1306,7 @@
 🐝 European Hornet: European hornets hunt insects.
 🐝 Cuckoo Wasps: Cuckoo wasps lay eggs in other wasps' nests.
 🐝 Giant Ichneumon Wasps: Giant ichneumon wasps drill into wood.
+🐝 Sweat Bees: Sweat bees are important pollinators.
 🐝 Orchid Bees: Orchid bees are metallic.
 🐝 Orchid Bees: Orchid bees pollinate orchids.
 🐝 Wallace's Giant Bee: Wallace's giant bee is the largest bee in the world.
@@ -1914,6 +1911,7 @@
 🦎 Pygmy Spiny-tailed Skink: Pygmy spiny-tailed skinks live in family groups.
 🦎 Pygmy Spiny-tailed Skink: Pygmy spiny-tailed skinks are small.
 🐢 Common Musk Turtle: Common musk turtles walk on the bottom.
+🐢 Blanding's Turtle: Blanding's turtles are endangered.
 🐢 River Cooter: River cooters have C-shaped marks.
 🐢 Smooth Softshell Turtle: Smooth softshell turtles are fast swimmers.
 🐢 Asian Forest Tortoise: Female Asian forest tortoises build nest mounds.
@@ -2067,6 +2065,7 @@
 🐦 Red Bishop: Male red bishops puff up red feathers.
 🐦 Red Bishop: Red bishops weave nests.
 🐦 Red Bishop: Red bishops live in reeds.
+🐦 Western Meadowlark: Western meadowlarks sing flutelike songs.
 🐦 Great-tailed Grackle: Great-tailed grackles roost in cities.
 🐦 Yellow-headed Blackbird: Yellow-headed blackbirds have harsh calls.
 🐦 Yellow-headed Blackbird: Yellow-headed blackbirds nest in marshes.
@@ -2245,6 +2244,7 @@
 🐒 Bonnet Macaque: Bonnet macaques live in southern India.
 🐒 Mona Monkey: Mona monkeys were taken to Grenada.
 🐒 Mona Monkey: Mona monkeys live in groups.
+🐒 Talapoin: Talapoins live near rivers.
 🐒 Sooty Mangabey: Sooty mangabeys live in groups.
 🦧 Tapanuli Orangutan: Tapanuli orangutans are the rarest great apes.
 🐒 Slender Loris: Slender lorises eat insects.
