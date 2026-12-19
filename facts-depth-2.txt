@@ -16,6 +16,7 @@
 🐦 Common Kingfisher: The design of Japan's bullet train nose was inspired by the beak of a kingfisher.
 🐦 Common Kingfisher: Kingfishers dive into water at high speed to catch fish.
 🐦 Hornbills: The casque on top of a hornbill's bill is often hollow and may amplify its calls.
+🐦 Hoatzin: Hoatzins digest leaves by fermenting them, which gives them a bad smell and the nickname "stinkbird."
 🐦 Keel-billed Toucan: Toucans can release heat through their bills to stay cool.
 🦢 Mute Swan: Mute swans are among the heaviest flying birds.
 🦢 Mute Swan: In the UK, the monarch holds a traditional claim to unmarked mute swans on open water.
@@ -24,6 +25,7 @@
 🐦 Black-capped Chickadee: Chickadees grow new brain cells each fall to help remember their hidden food.
 🐦 Blue-footed Booby: Bluer feet signal a healthier booby.
 🐦 Greater Roadrunner: To warm up on cold mornings, roadrunners expose a patch of dark skin on their back to the sun.
+🐦 Common Cuckoo: A cuckoo chick often pushes its host's eggs out of the nest.
 🐝 Bumblebees: Bumblebees have been seen rolling small balls, apparently for play.
 🐝 Bumblebees: Bumblebees can fly in colder weather than most bees because they warm up by shivering.
 🦋 Blue Morpho Butterfly: Blue morphos drink juice from rotting fruit instead of nectar.
@@ -31,6 +33,7 @@
 🦗 Stick Insects: Stick insects sway back and forth to look like twigs moving in the breeze.
 🦗 Crickets: Crickets "hear" with ears on their front legs.
 🐜 Termites: Termite mounds have air channels that work like natural air conditioning.
+🪳 Cockroaches: Cockroaches can live for about a week without their heads.
 🐻 Tardigrades: Tardigrades, or water bears, can survive freezing, boiling, radiation, and the vacuum of space.
 🐻 Tardigrades: Tardigrades can dry out into a "tun" and come back to life decades later when wet.
 🕷️ Goliath Birdeater: The Goliath birdeater is the world's largest spider by mass, about the size of a dinner plate.
@@ -48,11 +51,14 @@
 🐟 West Indian Ocean Coelacanth: Coelacanths have fleshy, limb-like fins that move in an alternating pattern like walking.
 🐟 Mudskippers: Mudskippers are fish that spend most of their time out of water.
 🐟 Mudskippers: Mudskippers breathe through their skin and the lining of their mouths when on land.
+🐠 Red Lionfish: Lionfish are native to the Indo-Pacific but have invaded the Atlantic and Caribbean.
 🐙 Blue-ringed Octopuses: Blue-ringed octopuses flash bright blue rings when threatened.
 🦑 Colossal Squid: Colossal squid have rotating hooks on their arms.
 🐚 Chambered Nautilus: A nautilus controls its depth by adjusting gas and liquid in the chambers of its shell.
 🦐 Pistol Shrimp: Pistol shrimp snap their claws so fast they create a bubble that pops with a loud bang.
 🦐 Pistol Shrimp: Pistol shrimp colonies are so noisy they can interfere with submarine sonar.
+🦀 Coconut Crab: The coconut crab is the largest land invertebrate, with legs spanning about a meter.
+🦀 Coconut Crab: Coconut crabs can crack open coconuts with their powerful claws.
 🪼 Portuguese Man o' War: A man o' war's gas-filled float works like a sail, pushing it across the ocean.
 🐒 Bonobo: Bonobo groups are usually led by females.
 🐾 Spotted Hyena: Hyena clans are ruled by females, which are larger than the males.
@@ -61,6 +67,7 @@
 🦓 Okapi: The okapi is a national symbol of the Democratic Republic of the Congo.
 🐾 Aardvark: Abandoned aardvark burrows become homes for many other animals, including warthogs and porcupines.
 🐗 Warthog: Warthogs run with their thin tails sticking straight up like an antenna.
+🐒 Aye-aye: After finding a grub, the aye-aye gnaws a hole in the wood and fishes it out with its special finger.
 🐾 Fossa: Fossas mainly hunt lemurs and can chase them through the trees.
 🐾 Fossa: Though it looks like a small cougar, the fossa is related to mongooses.
 🐃 Blue Wildebeest: Most wildebeest calves are born within a few weeks of each other, which helps more of them survive predators.
@@ -163,10 +170,13 @@
 🐦 European Starling: Huge flocks of starlings swirl together in amazing shapes called murmurations.
 🦅 Osprey: Ospreys turn fish headfirst in their talons to make them more aerodynamic.
 🦅 Turkey Vulture: Turkey vultures pee on their own legs to cool off.
+🐟 Mexican Tetra: Blind cavefish can sense their surroundings through water pressure changes.
 🐟 Hagfish: Hagfish can release huge amounts of slime in seconds to clog predators' gills.
 🐿️ Groundhog: On Groundhog Day, a groundhog named Punxsutawney Phil "predicts" whether spring will come early.
 🐿️ Groundhog: Groundhogs are good swimmers and climbers.
 🐾 Black-footed Ferret: Black-footed ferrets eat mostly prairie dogs and live in their burrows.
+🐟 European Eel: European eels travel thousands of kilometers to spawn in the Sargasso Sea.
+🐟 European Eel: No one has ever seen European eels spawn in the wild.
 🦛 Pygmy Hippopotamus: Pygmy hippos are endangered, with only a few thousand left in the wild.
 🦛 Pygmy Hippopotamus: Pygmy hippos' heads are rounder and their legs longer, relative to their size, than common hippos'.
 🦓 Grevy's Zebra: Grevy's zebras can go up to five days without water.
@@ -715,7 +725,6 @@
 🐦 Bluethroat: Bluethroats mimic other birds in their songs.
 🐦 Warbling White-eye: Warbling white-eyes were introduced to Hawaii and are now among its most common birds.
 🐦 Eurasian Blackcap: The change in blackcap migration has happened in just a few decades.
-🐦 Eurasian Blackcap: Blackcaps are nicknamed "northern nightingales" for their beautiful song.
 🐦 Kirtland's Warbler: Kirtland's warblers nest only in young jack pine forests, mostly in Michigan.
 🐦 Kirtland's Warbler: Kirtland's warblers winter in the Bahamas.
 🐦 Yellow Warbler: Yellow warblers sing "sweet, sweet, sweet, I'm so sweet."
@@ -999,7 +1008,6 @@
 🐟 Giant Trevally: Giant trevally hunt in groups.
 🐟 Giant Trevally: Giant trevally are prized by fly fishermen.
 🐟 Atlantic Tarpon: Atlantic tarpon have huge silver scales.
-🐟 Bonefish: Bonefish are nicknamed "gray ghosts."
 🐟 Bonefish: Bonefish have many small bones.
 🐟 Atlantic Halibut: Atlantic halibut are endangered from overfishing.
 🐟 European Plaice: European plaice lie on their left side.
@@ -1031,7 +1039,6 @@
 🐟 Lumpsucker: Lumpsucker roe is sold as cheap caviar.
 🐟 Flashlight Fish: Flashlight fish blink their lights on and off.
 🐟 Neon Goby: Neon gobies set up cleaning stations.
-🐟 Atlantic Midshipman: Atlantic midshipman have rows of glowing spots.
 🐟 Plainfin Midshipman: Plainfin midshipman humming has kept houseboat owners awake in California.
 🐟 Black Swallower: Black swallowers can swallow fish twice their length.
 🐟 Black Swallower: Black swallowers live in deep water.
@@ -1070,6 +1077,7 @@
 🐟 Brown Trout: Brown trout are popular with fly fishermen.
 🐟 Grayling: Graylings live in clean, fast rivers.
 🐟 Tench: Tench live in still ponds.
+🐟 Koi: Koi were bred from carp in Japan.
 🐟 Pacu: Pacus are related to piranhas.
 🐟 Pacu: Pacus help spread tree seeds.
 🐟 Payara: Payara have holes in their upper jaws for their fangs.
@@ -1192,7 +1200,6 @@
 🦋 Cracker Butterflies: Cracker butterflies blend with tree bark.
 🦋 Cracker Butterflies: Cracker butterflies eat rotting fruit.
 🦋 Ulysses Butterfly: Ulysses butterflies are a symbol of tourism in Queensland.
-🦋 Goliath Birdwing: Goliath birdwings are among the largest butterflies in the world.
 🦋 Goliath Birdwing: Goliath birdwings live in New Guinea.
 🦋 Rosy Maple Moth: Rosy maple moths are pink and yellow.
 🦋 Rosy Maple Moth: Rosy maple moth caterpillars eat maple leaves.
@@ -1534,7 +1541,6 @@
 🦈 Winghead Shark: Winghead sharks' wide heads may help them sense prey.
 🦈 Winghead Shark: Winghead sharks are endangered by fishing.
 🐟 Smalltooth Sawfish: Smalltooth sawfish swipe their saw-like snouts to stun fish.
-🐟 Smalltooth Sawfish: Smalltooth sawfish snouts are covered with sensors that detect prey.
 🐟 Atlantic Sturgeon: Atlantic sturgeon have bony plates called scutes instead of scales.
 🐟 Bowfin: Male bowfins guard their young.
 🐟 Marbled Lungfish: Marbled lungfish breathe air.
@@ -1623,7 +1629,6 @@
 🐟 Cuckoo Wrasse: Cuckoo wrasse change sex.
 🐟 Sixline Wrasse: Sixline wrasses have six blue stripes.
 🐟 Sixline Wrasse: Sixline wrasses eat parasites.
-🐟 Unicornfishes: Some unicornfishes have horns on their foreheads.
 🐟 Unicornfishes: Unicornfishes have tail spines.
 🐟 Unicornfishes: Unicornfishes eat algae.
 🐟 Convict Surgeonfish: Convict surgeonfish have black bars.
@@ -1730,7 +1735,6 @@
 🪲 Weevils: Weevils include pests of grain.
 🪲 Weevils: Weevils can be colorful.
 🪲 Boll Weevil: Boll weevils devastated cotton farms in the American South.
-🪲 Boll Weevil: Boll weevils lay eggs in cotton buds.
 🪲 Lesser Stag Beetle: Lesser stag beetles have small jaws.
 🪲 Oil Beetles: Oil beetles release toxic oil.
 🪲 Oil Beetles: Oil beetles can't fly.
@@ -1781,7 +1785,6 @@
 🦗 Peacock Katydid: Peacock katydids look like dead leaves.
 🦗 Peacock Katydid: Peacock katydids live in rainforests.
 🦗 True Katydids: True katydids look like leaves.
-🦗 Migratory Locust: Migratory locusts change color in swarms.
 🦗 Migratory Locust: Migratory locusts are widespread.
 🦗 Pygmy Grasshoppers: Pygmy grasshoppers are small.
 🦗 Pygmy Grasshoppers: Pygmy grasshoppers live near water.
@@ -1905,7 +1908,6 @@
 🐢 Common Musk Turtle: Common musk turtles release a smelly musk.
 🐢 Common Musk Turtle: Common musk turtles are small.
 🐢 Ornate Box Turtle: The ornate box turtle is Kansas's state reptile.
-🐢 Ornate Box Turtle: Ornate box turtles live in prairies.
 🐢 Northern Map Turtle: Female northern map turtles are much larger than males.
 🐢 Northern Map Turtle: Northern map turtles bask in groups.
 🐢 River Cooter: River cooters bask on logs.
@@ -2206,7 +2208,6 @@
 🦌 Pampas Deer: Pampas deer live in grasslands.
 🦌 Pampas Deer: Pampas deer are threatened.
 🦌 Red Brocket: Red brockets live in forests.
-🦌 Javan Mouse-deer: Javan mouse-deer have fangs.
 🐫 Wild Bactrian Camel: Wild Bactrian camels live in the Gobi Desert.
 🐗 Pygmy Hog: Pygmy hogs are the smallest wild pigs.
 🐗 Pygmy Hog: Pygmy hogs live in Assam.
@@ -2236,7 +2237,6 @@
 🐒 Mona Monkey: Mona monkeys have cheek pouches.
 🐒 Grey-cheeked Mangabey: Grey-cheeked mangabeys crack nuts with their teeth.
 🐒 Grey-cheeked Mangabey: Grey-cheeked mangabeys live high in trees.
-🐒 Grey-cheeked Mangabey: Grey-cheeked mangabeys whoop.
 🐒 Northern White-cheeked Gibbon: Northern white-cheeked gibbons sing duets.
 🦧 Tapanuli Orangutan: Tapanuli orangutans have frizzy fur.
 🐒 Slender Loris: Slender lorises have thin limbs.
@@ -2266,6 +2266,7 @@
 🦅 Brahminy Kite: Brahminy kites scavenge in harbors.
 🦅 Hen Harrier: Male hen harriers do sky dances.
 🦅 Hen Harrier: Hen harriers nest on moors.
+🦅 Montagu's Harrier: Montagu's harriers nest in wheat fields.
 🦅 Montagu's Harrier: Montagu's harriers are slender.
 🦅 Short-toed Snake Eagle: Short-toed snake eagles eat snakes.
 🦅 Short-toed Snake Eagle: Short-toed snake eagles hover.
@@ -2335,7 +2336,6 @@
 🐟 Atlantic Croaker: Atlantic croakers croak.
 🐟 Sheepshead: Sheepshead have black stripes.
 🐟 Emperor Red Snapper: Emperor red snappers have red bands.
-🐟 Emperor Red Snapper: Emperor red snappers live on reefs.
 🐟 Emperor Red Snapper: Emperor red snappers are prized food.
 🐟 Gag Grouper: Gag groupers live on reefs.
 🐟 Red Grouper: Red groupers dig holes on the seafloor.

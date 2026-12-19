@@ -44,7 +44,6 @@
 🐦 Lilac-breasted Roller: Lilac-breasted rollers get their name from the rolling, tumbling flights males perform.
 🐦 Lilac-breasted Roller: Lilac-breasted rollers have up to eight different colors in their feathers.
 🐦 Hoatzin: Hoatzin chicks have claws on their wings to help them climb trees.
-🐦 Hoatzin: Hoatzins digest leaves by fermenting them, which gives them a bad smell and the nickname "stinkbird."
 🐦 Keel-billed Toucan: A toucan's colorful bill is light because it's made of keratin with a spongy inside.
 🐦 Keel-billed Toucan: The keel-billed toucan is the national bird of Belize.
 🦅 Andean Condor: The Andean condor is one of the heaviest flying birds, with a wingspan over 3 meters.
@@ -84,8 +83,6 @@
 🐦 Northern Mockingbird: Mockingbirds imitate car alarms, frogs, and other birds.
 🐦 Superb Fairywren: Fairywren mothers teach a "password" call to their eggs, and chicks use it to beg for food.
 🐦 Superb Fairywren: Male superb fairywrens turn bright blue in breeding season.
-🐦 Common Cuckoo: Common cuckoos lay their eggs in other birds' nests, tricking them into raising the chick.
-🐦 Common Cuckoo: A cuckoo chick often pushes its host's eggs out of the nest.
 🐦 Japanese Tit: Japanese tits seem to use word-like call combinations with a kind of grammar.
 🐦 Japanese Tit: Japanese tits make a special call that means "snake!" and makes other tits look at the ground.
 🐦 Snowy Sheathbill: The snowy sheathbill is the only bird in Antarctica without webbed feet.
@@ -102,8 +99,6 @@
 🦋 Luna Moth: Luna moths have long tails on their wings that confuse bats' echolocation.
 🦋 Luna Moth: Adult luna moths don't eat and live only about a week.
 🦋 Hawk Moths: Some hawk moths can fly over 50 km/h, among the fastest insects.
-🐜 Eciton Army Ant: Army ants don't build permanent nests; they link their bodies together to form a living shelter called a bivouac.
-🐜 Eciton Army Ant: Army ants form living bridges with their bodies to cross gaps.
 🐜 Weaver Ant: Weaver ants build nests by stitching leaves together with silk made by their larvae.
 🐜 Weaver Ant: Weaver ants form chains with their bodies to pull leaves together.
 🐜 Bullet Ant: The bullet ant's sting is often ranked as the most painful insect sting in the world.
@@ -120,19 +115,14 @@
 🦗 Orchid Mantis: The orchid mantis attracts insects better than real flowers in some experiments.
 🦗 Stick Insects: The Lord Howe Island stick insect was thought extinct until about 24 were found on a rocky sea stack in 2001.
 🦗 Stick Insects: One of the longest insects known is a stick insect from China over 60 centimeters long.
-🦗 Desert Locust: Desert locust swarms can include billions of insects and cover hundreds of square kilometers.
-🦗 Desert Locust: A locust swarm can eat as much food in a day as tens of thousands of people.
 🦗 Periodical Cicadas: Periodical cicadas spend 13 or 17 years underground before emerging all at once.
 🦗 Periodical Cicadas: In 2024, two cicada broods emerged together for the first time since 1803.
 🦗 Periodical Cicadas: Cicadas are among the loudest insects, reaching over 100 decibels.
 🦗 Water Striders: Water striders walk on water thanks to water-repellent hairs on their legs.
 🐜 Termites: Some termite mounds in Africa can be over 9 meters tall.
 🐜 Termites: Magnetic termites in Australia build flat mounds aligned north to south.
-🦟 Mosquitoes: Only female mosquitoes bite; they need blood to make eggs.
-🦟 Mosquitoes: Mosquitoes are drawn to the carbon dioxide we breathe out.
 🪰 Housefly: Houseflies taste with their feet.
 🪰 Housefly: Flies see the world in slow motion compared to us, which makes them hard to swat.
-🪳 Cockroaches: Cockroaches can live for about a week without their heads.
 🪳 Cockroaches: Cockroaches have existed for over 300 million years.
 🦋 Glasswing Butterfly: Glasswing butterflies have see-through wings that make them hard for predators to spot.
 🐛 Silkworm: A single silkworm cocoon can be made of one silk thread up to about 900 meters long.
@@ -140,7 +130,6 @@
 🕷️ Jumping Spiders: One jumping spider species, Bagheera kiplingi, eats mostly plants.
 🕷️ Diving Bell Spider: The diving bell spider lives underwater in a bubble of air held in a silk web.
 🕷️ Darwin's Bark Spider: Darwin's bark spider spins the largest known orb webs, stretching up to about 25 meters across rivers.
-🕷️ Darwin's Bark Spider: Darwin's bark spider silk is one of the toughest biological materials known.
 🕷️ Orb-weaver Spiders: Many orb-weavers eat their webs each night and spin a new one.
 🕷️ Orb-weaver Spiders: Spider silk is stronger than steel of the same thickness.
 🕷️ Southern Black Widow: Female black widows have a red hourglass marking on their bellies.
@@ -202,8 +191,6 @@
 🐟 Mudskippers: Mudskippers skip and jump across mudflats using their fins.
 🐠 Mandarinfish: Mandarinfish are one of only two vertebrates known to make their own blue pigment.
 🐠 Mandarinfish: Mandarinfish are covered in smelly mucus instead of scales.
-🐠 Red Lionfish: Lionfish have venomous spines that deliver a painful sting.
-🐠 Red Lionfish: Lionfish are native to the Indo-Pacific but have invaded the Atlantic and Caribbean.
 🐟 Reef Stonefish: The stonefish is one of the most venomous fish in the world.
 🐟 Reef Stonefish: Stonefish look exactly like rocks or coral, hiding in plain sight.
 🐍 Moray Eels: Moray eels have a second set of jaws in their throats that pull prey inside.
@@ -233,10 +220,6 @@
 🐚 Chambered Nautilus: Nautiluses can have around 90 tentacles, which have no suckers.
 🦐 Mantis Shrimp: Mantis shrimp have up to 16 types of color receptors, compared with our three.
 🦐 Mantis Shrimp: A mantis shrimp's strike creates bubbles that collapse with a flash of light and heat.
-🦀 Coconut Crab: The coconut crab is the largest land invertebrate, with legs spanning about a meter.
-🦀 Coconut Crab: Coconut crabs can crack open coconuts with their powerful claws.
-🦀 Christmas Island Red Crab: Every year, tens of millions of red crabs migrate from the forest to the sea on Christmas Island.
-🦀 Christmas Island Red Crab: Christmas Island builds bridges and tunnels to help red crabs cross roads during migration.
 🦀 Japanese Spider Crab: The Japanese spider crab has the longest legs of any arthropod, spanning about 3.7 meters.
 🦀 Atlantic Horseshoe Crab: Horseshoe crabs have blue blood used to test medicines for bacterial contamination.
 🦀 Atlantic Horseshoe Crab: Horseshoe crabs have been around for over 400 million years.
@@ -251,16 +234,11 @@
 🪼 Immortal Jellyfish: The immortal jellyfish can turn back into a young polyp when stressed, restarting its life cycle.
 🪼 Comb Jellies: Comb jellies swim using rows of tiny beating hairs that scatter light into rainbows.
 🪸 Corals: Coral reefs cover less than 1 percent of the ocean floor but support about 25 percent of marine species.
-🌺 Sea Anemones: Sea anemones are related to jellyfish and corals.
-🌺 Sea Anemones: Some sea anemones can live for hundreds of years.
 ⭐ Crown-of-thorns Starfish: Crown-of-thorns starfish eat coral and can damage large parts of reefs during outbreaks.
 ⭐ Crown-of-thorns Starfish: Crown-of-thorns starfish can have up to 21 arms.
-🦔 Sea Urchins: Sea urchins have a mouth called Aristotle's lantern with five teeth.
-🦔 Sea Urchins: Some sea urchins carry shells and pebbles on their spines as a kind of hat.
 🥒 Sea Cucumbers: Some sea cucumbers shoot out sticky threads or even their organs to escape predators, then regrow them.
 🐷 Sea Pigs: Sea pigs are deep-sea sea cucumbers that walk on tube feet across the seafloor.
 🐚 Giant Clam: Giant clams can weigh over 200 kilograms and live over 100 years.
-🐚 Giant Clam: Giant clams farm algae inside their colorful lips for food.
 🐌 Sea Butterflies: Sea butterflies are tiny swimming snails that "fly" through the water with wing-like feet.
 🐌 Leaf Sheep: The leaf sheep sea slug can steal chloroplasts from algae and use them for photosynthesis.
 🧽 Sponges: Sponges are some of the simplest animals and have no organs.
@@ -371,6 +349,7 @@
 🐋 Bowhead Whale: Bowhead whales can break through sea ice up to about 60 centimeters thick with their heads.
 🐋 Bowhead Whale: Bowheads have the longest baleen of any whale, up to about 4 meters.
 🐋 Bowhead Whale: Bowheads have the thickest blubber of any animal, up to about 50 centimeters.
+🐋 Fin Whale: The fin whale is the second-largest animal on Earth.
 🐬 Vaquita: The vaquita is the world's most endangered marine mammal; 2025 surveys found only about 7 to 10 left.
 🐬 Vaquita: Vaquitas are the smallest porpoises, about 1.5 meters long.
 🐬 Amazon River Dolphin: Botos can bend their necks and swim through flooded forests, weaving between trees.
@@ -562,7 +541,6 @@
 🐦 Village Weaver: Male weaver birds weave intricate nests from grass, even tying knots.
 🐦 Greater Honeyguide: Greater honeyguides lead people to bees' nests, and people in Mozambique call them with a special "brrr-hm" sound.
 🐦 Oilbird: Oilbirds live in caves and use echolocation clicks to navigate in the dark.
-🐦 Oilbird: Oilbirds are the only nocturnal fruit-eating birds in the world.
 🐦 Common Potoo: Potoos sit perfectly still on branches, looking just like a broken tree stump.
 🐦 Common Potoo: Potoos have huge mouths and eerie, ghostly calls.
 🐦 Tawny Frogmouth: Tawny frogmouths are often mistaken for owls but are related to nightjars.
@@ -666,8 +644,6 @@
 🐟 Rainbow Trout: Rainbow trout that migrate to the ocean are called steelhead.
 🐟 Northern Pike: Northern pike ambush prey with sudden bursts of speed from weedy hiding spots.
 🐟 Common Carp: Koi are colorful carp bred in Japan, and some live for over 100 years.
-🐟 Mexican Tetra: Mexican blind cavefish have lost their eyes after living in total darkness for generations.
-🐟 Mexican Tetra: Blind cavefish can sense their surroundings through water pressure changes.
 🐟 Lampreys: Lampreys have no jaws, just a round sucker mouth full of teeth.
 🐟 Sturgeons: Sturgeons have been around since the time of the dinosaurs.
 🐟 Sturgeons: Beluga sturgeon can live over 100 years and weigh over 1,000 kilograms.
@@ -858,8 +834,6 @@
 🐟 Murray Cod: The Murray cod is Australia's largest freshwater fish and can live over 40 years.
 🐟 Barramundi: Barramundi are born male and many become female as they grow older.
 🐟 Atlantic Herring: Herring communicate in the dark by releasing bubbles from their rear ends, called "fast repetitive ticks."
-🐟 European Eel: European eels travel thousands of kilometers to spawn in the Sargasso Sea.
-🐟 European Eel: No one has ever seen European eels spawn in the wild.
 🦒 Giraffe: Scientists now recognize four species of giraffe based on genetic studies, though not everyone agrees.
 🐆 Cheetah: Cheetahs were reintroduced to India in 2022, more than 70 years after they disappeared there.
 🦛 Pygmy Hippopotamus: A pygmy hippo stands only about 75 to 100 centimeters tall at the shoulder.
@@ -916,6 +890,7 @@
 🐾 Rock Hyrax: Hyraxes' urine leaves crystallized deposits on rocks called hyraceum.
 🐾 Rock Hyrax: Hyraceum built up over thousands of years has been used by scientists to study past climates.
 🐒 Mandrill: Mandrill males can weigh around 30 kilograms, about three times as much as females.
+🐒 Mandrill: Mandrills live in the rainforests of Gabon, Cameroon, Equatorial Guinea, and Republic of the Congo.
 🐒 Mandrill: Mandrill hordes in Gabon have been counted at more than 800 animals.
 🐺 Ethiopian Wolf: There are only around 500 Ethiopian wolves left in the wild.
 🐒 Gelada: Geladas use their fingers to pluck grass blades and dig roots.
@@ -1159,6 +1134,7 @@
 🐈 European Wildcat: Wildcats bred in captivity have been released in the Scottish Highlands since 2023.
 🐏 Mouflon: Mouflons were introduced to many parts of Europe for hunting.
 🐁 Edible Dormouse: Edible dormice hibernate for up to about seven months a year.
+🐁 Edible Dormouse: The ancient Romans kept edible dormice in special jars and fattened them as a delicacy.
 🐁 Edible Dormouse: Edible dormice were introduced to England in 1902 by Walter Rothschild.
 🐁 Eurasian Harvest Mouse: Harvest mice weigh only about 6 grams.
 🐁 Eurasian Harvest Mouse: Harvest mice have prehensile tails that help them climb grass stalks.
@@ -1336,6 +1312,7 @@
 🪶 Cattle Egret: Cattle egrets spread from Africa to the Americas on their own in the late 1800s.
 🪶 Grey Heron: Grey herons sometimes eat ducklings, rats, and moles.
 🪶 Scarlet Ibis: Scarlet ibises get their bright red color from pigments in the crabs and shrimp they eat.
+🪶 Sacred Ibis: Millions of ibis mummies have been found in ancient Egyptian tombs.
 🪶 Eurasian Spoonbill: Eurasian spoonbills returned to breed in Britain in 2010 after hundreds of years.
 🪶 Wood Stork: Wood storks snap their bills shut on fish in about 25 milliseconds, one of the fastest reflexes of any vertebrate.
 🪶 Wood Stork: Wood storks were moved from endangered to threatened in 2014.
@@ -1451,6 +1428,7 @@
 🐦 Brown Thrasher: Brown thrashers may have the largest song repertoires of any North American bird, with over 1,100 song types.
 🐦 Eastern Bluebird: Eastern bluebirds can spot insects from over 50 meters away.
 🐦 Eastern Bluebird: Eastern bluebirds aren't actually blue pigment; their color comes from how feathers scatter light.
+🐦 Mountain Bluebird: Male mountain bluebirds are sky-blue all over.
 🐦 Song Thrush: Song thrush numbers have fallen in Britain since the 1970s.
 🐦 Northern Wheatear: Some northern wheatears weighing only 25 grams migrate about 30,000 kilometers a year.
 🐦 Warbling White-eye: Warbling white-eyes feed on nectar from plum and cherry blossoms.
@@ -1482,6 +1460,7 @@
 🐦 Eurasian Golden Oriole: Golden orioles sing a flute-like "weela-weeoo."
 🐦 Indian Paradise Flycatcher: Male Indian paradise flycatchers have tail streamers up to about 30 centimeters long.
 🐦 Red-whiskered Bulbul: Red-whiskered bulbuls were introduced to Florida, Australia, and Mauritius.
+🐦 New Holland Honeyeater: New Holland honeyeaters have yellow wing patches and white eyes.
 🐦 Regent Honeyeater: Some young regent honeyeaters are forgetting their own species' song because there are too few adults to learn from.
 🐦 Regent Honeyeater: Zoo-bred regent honeyeaters are taught their song with recordings before release.
 🐦 Splendid Fairywren: Splendid fairywrens have long, upright tails.
@@ -1515,6 +1494,7 @@
 🐍 African Rock Python: The African rock python is Africa's largest snake, reaching over 6 meters.
 🐍 Eastern Coral Snake: Eastern coral snakes are shy and rarely bite people.
 🐍 Boomslang: In 1957, herpetologist Karl Schmidt died after being bitten by a boomslang.
+🐍 Mangrove Snake: Mangrove snakes are black with bright yellow bands.
 🐍 Black Rat Snake: Black rat snakes can reach over 2 meters long.
 🐍 Bullsnake: Bullsnakes are excellent burrowers and dig into gopher tunnels.
 🐍 Bullsnake: Bullsnakes can reach over 2 meters long.
@@ -1661,6 +1641,7 @@
 🐟 Pinecone Fish: Pinecone fish get their light from bacteria.
 🐟 Neon Goby: Neon gobies clean parasites off larger fish.
 🐟 Northern Clingfish: Northern clingfish can hold up to about 150 times their own weight.
+🐟 Atlantic Midshipman: Atlantic midshipman are named for spots that resemble uniform buttons.
 🐟 Fangtooth: Fangtooths have sockets in the roofs of their mouths for their long teeth.
 🐟 Fangtooth: Fangtooths live at depths up to about 5,000 meters.
 🐟 Lanternfishes: Lanternfishes are among the most numerous vertebrates on Earth.
@@ -1673,6 +1654,7 @@
 🐟 Elephantnose Fish: Elephantnose fish use electric fields to sense their surroundings.
 🐟 Yellow Perch: Yellow perch are common in the Great Lakes.
 🐟 Brook Trout: Brook trout have worm-like markings on their backs.
+🐟 Grayling: Graylings are called "lady of the stream."
 🐟 Common Bream: Common bream have deep, flat bodies.
 🐟 Koi: Koi can live over 50 years.
 🐟 Koi: A koi named Hanako reportedly lived about 226 years.
@@ -1798,6 +1780,7 @@
 🪲 Violin Beetle: Violin beetles spray acid.
 🪲 Emerald Ash Borer: Emerald ash borer larvae tunnel under bark.
 🪲 Emerald Ash Borer: Emerald ash borers arrived from Asia.
+🦗 Common Green Darner: Common green darners migrate across North America.
 🦗 Wandering Glider: Wandering gliders make the longest migration of any insect, about 18,000 kilometers across the Indian Ocean.
 🦗 Helicopter Damselflies: Helicopter damselflies have wingspans up to about 19 centimeters.
 🦗 Chinese Mantis: Chinese mantises were introduced to the United States in 1896.
@@ -1807,8 +1790,10 @@
 🦗 Spotted Lanternfly: Spotted lanternflies arrived in Pennsylvania in 2014.
 🦗 Thorn Bug: Thorn bugs look like thorns.
 🪲 Giant Water Bugs: Male giant water bugs carry eggs on their backs in some species.
+🪲 Aphids: Some aphids are born already pregnant.
 🪲 Froghoppers: Froghoppers can jump over 100 times their length.
 🪲 Lac Insect: Lac was used to make early records.
+🪲 Earwigs: Earwigs don't crawl into ears.
 🪲 Silverfish: Silverfish have existed for about 400 million years.
 🦟 Fleas: Fleas can jump about 100 times their body length.
 🦟 Caddisflies: Caddisfly larvae build cases from sand and sticks.
@@ -1845,6 +1830,7 @@
 🕷️ Ticks: Ticks can swell up to 100 times.
 🐛 Giant Desert Centipede: Giant desert centipedes can reach about 20 centimeters.
 🐛 House Centipede: House centipedes have 15 pairs of long legs.
+🐛 House Centipede: House centipedes run fast.
 🐛 Illacme Millipede: Illacme plenipes millipedes can have up to 750 legs.
 🐛 Illacme Millipede: Illacme millipedes were rediscovered in 2005.
 🐛 Common Rough Woodlouse: Common rough woodlice are crustaceans.
@@ -1931,6 +1917,7 @@
 🦇 Spectral Bat: Spectral bats eat birds.
 🦇 Fishing Bat: Fishing bats use echolocation to find ripples.
 🦇 Lesser Long-nosed Bat: Lesser long-nosed bats were removed from the endangered list in 2018.
+🦇 Pallas's Long-tongued Bat: Pallas's long-tongued bats drink nectar.
 🦇 Mexican Long-tongued Bat: Mexican long-tongued bats have long snouts.
 🦇 Townsend's Big-eared Bat: Townsend's big-eared bats hibernate in caves.
 🦇 New Zealand Long-tailed Bat: New Zealand long-tailed bats were named Bird of the Year in 2021.
@@ -2069,6 +2056,7 @@
 🐦 Hooded Crow: Hooded crows are clever.
 🐦 Red Bird-of-paradise: Male red birds-of-paradise have red plumes.
 🐦 Twelve-wired Bird-of-paradise: Male twelve-wired birds-of-paradise have 12 wire-like feathers.
+🐦 Twelve-wired Bird-of-paradise: Twelve-wired birds-of-paradise live in swamps.
 🐦 Scarlet Robin: Scarlet robins pounce on insects.
 🦜 Major Mitchell's Cockatoo: Major Mitchell's cockatoos can live over 80 years.
 🐧 Erect-crested Penguin: Erect-crested penguins have upright yellow crests.
@@ -2078,6 +2066,7 @@
 🐟 Atlantic Sturgeon: Atlantic sturgeon can live about 60 years.
 🐟 Atlantic Sturgeon: Atlantic sturgeon leap high out of rivers.
 🐟 Beluga Sturgeon: Beluga sturgeon are among the largest freshwater fish, with records over 1,500 kilograms.
+🐟 Beluga Sturgeon: Beluga caviar is one of the most expensive foods in the world.
 🐟 Beluga Sturgeon: Beluga sturgeon can live over 100 years.
 🐟 Lake Sturgeon: Lake sturgeon can live over 150 years.
 🐟 Lake Sturgeon: Lake sturgeon can weigh over 90 kilograms.
@@ -2098,6 +2087,7 @@
 🐟 Redtail Catfish: Redtail catfish can reach about 1.8 meters long.
 🐟 Piraíba: Piraíba are among the largest catfish, reaching about 3.6 meters.
 🐟 Piraíba: Piraíba can weigh over 200 kilograms.
+🐟 Olympic Mudminnow: Olympic mudminnows live only in Washington State.
 🐟 Amazon Molly: Amazon mollies need sperm from other species to start their eggs.
 🐟 Amazon Molly: Amazon mollies are clones of their mothers.
 🐟 Southern Platyfish: Southern platyfish helped scientists study cancer.
@@ -2133,6 +2123,7 @@
 🐟 California Sheephead: California sheephead protect kelp forests.
 🐟 Ballan Wrasse: Ballan wrasse can live about 29 years.
 🐟 Convict Surgeonfish: Convict surgeonfish graze in schools.
+🐟 Pennant Bannerfish: Pennant bannerfish have long back fins.
 🐟 Pennant Bannerfish: Pennant bannerfish eat plankton.
 🐟 Blue-green Chromis: Blue-green chromis eat plankton.
 🐟 Maroon Clownfish: Maroon clownfish have spines on their cheeks.
@@ -2143,6 +2134,7 @@
 🐟 Psychedelic Frogfish: Psychedelic frogfish were described in 2009.
 🐟 Triplefins: New Zealand has many triplefin species.
 🐟 Triplefins: Triplefins are small.
+🐟 Giant Kelpfish: Giant kelpfish sway with kelp.
 🐟 Ocean Pout: Ocean pouts have antifreeze proteins.
 🐟 Ocean Pout: Ocean pouts guard eggs.
 🐟 Pacific Halibut: Pacific halibut can weigh over 200 kilograms.
@@ -2171,6 +2163,7 @@
 🪲 Rose Chafer: Rose chafer larvae live in compost.
 🪲 Boll Weevil: A monument to the boll weevil stands in Enterprise, Alabama.
 🪲 Boll Weevil: Boll weevils arrived from Mexico around 1892.
+🪲 Diabolical Ironclad Beetle: Diabolical ironclad beetles have super-tough shells.
 🪲 Lesser Stag Beetle: Lesser stag beetle larvae eat rotting wood.
 🪲 Oil Beetles: Oil beetle larvae ride bees to their nests.
 🪲 Hide Beetles: Hide beetle larvae are hairy.
@@ -2235,6 +2228,7 @@
 🐍 Olive Sea Snake: Olive sea snakes live on the Great Barrier Reef.
 🦎 Short-tailed Monitor: Short-tailed monitors are about 20 centimeters long.
 🦎 Mertens' Water Monitor: Mertens' water monitors eat fish and crabs.
+🦎 Earless Monitor Lizard: Earless monitor lizards have no external ears.
 🦎 Gold Tegu: Gold tegus live in forests.
 🦎 Common Wall Lizard: Common wall lizards are invasive in Ohio.
 🦎 Italian Wall Lizard: Italian wall lizards evolved new gut valves in 36 years on an island.
@@ -2245,6 +2239,7 @@
 🦎 Regal Horned Lizard: Regal horned lizards have crowns of horns.
 🦎 New Mexico Whiptail: New Mexico whiptails clone themselves.
 🦎 New Mexico Whiptail: New Mexico whiptails formed from two other species.
+🦎 Western Banded Gecko: Western banded geckos wave their tails.
 🦎 Cunningham's Skink: Cunningham's skinks live in family groups.
 🐢 Blanding's Turtle: Blanding's turtles can live over 80 years.
 🐢 Blanding's Turtle: Blanding's turtles seem to not age.
@@ -2255,9 +2250,11 @@
 🐢 Russian Tortoise: Russian tortoises were the first animals to travel around the Moon, in 1968.
 🐭 Tuco-tuco: Tuco-tucos rarely leave their burrows.
 🐀 Damaraland Mole-rat: Damaraland mole-rats live in colonies with one breeding queen.
+🐀 Blind Mole-rat: Blind mole-rats bang their heads on tunnel walls to communicate.
 🐭 Garden Dormouse: Garden dormice hibernate.
 🐭 Grasshopper Mouse: Grasshopper mice are carnivores.
 🐭 Cactus Mouse: Cactus mice can go into torpor.
+🐀 Bushy-tailed Woodrat: Bushy-tailed woodrat middens can last thousands of years.
 🐀 Bushy-tailed Woodrat: Scientists use woodrat middens to study ancient climates.
 🐀 Bushy-tailed Woodrat: Bushy-tailed woodrats trade sticks for shiny objects.
 🐀 Bushy-tailed Cloud Rat: Bushy-tailed cloud rats were rediscovered in 2012.
@@ -2281,6 +2278,7 @@
 🐇 Hispid Hare: Hispid hares live in tall grass.
 🦇 Indiana Bat: Indiana bats hibernate in clusters.
 🦇 Tent-making Bat: Tent-making bats eat fruit.
+🦇 Yellow-winged Bat: Yellow-winged bats are active by day.
 🦇 Large Flying Fox: Large flying foxes have wingspans of about 1.5 meters.
 🦇 Golden-capped Fruit Bat: Golden-capped fruit bats have wingspans of about 1.7 meters.
 🐭 Northern Short-tailed Shrew: Northern short-tailed shrews use echolocation.
@@ -2308,6 +2306,7 @@
 🐦 Lark Bunting: Lark buntings sing in flight.
 🐦 Yellowhammer: Yellowhammers are bright yellow.
 🐦 Lazuli Bunting: Lazuli buntings are named after lapis lazuli.
+🐦 Rose-breasted Grosbeak: Male rose-breasted grosbeaks have red chests.
 🐦 Rose-breasted Grosbeak: Rose-breasted grosbeaks migrate.
 🐦 Common Redpoll: Common redpolls survive -50°C.
 🐦 House Finch: House finches were released in New York in 1940.
@@ -2382,6 +2381,7 @@
 🐟 Yellowtail Amberjack: Yellowtail amberjacks are strong.
 🐟 Ladyfish: Ladyfish have eel-like larvae.
 🐟 Red Drum: Red drum make drumming sounds.
+🐟 Black Drum: Black drum have chin barbels.
 🐟 Black Drum: Black drum can live 60 years.
 🐟 Sheepshead: Sheepshead eat barnacles.
 🐟 Emperor Red Snapper: Emperor red snapper juveniles hide among sea urchins.
