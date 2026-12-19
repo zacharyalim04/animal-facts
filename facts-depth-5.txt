@@ -167,7 +167,6 @@
 🐙 Giant Pacific Octopus: The giant Pacific octopus is the largest octopus species, with arms spanning up to about 6 meters.
 🐙 Mimic Octopus: The mimic octopus can imitate venomous animals like lionfish and sea snakes.
 🐙 Veined Octopus: Veined octopuses carry coconut shells to use as portable shelters.
-🐙 Dumbo Octopuses: Dumbo octopuses flap ear-like fins to swim, like the cartoon elephant.
 🐙 Dumbo Octopuses: Dumbo octopuses live deeper than any other known octopus, down to about 7,000 meters.
 🦑 Giant Squid: The first images of a live giant squid in the wild were taken in 2004, and the first video in 2012.
 🦑 Colossal Squid: The colossal squid is the heaviest invertebrate on Earth, weighing up to about 500 kilograms.
@@ -181,7 +180,6 @@
 🦀 Atlantic Horseshoe Crab: Horseshoe crabs have blue blood used to test medicines for bacterial contamination.
 🦀 Atlantic Horseshoe Crab: Horseshoe crabs have been around for over 400 million years.
 🦀 Atlantic Horseshoe Crab: Horseshoe crabs have 10 eyes.
-🦀 Hermit Crabs: Hermit crabs live in empty shells and move to bigger ones as they grow.
 🦀 Hermit Crabs: Hermit crabs sometimes line up by size to swap shells in a chain.
 🦐 Antarctic Krill: Antarctic krill may have the largest total weight of any wild animal species on Earth.
 🦐 Antarctic Krill: Krill swarms can be so dense they turn the ocean red or pink.
@@ -191,7 +189,6 @@
 🪼 Immortal Jellyfish: The immortal jellyfish can turn back into a young polyp when stressed, restarting its life cycle.
 🪼 Comb Jellies: Comb jellies swim using rows of tiny beating hairs that scatter light into rainbows.
 🪸 Corals: Coral reefs cover less than 1 percent of the ocean floor but support about 25 percent of marine species.
-⭐ Crown-of-thorns Starfish: Crown-of-thorns starfish eat coral and can damage large parts of reefs during outbreaks.
 ⭐ Crown-of-thorns Starfish: Crown-of-thorns starfish can have up to 21 arms.
 🥒 Sea Cucumbers: Some sea cucumbers shoot out sticky threads or even their organs to escape predators, then regrow them.
 🥒 Sea Cucumbers: Sea cucumbers breathe through their back ends.
@@ -555,8 +552,6 @@
 🐟 Gouramis: Gouramis can breathe air from the surface, like their betta cousins.
 🐟 Guppy: Guppies give birth to live babies instead of laying eggs.
 🐟 Nile Tilapia: Some tilapia mothers carry their eggs and babies in their mouths for protection.
-🐉 Blue Dragon Sea Slug: The blue dragon sea slug floats upside down on the ocean surface.
-🐉 Blue Dragon Sea Slug: Blue dragons eat Portuguese man o' war and store their stinging cells.
 🦐 Peacock Mantis Shrimp: The peacock mantis shrimp's club is so strong it can crack aquarium glass.
 🦐 Pacific Cleaner Shrimp: Cleaner shrimp climb into fishes' mouths to pick out parasites without being eaten.
 🦀 Fiddler Crabs: Male fiddler crabs have one giant claw they wave to attract females.
@@ -571,11 +566,8 @@
 🐌 Sea Angels: Sea angels are tiny, see-through swimming snails without shells.
 🐚 Queen Conch: Queen conchs can make pink pearls.
 🐚 Scallops: Scallops can have up to around 200 tiny eyes along the edge of their shells.
-🐚 Scallops: Scallops swim by clapping their shells together.
 🦪 Oysters: A single adult oyster can filter about 190 liters of water a day.
-🦪 Oysters: Oysters can change sex during their lives.
 🐚 Flamingo Tongue Snail: The flamingo tongue snail's bright spots are on its soft body, not its plain shell.
-🕷️ Sea Spiders: Sea spiders have so little body that their guts extend into their legs.
 🕷️ Sea Spiders: Sea spiders pump blood using their guts.
 ⛵ By-the-wind Sailor: By-the-wind sailors, or Velella, have a little sail that sends them drifting across the ocean.
 🪼 Salps: Salps are jelly-like animals more closely related to us than to jellyfish.
@@ -1328,6 +1320,7 @@
 🐦 Clark's Nutcracker: Clark's nutcrackers have a pouch under their tongues that holds about 100 seeds.
 🐦 Western Jackdaw: Jackdaws nest in chimneys, sometimes filling them with sticks.
 🐦 Red-billed Chough: Red-billed choughs returned to Cornwall in 2001 after about 50 years.
+🐦 Bohemian Waxwing: Bohemian waxwings have wing tips that look like drops of red wax.
 🐦 Eurasian Blue Tit: Blue tits famously learned to peck through milk bottle tops to drink the cream in 1920s Britain.
 🐦 Eurasian Blue Tit: Blue tits can lay up to about 14 eggs in a nest.
 🐦 Eurasian Blue Tit: Blue tits can see ultraviolet patterns on each other's crowns.
@@ -1393,6 +1386,7 @@
 🐍 Coastal Taipan: The coastal taipan has the longest fangs of any Australian snake, up to about 1.2 centimeters.
 🐍 Coastal Taipan: An antivenom for the coastal taipan was developed in 1955 after a young snake catcher died collecting one.
 🐍 Coastal Taipan: Coastal taipans can reach about 2 meters long.
+🐍 Eastern Brown Snake: Eastern brown snakes are common around farms, where they hunt mice.
 🐍 Tiger Snake: Tiger snakes give birth to live young, sometimes over 60 at once.
 🐍 Many-banded Krait: Many-banded kraits are black with white bands.
 🐍 Russell's Viper: Russell's vipers cause more snakebite deaths in India than any other species.
@@ -1539,6 +1533,7 @@
 🦈 Frilled Shark: Frilled sharks have about 300 needle-like teeth in rows of three-pointed teeth.
 🦈 Blacktip Reef Shark: Blacktip reef sharks have black tips on their fins.
 🦈 Tawny Nurse Shark: Tawny nurse sharks live on reefs of the Indian and Pacific oceans.
+🦈 Epaulette Shark: Epaulette sharks can survive with very little oxygen for hours.
 🦈 Pacific Sleeper Shark: Pacific sleeper sharks can reach about 7 meters long.
 🦈 Small-spotted Catshark: Small-spotted catsharks lay egg cases called mermaid's purses.
 🦈 Swell Shark: Swell sharks live in kelp forests of California.
@@ -2189,6 +2184,7 @@
 🐍 Malayan Pit Viper: Malayan pit vipers lay eggs and guard them.
 🐍 Hundred-pacer: Hundred-pacers were named from a legend that a bite victim could walk only 100 paces.
 🐍 Pygmy Rattlesnake: Pygmy rattlesnakes are under about 60 centimeters long.
+🐍 Black-headed Python: Black-headed pythons can't climb well.
 🐍 Woma Python: Woma pythons eat reptiles.
 🐍 Woma Python: Woma pythons live in deserts.
 🐍 Amethystine Python: Amethystine pythons can reach about 5 meters.
@@ -2206,6 +2202,7 @@
 🦎 Gold Tegu: Gold tegus live in forests.
 🦎 Common Wall Lizard: Common wall lizards are invasive in Ohio.
 🦎 Italian Wall Lizard: Italian wall lizards evolved new gut valves in 36 years on an island.
+🦎 Viviparous Lizard: Viviparous lizards are called common lizards.
 🦎 Secret Toadhead Agama: Secret toadhead agamas live in deserts.
 🦎 Black Spiny-tailed Iguana: Black spiny-tailed iguanas are the fastest lizards, at about 35 km/h.
 🦎 Black Spiny-tailed Iguana: Black spiny-tailed iguanas are invasive in Florida.
@@ -2341,6 +2338,7 @@
 🐒 Black Lion Tamarin: Black lion tamarins have golden rumps.
 🐒 Yellow Baboon: Yellow baboons at Amboseli are among the best-studied primates.
 🐒 Diana Monkey: Diana monkeys warn other species of predators.
+🐒 Mona Monkey: Mona monkeys have white rumps.
 🐒 Sooty Mangabey: Sooty mangabeys carry a virus related to HIV-2 without getting sick.
 🦧 Tapanuli Orangutan: Tapanuli orangutans were named a new species in 2017.
 🦧 Tapanuli Orangutan: Fewer than about 800 Tapanuli orangutans remain.
@@ -2358,6 +2356,7 @@
 🦅 Black-winged Kite: Black-winged kites eat mice.
 🦅 Mississippi Kite: Mississippi kites migrate to South America.
 🦅 Spanish Imperial Eagle: Spanish imperial eagles recovered from about 30 pairs.
+🦅 Steppe Eagle: Steppe eagles eat ground squirrels.
 🦅 Tawny Eagle: Tawny eagles live on savannas.
 🦅 Pygmy Falcon: Pygmy falcons weigh about 60 grams.
 🦉 Eurasian Pygmy Owl: Eurasian pygmy owls hunt by day.
@@ -2371,6 +2370,7 @@
 🐟 Peruvian Anchoveta: Peruvian anchoveta feed on plankton.
 🐟 Eulachon: Eulachon are called candlefish.
 🐟 Ling: Ling can reach 2 meters.
+🐟 Grenadier: Grenadiers scavenge.
 🐟 Spanish Mackerel: Spanish mackerel eat small fish.
 🐟 King Mackerel: King mackerel are long.
 🐟 Southern Bluefin Tuna: Southern bluefin tuna can live 40 years.

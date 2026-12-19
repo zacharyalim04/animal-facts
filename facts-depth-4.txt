@@ -24,6 +24,7 @@
 🐦 Shoebill: Shoebills can stand completely still for long periods while waiting for prey.
 🐦 Shoebill: Shoebills make a loud clattering sound by clapping their bills.
 🐦 Secretary Bird: A secretary bird's kick can strike with a force of about five times its own body weight.
+🐦 Resplendent Quetzal: Male quetzals have tail feathers up to about a meter long.
 🦅 California Condor: Thanks to breeding programs, there are now hundreds of California condors.
 🦃 Wild Turkey: Wild turkeys roost in trees at night.
 🦃 Wild Turkey: Turkeys can see in color and have a much wider field of view than humans.
@@ -195,6 +196,8 @@
 🐟 Garden Eels: Garden eels live in colonies, poking out of the sand like a field of grass.
 🐟 Mexican Tetra: Mexican blind cavefish have lost their eyes after living in total darkness for generations.
 🐟 Hagfish: Hagfish can tie themselves in knots to clean off slime or tear food.
+🐉 Blue Dragon Sea Slug: Blue dragons eat Portuguese man o' war and store their stinging cells.
+🦪 Oysters: Oysters can change sex during their lives.
 🐝 Northern Giant Hornet: Japanese honeybees defend against giant hornets by surrounding them in a ball and cooking them with body heat.
 ✨ New Zealand Glowworm: Glowworms hang sticky silk threads to catch insects drawn to their light.
 🦋 Mayflies: Some adult mayflies live for less than a day.
@@ -733,7 +736,6 @@
 🐦 Florida Scrub-Jay: Florida scrub-jays are threatened by habitat loss.
 🐦 Western Jackdaw: Jackdaw pairs often stay together for life.
 🐦 Rook: Rooks probe fields for earthworms and grubs.
-🐦 Bohemian Waxwing: Bohemian waxwings have wing tips that look like drops of red wax.
 🐦 Bohemian Waxwing: Bohemian waxwings make a soft, trilling call.
 🐦 Cedar Waxwing: Cedar waxwings can eat so many fermented berries that they become intoxicated.
 🐦 Bearded Reedling: Male bearded reedlings have black "mustaches," not beards.
@@ -817,7 +819,6 @@
 🐍 Green Mamba: Eastern green mambas spend most of their lives in trees.
 🐍 Eastern Brown Snake: The eastern brown snake causes more snakebite deaths in Australia than any other snake.
 🐍 Eastern Brown Snake: Eastern brown snakes have the second most toxic land snake venom in the world.
-🐍 Eastern Brown Snake: Eastern brown snakes are common around farms, where they hunt mice.
 🐍 Eastern Brown Snake: Eastern brown snakes raise their bodies in an S-shape when threatened.
 🐍 Tiger Snake: Tiger snakes are named for the yellow and dark bands on many of them.
 🐍 Common Death Adder: Death adders have one of the fastest strikes of any snake.
@@ -1011,7 +1012,6 @@
 🦈 Whitetip Reef Shark: Whitetip reef sharks rest in caves during the day.
 🦈 Nurse Shark: Nurse sharks suck prey out of holes with strong suction.
 🦈 Tawny Nurse Shark: Tawny nurse sharks suck in octopus and fish.
-🦈 Epaulette Shark: Epaulette sharks can survive with very little oxygen for hours.
 🦈 Epaulette Shark: Epaulette sharks have big black spots on their sides that look like eyes.
 🦈 Epaulette Shark: Epaulette sharks live on Australia's Great Barrier Reef.
 🦈 Port Jackson Shark: Port Jackson sharks crush sea urchins with flat teeth.
@@ -1356,6 +1356,7 @@
 🦏 Woolly Rhinoceros: Woolly rhinos appear in cave paintings at Chauvet Cave in France.
 🦏 Woolly Rhinoceros: Woolly rhinos used their flat horns to sweep snow off plants.
 🦁 American Lion: The American lion was one of the largest cats that ever lived.
+🦌 Irish Elk: Irish elk skeletons are common in Irish bogs.
 🐂 Aurochs: Aurochs were the wild ancestors of domestic cattle.
 🦓 Quagga: The Quagga Project in South Africa breeds zebras to look like quaggas.
 🦥 Giant Ground Sloth: Megatherium was about the size of an elephant.
@@ -1741,6 +1742,7 @@
 🦋 Owlet Moths: Owlet moths are a huge family.
 🦋 Bagworm Moths: Female bagworms have no wings.
 🦋 Leaf Miner Moths: Leaf miner caterpillars tunnel inside leaves.
+🦋 Leaf Miner Moths: Leaf miners leave winding trails.
 🦋 Leaf Miner Moths: Leaf miners are tiny.
 🪲 Atlas Beetle: Male atlas beetles have three horns.
 🪲 Atlas Beetle: Atlas beetles are kept as pets in Asia.
@@ -1832,7 +1834,6 @@
 🐍 Aruba Island Rattlesnake: Aruba Island rattlesnakes are called cascabel.
 🐍 Santa Catalina Rattlesnake: Santa Catalina rattlesnakes live on one island.
 🐍 Black-headed Python: Black-headed pythons eat venomous snakes.
-🐍 Black-headed Python: Black-headed pythons can't climb well.
 🐍 Amethystine Python: Amethystine pythons are Australia's longest snakes.
 🐍 Amethystine Python: Amethystine pythons eat wallabies.
 🐍 Kenyan Sand Boa: Kenyan sand boas are small.
@@ -1877,7 +1878,6 @@
 🦎 Italian Wall Lizard: Italian wall lizards are invasive in New York.
 🦎 Italian Wall Lizard: Italian wall lizards are green.
 🦎 Viviparous Lizard: Viviparous lizards live farther north than any other reptile.
-🦎 Viviparous Lizard: Viviparous lizards are called common lizards.
 🦎 Ocellated Lizard: Ocellated lizards have blue spots.
 🦎 Ocellated Lizard: Ocellated lizards eat insects and fruit.
 🦎 Starred Agama: Starred agamas bask on rocks.
@@ -2159,6 +2159,7 @@
 🦨 Eastern Spotted Skunk: Eastern spotted skunks climb trees.
 🦨 Hog-nosed Skunk: Hog-nosed skunks have white backs.
 🦦 African Clawless Otter: African clawless otters have no claws on their front feet.
+🦦 African Clawless Otter: African clawless otters eat crabs.
 🦦 Spotted-necked Otter: Spotted-necked otters need clear water.
 🦦 Hairy-nosed Otter: Hairy-nosed otters have hairy noses.
 🦡 Large Indian Civet: Large Indian civets make musk.
@@ -2175,6 +2176,7 @@
 🦡 Marsh Mongoose: Marsh mongooses have shaggy fur.
 🦡 White-tailed Mongoose: White-tailed mongooses hunt at night.
 🦡 White-tailed Mongoose: White-tailed mongooses eat insects.
+🦡 Crab-eating Mongoose: Crab-eating mongooses eat crabs.
 🦡 Crab-eating Mongoose: Crab-eating mongooses swim.
 🦡 Crab-eating Mongoose: Crab-eating mongooses spray scent.
 🦌 Bontebok: Bonteboks were saved from extinction by a few farmers.
@@ -2238,7 +2240,6 @@
 🐒 Bonnet Macaque: Bonnet macaques have caps of hair.
 🐒 Bonnet Macaque: Bonnet macaques live in southern India.
 🐒 Mona Monkey: Mona monkeys were taken to Grenada.
-🐒 Mona Monkey: Mona monkeys have white rumps.
 🐒 Mona Monkey: Mona monkeys live in groups.
 🐒 Sooty Mangabey: Sooty mangabeys live in groups.
 🦧 Tapanuli Orangutan: Tapanuli orangutans are the rarest great apes.
@@ -2267,7 +2268,6 @@
 🦅 Spanish Imperial Eagle: Spanish imperial eagles are vulnerable.
 🦅 Eastern Imperial Eagle: Eastern imperial eagles eat ground squirrels.
 🦅 Steppe Eagle: Steppe eagles nest on the ground.
-🦅 Steppe Eagle: Steppe eagles eat ground squirrels.
 🦅 Tawny Eagle: Tawny eagles scavenge.
 🦅 Booted Eagle: Booted eagles migrate to Africa.
 🦅 Ornate Hawk-eagle: Ornate hawk-eagles live in rainforests.
@@ -2315,7 +2315,6 @@
 🐟 Haddock: Haddock are popular for fish and chips.
 🐟 Whiting: Whiting have a dark spot at their fins.
 🐟 Ling: Ling lay millions of eggs.
-🐟 Grenadier: Grenadiers scavenge.
 🐟 Summer Flounder: Summer flounder are called fluke.
 🐟 Summer Flounder: Summer flounder ambush prey.
 🐟 Spanish Mackerel: Spanish mackerel have gold spots.
@@ -2347,6 +2346,7 @@
 🐟 Pumpkinseed: Pumpkinseeds have orange spots.
 🐟 Pumpkinseed: Pumpkinseeds guard nests.
 🐟 Black Crappie: Black crappies have black spots.
+🐟 Black Crappie: Black crappies eat minnows.
 🐟 Chain Pickerel: Chain pickerels have chain-like patterns.
 🐟 White Sturgeon: White sturgeon live in the Columbia River.
 🐟 Sterlet: Sterlets are vulnerable.

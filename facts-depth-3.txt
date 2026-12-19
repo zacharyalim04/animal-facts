@@ -37,7 +37,6 @@
 🐦 Hornbills: Female hornbills seal themselves inside tree holes with mud while nesting, and the male passes food through a slit.
 🐦 Hornbills: The helmeted hornbill's casque is solid and has been called "red ivory."
 🐦 Resplendent Quetzal: The quetzal is Guatemala's national bird, and its currency is named the quetzal.
-🐦 Resplendent Quetzal: Male quetzals have tail feathers up to about a meter long.
 🐦 Resplendent Quetzal: The ancient Maya and Aztecs considered quetzal feathers sacred.
 🦅 Andean Condor: The Andean condor is a national symbol of several South American countries.
 🐦 Whooping Crane: People once taught young whooping cranes new migration routes by leading them with ultralight aircraft.
@@ -76,6 +75,7 @@
 🐟 Giant Oarfish: Oarfish may be the source of some sea serpent legends.
 🦑 Common Cuttlefish: Cuttlefish have W-shaped pupils.
 🦑 Common Cuttlefish: Cuttlefish can pass a version of the "marshmallow test," waiting for a better snack.
+🦀 Hermit Crabs: Hermit crabs live in empty shells and move to bigger ones as they grow.
 🪼 Australian Box Jellyfish: Box jellyfish are among the most venomous animals in the world.
 🌺 Sea Anemones: Some sea anemones can live for hundreds of years.
 🦔 Sea Urchins: Sea urchins have a mouth called Aristotle's lantern with five teeth.
@@ -205,6 +205,8 @@
 🐟 Alligator Gar: Alligator gars can breathe air and live in water with very little oxygen.
 🐚 Cone Snails: Cone snails harpoon fish with venomous teeth.
 🐚 Cone Snails: Cone snail venom is being studied to create powerful painkillers.
+🐚 Scallops: Scallops swim by clapping their shells together.
+🕷️ Sea Spiders: Sea spiders have so little body that their guts extend into their legs.
 🐝 Paper Wasps: Paper wasps can recognize each other's faces.
 🪲 Titan Beetle: Titan beetle jaws are strong enough to snap pencils.
 🐜 Trap-jaw Ants: Trap-jaw ants can launch themselves into the air by snapping their jaws against the ground.
@@ -368,6 +370,7 @@
 🦍 Cross River Gorilla: Cross River gorillas are very hard to see and are often studied through camera traps.
 🐒 Zanzibar Red Colobus: Zanzibar red colobus monkeys live only on the island of Zanzibar.
 🦇 Straw-colored Fruit Bat: Straw-colored fruit bats spread seeds that help regrow African forests.
+🐂 Banteng: Bantengs were domesticated in Indonesia as Bali cattle.
 🐃 Wild Water Buffalo: Wild water buffaloes spend much of their time wallowing in mud and water.
 🐃 Wild Water Buffalo: Domestic water buffaloes are descended from wild water buffaloes.
 🐃 Wild Water Buffalo: Water buffalo milk is used to make mozzarella cheese.
@@ -878,6 +881,7 @@
 🐊 Orinoco Crocodile: Orinoco crocodiles are among the largest crocodiles in the Americas.
 🐊 Orinoco Crocodile: Orinoco crocodiles are critically endangered.
 🐊 Philippine Crocodile: Philippine crocodiles are protected by local communities.
+🐢 Radiated Tortoise: Radiated tortoises have star-like patterns on their shells.
 🐢 Gopher Tortoise: The gopher tortoise is the state reptile of Florida.
 🐢 Sulcata Tortoise: Sulcata tortoises dig burrows to escape the heat.
 🐢 Red-footed Tortoise: Red-footed tortoises have red scales on their legs.
@@ -1350,7 +1354,6 @@
 🐌 Leopard Slug: Leopard slugs eat other slugs.
 🐛 Springtails: Springtails are among the most numerous animals.
 🐻 Short-faced Bear: Short-faced bears had long legs for walking long distances.
-🦌 Irish Elk: Irish elk skeletons are common in Irish bogs.
 🦘 Giant Short-faced Kangaroo: Procoptodon had a flat face.
 🦘 Giant Short-faced Kangaroo: Procoptodon may have walked instead of hopping.
 🦏 Elasmotherium: Elasmotherium was a giant rhino nicknamed the "Siberian unicorn."
@@ -1744,7 +1747,6 @@
 🦋 Hercules Moth: Hercules moths have the largest wing area of any moth.
 🦋 Hercules Moth: Adult Hercules moths can't eat.
 🦋 Snout Moths: Snout moths have snout-like mouthparts.
-🦋 Leaf Miner Moths: Leaf miners leave winding trails.
 🪲 Atlas Beetle: Atlas beetles are among the largest beetles.
 🪲 Actaeon Beetle: Actaeon beetles are black.
 🪲 Actaeon Beetle: Actaeon beetles have horns.
@@ -2164,7 +2166,6 @@
 🦡 Marbled Polecat: Marbled polecats live in deserts.
 🦡 Stink Badger: Stink badgers are related to skunks.
 🦨 Eastern Spotted Skunk: Eastern spotted skunks do handstands before spraying.
-🦦 African Clawless Otter: African clawless otters eat crabs.
 🦡 Masked Palm Civet: Masked palm civets were linked to the SARS outbreak.
 🦡 Otter Civet: Otter civets have whiskers for hunting in water.
 🦡 Otter Civet: Otter civets eat fish.
@@ -2178,7 +2179,6 @@
 🦡 Yellow Mongoose: Yellow mongooses live in colonies.
 🦡 Marsh Mongoose: Marsh mongooses smash crabs on rocks.
 🦡 White-tailed Mongoose: White-tailed mongooses are the largest mongooses.
-🦡 Crab-eating Mongoose: Crab-eating mongooses eat crabs.
 🦌 Bontebok: Bonteboks live in fynbos.
 🦌 Hirola: Hirolas have white spectacles.
 🦌 Giant Eland: Giant elands are the largest antelopes.
@@ -2259,6 +2259,7 @@
 🐒 Red-bellied Lemur: Red-bellied lemurs live in pairs.
 🐒 Red-bellied Lemur: Red-bellied lemurs live in rainforests.
 🐒 Greater Bamboo Lemur: Greater bamboo lemurs eat cyanide-rich bamboo.
+🐒 Fat-tailed Dwarf Lemur: Fat-tailed dwarf lemurs store fat in their tails.
 🦅 Red-shouldered Hawk: Red-shouldered hawks live in wet woods.
 🦅 Ferruginous Hawk: Ferruginous hawks have feathered legs.
 🦅 Galápagos Hawk: Galápagos hawks are fearless of people.
@@ -2356,7 +2357,6 @@
 🐟 Smallmouth Bass: Smallmouth bass jump when hooked.
 🐟 Smallmouth Bass: Smallmouth bass are bronze.
 🐟 Pumpkinseed: Pumpkinseeds are invasive in Europe.
-🐟 Black Crappie: Black crappies eat minnows.
 🐟 Black Crappie: Black crappies are popular for ice fishing.
 🐟 Rock Bass: Rock bass have red eyes.
 🐟 Chain Pickerel: Chain pickerels are pike.

@@ -66,6 +66,7 @@
 🐟 Reef Stonefish: The stonefish is one of the most venomous fish in the world.
 🐟 Atlantic Cod: A single female cod can lay millions of eggs in a season.
 🐙 Blue-ringed Octopuses: Blue-ringed octopuses flash bright blue rings when threatened.
+🐙 Dumbo Octopuses: Dumbo octopuses flap ear-like fins to swim, like the cartoon elephant.
 🦑 Colossal Squid: Colossal squid have rotating hooks on their arms.
 🐚 Chambered Nautilus: A nautilus controls its depth by adjusting gas and liquid in the chambers of its shell.
 🦐 Pistol Shrimp: Pistol shrimp snap their claws so fast they create a bubble that pops with a loud bang.
@@ -206,6 +207,7 @@
 🐟 Mexican Tetra: Blind cavefish can sense their surroundings through water pressure changes.
 🐟 Hagfish: Hagfish can release huge amounts of slime in seconds to clog predators' gills.
 🐟 Alligator Gar: Alligator gar eggs are poisonous to people and other animals.
+🐉 Blue Dragon Sea Slug: The blue dragon sea slug floats upside down on the ocean surface.
 🐝 Paper Wasps: Paper wasps build their nests by chewing wood into a papery pulp.
 🕷️ Golden Silk Orb-weaver: The Joro spider, a golden silk orb-weaver from Asia, can travel by "ballooning" on silk threads in the wind.
 🕷️ Wolf Spiders: Wolf spider mothers carry their babies on their backs.
@@ -384,7 +386,6 @@
 🐂 Gaur: Gaurs have white or yellowish "stockings" on their lower legs.
 🐂 Gaur: Gaurs are sometimes called Indian bison.
 🐂 Banteng: Bantengs have white "stockings" and a white patch on their rumps.
-🐂 Banteng: Bantengs were domesticated in Indonesia as Bali cattle.
 🦌 Sambar Deer: Sambar deer are a favorite prey of tigers.
 🦌 Chital: Chital, or spotted deer, keep their white spots throughout their lives.
 🦌 Chital: Chital give a high-pitched alarm bark when they see a predator.
@@ -906,7 +907,6 @@
 🐊 Philippine Crocodile: Philippine crocodiles are critically endangered.
 🐊 Yacare Caiman: Jaguars in the Pantanal hunt yacare caimans.
 🐊 Yacare Caiman: Yacare caimans eat fish, snails, and birds.
-🐢 Radiated Tortoise: Radiated tortoises have star-like patterns on their shells.
 🐢 Pancake Tortoise: Pancake tortoises have flat, flexible shells.
 🐢 Pancake Tortoise: Pancake tortoises live in rocky hills of East Africa.
 🐢 Ploughshare Tortoise: Ploughshare tortoises are the rarest tortoises in the world.
@@ -2247,7 +2247,6 @@
 🐒 Blue-eyed Black Lemur: Only male blue-eyed black lemurs are black.
 🐒 Crowned Lemur: Crowned lemurs live in northern Madagascar.
 🐒 Greater Bamboo Lemur: Greater bamboo lemurs are critically endangered.
-🐒 Fat-tailed Dwarf Lemur: Fat-tailed dwarf lemurs store fat in their tails.
 🐒 Fat-tailed Dwarf Lemur: Fat-tailed dwarf lemurs are small.
 🐒 Common Brown Lemur: Common brown lemurs live in groups.
 🐒 Common Brown Lemur: Common brown lemurs were taken to Mayotte.
@@ -2276,6 +2275,7 @@
 🦅 Crested Serpent Eagle: Crested serpent eagles raise their crests when alarmed.
 🦅 Eastern Imperial Eagle: Eastern imperial eagles have golden heads.
 🦅 Eastern Imperial Eagle: Eastern imperial eagles nest in tall lone trees.
+🦅 Eastern Imperial Eagle: Eastern imperial eagles are vulnerable.
 🦅 Booted Eagle: Booted eagles come in pale and dark forms.
 🦅 Black-and-chestnut Eagle: Black-and-chestnut eagles eat monkeys.
 🦅 White-backed Vulture: White-backed vultures die from poisoned carcasses.
