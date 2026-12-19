@@ -35,6 +35,7 @@
 🐝 Bumblebees: Bumblebees have been seen rolling small balls, apparently for play.
 🐝 Bumblebees: Bumblebees can fly in colder weather than most bees because they warm up by shivering.
 🦋 Blue Morpho Butterfly: Blue morphos drink juice from rotting fruit instead of nectar.
+🦋 Luna Moth: Adult luna moths don't eat and live only about a week.
 🐜 Leafcutter Ants: Leafcutter ants don't eat the leaves they cut; they use them to grow fungus, which they eat.
 🦗 Stick Insects: Stick insects sway back and forth to look like twigs moving in the breeze.
 🦗 Crickets: Crickets "hear" with ears on their front legs.
@@ -197,6 +198,7 @@
 🦅 Turkey Vulture: Turkey vultures pee on their own legs to cool off.
 🐦 Sociable Weaver: Sociable weavers build giant apartment nests that can house hundreds of birds.
 🦆 Common Eider: In Iceland, people collect eider down from nests after the ducklings leave, without harming the birds.
+🦎 Anoles: Male anoles flash a colorful throat fan called a dewlap.
 🐟 Blue Tang: Young blue tangs are bright yellow and turn blue as they grow.
 🐟 Napoleon Wrasse: Humphead wrasses are among the few animals that eat toxic crown-of-thorns starfish and boxfish.
 🐟 Garden Eels: Garden eels hide back into their burrows when they sense danger.
@@ -204,6 +206,10 @@
 🐟 Mexican Tetra: Blind cavefish can sense their surroundings through water pressure changes.
 🐟 Hagfish: Hagfish can release huge amounts of slime in seconds to clog predators' gills.
 🐟 Alligator Gar: Alligator gar eggs are poisonous to people and other animals.
+🐝 Paper Wasps: Paper wasps build their nests by chewing wood into a papery pulp.
+🕷️ Golden Silk Orb-weaver: The Joro spider, a golden silk orb-weaver from Asia, can travel by "ballooning" on silk threads in the wind.
+🕷️ Wolf Spiders: Wolf spider mothers carry their babies on their backs.
+🕷️ Wolf Spiders: A wolf spider's eyes reflect light, so you can spot them at night with a flashlight.
 🐿️ Groundhog: On Groundhog Day, a groundhog named Punxsutawney Phil "predicts" whether spring will come early.
 🐿️ Groundhog: Groundhogs are good swimmers and climbers.
 🐾 Black-footed Ferret: Black-footed ferrets eat mostly prairie dogs and live in their burrows.
@@ -386,6 +392,7 @@
 🦌 Reeves's Muntjac: The Indian muntjac has the lowest chromosome number of any mammal, with only six or seven chromosomes.
 🦌 Chinese Water Deer: England is home to a significant share of the world's Chinese water deer.
 🦌 Chinese Water Deer: Chinese water deer are good swimmers.
+🐐 Himalayan Tahr: Himalayan tahrs are wild goats with thick, shaggy manes.
 🐐 Himalayan Tahr: Himalayan tahrs can climb steep cliffs with ease.
 🐐 Himalayan Tahr: Himalayan tahrs have rubbery hooves that grip smooth rocks.
 🦊 Corsac Fox: Corsac foxes live in the steppes and semi-deserts of Central Asia.
@@ -543,7 +550,6 @@
 🦅 Snail Kite: Snail kites have thin, strongly hooked bills to pull snails from their shells.
 🦅 Snail Kite: Snail kites have adapted to eat larger invasive apple snails.
 🦅 Swallow-tailed Kite: Swallow-tailed kites have long, deeply forked tails.
-🦅 Swallow-tailed Kite: Swallow-tailed kites catch insects and lizards from treetops.
 🦅 Crested Caracara: Crested caracaras eat carrion, insects, and small animals.
 🦅 Crested Caracara: A caracara on a cactus eating a snake may have inspired the image on Mexico's flag.
 🦅 Crested Caracara: Crested caracaras throw their heads back over their shoulders when calling.
@@ -623,7 +629,6 @@
 🪶 Ivory Gull: Ivory gulls follow polar bears to scavenge their leftovers.
 🪶 Black Skimmer: Black skimmers have lower bills longer than their upper bills.
 🪶 Black Skimmer: Black skimmers fly low over water with their lower bill slicing the surface.
-🪶 Black Skimmer: Black skimmers have vertical pupils like a cat's.
 🪶 Black Skimmer: Black skimmers often feed at night.
 🪶 White Tern: The white tern is the official bird of Honolulu.
 🪶 White Tern: White terns are also called fairy terns.
@@ -760,7 +765,6 @@
 🐦 American Redstart: American redstarts are nicknamed "butterflies of the bird world."
 🐦 Prothonotary Warbler: Prothonotary warblers are named after Catholic clerks who wore golden robes.
 🐦 Prothonotary Warbler: Prothonotary warblers live in swamps and flooded forests.
-🐦 Prothonotary Warbler: Prothonotary warblers are bright golden-yellow with blue-gray wings.
 🐦 Scarlet Tanager: Male scarlet tanagers are bright red with black wings.
 🐦 Scarlet Tanager: Scarlet tanagers spend most of their time high in the forest canopy.
 🐦 Painted Bunting: The French name for the painted bunting is nonpareil, meaning "without equal."
@@ -916,7 +920,6 @@
 🐢 Red-eared Slider: Red-eared sliders have red stripes behind their eyes.
 🐢 Red-eared Slider: Red-eared sliders slide off logs into water when scared.
 🐢 Wood Turtle: Wood turtles stomp the ground to bring up earthworms.
-🐢 Wood Turtle: Wood turtles have sculpted shells with pyramid-like scales.
 🐢 Bog Turtle: Bog turtles are the smallest turtles in North America.
 🐢 Bog Turtle: Bog turtles have orange patches on their heads.
 🐢 Bog Turtle: Bog turtles are threatened.
@@ -955,7 +958,6 @@
 🐸 Crawfish Frog: Crawfish frogs live in prairies.
 🐸 Crawfish Frog: Crawfish frogs are declining.
 🐸 Coastal Tailed Frog: Coastal tailed frog tadpoles use their mouths to cling to rocks in fast streams.
-🐸 Coastal Tailed Frog: Coastal tailed frogs have no vocal sacs.
 🐸 Coastal Tailed Frog: Coastal tailed frogs belong to an ancient frog family.
 🐸 European Tree Frog: European tree frogs make loud calls for their size.
 🐸 Marsh Frog: Marsh frogs are the largest frogs in Europe.
@@ -978,7 +980,6 @@
 🐸 Greater Siren: Greater sirens have feathery gills.
 🐸 European Cave Salamanders: European cave salamanders have no lungs.
 🐸 Lake Pátzcuaro Salamander: Nuns in Pátzcuaro have helped save these salamanders through a breeding program.
-🐸 Atretochoana: Atretochoana is the largest lungless tetrapod.
 🐸 Mozambique Rain Frog: Mozambique rain frogs are round and short-legged.
 🐸 Desert Rain Frog: Desert rain frogs get water from fog.
 🐸 Banded Rubber Frog: Banded rubber frogs walk instead of hopping.
@@ -1029,7 +1030,6 @@
 🐟 Mahi-mahi: Male mahi-mahi have tall, square foreheads.
 🐟 Giant Trevally: Giant trevally hunt in groups.
 🐟 Giant Trevally: Giant trevally are prized by fly fishermen.
-🐟 Atlantic Tarpon: Atlantic tarpon have huge silver scales.
 🐟 Bonefish: Bonefish have many small bones.
 🐟 Atlantic Halibut: Atlantic halibut are endangered from overfishing.
 🐟 European Plaice: European plaice lie on their left side.
@@ -1090,6 +1090,7 @@
 🐟 African Butterflyfish: African butterflyfish can leap out of the water.
 🐟 African Butterflyfish: African butterflyfish live in still waters.
 🐟 Bluegill: Bluegills are popular with young anglers.
+🐟 Yellow Perch: Yellow perch lay eggs in long ribbons.
 🐟 Walleye: Walleyes feed at dawn and dusk.
 🐟 Chinook Salmon: Chinook salmon are the largest Pacific salmon.
 🐟 Chinook Salmon: Chinook salmon swim thousands of kilometers up the Yukon River.
@@ -1294,7 +1295,6 @@
 🪰 Common Fruit Fly: Fruit fly research has won several Nobel Prizes.
 🪰 Tsetse Flies: Tsetse flies are attracted to blue.
 🪰 Crane Flies: Crane flies don't bite.
-🐝 Fig Wasps: Male fig wasps never leave the fig.
 🐝 European Hornet: European hornets are less aggressive than yellowjackets.
 🐝 Potter Wasps: Potter wasps are solitary.
 🐝 Cuckoo Wasps: Cuckoo wasps are called jewel wasps.

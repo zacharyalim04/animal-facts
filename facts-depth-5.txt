@@ -20,6 +20,7 @@
 🦜 African Grey Parrot: A famous African grey named Alex learned over 100 words and could identify colors and shapes.
 🦜 Rainbow Lorikeet: Rainbow lorikeets have brush-tipped tongues for slurping nectar and pollen.
 🦜 Rainbow Lorikeet: Rainbow lorikeets are some of the most colorful birds in Australia.
+🐦 Laughing Kookaburra: The laughing kookaburra's call sounds like loud human laughter.
 🐦 Superb Lyrebird: The superb lyrebird appears on the back of Australia's 10-cent coin.
 🐦 Bee Hummingbird: The bee hummingbird of Cuba is the smallest bird in the world, about 5 to 6 centimeters long.
 🐦 Wandering Albatross: The wandering albatross has the longest wingspan of any living bird, up to about 3.5 meters.
@@ -78,19 +79,15 @@
 🐦 Great Tit: Great tits have been recorded making dozens of different calls.
 🐝 Bumblebees: Bumblebees can "buzz pollinate," vibrating flowers to shake loose pollen, which helps tomatoes grow.
 🦋 Painted Lady Butterfly: Painted lady butterflies migrate about 14,000 kilometers between tropical Africa and the Arctic Circle.
-🦋 Painted Lady Butterfly: Painted ladies are found on every continent except Antarctica and South America.
 🦋 Atlas Moth: Atlas moths have one of the largest wing areas of any insect, spanning up to about 25 centimeters.
 🦋 Luna Moth: Luna moths have long tails on their wings that confuse bats' echolocation.
-🦋 Luna Moth: Adult luna moths don't eat and live only about a week.
 🦋 Hawk Moths: Some hawk moths can fly over 50 km/h, among the fastest insects.
 🐜 Weaver Ant: Weaver ants build nests by stitching leaves together with silk made by their larvae.
-🐜 Weaver Ant: Weaver ants form chains with their bodies to pull leaves together.
 🐜 Bullet Ant: The bullet ant's sting is often ranked as the most painful insect sting in the world.
 🐜 Red Imported Fire Ant: Fire ants can link together to form floating rafts that survive floods.
 🪲 Dung Beetles: Some dung beetles can roll balls of dung many times their own weight.
 🪲 Dung Beetles: One species of dung beetle can pull over 1,000 times its own body weight.
 🪲 Hercules Beetle: The Hercules beetle is one of the longest beetles in the world, up to about 17 centimeters including its horn.
-🪲 Hercules Beetle: Hercules beetles can lift many times their own body weight.
 🪲 Goliath Beetles: Goliath beetle larvae can weigh up to about 100 grams, among the heaviest insects.
 🪲 Japanese Rhinoceros Beetle: Rhinoceros beetles are among the strongest animals for their size.
 🪲 Japanese Rhinoceros Beetle: In Japan, children keep rhinoceros beetles as pets and hold friendly beetle wrestling matches.
@@ -105,8 +102,6 @@
 🦗 Water Striders: Water striders walk on water thanks to water-repellent hairs on their legs.
 🐜 Termites: Some termite mounds in Africa can be over 9 meters tall.
 🐜 Termites: Magnetic termites in Australia build flat mounds aligned north to south.
-🪰 Housefly: Houseflies taste with their feet.
-🪰 Housefly: Flies see the world in slow motion compared to us, which makes them hard to swat.
 🪳 Cockroaches: Cockroaches have existed for over 300 million years.
 🦋 Glasswing Butterfly: Glasswing butterflies have see-through wings that make them hard for predators to spot.
 🐛 Silkworm: A single silkworm cocoon can be made of one silk thread up to about 900 meters long.
@@ -116,7 +111,6 @@
 🕷️ Darwin's Bark Spider: Darwin's bark spider spins the largest known orb webs, stretching up to about 25 meters across rivers.
 🕷️ Orb-weaver Spiders: Many orb-weavers eat their webs each night and spin a new one.
 🕷️ Orb-weaver Spiders: Spider silk is stronger than steel of the same thickness.
-🕷️ Southern Black Widow: Female black widows have a red hourglass marking on their bellies.
 🕷️ Southern Black Widow: Black widow venom is about 15 times stronger than rattlesnake venom, but they inject only a tiny amount.
 🕷️ Sydney Funnel-web Spider: No one has died from a funnel-web bite since an antivenom was introduced in 1981.
 🕷️ Social Velvet Spiders: Some spiders live together in colonies of thousands, sharing giant webs.
@@ -258,6 +252,7 @@
 🐃 Yak: Wild yaks live on the Tibetan Plateau at elevations above 4,000 meters.
 🐃 Yak: Yaks have a thick undercoat of soft wool that keeps them warm in extreme cold.
 🐕 Dhole: Dholes, or Asian wild dogs, communicate with whistles.
+🐕 Dhole: Dhole packs let pups eat first after a kill.
 🦊 Raccoon Dog: Raccoon dogs are the only canines known to hibernate during cold winters.
 🐿️ Siberian Chipmunk: Siberian chipmunks hibernate through winter and wake up to snack on stored food.
 🦊 Red Fox: Scientists think red foxes may use Earth's magnetic field to aim their pounces.
@@ -332,6 +327,7 @@
 🦭 Leopard Seal: Leopard seals also filter krill out of the water with their specially shaped teeth.
 🦭 Harp Seal: Harp seal pups gain about 2 kilograms a day from their mother's rich milk.
 🦭 Hawaiian Monk Seal: Hawaiian monk seals live only in the Hawaiian Islands.
+🦭 Hawaiian Monk Seal: Hawaiian monk seals are among the most endangered seals in the world.
 🐢 Leatherback Sea Turtle: Leatherbacks are the largest turtles in the world, weighing up to about 900 kilograms.
 🐢 Leatherback Sea Turtle: Leatherbacks can dive over 1,000 meters deep.
 🐢 Leatherback Sea Turtle: Leatherbacks travel thousands of kilometers across oceans between feeding and nesting grounds.
@@ -584,9 +580,6 @@
 ⛵ By-the-wind Sailor: By-the-wind sailors, or Velella, have a little sail that sends them drifting across the ocean.
 🪼 Salps: Salps are jelly-like animals more closely related to us than to jellyfish.
 🐝 Northern Giant Hornet: The northern giant hornet is the world's largest hornet, up to about 5 centimeters long.
-🐝 Northern Giant Hornet: Japanese honeybees defend against giant hornets by surrounding them in a ball and cooking them with body heat.
-🐝 Paper Wasps: Paper wasps build their nests by chewing wood into a papery pulp.
-🐝 Paper Wasps: Paper wasps can recognize each other's faces.
 🐝 Carpenter Bees: Carpenter bees drill perfectly round tunnels in wood to make their nests.
 🐝 Mason Bees: A single mason bee can pollinate as many flowers as about 100 honeybees.
 🐛 Caterpillars: A caterpillar can grow thousands of times larger before turning into a butterfly.
@@ -598,13 +591,10 @@
 🦋 Bogong Moth: Bogong moths migrate about 1,000 kilometers to cool caves in the Australian Alps, navigating partly by the stars.
 🪲 Jewel Beetles: Some jewel beetles can detect forest fires from kilometers away and fly toward them to lay eggs.
 🪲 Titan Beetle: The titan beetle is one of the largest beetles, reaching about 16 to 17 centimeters.
-🪲 Titan Beetle: Titan beetle jaws are strong enough to snap pencils.
 🪲 Diving Beetles: Diving beetles carry a bubble of air under their wings like a scuba tank.
 ✨ New Zealand Glowworm: New Zealand's glowworms are fungus gnat larvae that light up caves like starry skies.
-✨ New Zealand Glowworm: Glowworms hang sticky silk threads to catch insects drawn to their light.
 🐜 Honeypot Ants: Honeypot ants store food in the swollen bellies of special worker ants that hang from the nest ceiling.
 🐜 Trap-jaw Ants: Trap-jaw ants snap their jaws shut at over 200 km/h, among the fastest movements in the animal world.
-🐜 Trap-jaw Ants: Trap-jaw ants can launch themselves into the air by snapping their jaws against the ground.
 🦗 Grasshoppers: Grasshoppers can leap about 20 times their body length.
 🦗 Grasshoppers: Grasshoppers "sing" by rubbing their back legs against their wings.
 🦗 Katydids: Some katydids look exactly like leaves, complete with fake bite marks and spots.
@@ -612,21 +602,12 @@
 🐞 Assassin Bugs: Some assassin bugs carry the bodies of their prey on their backs as camouflage.
 🐞 Treehoppers: Treehoppers have helmets shaped like thorns, ants, or even tiny sculptures.
 🐜 Antlions: Antlion larvae dig cone-shaped pits in sand and wait at the bottom for ants to fall in.
-🦋 Mayflies: Some adult mayflies live for less than a day.
-🦋 Mayflies: Mayfly swarms can be so big that they show up on weather radar.
 🕷️ Peacock Spider: Peacock spiders are only about 4 to 5 millimeters long.
 🕷️ Trapdoor Spiders: Trapdoor spiders hide in burrows with silk-hinged doors and pop out to grab passing insects.
 🕷️ Spitting Spider: Spitting spiders catch prey by spitting a zig-zag of sticky, venomous silk.
-🕷️ Golden Silk Orb-weaver: Golden silk orb-weavers spin webs that shine gold in the sunlight.
-🕷️ Golden Silk Orb-weaver: The Joro spider, a golden silk orb-weaver from Asia, can travel by "ballooning" on silk threads in the wind.
-🕷️ Wolf Spiders: Wolf spider mothers carry their babies on their backs.
-🕷️ Wolf Spiders: A wolf spider's eyes reflect light, so you can spot them at night with a flashlight.
 🕷️ Camel Spiders: Camel spiders aren't true spiders and have huge jaws that can be a third of their body length.
 🪱 Velvet Worms: Velvet worms catch prey by shooting jets of sticky slime.
-🐛 Centipedes: Centipedes always have an odd number of pairs of legs.
-🐛 Centipedes: The Amazonian giant centipede can catch bats.
 🐛 Common Pill Bug: Pill bugs are crustaceans, more closely related to shrimp than insects.
-🐛 Common Pill Bug: Pill bugs roll into a ball to protect themselves.
 🪱 Leeches: Medicinal leeches are still used in hospitals to help restore blood flow after surgery.
 🦎 Axolotl: Scientists study axolotls to learn how to help humans heal wounds and injuries.
 🦌 Sika Deer: In Nara, Japan, over a thousand wild sika deer roam the city, and some bow to visitors for crackers.
@@ -909,6 +890,7 @@
 🐃 Musk Ox: Musk oxen can weigh up to about 400 kilograms.
 🦊 Arctic Fox: Arctic fox litters can have more than 10 pups, among the largest of any carnivore.
 🐇 Arctic Hare: Arctic hares can run at about 60 kilometers per hour.
+🐇 Arctic Hare: Arctic hares in the far north stay white all year.
 🐾 Ermine: Ermines can kill rabbits much larger than themselves.
 🐾 Wolverine: One wolverine climbed about 1,500 meters up a mountain in under 90 minutes.
 🐾 Wolverine: Wolverines have huge territories that can exceed 1,000 square kilometers.
@@ -917,6 +899,7 @@
 🦦 Asian Small-clawed Otter: Asian small-clawed otters live in family groups of up to about 15.
 🦦 Asian Small-clawed Otter: Asian small-clawed otters make at least a dozen different calls.
 🦔 Short-beaked Echidna: Echidnas have spines made of keratin.
+🦔 Short-beaked Echidna: Echidnas can dig straight down into the ground to escape danger.
 🦔 Short-beaked Echidna: Echidnas can live for 45 years or more.
 🐿️ Sugar Glider: Sugar gliders glow pink under ultraviolet light.
 🐿️ Sugar Glider: Sugar gliders can enter torpor to save energy when it's cold.
@@ -960,6 +943,7 @@
 🐕 Black-backed Jackal: Black-backed jackals eat rodents, insects, fruit, and carrion.
 🐺 African Golden Wolf: The African golden wolf was long thought to be a jackal until DNA studies in 2015 showed it was a separate species.
 🐺 African Golden Wolf: African golden wolves eat rodents, insects, birds, and fruit.
+🐾 African Civet: African civets produce a strong-smelling musk called civetone, once used in perfumes.
 🐾 Common Genet: Common genets can squeeze through any gap their heads fit through.
 🐾 Banded Mongoose: Banded mongooses live in groups of about 20 to 40.
 🐾 Banded Mongoose: Banded mongooses smash hard eggs and millipedes by throwing them against rocks.
@@ -1018,6 +1002,7 @@
 🐈 Marbled Cat: Marbled cats have long, bushy tails, sometimes as long as their bodies.
 🐈 Asian Golden Cat: Asian golden cats hunt rodents, birds, and small deer.
 🐈 Flat-headed Cat: Flat-headed cats weigh only about 1.5 to 2.5 kilograms.
+🦡 Hog Badger: Hog badgers have long, pig-like snouts for rooting in soil.
 🦦 Smooth-coated Otter: Smooth-coated otters live in family groups that hunt fish together.
 🦇 Sunda Colugo: Colugos can glide over 100 meters between trees.
 🦇 Sunda Colugo: Colugos are also called flying lemurs, but they are not lemurs and they don't fly.
@@ -1110,6 +1095,7 @@
 🐒 Cotton-top Tamarin: Cotton-top tamarins have a crest of long white hair on their heads.
 🐒 Cotton-top Tamarin: Cotton-top tamarins are critically endangered.
 🐒 Cotton-top Tamarin: Cotton-top tamarins have more than 30 different calls.
+🐒 Common Marmoset: Common marmosets usually give birth to twins.
 🦌 Huemul: Huemuls are endangered, with only about 1,500 left.
 🐁 Monito del Monte: The monito del monte is a tiny marsupial closely related to Australian marsupials.
 🐁 Monito del Monte: Monitos del monte hibernate and store fat in their tails.
@@ -1230,6 +1216,7 @@
 🪶 Eurasian Spoonbill: Eurasian spoonbills returned to breed in Britain in 2010 after hundreds of years.
 🪶 Wood Stork: Wood storks snap their bills shut on fish in about 25 milliseconds, one of the fastest reflexes of any vertebrate.
 🪶 Wood Stork: Wood storks were moved from endangered to threatened in 2014.
+🪶 Saddle-billed Stork: Saddle-billed storks have red-and-black bills with a yellow "saddle" on top.
 🪶 Saddle-billed Stork: Saddle-billed storks are among the tallest storks, about 1.5 meters tall.
 🪶 American White Pelican: American white pelicans have wingspans of about 2.7 meters.
 🪶 Brown Pelican: Brown pelicans were endangered because of DDT but recovered and were delisted in 2009.
@@ -1277,6 +1264,7 @@
 🐦 Malleefowl: Male malleefowl check the mound's temperature with their bills and adjust it by adding or removing sand.
 🐦 Malleefowl: Malleefowl mounds can be about 4.5 meters wide.
 🐦 Northern Bobwhite: Northern bobwhite numbers have dropped sharply since the 1960s.
+🐦 California Quail: California quail have a teardrop-shaped plume on their foreheads.
 🦚 Congo Peafowl: The Congo peafowl was identified in 1936 from two feathers found in a museum and a stuffed specimen.
 🕊️ Mourning Dove: Mourning dove parents feed their chicks crop milk.
 🕊️ Nicobar Pigeon: Nicobar pigeons travel between small islands to feed.
@@ -1380,9 +1368,11 @@
 🐦 White-crowned Sparrow: White-crowned sparrows in San Francisco changed their songs during the quiet of the 2020 lockdown.
 🐦 Eurasian Skylark: Skylarks can sing over 300 different syllables.
 🐦 Cliff Swallow: Cliff swallows build gourd-shaped nests out of about 1,000 mud pellets each.
+🐦 Tree Swallow: Tree swallows have shining blue-green backs and white bellies.
 🐦 Tree Swallow: Tree swallows eat bayberries in winter, unlike most swallows.
 🐦 Common Hill Myna: Common hill mynas have bright yellow wattles on their heads.
 🐦 Common Hill Myna: Wild common hill mynas don't usually imitate other species.
+🐦 Red-billed Oxpecker: Oxpeckers hiss loudly when danger approaches, warning their hosts.
 🐦 Eurasian Golden Oriole: Golden orioles sing a flute-like "weela-weeoo."
 🐦 Indian Paradise Flycatcher: Male Indian paradise flycatchers have tail streamers up to about 30 centimeters long.
 🐦 Red-whiskered Bulbul: Red-whiskered bulbuls were introduced to Florida, Australia, and Mauritius.
@@ -1597,6 +1587,7 @@
 🐟 Channel Catfish: Channel catfish feed at night.
 🐟 Elephantnose Fish: Elephantnose fish use electric fields to sense their surroundings.
 🐟 Northern Snakehead: Northern snakeheads are invasive in the United States.
+🐟 Bluegill: Some male bluegills sneak into nests to fertilize eggs.
 🐟 Yellow Perch: Yellow perch are common in the Great Lakes.
 🐟 Brook Trout: Brook trout have worm-like markings on their backs.
 🐟 Coho Salmon: Coho salmon turn red when spawning.
@@ -1713,6 +1704,7 @@
 🦋 Polyphemus Moth: Adult polyphemus moths can't eat.
 🦋 Cecropia Moth: Cecropia moths have wingspans up to about 15 centimeters.
 🦋 Hummingbird Hawk-moth: Hummingbird hawk-moths beat their wings about 70–80 times a second.
+🦋 Hummingbird Hawk-moth: Hummingbird hawk-moths remember which flowers they've visited.
 🦋 Spongy Moth: Spongy moths were brought to Massachusetts in 1869 by a man trying to breed silk moths.
 🦋 Poodle Moths: A photo of a "Venezuelan poodle moth" taken in 2009 became famous online.
 🦋 Poodle Moths: The exact species of the famous Venezuelan poodle moth is still uncertain.
@@ -1732,6 +1724,7 @@
 🪲 Emerald Ash Borer: Emerald ash borer larvae tunnel under bark.
 🪲 Emerald Ash Borer: Emerald ash borers arrived from Asia.
 🦗 Common Green Darner: Common green darners migrate across North America.
+🦗 Common Green Darner: The common green darner is the state insect of Washington.
 🦗 Wandering Glider: Wandering gliders make the longest migration of any insect, about 18,000 kilometers across the Indian Ocean.
 🦗 Wandering Glider: Wandering gliders are found on every continent except Antarctica.
 🦗 Helicopter Damselflies: Helicopter damselflies have wingspans up to about 19 centimeters.
@@ -2021,6 +2014,7 @@
 🐦 Twelve-wired Bird-of-paradise: Twelve-wired birds-of-paradise live in swamps.
 🐦 Malachite Kingfisher: Malachite kingfishers have blue crests.
 🐦 Scarlet Robin: Scarlet robins pounce on insects.
+🦜 Major Mitchell's Cockatoo: Major Mitchell's cockatoos have pink and white feathers.
 🦜 Major Mitchell's Cockatoo: Major Mitchell's cockatoos can live over 80 years.
 🐧 Erect-crested Penguin: Erect-crested penguins have upright yellow crests.
 🐧 Erect-crested Penguin: Erect-crested penguins are endangered.
@@ -2068,6 +2062,7 @@
 🐟 Taimen: Taimen can live over 50 years.
 🐟 Huchen: Huchens can reach about 1.5 meters long.
 🐟 Lake Trout: Lake trout can live over 60 years.
+🐟 Cutthroat Trout: Cutthroat trout have red slashes under their jaws.
 🐟 Golden Trout: Golden trout are bright gold and red.
 🐟 Muskellunge: Muskellunge are called "fish of 10,000 casts."
 🐟 Muskellunge: Muskellunge can reach about 1.8 meters long.
@@ -2105,6 +2100,7 @@
 🐟 Psychedelic Frogfish: Psychedelic frogfish were described in 2009.
 🐟 Triplefins: New Zealand has many triplefin species.
 🐟 Triplefins: Triplefins are small.
+🐟 Lawnmower Blenny: Lawnmower blennies are popular in aquariums.
 🐟 Giant Kelpfish: Giant kelpfish sway with kelp.
 🐟 Ocean Pout: Ocean pouts have antifreeze proteins.
 🐟 Ocean Pout: Ocean pouts guard eggs.
@@ -2223,6 +2219,7 @@
 🐢 Blanding's Turtle: Blanding's turtles can live over 80 years.
 🐢 Blanding's Turtle: Blanding's turtles seem to not age.
 🐢 Northern Map Turtle: Northern map turtles have map-like lines.
+🐢 Elongated Tortoise: Elongated tortoises have pink noses in breeding season.
 🐢 Burmese Star Tortoise: Breeding programs have produced over 14,000 Burmese star tortoises.
 🐢 Spur-thighed Tortoise: Spur-thighed tortoises hibernate.
 🐢 Spur-thighed Tortoise: Spur-thighed tortoises can live over 100 years.
@@ -2341,6 +2338,7 @@
 🐗 Chacoan Peccary: Chacoan peccaries were known only from fossils until 1975.
 🐒 Geoffroy's Spider Monkey: Geoffroy's spider monkeys have grasping tails.
 🐒 Black-bearded Saki: Black-bearded sakis have bushy tails.
+🐒 Black Lion Tamarin: Black lion tamarins have golden rumps.
 🐒 Yellow Baboon: Yellow baboons at Amboseli are among the best-studied primates.
 🐒 Diana Monkey: Diana monkeys warn other species of predators.
 🐒 Sooty Mangabey: Sooty mangabeys carry a virus related to HIV-2 without getting sick.
@@ -2351,6 +2349,7 @@
 🐒 Senegal Bushbaby: Senegal bushbabies have big ears.
 🐒 Golden-crowned Sifaka: Golden-crowned sifakas are critically endangered.
 🐒 Golden-crowned Sifaka: Golden-crowned sifakas were described in 1988.
+🐒 Blue-eyed Black Lemur: Blue-eyed black lemurs are critically endangered.
 🐒 Greater Bamboo Lemur: Greater bamboo lemurs have tufted ears.
 🐒 Fat-tailed Dwarf Lemur: Fat-tailed dwarf lemurs hibernate up to 7 months.
 🐒 Fat-tailed Dwarf Lemur: Fat-tailed dwarf lemurs were the first tropical primates found to hibernate.
@@ -2364,6 +2363,7 @@
 🦉 Eurasian Pygmy Owl: Eurasian pygmy owls hunt by day.
 🦉 Eurasian Scops Owl: Eurasian scops owls beep like sonar.
 🦉 Northern Hawk Owl: Northern hawk owls can spot voles 800 meters away.
+🦉 Morepork: Moreporks call "more-pork."
 🦉 Australian Masked Owl: Australian masked owls screech.
 🦉 Oriental Bay Owl: Oriental bay owls are related to barn owls.
 🐟 Peruvian Anchoveta: Peruvian anchoveta support the world's largest single-species fishery.

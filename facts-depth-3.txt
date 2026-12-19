@@ -45,6 +45,7 @@
 🐦 Black-capped Chickadee: Chickadees hide thousands of seeds and remember where they put them.
 🐦 Common Cuckoo: Common cuckoos lay their eggs in other birds' nests, tricking them into raising the chick.
 🐦 Marabou Stork: Marabou storks have a pink, inflatable throat pouch.
+🦋 Painted Lady Butterfly: Painted ladies are found on every continent except Antarctica and South America.
 🦋 Blue Morpho Butterfly: Blue morpho wings aren't actually blue; tiny scales reflect light to create the color.
 🦋 Atlas Moth: The tips of an atlas moth's wings look like snake heads to scare predators.
 🐜 Leafcutter Ants: A leafcutter colony can have millions of ants.
@@ -52,6 +53,7 @@
 🦗 Crickets: In China and Japan, crickets have been kept as singing pets for centuries.
 🦟 Mosquitoes: Only female mosquitoes bite; they need blood to make eggs.
 🦟 Mosquitoes: Mosquitoes are drawn to the carbon dioxide we breathe out.
+🪰 Housefly: Houseflies taste with their feet.
 🐻 Tardigrades: Tardigrades are about half a millimeter long and live in moss all over the world.
 🕷️ Sydney Funnel-web Spider: The Sydney funnel-web is one of the most venomous spiders in the world.
 🐛 Giant African Millipede: Despite their name, millipedes don't have a thousand legs; most have a few hundred at most.
@@ -199,11 +201,15 @@
 🐟 Bluestreak Cleaner Wrasse: Cleaner wrasses run "cleaning stations" where big fish line up to have parasites eaten off them.
 🐟 Frogfish: Frogfish "walk" along the seafloor using their fins like legs.
 🐟 Antarctic Icefish: Antarctic icefish have clear blood with no red blood cells.
-🐟 Hagfish: Hagfish can tie themselves in knots to clean off slime or tear food.
 🐟 Sturgeons: Sturgeons have been around since the time of the dinosaurs.
 🐟 Alligator Gar: Alligator gars can breathe air and live in water with very little oxygen.
 🐚 Cone Snails: Cone snails harpoon fish with venomous teeth.
 🐚 Cone Snails: Cone snail venom is being studied to create powerful painkillers.
+🐝 Paper Wasps: Paper wasps can recognize each other's faces.
+🪲 Titan Beetle: Titan beetle jaws are strong enough to snap pencils.
+🐜 Trap-jaw Ants: Trap-jaw ants can launch themselves into the air by snapping their jaws against the ground.
+🐛 Centipedes: The Amazonian giant centipede can catch bats.
+🐛 Common Pill Bug: Pill bugs roll into a ball to protect themselves.
 🐐 Mountain Goat: Mountain goats have hooves with rough pads that grip steep cliffs like climbing shoes.
 🐐 Mountain Goat: Mountain goats aren't true goats; they're related to antelopes and sheep.
 🦓 Grevy's Zebra: Grevy's zebras' braying calls sound a bit like a donkey's.
@@ -541,6 +547,7 @@
 🦅 Cooper's Hawk: Cooper's hawks sometimes drown their prey.
 🦅 Black Kite: Black kites often snatch food from people's hands.
 🦅 Swallow-tailed Kite: Swallow-tailed kites migrate from the southeastern United States to South America.
+🦅 Swallow-tailed Kite: Swallow-tailed kites catch insects and lizards from treetops.
 🦅 Crested Caracara: Crested caracaras are falcons that often walk on the ground.
 🦅 Crowned Eagle: The Taung Child, a famous early human fossil, may have been killed by a crowned eagle-like bird.
 🦅 Wedge-tailed Eagle: The wedge-tailed eagle is Australia's largest bird of prey.
@@ -599,7 +606,6 @@
 🪿 Magpie Goose: Male magpie geese often have two mates.
 🪶 Sandhill Crane: Sandhill cranes dance by leaping, bowing, and tossing sticks.
 🪶 Sandhill Crane: Sandhill cranes paint themselves with mud to blend in.
-🪶 Sandhill Crane: Sandhill cranes mate for life.
 🪶 Common Crane: Tens of thousands of common cranes stop in Israel's Hula Valley during migration.
 🪶 Limpkin: Limpkins have a loud, wailing scream that is often used in jungle movies.
 🪶 Comb-crested Jacana: Male jacanas can carry chicks under their wings, with legs dangling out.
@@ -611,9 +617,9 @@
 🪶 Short-tailed Albatross: Short-tailed albatrosses have bright pink bills.
 🪶 Red-billed Tropicbird: Red-billed tropicbirds plunge-dive for fish and squid.
 🪶 European Herring Gull: Herring gulls are more likely to grab food that people have touched.
-🪶 Black-legged Kittiwake: Kittiwake chicks are born knowing to stay still, as their nests are so narrow.
 🪶 Black-legged Kittiwake: Kittiwakes nesting on buildings in Newcastle, England, are the world's farthest-inland colony.
 🪶 Ivory Gull: Ivory gulls are pure white with black legs.
+🪶 Black Skimmer: Black skimmers have vertical pupils like a cat's.
 🪶 Common Tern: Common terns dive-bomb people who come near their nests.
 🪶 Sooty Tern: Sooty terns nest in colonies of up to millions of birds.
 🪶 Sooty Tern: Sooty terns are also called "wideawakes" for their loud calls.
@@ -631,7 +637,6 @@
 🪶 Ruff: Some male ruffs look like females and sneak matings, an example of alternative breeding strategies.
 🪶 Red-necked Phalarope: Male red-necked phalaropes incubate the eggs and raise the chicks.
 🪶 Eurasian Curlew: The Eurasian curlew is the largest wading bird in Europe.
-🪶 Wrybill: The wrybill is the only bird in the world with a bill that bends sideways.
 🪶 Northern Lapwing: Northern lapwings have a wispy crest on their heads.
 🪶 Crab-plover: Crab-plovers are black and white with long gray legs.
 🪶 American Woodcock: American woodcocks bob their bodies back and forth as they walk, like they're dancing.
@@ -683,7 +688,6 @@
 🐦 Common Nighthawk: Common nighthawks often nest on flat gravel rooftops in cities.
 🐦 Common Nighthawk: Common nighthawks migrate from North America to South America.
 🐦 Chimney Swift: Chimney swifts can't perch; they cling to vertical surfaces.
-🐦 White-throated Needletail: White-throated needletails have spiny tail feathers.
 🐦 White-throated Needletail: White-throated needletails rarely land, except at their nests.
 🐦 Edible-nest Swiftlet: Their nests are used to make bird's nest soup, a costly delicacy.
 🐦 Costa's Hummingbird: Costa's hummingbirds feed on desert flowers like chuparosa.
@@ -754,6 +758,7 @@
 🐦 Yellow Warbler: Yellow warblers have a special alarm call just for cowbirds.
 🐦 Blackpoll Warbler: Blackpoll warblers breed in the boreal forests of Canada and Alaska.
 🐦 Prothonotary Warbler: Prothonotary warblers nest in tree holes, unusual for warblers.
+🐦 Prothonotary Warbler: Prothonotary warblers are bright golden-yellow with blue-gray wings.
 🐦 Scarlet Tanager: Scarlet tanagers sound like a robin with a sore throat.
 🐦 Paradise Tanager: Paradise tanagers live in the Amazon rainforest.
 🐦 Snow Bunting: Snow buntings nest in rock crevices to stay warm.
@@ -882,6 +887,7 @@
 🐢 Diamondback Terrapin: The diamondback terrapin is the mascot of the University of Maryland.
 🐢 Red-eared Slider: Red-eared sliders are invasive around the world because pets were released.
 🐢 Red-eared Slider: Red-eared sliders are one of the most common pet turtles.
+🐢 Wood Turtle: Wood turtles have sculpted shells with pyramid-like scales.
 🐢 Wood Turtle: Wood turtles can find their way back to their home areas.
 🐢 Big-headed Turtle: Big-headed turtles can climb trees and rocks.
 🐢 Olive Ridley Sea Turtle: Olive ridley sea turtles are the most common sea turtles.
@@ -921,6 +927,7 @@
 🐸 Green Frog: Green frogs make a call that sounds like a loose banjo string.
 🐸 Crawfish Frog: Crawfish frogs live in crayfish burrows.
 🐸 Crawfish Frog: Crawfish frogs make a loud snoring call.
+🐸 Coastal Tailed Frog: Coastal tailed frogs have no vocal sacs.
 🐸 European Tree Frog: European tree frogs are bright green.
 🐸 European Tree Frog: European tree frogs were once used as weather forecasters in Germany.
 🐸 Common Midwife Toad: Male midwife toads carry strings of eggs wrapped around their legs.
@@ -943,11 +950,11 @@
 🐸 Two-toed Amphiuma: Two-toed amphiumas bite hard.
 🐸 Two-toed Amphiuma: Two-toed amphiumas live in swamps of the southeastern United States.
 🐸 European Cave Salamanders: European cave salamanders use their tongues to catch insects.
-🐸 European Cave Salamanders: European cave salamanders live in caves and rocky areas of Italy and France.
 🐸 European Cave Salamanders: European cave salamanders are among the few lungless salamanders outside the Americas.
 🐸 Ringed Caecilian: Ringed caecilian babies eat their mother's skin.
 🐸 Ringed Caecilian: Ringed caecilians burrow underground.
 🐸 Ringed Caecilian: Ringed caecilians are blue-gray with white rings.
+🐸 Atretochoana: Atretochoana is the largest lungless tetrapod.
 🐸 Atretochoana: Atretochoana is nicknamed the "penis snake."
 🐸 Atretochoana: Atretochoana lives in rivers of Brazil.
 🐸 Seychelles Frog: Seychelles frogs belong to an ancient family.
@@ -1000,6 +1007,7 @@
 🐟 Atlantic Blue Marlin: Female blue marlin are much larger than males.
 🐟 Opah: The opah was the first fish found to keep its whole body warm.
 🐟 Opah: Opah are also called moonfish.
+🐟 Atlantic Tarpon: Atlantic tarpon have huge silver scales.
 🐟 Atlantic Tarpon: Atlantic tarpon leap out of the water when hooked.
 🐟 Bonefish: Bonefish are nicknamed "gray ghosts."
 🐟 European Plaice: European plaice have orange spots.
@@ -1172,7 +1180,6 @@
 🐌 Abalones: Abalones cling to rocks.
 🐌 Chitons: Chitons have iron-tipped teeth.
 🐌 Scaly-foot Snail: Scaly-foot snails have iron scales on their feet.
-🐚 Blue Mussel: Blue mussels filter water.
 🧽 Giant Barrel Sponge: Giant barrel sponges are called "redwoods of the reef."
 🧽 Giant Barrel Sponge: Giant barrel sponges filter water.
 🐚 Sea Squirts: Sea squirts are eaten in Korea.
@@ -1220,7 +1227,6 @@
 🦋 Six-spot Burnet: Six-spot burnets have six red spots on each front wing.
 🦋 Six-spot Burnet: Six-spot burnets contain cyanide.
 🦋 Vampire Moths: Some vampire moths can pierce skin and drink blood.
-🦋 Greater Wax Moth: Greater wax moths can hear the highest frequencies of any animal.
 🦋 Common Clothes Moth: Adult clothes moths don't eat.
 🦋 Common Clothes Moth: Clothes moths are small and golden.
 🦋 Yucca Moths: Yucca moths are the only pollinators of yucca plants.
@@ -1289,6 +1295,7 @@
 🐝 Emerald Cockroach Wasp: Emerald cockroach wasps are shiny green.
 🐝 Fig Wasps: Fig wasps pollinate figs.
 🐝 Fig Wasps: Fig wasps live inside figs.
+🐝 Fig Wasps: Male fig wasps never leave the fig.
 🐝 Velvet Ants: Velvet ants are nicknamed "cow killers."
 🐝 Yellowjackets: Yellowjackets can sting many times.
 🐝 Yellowjackets: Yellowjackets scavenge food.
@@ -1359,7 +1366,6 @@
 🐆 Asiatic Cheetah: Asiatic cheetahs survive only in Iran.
 🐆 Asiatic Cheetah: Asiatic cheetahs once lived from India to Arabia.
 🐆 Asiatic Cheetah: Asiatic cheetahs are critically endangered.
-🐆 King Cheetah: King cheetahs are caused by a rare gene.
 🐅 White Bengal Tiger: White tigers are very rare in the wild.
 🐒 Gee's Golden Langur: Gee's golden langurs live in Assam and Bhutan.
 🐒 Gee's Golden Langur: Gee's golden langurs are endangered.
@@ -1462,7 +1468,6 @@
 🦅 Pelagornis: Pelagornis soared over oceans.
 🦅 Gastornis: Gastornis lived after the dinosaurs.
 🐦 Hesperornis: Hesperornis had tiny wings.
-🐦 Lesser Rhea: Lesser rheas are flightless birds of Patagonia and the high Andes.
 🐦 Lesser Rhea: Lesser rheas are also called Darwin's rheas, because Charles Darwin helped identify them.
 🐦 Green Heron: Green herons drop bait like bread or insects on the water to lure fish.
 🐦 Green Heron: Green herons are one of the few tool-using birds.
@@ -1533,7 +1538,6 @@
 🐦 ʻIʻiwi: ʻIʻiwi have curved bills for drinking nectar.
 🐦 Palila: Palila eat mamane seeds that are toxic to most animals.
 🐦 Palila: Palila live only on Mauna Kea.
-🐦 Palila: Palila are critically endangered.
 🐦 Hooded Crow: Hooded crows are gray and black.
 🐦 Hooded Crow: Hooded crows drop shellfish on rocks.
 🐦 Hooded Crow: Hooded crows replace carrion crows in Ireland and Scotland.
@@ -1564,7 +1568,6 @@
 🐟 Japanese Eel: Japanese eels can't yet be bred on a large scale in captivity.
 🐟 European Conger: European congers live in shipwrecks.
 🐟 Sea Lamprey: Sea lampreys have sucker mouths with rings of teeth.
-🐟 Sea Lamprey: Lamprey pie was a royal dish in England.
 🐟 Dorab Wolf-herring: Dorab wolf-herrings are related to herrings.
 🐟 Milkfish: Milkfish are called bangus in the Philippines.
 🐟 Silver Dollars: Silver dollars are related to piranhas.
@@ -1852,7 +1855,6 @@
 🐍 Jararaca: Jararaca venom led to the development of captopril, a blood pressure medicine.
 🐍 Golden Lancehead: Golden lanceheads live only on Ilha da Queimada Grande, "Snake Island."
 🐍 Golden Lancehead: Golden lancehead venom works fast on birds.
-🐍 Speckled Rattlesnake: Speckled rattlesnakes come in many colors.
 🐍 Prairie Rattlesnake: Prairie rattlesnakes eat prairie dogs.
 🐍 Aruba Island Rattlesnake: Aruba Island rattlesnakes are critically endangered.
 🐍 Santa Catalina Rattlesnake: Santa Catalina rattlesnakes are critically endangered.
@@ -2007,7 +2009,6 @@
 🦇 Tent-making Bat: Tent-making bats have white stripes.
 🦇 Tube-nosed Fruit Bat: Tube-nosed fruit bats eat fruit.
 🦇 Disk-winged Bat: Disk-winged bats roost in rolled leaves.
-🐭 Northern Short-tailed Shrew: Northern short-tailed shrews store food.
 🦔 Lesser Hedgehog Tenrec: Lesser hedgehog tenrecs look like hedgehogs.
 🐙 Day Octopus: Day octopuses hunt during the day.
 🐙 Day Octopus: Day octopuses flash patterns to confuse prey.
@@ -2118,7 +2119,6 @@
 🐦 Painted Stork: Painted storks nest in colonies.
 🐦 Asian Openbill: Asian openbills eat apple snails.
 🐦 Asian Openbill: Asian openbills nest in colonies.
-🐦 Asian Openbill: Asian openbills are storks.
 🐦 White Ibis: White ibises nest in colonies.
 🐦 Hadada Ibis: Hadada ibises eat insects.
 🐦 Hadada Ibis: Hadada ibises have green shine.

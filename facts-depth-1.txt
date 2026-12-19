@@ -85,6 +85,7 @@
 🦋 Monarch Butterfly: The final generation of monarchs each year can live about eight months, far longer than the others.
 🦋 Blue Morpho Butterfly: The underside of a blue morpho's wing is brown with eyespots for camouflage.
 🐜 Eciton Army Ant: Army ants don't build permanent nests; they link their bodies together to form a living shelter called a bivouac.
+🐜 Weaver Ant: Weaver ants form chains with their bodies to pull leaves together.
 ✨ Fireflies: Fireflies are actually beetles, not flies.
 ✨ Fireflies: Firefly light is the most efficient light in the world, losing almost no energy as heat.
 ✨ Fireflies: Each firefly species has its own flashing pattern to find mates.
@@ -652,7 +653,6 @@
 🐧 Emperor Penguin: Emperor penguins can't fly, but they can launch themselves out of the water onto the ice.
 🐧 Emperor Penguin: Emperor penguin chicks are covered in fluffy gray down and stand on their parents' feet to keep warm.
 🦉 Snowy Owl: Snowy owls are among the heaviest owls in North America.
-🦎 Anoles: Male anoles flash a colorful throat fan called a dewlap.
 🐢 Painted Turtle: Painted turtle hatchlings can survive being partly frozen in their nest over winter.
 🦎 Komodo Dragon: Komodo dragons can run up to about 20 km/h in short bursts.
 🦎 Komodo Dragon: Komodo dragons use their forked tongues to "smell" food several kilometers away.
@@ -663,8 +663,10 @@
 🐜 Ants: There are estimated to be about 20 quadrillion ants on Earth.
 🐜 Ants: Ants leave scent trails to guide their nestmates to food.
 🐜 Ants: Some ants farm aphids, protecting them in exchange for sweet honeydew.
+🦋 Mayflies: Mayfly swarms can be so big that they show up on weather radar.
 🕷️ Tarantulas: Female tarantulas can live over 30 years.
 🕷️ Tarantulas: Tarantulas can regrow lost legs when they molt.
+🕷️ Golden Silk Orb-weaver: Golden silk orb-weavers spin webs that shine gold in the sunlight.
 🐝 Western Honeybee: Honeybees have five eyes: two big ones and three small ones on top of their heads.
 🐝 Western Honeybee: Honey never really spoils if it's stored properly.
 🦋 Monarch Butterfly: Monarchs use the sun as a compass to find their way to Mexico.
@@ -1225,7 +1227,6 @@
 🦌 Père David's Deer: Père David's deer went extinct in the wild in China and survived only in captivity.
 🦌 Saola: No scientist has ever seen a saola in the wild.
 🐎 Przewalski's Horse: A wild herd of Przewalski's horses lives in the Chernobyl Exclusion Zone.
-🐐 Himalayan Tahr: Himalayan tahrs are wild goats with thick, shaggy manes.
 🦌 Tibetan Antelope: Female Tibetan antelopes migrate hundreds of kilometers to give birth.
 🦊 Corsac Fox: Corsac foxes are good climbers.
 🐈 Asian Golden Cat: Asian golden cats come in many colors, from golden to gray to black to spotted.
@@ -1649,7 +1650,6 @@
 🐟 Clown Loach: Clown loaches make clicking sounds.
 🐟 Channel Catfish: Channel catfish are farmed in the United States.
 🐟 Bichirs: Bichirs have lungs and breathe air.
-🐟 Yellow Perch: Yellow perch lay eggs in long ribbons.
 🐟 Walleye: Walleyes have glassy eyes that help them see in dark water.
 🐟 Coho Salmon: Coho salmon leap waterfalls.
 🐟 Grayling: Graylings smell like thyme.
