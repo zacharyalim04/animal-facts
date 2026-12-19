@@ -1395,6 +1395,7 @@
 🐹 Tree Hyraxes: Tree hyraxes eat leaves.
 🐀 Giant Golden Mole: Giant golden moles are the largest golden moles.
 🐀 Cape Golden Mole: Cape golden moles are blind.
+🐀 Cape Golden Mole: Cape golden moles eat insects.
 🐀 Armored Shrew: Armored shrews have super-strong backbones.
 🐀 Armored Shrew: Armored shrews are also called hero shrews.
 🐀 Russian Desman: Russian desmans have long, flexible snouts.
@@ -2066,7 +2067,6 @@
 🐦 Whinchat: Whinchats have white eyebrows.
 🐦 Song Sparrow: Song sparrows learn songs from neighbors.
 🐦 Song Sparrow: Song sparrows know many song types.
-🐦 Song Sparrow: Song sparrows pump their tails.
 🐦 Eastern Towhee: Eastern towhees sing "drink-your-tea."
 🐦 Eastern Towhee: Eastern towhees have red eyes.
 🐦 Eastern Towhee: Eastern towhees live in thickets.

@@ -387,8 +387,6 @@
 🦦 Giant Otter: Giant otters are very vocal, with at least 22 different sounds.
 🐈 Black-footed Cat: The black-footed cat is one of the smallest wild cats and one of the deadliest hunters, catching prey on about 60 percent of attempts.
 🐈 Rusty-spotted Cat: The rusty-spotted cat is the smallest wild cat, weighing about 1 to 1.6 kilograms.
-🐒 Siamang: Siamangs have a throat sac that inflates to the size of their heads to make loud calls.
-🐒 Siamang: Siamang pairs sing duets that can be heard several kilometers away.
 🐒 Lar Gibbon: Gibbons swing through trees at speeds up to about 55 km/h, a movement called brachiation.
 🐒 Lar Gibbon: Gibbons are the fastest and most agile of all tree-dwelling mammals.
 🐒 Capuchin Monkeys: Capuchin monkeys in Brazil have used stone tools to crack nuts for at least 3,000 years.
@@ -2374,6 +2372,7 @@
 🐟 Spanish Mackerel: Spanish mackerel eat small fish.
 🐟 King Mackerel: King mackerel are long.
 🐟 Southern Bluefin Tuna: Southern bluefin tuna can live 40 years.
+🐟 Atlantic Bonito: Atlantic bonito are fished in Turkey.
 🐟 Bluefish: Bluefish bite swimmers.
 🐟 Yellowtail Amberjack: Yellowtail amberjacks are strong.
 🐟 Ladyfish: Ladyfish have eel-like larvae.
@@ -2386,6 +2385,7 @@
 🐟 Gag Grouper: Gag groupers are overfished.
 🐟 Dusky Grouper: Dusky groupers can live 50 years.
 🐟 European Sea Bass: European sea bass are called branzino.
+🐟 Chain Pickerel: Chain pickerels have chain-like patterns.
 🐟 Shortnose Sturgeon: Shortnose sturgeon live in rivers.
 🐟 White Sturgeon: White sturgeon can live over 100 years.
 🐟 White Sturgeon: White sturgeon can reach 6 meters.

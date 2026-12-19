@@ -180,6 +180,7 @@
 🐾 Wolverine: Wolverines have huge, snowshoe-like paws and can travel dozens of kilometers a day through deep snow.
 🐾 Wolverine: Wolverines can smell food buried under several meters of snow.
 🦦 Asian Small-clawed Otter: Asian small-clawed otters juggle pebbles, which may help them practice handling food.
+🐒 Siamang: Siamang pairs sing duets that can be heard several kilometers away.
 🐾 Star-nosed Mole: The star-nosed mole is one of the fastest-eating mammals, eating an item in about a quarter of a second.
 🐭 Kangaroo Rats: Kangaroo rats can go their whole lives without drinking water.
 🐕 Dingo: Dingoes can rotate their wrists and climb trees and fences.
@@ -2050,6 +2051,7 @@
 🐦 Black Redstart: Black redstarts live in cities.
 🐦 European Stonechat: Stonechats live on heathland.
 🐦 Whinchat: Whinchats migrate to Africa.
+🐦 Song Sparrow: Song sparrows pump their tails.
 🐦 Lark Bunting: The lark bunting is Colorado's state bird.
 🐦 Yellowhammer: Yellowhammers are declining.
 🐦 Reed Bunting: Male reed buntings have black heads.
@@ -2323,7 +2325,6 @@
 🐟 Southern Bluefin Tuna: Southern bluefin tuna spawn south of Java.
 🐟 Southern Bluefin Tuna: Southern bluefin tuna are endangered.
 🐟 Atlantic Bonito: Atlantic bonito have slanted stripes.
-🐟 Atlantic Bonito: Atlantic bonito are fished in Turkey.
 🐟 Bluefish: Bluefish have sharp teeth.
 🐟 Yellowtail Amberjack: Yellowtail amberjacks are called kingfish.
 🐟 Bluefin Trevally: Bluefin trevallies have blue fins.
@@ -2347,7 +2348,6 @@
 🐟 Pumpkinseed: Pumpkinseeds guard nests.
 🐟 Black Crappie: Black crappies have black spots.
 🐟 Black Crappie: Black crappies eat minnows.
-🐟 Chain Pickerel: Chain pickerels have chain-like patterns.
 🐟 White Sturgeon: White sturgeon live in the Columbia River.
 🐟 Sterlet: Sterlets are vulnerable.
 🐟 Common Rudd: Common rudds eat plants.

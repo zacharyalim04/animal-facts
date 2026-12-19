@@ -189,6 +189,7 @@
 🦦 Asian Small-clawed Otter: The Asian small-clawed otter is the smallest otter in the world.
 🐈 Fishing Cat: Fishing cats have partly webbed paws and dive into water to catch fish.
 🐈 Sand Cat: Sand cats can survive without drinking water, getting moisture from their prey.
+🐒 Siamang: Siamangs have a throat sac that inflates to the size of their heads to make loud calls.
 🦇 Common Vampire Bat: Vampire bats drink blood but take only about a tablespoon a night.
 🦇 Common Vampire Bat: Vampire bats share blood meals with roost-mates who didn't find food.
 🦇 Common Vampire Bat: Vampire bats can run and hop on the ground using their wings as front legs.
@@ -1374,7 +1375,6 @@
 🐒 Golden Bamboo Lemur: Golden bamboo lemurs are critically endangered.
 🐒 Mongoose Lemur: Mongoose lemurs switch between day and night activity.
 🐀 Giant Golden Mole: Giant golden moles are endangered.
-🐀 Cape Golden Mole: Cape golden moles eat insects.
 🐀 Hispaniolan Solenodon: Hispaniolan solenodons are venomous.
 🐀 Hispaniolan Solenodon: Hispaniolan solenodons are endangered.
 🐀 Round-eared Sengi: Round-eared sengis have long noses.
