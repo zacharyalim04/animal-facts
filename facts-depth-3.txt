@@ -58,6 +58,7 @@
 🕷️ Sydney Funnel-web Spider: The Sydney funnel-web is one of the most venomous spiders in the world.
 🐛 Giant African Millipede: Despite their name, millipedes don't have a thousand legs; most have a few hundred at most.
 🦈 Bull Shark: Bull sharks can live in both salt water and fresh water.
+🐟 Stingrays: Stingrays have a barbed spine on their tails used only for defense.
 🐟 Ocean Sunfish: Sunfish bask at the surface, possibly to warm up after deep dives.
 🐉 Leafy Seadragon: Leafy seadragons are covered in leaf-like flaps that make them look like floating seaweed.
 🐟 Sockeye Salmon: Sockeye salmon turn bright red with green heads when they return to spawn.
@@ -189,7 +190,6 @@
 🐈 Pallas's Cat: Pallas's cats have the longest and densest fur of any cat.
 🐒 Spider Monkeys: Spider monkeys have a prehensile tail with a bare patch on the tip that works like a fingertip.
 🦇 Honduran White Bat: Honduran white bats make tents by cutting leaves and huddle underneath in groups.
-🦔 Tenrecs: Tenrecs look like hedgehogs but are more closely related to elephants and aardvarks.
 🐾 Star-nosed Mole: Star-nosed moles can smell underwater by blowing and re-sniffing bubbles.
 🐭 Hazel Dormouse: The word dormouse may come from a French word meaning "to sleep."
 🐦 House Sparrow: House sparrows take dust baths to keep their feathers clean.
@@ -226,6 +226,7 @@
 🦌 Common Eland: Male elands make a clicking sound when they walk.
 🐐 Mountain Goat: Mountain goats have hooves with rough pads that grip steep cliffs like climbing shoes.
 🐐 Mountain Goat: Mountain goats aren't true goats; they're related to antelopes and sheep.
+🐟 Silver Arowana: Arowanas can leap out of the water to snatch insects and even birds from branches.
 🦓 Grevy's Zebra: Grevy's zebras' braying calls sound a bit like a donkey's.
 🐒 Bonobo: Bonobos have pink lips and dark faces, and their hair often parts down the middle.
 🐒 Bonobo: Bonobos often hold hands, hug, and kiss.
@@ -305,7 +306,6 @@
 🐿️ Black-tailed Prairie Dog: Prairie dogs have different alarm calls for different predators.
 🐿️ Eastern Chipmunk: Eastern chipmunks are mostly active during the day.
 🦇 Mexican Free-tailed Bat: Mother free-tailed bats find their own pups among millions by voice and smell.
-🐜 Giant Anteater: Giant anteater mothers carry their babies on their backs.
 🐜 Giant Anteater: Giant anteaters can defend themselves against jaguars with their claws.
 🐻 Spectacled Bear: Spectacled bears are vulnerable.
 🐒 Golden Lion Tamarin: Golden lion tamarins often have twins.
@@ -629,6 +629,7 @@
 🪶 European Herring Gull: Herring gulls are more likely to grab food that people have touched.
 🪶 Black-legged Kittiwake: Kittiwakes nesting on buildings in Newcastle, England, are the world's farthest-inland colony.
 🪶 Ivory Gull: Ivory gulls are pure white with black legs.
+🪶 Ivory Gull: Ivory gulls live in the high Arctic all year.
 🪶 Black Skimmer: Black skimmers have vertical pupils like a cat's.
 🪶 Common Tern: Common terns dive-bomb people who come near their nests.
 🪶 Sooty Tern: Sooty terns nest in colonies of up to millions of birds.
@@ -1041,6 +1042,7 @@
 🐟 Banggai Cardinalfish: Banggai cardinalfish hide among sea urchin spines.
 🐟 Ribbon Eel: Ribbon eels change color and sex as they age.
 🐟 Ornate Ghost Pipefish: Ornate ghost pipefish look like seahorse relatives.
+🐟 Ornate Ghost Pipefish: Ornate ghost pipefish swim head down.
 🐟 Razorfish: Razorfish swim head down in groups.
 🐟 Longhorn Cowfish: Longhorn cowfish blow water to uncover prey.
 🐟 Porcupinefish: Porcupinefish have big eyes for night hunting.
@@ -1365,7 +1367,6 @@
 🦍 Gigantopithecus: Gigantopithecus is known mostly from teeth and jaws.
 🐘 Sri Lankan Elephant: Sri Lankan elephants gather at Minneriya National Park each year.
 🐘 Bornean Elephant: Bornean elephants are nicknamed "pygmy elephants."
-🐘 Bornean Elephant: Bornean elephants live in northeastern Borneo.
 🦏 Northern White Rhinoceros: Only two northern white rhinos are left, both female.
 🦁 Asiatic Lion: Male Asiatic lions have smaller manes than African lions.
 🦁 Asiatic Lion: Asiatic lions have a fold of skin along their bellies.
@@ -1609,7 +1610,6 @@
 🐟 Pink Salmon: Pink salmon have a two-year life cycle.
 🐟 Chum Salmon: Chum salmon are called dog salmon.
 🐟 Snailfishes: Snailfishes live from tide pools to the deepest trenches.
-🐟 Snailfishes: Snailfishes have suction discs.
 🐟 Ruffe: Ruffe are invasive in the Great Lakes.
 🐟 Roach: Roach swim in schools.
 🐟 Eurasian Minnow: Eurasian minnows release a fear chemical when injured.
@@ -1869,7 +1869,6 @@
 🐍 Blood Python: Blood pythons live in swamps.
 🐍 Kenyan Sand Boa: Kenyan sand boas have eyes on top of their heads.
 🐍 Kenyan Sand Boa: Kenyan sand boas are popular pets.
-🐍 Dumeril's Boa: Dumeril's boas give birth to live young.
 🐍 Yellow Anaconda: Yellow anacondas are invasive in Florida.
 🐍 Amazon Tree Boa: Amazon tree boas have heat-sensing pits.
 🐍 Amazon Tree Boa: Amazon tree boas are aggressive.
@@ -2063,6 +2062,7 @@
 🐦 Veery: Veeries may predict hurricane seasons.
 🐦 Mistle Thrush: Mistle thrushes eat mistletoe.
 🐦 Redwing: Redwings eat berries.
+🐦 Ring Ouzel: Ring ouzels are declining.
 🐦 Western Bluebird: Western bluebirds hunt from perches.
 🐦 European Stonechat: Stonechats sound like stones clicking.
 🐦 Whinchat: Whinchats have white eyebrows.
@@ -2112,7 +2112,6 @@
 🐦 Masked Booby: Masked boobies plunge-dive.
 🐦 European Shag: European shags dry wings spread out.
 🐦 Snowy Egret: Snowy egrets have yellow feet.
-🐦 Snowy Egret: Snowy egret plume hunting led to bird protection laws.
 🐦 Purple Heron: Purple herons have snake-like necks.
 🐦 Tricolored Heron: Tricolored herons run after fish.
 🐦 Tricolored Heron: Tricolored herons are slender.
@@ -2330,6 +2329,7 @@
 🐟 Ling: Ling are dried as stockfish.
 🐟 European Hake: European hake are Spain's favorite fish.
 🐟 European Hake: European hake have sharp teeth.
+🐟 European Hake: European hake live in deep water.
 🐟 Grenadier: Grenadiers have big heads.
 🐟 Summer Flounder: Summer flounder have both eyes on their left side.
 🐟 Spanish Mackerel: Spanish mackerel migrate.

@@ -117,12 +117,9 @@
 🦈 Zebra Shark: Young zebra sharks have stripes, but adults are covered in spots.
 🦈 Cookiecutter Shark: Cookiecutter sharks bite round chunks out of whales, dolphins, and even submarines.
 🦈 Megamouth Shark: Megamouth sharks were unknown to science until 1976, and only a few hundred have ever been seen.
-🐟 Stingrays: Stingrays have a barbed spine on their tails used only for defense.
-🐟 Stingrays: At Stingray City in the Cayman Islands, visitors can swim with wild southern stingrays.
 🐟 Sawfishes: A sawfish's long "saw" is lined with teeth-like structures and can sense the electric fields of prey.
 🐟 Ocean Sunfish: The ocean sunfish is the heaviest bony fish, weighing up to about 2,300 kilograms.
 🐟 Ocean Sunfish: Ocean sunfish can lay around 300 million eggs at once, more than any other vertebrate.
-🐟 Atlantic Salmon: Salmon return from the ocean to the same river where they hatched to lay eggs, finding it partly by smell.
 🐟 Atlantic Salmon: Salmon can leap up waterfalls about 3 meters high.
 🐟 Swordfish: Swordfish have special organs that heat their eyes and brains to see better in cold, deep water.
 🐟 Swordfish: Swordfish use their bills to slash at prey, not to stab it.
@@ -140,6 +137,7 @@
 🐟 Arapaima: Arapaima breathe air and must surface every 10 to 20 minutes.
 🐟 Mekong Giant Catfish: The Mekong giant catfish is one of the largest freshwater fish, weighing up to about 300 kilograms.
 🐟 Giant Freshwater Stingray: A giant freshwater stingray caught in Cambodia's Mekong River in 2022 weighed about 300 kilograms, the largest freshwater fish on record.
+🐟 Lungfish: African lungfish can survive dry seasons by burrowing into mud and wrapping themselves in a mucus cocoon.
 🐟 Lungfish: An Australian lungfish named Granddad lived at Chicago's Shedd Aquarium for over 80 years.
 🐟 West Indian Ocean Coelacanth: Coelacanths were thought to be extinct for 66 million years until one was found off South Africa in 1938.
 🐟 West Indian Ocean Coelacanth: Coelacanths can live about 100 years.
@@ -149,8 +147,6 @@
 🐟 Siamese Fighting Fish: Betta fish breathe air from the surface using a special organ called the labyrinth.
 🐟 Atlantic Cod: Overfishing caused the collapse of Canada's Newfoundland cod fishery in 1992.
 🐟 Giant Oarfish: The giant oarfish is the world's longest bony fish, reaching about 8 meters or more.
-🐟 Wolf Eel: Wolf eels aren't true eels; they're a fish called a wolffish.
-🐟 Wolf Eel: Wolf eel pairs mate for life and share a den.
 🐟 Four-eyed Fish: The four-eyed fish has eyes split in two, letting it see above and below the water at the same time.
 🐟 Pygmy Goby: Pygmy gobies are among the shortest-lived vertebrates, living only about two months.
 🐙 Giant Pacific Octopus: The giant Pacific octopus is the largest octopus species, with arms spanning up to about 6 meters.
@@ -333,6 +329,7 @@
 🦎 Green Iguana: Green iguanas can stay underwater for up to about 30 minutes.
 🦎 Marine Iguana: Marine iguanas sneeze out extra salt from glands near their noses.
 🦎 Nano-chameleon: Brookesia nana, discovered in Madagascar, may be the smallest reptile on Earth, about the size of a sunflower seed.
+🦎 Thorny Devil: Thorny devils can drink water through grooves in their skin that channel water to their mouths.
 🦎 Tuatara: Tuatara can live over 100 years.
 🦎 Basilisk Lizards: Basilisk lizards can run across water on their back legs, earning them the nickname "Jesus Christ lizard."
 🦎 Basilisk Lizards: A basilisk's feet have flaps of skin that help it slap the water surface.
@@ -403,6 +400,7 @@
 🐔 Chicken: Protein studies found chickens are among the closest living relatives of Tyrannosaurus rex.
 🐦 Rock Pigeon: Homing pigeons can find their way home from over 1,000 kilometers away.
 🐦 Rock Pigeon: Pigeons carried important messages during both World Wars, and some received medals.
+🐦 Rock Pigeon: Pigeons can recognize themselves in videos and tell different human faces apart.
 🐦 Rock Pigeon: Pigeons make "crop milk" to feed their chicks, a rare ability among birds.
 🐦 House Sparrow: House sparrows have lived alongside people for at least 10,000 years.
 🐦 European Starling: Starlings were brought to New York's Central Park in 1890 and spread across North America.
@@ -492,8 +490,6 @@
 🦎 Spotted Salamander: Algae live inside spotted salamander eggs and even inside the cells of embryos.
 🦎 Texas Blind Salamander: The Texas blind salamander lives in underground water in caves and has no working eyes.
 🐠 Moorish Idol: Moorish idols have a long, trailing fin and were once believed to bring good luck.
-🐠 Reef Triggerfish: The reef triggerfish called humuhumunukunukuāpuaʻa is the state fish of Hawaii.
-🐠 Reef Triggerfish: Triggerfish can lock their top spine upright to wedge themselves into rock cracks.
 🐟 Napoleon Wrasse: The humphead wrasse can grow to about 2 meters long and live over 30 years.
 🐟 Bluestreak Cleaner Wrasse: Cleaner wrasses passed a mirror test in a 2019 study, apparently recognizing themselves.
 🐟 Giant Grouper: Giant groupers can weigh over 400 kilograms and swallow small sharks whole.
@@ -656,8 +652,6 @@
 🐟 Ayu: In Japan, people use trained cormorants to catch ayu fish in a tradition called ukai.
 🐟 Nile Perch: Nile perch can grow about 2 meters long and weigh over 200 kilograms.
 🐟 Tigerfish: African tigerfish have been filmed leaping out of the water to catch swallows in flight.
-🐟 Silver Arowana: Arowanas can leap out of the water to snatch insects and even birds from branches.
-🐟 Silver Arowana: Arowana fathers carry their eggs and babies in their mouths.
 🐟 Murray Cod: The Murray cod is Australia's largest freshwater fish and can live over 40 years.
 🐟 Barramundi: Barramundi are born male and many become female as they grow older.
 🐟 Atlantic Herring: Herring communicate in the dark by releasing bubbles from their rear ends, called "fast repetitive ticks."
@@ -776,6 +770,7 @@
 🦔 European Hedgehog: Hedgehog numbers in rural Britain have dropped sharply since 2000.
 🐿️ Eurasian Red Squirrel: Red squirrels weigh only about 300 grams.
 🐿️ Eurasian Red Squirrel: Red squirrels don't hibernate.
+🐾 European Mole: Moles' front paws are broad and turned outward for digging.
 🐈 Eurasian Lynx: Eurasian lynx hunt roe deer, chamois, and hares.
 🐈 Eurasian Lynx: Eurasian lynx can weigh up to about 30 kilograms.
 🐻 Brown Bear: Brown bear cubs are born during hibernation and weigh only about 500 grams.
@@ -997,6 +992,7 @@
 🦊 Island Fox: Each island has its own subspecies of island fox.
 🐾 Ringtail: Ringtails have bushy tails with 14 to 16 black and white rings.
 🐾 Ringtail: Ringtails can rotate their back feet 180 degrees to climb down rocks headfirst.
+🐾 Ringtail: Miners once kept ringtails to catch mice, earning them the name "miner's cat."
 🦦 American Mink: American minks can dive about 5 meters deep.
 🐗 Collared Peccary: Collared peccaries have a scent gland on their backs that smells musky.
 🐗 White-lipped Peccary: White-lipped peccaries live in herds that can number over 300.
@@ -1208,6 +1204,7 @@
 🪶 Long-billed Curlew: A female long-billed curlew's bill can be about 20 centimeters long.
 🪶 Piping Plover: Two piping plovers named Monty and Rose became famous for nesting in Chicago in 2019.
 🪶 Crab-plover: Crab-plovers have heavy, dagger-like bills for eating crabs.
+🪶 Common Snipe: Common snipes have camouflage patterns that make them hard to spot.
 🐦 Greater Prairie-Chicken: The extinct heath hen was an eastern subspecies of the greater prairie-chicken.
 🐦 Common Pheasant: Male common pheasants have red face wattles and long tails.
 🐦 Himalayan Monal: Himalayan monals live at elevations of about 2,100 to 4,500 meters.
@@ -1234,6 +1231,7 @@
 🦜 Eclectus Parrot: Male and female eclectus parrots look so different they were once thought to be separate species.
 🦜 Palm Cockatoo: Each male palm cockatoo has his own drumming style.
 🦜 Night Parrot: Night parrots were not photographed alive until 2013.
+🦜 Night Parrot: Night parrots are nocturnal and spend most of their time on the ground.
 🦜 Orange-bellied Parrot: Orange-bellied parrots fell to fewer than 20 wild birds in 2016.
 🦜 Carolina Parakeet: Carolina parakeets went extinct in the early 1900s.
 🦜 Carolina Parakeet: The last captive Carolina parakeet, Incas, died at the Cincinnati Zoo in 1918.
@@ -1738,6 +1736,7 @@
 🐜 Carpenter Ants: Carpenter ants spray formic acid.
 🐜 Driver Ants: Driver ant colonies can have over 20 million ants.
 🐜 Gliding Ant: Gliding ants glide backward.
+🕷️ Brown Recluse: Brown recluses have violin-shaped marks.
 🕷️ Redback Spider: Redback antivenom was developed in 1956.
 🕷️ Huntsman Spiders: Giant huntsman spiders have leg spans of about 30 centimeters.
 🕷️ Golden Wheel Spider: Golden wheel spiders roll at about 44 turns per second.
@@ -2327,6 +2326,7 @@
 🐫 Wild Bactrian Camel: Wild Bactrian camels are a separate species from domestic camels.
 🐗 Chacoan Peccary: Chacoan peccaries were known only from fossils until 1975.
 🐗 Chacoan Peccary: Chacoan peccaries eat cactus.
+🐗 Bushpig: Bushpigs live in groups.
 🐒 Geoffroy's Spider Monkey: Geoffroy's spider monkeys have grasping tails.
 🐒 Black-bearded Saki: Black-bearded sakis have bushy tails.
 🐒 Black Lion Tamarin: Black lion tamarins have golden rumps.

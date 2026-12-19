@@ -52,7 +52,9 @@
 🐌 Snails: Some snails can sleep for up to three years when the weather is too dry.
 🦈 Tiger Shark: Tiger sharks are nicknamed the "garbage cans of the sea" because they'll eat almost anything.
 🦈 Bull Shark: Bull sharks have been found far up rivers, including the Mississippi and Amazon.
+🐟 Stingrays: At Stingray City in the Cayman Islands, visitors can swim with wild southern stingrays.
 🐟 Ocean Sunfish: Seabirds sometimes pick parasites off ocean sunfish lying at the surface.
+🐟 Atlantic Salmon: Salmon return from the ocean to the same river where they hatched to lay eggs, finding it partly by smell.
 🐟 Sockeye Salmon: Alaska's Bristol Bay has the world's largest sockeye salmon run, with tens of millions of fish.
 🐟 Sockeye Salmon: Dead salmon fertilize streamside forests with ocean nutrients.
 🐟 Indo-Pacific Sailfish: Sailfish can change color quickly, flashing stripes while hunting.
@@ -66,6 +68,7 @@
 🐠 Red Lionfish: Lionfish are native to the Indo-Pacific but have invaded the Atlantic and Caribbean.
 🐟 Reef Stonefish: The stonefish is one of the most venomous fish in the world.
 🐟 Atlantic Cod: A single female cod can lay millions of eggs in a season.
+🐟 Wolf Eel: Wolf eels aren't true eels; they're a fish called a wolffish.
 🐙 Blue-ringed Octopuses: Blue-ringed octopuses flash bright blue rings when threatened.
 🐙 Dumbo Octopuses: Dumbo octopuses flap ear-like fins to swim, like the cartoon elephant.
 🦑 Colossal Squid: Colossal squid have rotating hooks on their arms.
@@ -208,6 +211,7 @@
 🦆 Common Eider: In Iceland, people collect eider down from nests after the ducklings leave, without harming the birds.
 🦎 Anoles: Male anoles flash a colorful throat fan called a dewlap.
 🐟 Blue Tang: Young blue tangs are bright yellow and turn blue as they grow.
+🐠 Reef Triggerfish: The reef triggerfish called humuhumunukunukuāpuaʻa is the state fish of Hawaii.
 🐟 Napoleon Wrasse: Humphead wrasses are among the few animals that eat toxic crown-of-thorns starfish and boxfish.
 🐟 Garden Eels: Garden eels hide back into their burrows when they sense danger.
 🐉 Weedy Seadragon: Weedy seadragons sway like seaweed to hide in kelp forests.
@@ -633,7 +637,6 @@
 🪶 Red-billed Tropicbird: Red-billed tropicbirds have two very long white tail streamers.
 🪶 Red-billed Tropicbird: Red-billed tropicbirds nest in cliff holes.
 🪶 Black-legged Kittiwake: Kittiwakes nest on tiny cliff ledges.
-🪶 Ivory Gull: Ivory gulls live in the high Arctic all year.
 🪶 Ivory Gull: Ivory gulls follow polar bears to scavenge their leftovers.
 🪶 Black Skimmer: Black skimmers have lower bills longer than their upper bills.
 🪶 Black Skimmer: Black skimmers fly low over water with their lower bill slicing the surface.
@@ -1058,7 +1061,6 @@
 🐟 Ribbon Eel: Young ribbon eels are black, males are blue, and females are yellow.
 🐟 Ribbon Eel: Ribbon eels have flared nostrils.
 🐟 Ornate Ghost Pipefish: Ornate ghost pipefish hide among sea lilies.
-🐟 Ornate Ghost Pipefish: Ornate ghost pipefish swim head down.
 🐟 Razorfish: Razorfish are also called shrimpfish.
 🐟 Longhorn Cowfish: Longhorn cowfish have box-shaped bodies.
 🐟 Porcupinefish: Porcupinefish inflate into spiky balls.
@@ -2056,7 +2058,6 @@
 🐦 Veery: Veeries nest on the ground.
 🐦 Redwing: Redwings migrate at night.
 🐦 Ring Ouzel: Ring ouzels have white bibs.
-🐦 Ring Ouzel: Ring ouzels are declining.
 🐦 Townsend's Solitaire: Townsend's solitaires live in mountains.
 🐦 Common Redstart: Common redstarts nest in tree holes.
 🐦 Black Redstart: Black redstarts moved into bombed sites in London.
@@ -2318,7 +2319,6 @@
 🐟 Pollock: Pollock are game fish.
 🐟 Alaska Pollock: Alaska pollock is one of the most caught fish.
 🐟 Whiting: Whiting eat shrimp.
-🐟 European Hake: European hake live in deep water.
 🐟 Grenadier: Grenadiers are called rattails.
 🐟 Grenadier: Grenadiers are among the most common deep-sea fish.
 🐟 Summer Flounder: Summer flounder change color.
