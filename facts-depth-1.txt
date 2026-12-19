@@ -142,7 +142,6 @@
 🐡 Pufferfish: Pufferfish inflate by quickly gulping water, becoming a spiky ball.
 🐡 Pufferfish: In Japan, pufferfish called fugu is a delicacy prepared only by specially licensed chefs.
 🐡 Pufferfish: Male white-spotted pufferfish draw circular "sand art" patterns on the seafloor to attract mates.
-🐟 Electric Eel: Electric eels breathe air and must come to the surface regularly.
 🐠 Parrotfish: Parrotfish crunch coral and poop out fine white sand; much of the sand on tropical beaches comes from them.
 🐠 Parrotfish: Parrotfish can change sex and color during their lives.
 🐙 Giant Pacific Octopus: Octopuses have three hearts and blue blood.
@@ -534,6 +533,8 @@
 🐢 Galápagos Giant Tortoise: Galápagos tortoises can go up to a year without eating or drinking.
 🐢 Galápagos Giant Tortoise: Some Galápagos tortoises have saddle-shaped shells that let them stretch their necks up to reach plants.
 🐢 Galápagos Giant Tortoise: A tortoise named Diego helped save his species by fathering hundreds of babies in a breeding program.
+🐢 Alligator Snapping Turtle: Alligator snapping turtles lure fish with a pink, worm-like flap on their tongues.
+🐢 Eastern Box Turtle: Box turtles have a hinged lower shell that lets them close up completely.
 🐊 American Alligator: American alligators were once endangered but have made one of the greatest recoveries of any species.
 🐊 American Alligator: Alligators can't chew; they swallow food whole or tear it into chunks.
 🐊 American Alligator: Alligator nest temperature determines whether babies are male or female.
@@ -555,6 +556,7 @@
 🦎 Panther Chameleon: About half of the world's chameleon species live in Madagascar.
 🦎 Thorny Devil: Thorny devils have a fake head, a knob on their neck they show predators while hiding the real one.
 🦎 Thorny Devil: Thorny devils eat thousands of ants in a single meal.
+🦎 Leopard Gecko: Leopard geckos store fat in their thick tails.
 🐍 King Cobra: The king cobra is the world's longest venomous snake, growing over 5 meters.
 🐍 King Cobra: King cobras mostly eat other snakes.
 🐍 King Cobra: King cobras are the only snakes known to build nests for their eggs.
@@ -563,6 +565,8 @@
 🐍 Green Anaconda: Anacondas spend much of their time in water, with eyes and nostrils on top of their heads.
 🐍 Green Anaconda: Anacondas give birth to live babies instead of laying eggs.
 🐍 Inland Taipan: The inland taipan has the most toxic venom of any land snake.
+🐍 Sea Kraits: Sea kraits have flattened, paddle-like tails for swimming.
+🐍 Eastern Hognose Snake: Hognose snakes puff up and hiss like cobras before resorting to playing dead.
 🦎 Axolotl: Axolotls can regrow lost limbs, parts of their hearts, spinal cords, and even parts of their brains.
 🦎 Axolotl: Axolotls keep their baby features, like feathery gills, their whole lives, a trait called neoteny.
 🦎 Axolotl: Wild axolotls live only in the canals and lakes of Xochimilco near Mexico City.
@@ -579,6 +583,7 @@
 🐸 Red-eyed Tree Frog: Red-eyed tree frogs flash their red eyes to startle predators.
 🐸 Red-eyed Tree Frog: Red-eyed tree frog eggs can hatch early if they sense vibrations from a snake attacking.
 🐸 Red-eyed Tree Frog: Red-eyed tree frogs sleep during the day with their bright colors tucked away.
+🐸 Purple Frog: The purple frog of India spends most of the year underground, coming up only for a few weeks to breed.
 🐶 Domestic Dog: Dogs were domesticated from wolves at least 15,000 years ago.
 🐶 Domestic Dog: A dog's nose print is unique, like a human fingerprint.
 🐶 Domestic Dog: Dogs sweat mainly through the pads of their paws.
@@ -645,6 +650,8 @@
 🐧 Emperor Penguin: Emperor penguins can't fly, but they can launch themselves out of the water onto the ice.
 🐧 Emperor Penguin: Emperor penguin chicks are covered in fluffy gray down and stand on their parents' feet to keep warm.
 🦉 Snowy Owl: Snowy owls are among the heaviest owls in North America.
+🦎 Anoles: Male anoles flash a colorful throat fan called a dewlap.
+🐢 Painted Turtle: Painted turtle hatchlings can survive being partly frozen in their nest over winter.
 🦎 Komodo Dragon: Komodo dragons can run up to about 20 km/h in short bursts.
 🦎 Komodo Dragon: Komodo dragons use their forked tongues to "smell" food several kilometers away.
 🐢 Green Sea Turtle: Green sea turtles can sleep underwater for several hours.
@@ -1363,7 +1370,6 @@
 🦅 Northern Harrier: Male northern harriers sometimes have several mates at once.
 🦉 Northern Saw-whet Owl: Northern saw-whet owls are about the size of a robin.
 🦉 Northern Saw-whet Owl: Northern saw-whet owls are very tame and often let people get close.
-🦉 Elf Owl: The elf owl is the smallest owl in the world, about the size of a sparrow.
 🦉 Tawny Owl: Tawny owls are the most common owls in Britain.
 🦉 Barred Owl: Barred owls' call sounds like "Who cooks for you? Who cooks for you-all?"
 🦉 Eastern Screech Owl: Eastern screech owls can live in backyard nest boxes.
@@ -1380,7 +1386,6 @@
 🪶 Black Stork: Black storks have glossy black feathers with a green and purple sheen.
 🪶 Anhinga: Anhingas swim with only their snake-like necks above water, earning the nickname "snakebird."
 🦆 Northern Shoveler: Male northern shovelers have green heads and chestnut sides.
-🪿 Magpie Goose: Magpie geese are the only living members of their family.
 🪶 Sandhill Crane: Over half a million sandhill cranes gather on Nebraska's Platte River every spring.
 🪶 Limpkin: Limpkins walk with a limping gait, which gave them their name.
 🪶 African Jacana: African jacanas have chestnut bodies and blue foreheads.
@@ -1478,7 +1483,6 @@
 🐦 American Goldfinch: American goldfinches are one of the few birds that eat almost only seeds.
 🐦 European Goldfinch: European goldfinches use their thin bills to pick seeds from thistles and teasels.
 🐦 Eurasian Bullfinch: Male Eurasian bullfinches have bright rosy-pink chests.
-🐦 Hawfinch: Hawfinches are shy and spend most of their time high in trees.
 🐦 Vampire Ground Finch: Vampire ground finches also roll seabird eggs against rocks to break them.
 🐦 Java Sparrow: Java sparrows have gray bodies, black heads, white cheeks, and pink bills.
 🐦 Montezuma Oropendola: Montezuma oropendolas nest in colonies, with dozens of nests in one tree.
@@ -1520,7 +1524,6 @@
 🐍 Twig Snake: Twig snakes look just like twigs and can stay perfectly still.
 🐍 Mangrove Snake: Mangrove snakes live in trees near water in mangrove swamps.
 🐍 Bullsnake: Bullsnakes hiss very loudly using a special flap in their windpipe.
-🐍 Tentacled Snake: Tentacled snakes have two small tentacles on their snouts.
 🐍 Tentacled Snake: Tentacled snakes startle fish into swimming toward their mouths.
 🐍 Arafura File Snake: Arafura file snakes may eat only once a month or less.
 🐍 Brahminy Blind Snake: Brahminy blind snakes have spread around the world in the soil of potted plants.
@@ -1582,7 +1585,6 @@
 🐸 Marbled Newt: Marbled newts have green and black marbled patterns.
 🐸 Marbled Newt: Marbled newts breed in ponds.
 🐸 Alpine Salamander: Alpine salamander pregnancies can last two to four years.
-🐸 California Newt: California newts have orange bellies and brown backs.
 🐸 Ensatina: Ensatinas have no lungs.
 🐸 Northern Two-lined Salamander: Northern two-lined salamanders live in streams.
 🐸 Lake Pátzcuaro Salamander: Lake Pátzcuaro salamanders are critically endangered.
@@ -2206,7 +2208,6 @@
 🐦 House Finch: House finches spread across eastern North America.
 🐦 Summer Tanager: Summer tanagers migrate.
 🐦 Red-legged Honeycreeper: Male red-legged honeycreepers are blue.
-🐦 Bananaquit: Bananaquits steal nectar by piercing flowers.
 🐦 Bananaquit: Bananaquits drink sugar water.
 🐦 Blackburnian Warbler: Blackburnian warblers have orange throats.
 🦆 Little Grebe: Little grebes are called dabchicks.
@@ -2374,7 +2375,6 @@
 🐟 Longnose Gar: Longnose gars have long snouts.
 🐟 Longnose Gar: Longnose gars breathe air.
 🐟 Longnose Gar: Longnose gar eggs are toxic.
-🐟 Shortnose Sturgeon: Shortnose sturgeon are small sturgeons.
 🐟 Shortnose Sturgeon: Shortnose sturgeon have armor plates.
 🐟 Crucian Carp: Crucian carp survive months without oxygen.
 🐟 Chub: Chub eat almost anything.
