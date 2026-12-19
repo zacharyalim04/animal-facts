@@ -9,6 +9,7 @@
 🦜 African Grey Parrot: African grey parrots are among the best talkers of all birds.
 🦜 Sulphur-crested Cockatoo: Sulphur-crested cockatoos in Sydney have learned to open trash bins, and the trick spread between neighborhoods.
 🐦 Laughing Kookaburra: Kookaburras are giant kingfishers, but they rarely eat fish.
+🐦 Arctic Tern: Arctic terns see more daylight than any other animal because they chase summer at both poles.
 🐦 Australian Magpie: Australian magpies have one of the most complex songs of any bird.
 🐦 Northern Cardinal: Female cardinals sing too, often from the nest.
 🐦 Blue Jay: Blue jays aren't actually blue; their feathers scatter light to look blue.
@@ -47,8 +48,12 @@
 🐟 West Indian Ocean Coelacanth: Coelacanths have fleshy, limb-like fins that move in an alternating pattern like walking.
 🐟 Mudskippers: Mudskippers are fish that spend most of their time out of water.
 🐟 Mudskippers: Mudskippers breathe through their skin and the lining of their mouths when on land.
+🐙 Blue-ringed Octopuses: Blue-ringed octopuses flash bright blue rings when threatened.
 🦑 Colossal Squid: Colossal squid have rotating hooks on their arms.
 🐚 Chambered Nautilus: A nautilus controls its depth by adjusting gas and liquid in the chambers of its shell.
+🦐 Pistol Shrimp: Pistol shrimp snap their claws so fast they create a bubble that pops with a loud bang.
+🦐 Pistol Shrimp: Pistol shrimp colonies are so noisy they can interfere with submarine sonar.
+🪼 Portuguese Man o' War: A man o' war's gas-filled float works like a sail, pushing it across the ocean.
 🐒 Bonobo: Bonobo groups are usually led by females.
 🐾 Spotted Hyena: Hyena clans are ruled by females, which are larger than the males.
 🐾 Spotted Hyena: A spotted hyena's "laugh" is actually a call that can signal excitement or frustration.
@@ -140,6 +145,7 @@
 🐍 Western Diamondback Rattlesnake: Rattlesnakes can sense heat with pits between their eyes and nostrils.
 🐸 Wood Frog: Wood frogs can freeze solid in winter and thaw back to life in spring.
 🐸 Wood Frog: A frozen wood frog's heart stops beating, and it doesn't breathe until it thaws.
+🐸 Surinam Toad: Surinam toad babies develop inside pockets on their mother's back and pop out as tiny toads.
 🦎 Hellbender: Hellbenders are nicknamed "snot otters" because of their slimy skin.
 🦎 Olm: One olm in Bosnia stayed in the same spot for over seven years.
 🪱 Caecilians: Some caecilian babies feed on a special skin layer that their mothers grow for them.
@@ -157,6 +163,7 @@
 🐦 European Starling: Huge flocks of starlings swirl together in amazing shapes called murmurations.
 🦅 Osprey: Ospreys turn fish headfirst in their talons to make them more aerodynamic.
 🦅 Turkey Vulture: Turkey vultures pee on their own legs to cool off.
+🐟 Hagfish: Hagfish can release huge amounts of slime in seconds to clog predators' gills.
 🐿️ Groundhog: On Groundhog Day, a groundhog named Punxsutawney Phil "predicts" whether spring will come early.
 🐿️ Groundhog: Groundhogs are good swimmers and climbers.
 🐾 Black-footed Ferret: Black-footed ferrets eat mostly prairie dogs and live in their burrows.
@@ -185,7 +192,6 @@
 🦌 Gerenuk: Gerenuks use their long, narrow muzzles to pluck leaves between thorns.
 🐃 Blue Wildebeest: Wildebeest follow the rains to find fresh grass.
 🐃 Blue Wildebeest: Wildebeest can smell rain from long distances.
-🦌 Springbok: Springboks can survive without drinking for long periods.
 🦌 Springbok: Herds of millions of springboks once migrated across southern Africa, called treks.
 🐭 Naked Mole-rat: Naked mole-rats are almost cold-blooded and can't regulate their body temperature well.
 🐭 Naked Mole-rat: Naked mole-rats very rarely get cancer.
@@ -680,7 +686,6 @@
 🐦 Fork-tailed Drongo: Fork-tailed drongos give false alarm calls to scare meerkats and steal their food.
 🐦 Willie Wagtail: Willie wagtails fearlessly attack eagles, snakes, and even people near their nests.
 🐦 Willie Wagtail: Willie wagtails sing at night, especially on moonlit nights.
-🐦 Eurasian Jay: Eurasian jays have bright blue patches on their wings.
 🐦 Florida Scrub-Jay: The Florida scrub-jay is the only bird found only in Florida.
 🐦 Florida Scrub-Jay: Florida scrub-jays live in family groups where older offspring help raise new chicks.
 🐦 Western Jackdaw: Jackdaws can follow human gaze to find hidden food.
@@ -745,7 +750,6 @@
 🐦 Baltimore Oriole: Baltimore orioles weave hanging, sock-shaped nests.
 🐦 Baltimore Oriole: Baltimore orioles love ripe fruit and grape jelly.
 🐦 Common Grackle: Common grackles have glossy, iridescent purple and bronze heads.
-🐦 Common Grackle: Common grackles have bright yellow eyes.
 🐦 Brown-headed Cowbird: Brown-headed cowbirds lay their eggs in other birds' nests.
 🐦 Montezuma Oropendola: Montezuma oropendolas have orange-tipped bills and bright yellow tails.
 🐦 White-crowned Sparrow: White-crowned sparrows have bold black-and-white stripes on their heads.
@@ -885,6 +889,7 @@
 🐢 Bog Turtle: Bog turtles are the smallest turtles in North America.
 🐢 Bog Turtle: Bog turtles have orange patches on their heads.
 🐢 Bog Turtle: Bog turtles are threatened.
+🐢 Spotted Turtle: Spotted turtles live in wetlands.
 🐢 Big-headed Turtle: Big-headed turtles have long tails.
 🐢 Big-headed Turtle: Big-headed turtles live in mountain streams.
 🐢 Flatback Sea Turtle: Flatback sea turtles nest only in Australia.
@@ -1165,7 +1170,6 @@
 🐚 Noble Pen Shell: Noble pen shells are critically endangered.
 🧽 Venus's Flower Basket: Venus's flower basket has glass skeletons.
 🧽 Venus's Flower Basket: Venus's flower basket glass fibers transmit light.
-🐟 Lancelets: Lancelets look like tiny fish without fins.
 🐟 Lancelets: Lancelets bury in sand.
 🪸 Bryozoans: Bryozoans are tiny animals that live in colonies.
 🪱 Arrow Worms: Arrow worms have spines on their heads.
@@ -1219,7 +1223,6 @@
 🪲 Namib Desert Beetle: Namib desert beetle shells inspired water-collecting materials.
 🪲 Namib Desert Beetle: Namib desert beetles live in one of the driest places on Earth.
 🪲 Burying Beetles: Burying beetle parents feed their young.
-🪲 Burying Beetles: The American burying beetle is endangered.
 🪲 Whirligig Beetles: Whirligig beetles have eyes split in two to see above and below water.
 🪲 Click Beetles: Click beetles flip into the air with a loud click.
 🪲 Rove Beetles: Rove beetles have short wing covers.
@@ -1228,7 +1231,6 @@
 🪲 Violin Beetle: Violin beetles are flat enough to squeeze under bracket fungi.
 🦗 Common Green Darner: Common green darner migrations take three generations.
 🦗 Wandering Glider: Wandering gliders breed in temporary pools.
-🦗 Emperor Dragonfly: Emperor dragonflies patrol ponds.
 🦗 Banded Demoiselle: Banded demoiselles are damselflies.
 🦗 Ghost Mantis: Ghost mantises sway like leaves in the wind.
 🦗 Ghost Mantis: Ghost mantises live in Africa.
@@ -1335,7 +1337,6 @@
 🐒 Tonkin Snub-nosed Monkey: Tonkin snub-nosed monkeys are critically endangered.
 🐒 Javan Slow Loris: Javan slow lorises are venomous.
 🐒 Gursky's Spectral Tarsier: Gursky's spectral tarsiers live on Sulawesi.
-🐒 Allen's Swamp Monkey: Allen's swamp monkeys eat fruit and insects.
 🐒 Kipunji: Kipunjis live in Tanzanian mountains.
 🐒 Golden-headed Lion Tamarin: Golden-headed lion tamarins sleep in tree holes.
 🐒 Red-faced Spider Monkey: Red-faced spider monkeys eat fruit.
@@ -2242,7 +2243,6 @@
 🐒 Senegal Bushbaby: Senegal bushbabies eat tree gum.
 🐒 Verreaux's Sifaka: Verreaux's sifakas dance sideways on the ground.
 🐒 Verreaux's Sifaka: Verreaux's sifakas leap between spiny trees.
-🐒 Blue-eyed Black Lemur: Blue-eyed black lemurs have blue eyes.
 🐒 Blue-eyed Black Lemur: Only male blue-eyed black lemurs are black.
 🐒 Crowned Lemur: Crowned lemurs live in northern Madagascar.
 🐒 Greater Bamboo Lemur: Greater bamboo lemurs are critically endangered.
@@ -2324,7 +2324,6 @@
 🐟 Grenadier: Grenadiers are called rattails.
 🐟 Grenadier: Grenadiers are among the most common deep-sea fish.
 🐟 Summer Flounder: Summer flounder change color.
-🐟 Albacore: Albacore migrate across oceans.
 🐟 Albacore: Albacore are fast.
 🐟 Bluefish: Bluefish are called tailor in Australia.
 🐟 Bluefin Trevally: Bluefin trevallies live on reefs.
@@ -2403,6 +2402,7 @@
 🐸 Painted Frog: Painted frogs have stripes.
 🐸 Painted Frog: Painted frogs live in Malta.
 🦎 Jefferson Salamander: Jefferson salamanders have long toes.
+🦎 Four-toed Salamander: Four-toed salamanders drop their tails.
 🦎 Black-bellied Salamander: Black-bellied salamanders are large.
 🦎 Spring Salamander: Spring salamanders are salmon-colored.
 🦎 Coastal Giant Salamander: Coastal giant salamanders bark.

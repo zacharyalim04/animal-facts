@@ -353,3 +353,8 @@ a.card.row { border: 1px solid color-mix(in srgb, var(--line) 70%, transparent);
 .news-chips { margin-bottom: 8px; }
 .news-note { font-size: 12.5px; text-align: center; margin: 18px 8px 8px; }
 .tabs a { font-size: 10.5px; }
+
+/* ---------- mind-blowing facts (depth 6): headline + story ---------- */
+.text.wild { font-weight: 650; margin-bottom: 4px; }
+.story { font-size: 14.5px; line-height: 1.55; margin: 0 0 8px; opacity: .88; }
+.hero .story { font-size: 16px; margin-bottom: 12px; }

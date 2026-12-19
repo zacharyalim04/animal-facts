@@ -43,8 +43,8 @@ const currentTheme = () => document.documentElement.dataset.theme || "savanna";
 
 // ---------- data helpers ----------
 const fact = (i) => {
-  const [id, a, t, d, s] = DB.facts[i];
-  return { i, id, animal: DB.animals[a], a, t, d, s };
+  const [id, a, t, d, s, e] = DB.facts[i];
+  return { i, id, animal: DB.animals[a], a, t, d, s: s || null, e: e || "" };
 };
 
 // ---------- depth (how niche the facts are) ----------
@@ -54,13 +54,15 @@ const DEPTHS = [
   { name: "Naturalist", note: "Specific numbers, behaviors and lesser-known species" },
   { name: "Specialist", note: "Biology, anatomy and records" },
   { name: "Deep cut", note: "Obscure species and very specific detail" },
+  { name: "Mind-blowing", note: "Jaw-dropping facts, with the full story behind each one" },
 ];
-let depth = Math.min(5, Math.max(1, +store.get("depth", 3) || 3));
+const MAXD = DEPTHS.length;
+let depth = Math.min(MAXD, Math.max(1, +store.get("depth", 3) || 3));
 const depthName = (d) => DEPTHS[d - 1].name;
 // Keeps only facts at the chosen depth. If a small pool has none, widens to the nearest levels.
 function atDepth(pool) {
   const all = pool || DB.facts.map((f, i) => i);
-  for (let w = 0; w < 5; w++) {
+  for (let w = 0; w < MAXD; w++) {
     const hit = all.filter((i) => Math.abs(DB.facts[i][3] - depth) <= w);
     if (hit.length) return hit;
   }
@@ -70,7 +72,7 @@ function depthControl() {
   const d = DEPTHS[depth - 1];
   return `<div class="card depth">
     <div class="depth-head"><span>How deep?</span><b id="depth-name">${esc(d.name)}</b></div>
-    <input type="range" id="depth" min="1" max="5" step="1" value="${depth}" aria-label="How specific the facts are">
+    <input type="range" id="depth" min="1" max="${MAXD}" step="1" value="${depth}" aria-label="How specific the facts are">
     <div class="depth-scale">${DEPTHS.map((x, k) => `<span class="${k + 1 === depth ? "on" : ""}">${k + 1}</span>`).join("")}</div>
     <small id="depth-note">${esc(d.note)}</small>
   </div>`;
@@ -181,11 +183,16 @@ function openPhoto(id) {
   box.querySelector(".lb-close").focus();
 }
 
+// Mind-blowing facts have a headline plus the full story underneath.
+const factText = (f) => f.e
+  ? `<p class="text wild">${esc(f.t)}</p><p class="story">${esc(f.e)}</p>`
+  : `<p class="text">${esc(f.t)}</p>`;
+
 function factCard(i, { hero = false, label = "", showAnimal = true } = {}) {
   const f = fact(i);
   markSeen(f.id);
   const a = f.animal;
-  const lvl = `<span class="lvl" title="Depth ${f.d} of 5: ${esc(depthName(f.d))}">${"●".repeat(f.d)}<span>${"●".repeat(5 - f.d)}</span></span>`;
+  const lvl = `<span class="lvl" title="Depth ${f.d} of ${MAXD}: ${esc(depthName(f.d))}">${"●".repeat(f.d)}<span>${"●".repeat(MAXD - f.d)}</span></span>`;
   const btns = `<div class="actions">${saveBtn(f.id)}<button class="chip-btn" data-share="${i}">${icon("share")}Share</button>${lvl}</div>`;
   const cat = catById(a.cat);
   if (hero) {
@@ -195,7 +202,7 @@ function factCard(i, { hero = false, label = "", showAnimal = true } = {}) {
       <a class="name" href="#/animal/${a.id}">${esc(a.name)}</a>
       <div class="sci">${sciName(a)}</div>
       <div class="meta">${esc(cat.name)} · ${esc(placeLine(a))}</div>
-      <p class="text">${esc(f.t)}</p>
+      ${factText(f)}
       <div class="src">${sourceLine(f)}${photoCredit(a)}</div>
       ${btns}
     </section>`;
@@ -207,7 +214,7 @@ function factCard(i, { hero = false, label = "", showAnimal = true } = {}) {
       <div class="who"><a class="name" href="#/animal/${a.id}">${esc(a.name)}</a>
       <span class="sci">${sciName(a)}</span></div>
     </div>` : ""}
-    <p class="text">${esc(f.t)}</p>
+    ${factText(f)}
     <div class="src">${sourceLine(f)}${photoCredit(a)}</div>
     ${btns}
   </article>`;
@@ -528,7 +535,7 @@ const views = {
       </section>
       <section class="card guide">
         <h3>Fact depth</h3>
-        <p class="muted" style="margin:0 0 4px">Sets how specific the facts are: Fact of the Day, random facts and notifications. Level 1 is the most familiar, level 5 the most niche.</p>
+        <p class="muted" style="margin:0 0 4px">Sets how specific the facts are: Fact of the Day, random facts and notifications. Level 1 is the most familiar, level 5 the most niche, and level 6 is mind-blowing facts with the full story.</p>
         ${depthControl()}
       </section>
       <section class="card guide">
@@ -599,7 +606,7 @@ function renderSearch(q) {
   });
   const factHits = DB.facts.map((f, i) => i).filter((i) => {
     const f = DB.facts[i];
-    const hay = (f[2] + " " + DB.animals[f[1]].name).toLowerCase();
+    const hay = (f[2] + " " + (f[5] || "") + " " + DB.animals[f[1]].name).toLowerCase();
     return terms.every((t) => hay.includes(t));
   });
   box.innerHTML = (animalHits.length ? `<h3 class="section-title">Animals</h3><div class="list">${animalHits.slice(0, 30).map(animalRow).join("")}</div>` : "")
@@ -707,7 +714,7 @@ document.addEventListener("pointerdown", (e) => {
 
 async function shareFact(i) {
   const f = fact(i);
-  const text = `${f.animal.name}: ${f.t}`;
+  const text = `${f.animal.name}: ${f.t}${f.e ? "\n\n" + f.e : ""}`;
   if (!navigator.share) { await copy(text); toast("Copied to clipboard"); return; }
   const file = await photoFile(f.animal);
   const data = file && navigator.canShare?.({ files: [file] }) ? { title: "Wild Fact", text, files: [file] } : { title: "Wild Fact", text };

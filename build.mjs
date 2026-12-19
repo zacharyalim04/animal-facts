@@ -10,6 +10,7 @@
 //
 // Header fields: name | emoji | region keys | countries | source keys
 //   @+ Giant Panda                 <- adds more facts to an animal defined earlier
+//   ! Headline. | The full story, three sentences or more.   <- a "Mind-blowing" fact (depth 6)
 import { readFileSync, writeFileSync, readdirSync } from "node:fs";
 import { createHash } from "node:crypto";
 
@@ -91,7 +92,7 @@ const facts = [];
 const seenText = new Set();
 const seenAnimal = new Set();
 
-for (const file of readdirSync("data/src").filter((f) => f.endsWith(".txt")).sort((a, b) => (a[0] === "x") - (b[0] === "x") || a.localeCompare(b))) {
+for (const file of readdirSync("data/src").filter((f) => f.endsWith(".txt")).sort((a, b) => (/^zz/.test(a) - /^zz/.test(b)) || (a[0] === "x") - (b[0] === "x") || a.localeCompare(b))) {
   const lines = readFileSync(`data/src/${file}`, "utf8").split("\n");
   let cat = null;
   let cur = null;
@@ -130,8 +131,9 @@ for (const file of readdirSync("data/src").filter((f) => f.endsWith(".txt")).sor
       animals.push(cur);
       return;
     }
-    if (line.startsWith("-")) {
+    if (line.startsWith("-") || line.startsWith("!")) {
       if (!cur) { errors.push(`${where} fact before animal`); return; }
+      const wild = line.startsWith("!");
       let text = line.slice(1).trim();
       let src = null;
       const m = text.match(/\s*\[([a-z]+)\]$/);
@@ -140,11 +142,20 @@ for (const file of readdirSync("data/src").filter((f) => f.endsWith(".txt")).sor
         text = text.slice(0, m.index).trim();
         if (!SOURCES[src]) errors.push(`${where} unknown source ${src}`);
       }
-      const key = text.toLowerCase();
+      let story = "";
+      if (wild) {
+        const k = text.indexOf(" | ");
+        if (k < 0) { errors.push(`${where} wild fact needs "Headline | story"`); return; }
+        story = text.slice(k + 3).trim();
+        text = text.slice(0, k).trim();
+        if ((story.match(/[.!?]["”')]?(\s|$)/g) || []).length < 3) errors.push(`${where} wild fact story needs 3+ sentences`);
+      }
+      // A mind-blowing fact may share its headline with a short fact; the story makes it different.
+      const key = (wild ? "!" : "") + text.toLowerCase();
       if (seenText.has(key)) errors.push(`${where} duplicate fact`);
       seenText.add(key);
-      const id = createHash("sha1").update(cur.id + "|" + text).digest("hex").slice(0, 10);
-      facts.push({ id, a: animals.indexOf(cur), t: text, s: src });
+      const id = createHash("sha1").update(cur.id + "|" + (wild ? "!" : "") + text).digest("hex").slice(0, 10);
+      facts.push(wild ? { id, a: animals.indexOf(cur), t: text, s: src, e: story, d: 6 } : { id, a: animals.indexOf(cur), t: text, s: src });
       return;
     }
     errors.push(`${where} unrecognised line: ${line.slice(0, 40)}`);
@@ -159,7 +170,7 @@ if (errors.length) {
   process.exit(1);
 }
 
-// ---- Depth: 1 (familiar) to 5 (deep cut) ----
+// ---- Depth: 1 (familiar) to 5 (deep cut); 6 (mind-blowing) is set by "!" lines ----
 // Scored from how well-known the animal is and how specific the fact is,
 // then split into five equal-sized bands.
 const FAMOUS = new Set(`African Elephant,Asian Elephant,Giraffe,Lion,Cheetah,Leopard,Hippopotamus,Plains Zebra,White Rhinoceros,Black Rhinoceros,
@@ -184,7 +195,7 @@ function depthScore(f, a, nFacts) {
 }
 const counts = animals.map((a, i) => facts.filter((f) => f.a === i).length);
 const ranked = facts
-  .map((f, i) => ({ i, score: depthScore(f, animals[f.a], counts[f.a]), tie: f.id }))
+  .map((f, i) => [f, i]).filter(([f]) => !f.e).map(([f, i]) => ({ i, score: depthScore(f, animals[f.a], counts[f.a]), tie: f.id }))
   .sort((x, y) => x.score - y.score || x.tie.localeCompare(y.tie));
 ranked.forEach((r, rank) => { facts[r.i].d = 1 + Math.floor((rank * 5) / ranked.length); });
 
@@ -204,17 +215,18 @@ const out = {
   categories: Object.entries(CATEGORIES).map(([id, [name, emoji, color]]) => ({ id, name, emoji, color })),
   regions: Object.entries(REGIONS).map(([id, [name, emoji]]) => ({ id, name, emoji })),
   animals,
-  facts: facts.map((f) => (f.s ? [f.id, f.a, f.t, f.d, f.s] : [f.id, f.a, f.t, f.d])),
+  facts: facts.map((f) => (f.e ? [f.id, f.a, f.t, f.d, f.s || 0, f.e] : f.s ? [f.id, f.a, f.t, f.d, f.s] : [f.id, f.a, f.t, f.d])),
 };
 writeFileSync("data/facts.json", JSON.stringify(out));
+const line = (f) => `${animals[f.a].emoji} ${animals[f.a].name}: ${f.t}${f.e ? " " + f.e : ""}`;
 writeFileSync(
   "facts.txt",
-  facts.map((f) => `${animals[f.a].emoji} ${animals[f.a].name}: ${f.t}`).join("\n") + "\n",
+  facts.map(line).join("\n") + "\n",
 );
-for (let d = 1; d <= 5; d++) {
+for (let d = 1; d <= 6; d++) {
   writeFileSync(
     `facts-depth-${d}.txt`,
-    facts.filter((f) => f.d === d).map((f) => `${animals[f.a].emoji} ${animals[f.a].name}: ${f.t}`).join("\n") + "\n",
+    facts.filter((f) => f.d === d).map(line).join("\n") + "\n",
   );
 }
 // Bump the service worker cache name so phones pick up new facts.
@@ -225,4 +237,4 @@ const byCat = {};
 animals.forEach((a, i) => { byCat[a.cat] = (byCat[a.cat] || 0) + facts.filter((f) => f.a === i).length; });
 console.log(`${animals.length} animals, ${facts.length} facts, version ${out.version}`);
 console.log(byCat);
-for (let d = 1; d <= 5; d++) console.log(`depth ${d}:`, facts.filter((f) => f.d === d).length);
+for (let d = 1; d <= 6; d++) console.log(`depth ${d}:`, facts.filter((f) => f.d === d).length);

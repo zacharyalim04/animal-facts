@@ -51,7 +51,6 @@
 🐦 Atlantic Puffin: Puffins return to the same burrow with the same partner year after year.
 🐦 Atlantic Puffin: Iceland is home to the largest Atlantic puffin colonies in the world.
 🐦 Atlantic Puffin: Puffins are nicknamed "sea parrots" and "clowns of the sea."
-🐦 Arctic Tern: Arctic terns see more daylight than any other animal because they chase summer at both poles.
 🐦‍⬛ Common Raven: Ravens can solve complex puzzles and plan for the future.
 🐦‍⬛ Common Raven: Ravens have been seen sliding down snowy roofs, apparently for fun.
 🐦‍⬛ Common Raven: Ravens can imitate human words and other animal sounds.
@@ -90,6 +89,7 @@
 🐞 Seven-spot Ladybird: A single ladybug can eat thousands of aphids in its lifetime.
 🐞 Seven-spot Ladybird: Ladybugs release a smelly yellow fluid from their knees to deter predators.
 🐞 Seven-spot Ladybird: Ladybugs gather in huge groups to spend the winter together.
+🪲 Bombardier Beetles: Bombardier beetles can aim their hot spray in almost any direction.
 🦋 Dragonflies: Dragonflies catch up to about 95 percent of the prey they chase, making them some of the best hunters on Earth.
 🦋 Dragonflies: Dragonflies can fly forward, backward, up, down, and hover.
 🦋 Dragonflies: Dragonflies have nearly 360-degree vision.
@@ -146,6 +146,7 @@
 🐙 Giant Pacific Octopus: Octopuses can change color and skin texture in a fraction of a second.
 🐙 Giant Pacific Octopus: Octopus mothers guard their eggs without eating, and usually die after they hatch.
 🐙 Giant Pacific Octopus: Octopuses can taste with their suckers.
+🐙 Blue-ringed Octopuses: Blue-ringed octopuses are small enough to fit in your hand but carry a powerful venom.
 🦑 Giant Squid: Giant squid have the largest eyes in the animal kingdom, about the size of a dinner plate.
 🦑 Giant Squid: Giant squid can grow about 12 to 13 meters long.
 🐚 Chambered Nautilus: The chambered nautilus has existed in a similar form for hundreds of millions of years.
@@ -165,6 +166,7 @@
 ⭐ Sea Stars: Sea stars eat by pushing their stomachs out of their bodies onto their food.
 ⭐ Sea Stars: Sea stars have an eye at the tip of each arm.
 ⭐ Sea Stars: Sea stars move using hundreds of tiny tube feet powered by water.
+🐌 Nudibranchs: Some nudibranchs eat stinging cells from jellyfish and use them for their own defense.
 🐘 African Savanna Elephant: African elephants are the largest land animals on Earth; big males can weigh around 6 tonnes.
 🐘 African Savanna Elephant: An elephant's trunk has tens of thousands of muscles and can pick up something as small as a peanut.
 🐘 African Savanna Elephant: Elephants can hear low-frequency rumbles through the ground using sensitive nerve endings in their feet.
@@ -1544,7 +1546,6 @@
 🐢 Spiny Softshell Turtle: Spiny softshell turtles have leathery shells instead of hard ones.
 🐢 Eastern Long-necked Turtle: Eastern long-necked turtles eat fish, frogs, and insects.
 🐢 Diamondback Terrapin: Diamondback terrapins have diamond-shaped rings on their shells.
-🐢 Spotted Turtle: Spotted turtles live in wetlands.
 🐢 Olive Ridley Sea Turtle: Olive ridley sea turtles nest in Odisha, India.
 🐢 Flatback Sea Turtle: Flatback sea turtles have flat shells.
 🐢 European Pond Turtle: European pond turtles are the most widespread turtles in Europe.
@@ -2400,7 +2401,6 @@
 🦎 Blue-spotted Salamander: Blue-spotted salamanders have blue spots.
 🦎 Blue-spotted Salamander: Blue-spotted salamanders breed in pools.
 🦎 Blue-spotted Salamander: Blue-spotted salamanders live in forests.
-🦎 Four-toed Salamander: Four-toed salamanders drop their tails.
 🦎 Four-toed Salamander: Four-toed salamanders are small.
 🦎 Slimy Salamander: Slimy salamanders make sticky slime.
 🦎 Red Hills Salamander: Red Hills salamanders live in burrows.
