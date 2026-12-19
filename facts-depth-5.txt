@@ -52,30 +52,19 @@
 🐦 Whooping Crane: Whooping cranes are the tallest birds in North America, standing about 1.5 meters.
 🐦 Whooping Crane: In 1941 only about 15 wild whooping cranes survived, but conservation has increased the population to hundreds.
 🐦 Woodpeckers: Woodpeckers can peck about 20 times per second.
-🐦 Acorn Woodpecker: Acorn woodpeckers store thousands of acorns in holes they drill into "granary trees."
 🐦 Acorn Woodpecker: One granary tree can hold up to about 50,000 acorns.
-🐦 Greater Rhea: Greater rheas are the largest birds in South America.
-🐦 Greater Rhea: Male rheas incubate eggs from several females in one nest.
 🐦 Blue-footed Booby: Blue-footed boobies dive into the ocean from heights of up to about 24 meters.
 🐦 Magnificent Frigatebird: Frigatebirds often steal food from other seabirds in mid-air.
 🐦 Northern Gannet: Northern gannets dive into the sea at speeds of about 100 km/h.
 🦜 Hyacinth Macaw: The hyacinth macaw is the longest parrot in the world, about 1 meter from head to tail.
-🦜 Hyacinth Macaw: Hyacinth macaws can crack open hard palm nuts that people need a hammer to open.
 🐦 Common Loon: Loons have solid bones, unlike most birds, which helps them dive.
 🐦 Common Loon: Loons can dive about 60 meters deep.
-🐦 Killdeer: Killdeer fake a broken wing to lure predators away from their nests.
-🐦 Killdeer: Killdeer often nest in gravel parking lots and rooftops.
 🐦 Greater Roadrunner: Roadrunners can run about 30 km/h.
 🐦 Northern Mockingbird: Northern mockingbirds can learn around 200 different songs.
-🐦 Superb Fairywren: Fairywren mothers teach a "password" call to their eggs, and chicks use it to beg for food.
-🐦 Superb Fairywren: Male superb fairywrens turn bright blue in breeding season.
-🐦 Japanese Tit: Japanese tits seem to use word-like call combinations with a kind of grammar.
-🐦 Japanese Tit: Japanese tits make a special call that means "snake!" and makes other tits look at the ground.
 🐦 Snowy Sheathbill: The snowy sheathbill is the only bird in Antarctica without webbed feet.
 🐦 Snowy Sheathbill: Sheathbills scavenge around penguin colonies and even steal food from penguins.
 🐦 Marabou Stork: Marabou storks have one of the largest wingspans of any land bird, up to about 3 meters.
 🐦 Inca Tern: Inca terns have white curled "mustache" feathers on their faces.
-🐦 Great Tit: Great tits in Britain learned to peck open milk bottle tops to drink the cream, and the habit spread.
 🐦 Great Tit: Great tits have been recorded making dozens of different calls.
 🐝 Bumblebees: Bumblebees can "buzz pollinate," vibrating flowers to shake loose pollen, which helps tomatoes grow.
 🦋 Painted Lady Butterfly: Painted lady butterflies migrate about 14,000 kilometers between tropical Africa and the Arctic Circle.
@@ -416,16 +405,12 @@
 🐦 Rock Pigeon: Pigeons carried important messages during both World Wars, and some received medals.
 🐦 Rock Pigeon: Pigeons make "crop milk" to feed their chicks, a rare ability among birds.
 🐦 House Sparrow: House sparrows have lived alongside people for at least 10,000 years.
-🐦 House Sparrow: House sparrows take dust baths to keep their feathers clean.
 🐦 European Starling: Starlings were brought to New York's Central Park in 1890 and spread across North America.
 🐦 Barn Swallow: Barn swallows from Britain fly about 10,000 kilometers to South Africa for the winter.
-🐦 Barn Swallow: Barn swallows catch insects in flight and even drink by skimming the water.
 🐦 Ruby-crowned Kinglet: Ruby-crowned kinglets weigh about as much as two pennies but survive cold northern winters.
 🦅 Osprey: Ospreys dive feet-first into the water to catch fish.
 🦅 Osprey: Ospreys can close their nostrils when diving.
-🦅 Red-tailed Hawk: The screaming hawk call heard in movies is usually a red-tailed hawk, even when shown on an eagle.
 🦅 Red-tailed Hawk: Red-tailed hawks are the most common hawks in North America.
-🦅 Common Kestrel: Kestrels can hover in one spot while scanning the ground for mice.
 🦅 Common Kestrel: Kestrels can see ultraviolet light, which helps them spot vole urine trails.
 🦅 Lammergeier: The bearded vulture, or lammergeier, eats mostly bones.
 🦅 Ruppell's Vulture: A Rüppell's vulture once collided with an airplane at about 11,300 meters, the highest-flying bird recorded.
@@ -444,12 +429,7 @@
 🐦 Greater Honeyguide: Greater honeyguides lead people to bees' nests, and people in Mozambique call them with a special "brrr-hm" sound.
 🐦 Oilbird: Oilbirds live in caves and use echolocation clicks to navigate in the dark.
 🐦 Common Potoo: Potoos sit perfectly still on branches, looking just like a broken tree stump.
-🐦 Common Potoo: Potoos have huge mouths and eerie, ghostly calls.
-🐦 Tawny Frogmouth: Tawny frogmouths are often mistaken for owls but are related to nightjars.
-🐦 Tawny Frogmouth: Tawny frogmouths freeze and point their beaks up to look like broken branches.
 🐦 Kori Bustard: The kori bustard may be the heaviest bird capable of flight.
-🦅 African Fish Eagle: The African fish eagle's ringing call is often called "the voice of Africa."
-🦅 African Fish Eagle: The African fish eagle is the national bird of Zambia, Zimbabwe, and South Sudan.
 🐦 Southern Ground Hornbill: Southern ground hornbills can live about 50 to 70 years.
 🐦 Southern Ground Hornbill: Southern ground hornbills hunt on foot, eating snakes, tortoises, and insects.
 🦆 Wood Duck: Wood duck ducklings jump from tree nests up to about 15 meters high, just a day after hatching.
@@ -457,8 +437,6 @@
 🦆 Steamer Ducks: Flightless steamer ducks "run" across the water by flapping their wings like paddles.
 🐦 Takahē: The takahē was thought extinct for 50 years until it was rediscovered in 1948.
 🐦 Kererū: New Zealand's kererū, a large pigeon, can get tipsy from eating fermented fruit.
-🐦 European Bee-eater: Bee-eaters rub bees against branches to remove their stingers before eating them.
-🐦 European Bee-eater: Bee-eaters nest in tunnels they dig into sandy banks.
 🐦 Common Nightingale: Nightingales can sing over 1,000 different sound phrases.
 🐦 Common Nightingale: Male nightingales sing at night to attract females migrating overhead.
 🐦 Tūī: Tūī have two voice boxes and can sing two notes at once.
@@ -661,8 +639,6 @@
 🐦 Rufous Hornero: The rufous hornero builds an oven-shaped nest out of mud and is the national bird of Argentina.
 🐦 Andean Cock-of-the-rock: The Andean cock-of-the-rock is the national bird of Peru, with a bright orange crest that hides its beak.
 🐦 Capercaillie: Male capercaillies make a clicking, popping display call in spring.
-🐦 White Stork: About a quarter of the world's white storks breed in Poland.
-🐦 White Stork: White storks often nest on rooftops and church towers.
 🦅 Red Kite: Red kites were nearly wiped out in England but were reintroduced and are now common.
 🦅 Gyrfalcon: The gyrfalcon is the largest falcon in the world.
 🐦 Rock Ptarmigan: Ptarmigans turn white in winter and grow feathers on their feet like snowshoes.
@@ -743,6 +719,7 @@
 🐾 Rock Hyrax: Hyraxes' urine leaves crystallized deposits on rocks called hyraceum.
 🐾 Rock Hyrax: Hyraceum built up over thousands of years has been used by scientists to study past climates.
 🐒 Mandrill: Mandrill males can weigh around 30 kilograms, about three times as much as females.
+🐒 Mandrill: Mandrills have bright blue and purple patches on their rumps.
 🐒 Mandrill: Mandrills live in the rainforests of Gabon, Cameroon, Equatorial Guinea, and Republic of the Congo.
 🐒 Mandrill: Mandrill hordes in Gabon have been counted at more than 800 animals.
 🐺 Ethiopian Wolf: There are only around 500 Ethiopian wolves left in the wild.
@@ -982,6 +959,7 @@
 🐿️ Indian Giant Squirrel: Indian giant squirrels can be up to about 1 meter long, including their tails.
 🐿️ Indian Giant Squirrel: Indian giant squirrels can leap about 6 meters between trees.
 🐿️ Japanese Giant Flying Squirrel: Japanese giant flying squirrels can glide about 160 meters.
+🐿️ Japanese Giant Flying Squirrel: Japanese giant flying squirrels are found only in Japan.
 🐗 Bornean Bearded Pig: Bornean bearded pigs have bushy whiskers on their snouts.
 🐃 Lowland Anoa: Anoas live only on the Indonesian island of Sulawesi.
 🐃 Tamaraw: Fewer than about 600 tamaraws remain.
@@ -1050,6 +1028,7 @@
 🦔 Giant Armadillo: Giant armadillos have the most teeth of any land mammal, up to about 100.
 🦔 Giant Armadillo: Giant armadillos have huge middle claws on their front feet, up to about 20 centimeters long.
 🦔 Giant Armadillo: Giant armadillo burrows are used by more than 20 other species.
+🦔 Southern Three-banded Armadillo: A rolled-up three-banded armadillo can snap shut on a predator's paw.
 🦔 Southern Three-banded Armadillo: The Brazilian three-banded armadillo was the mascot of the 2014 World Cup in Brazil.
 🐾 Southern Tamandua: Southern tamanduas can eat around 9,000 ants a day.
 🦥 Hoffmann's Two-toed Sloth: Two-toed sloths are more active at night than three-toed sloths.
@@ -1245,6 +1224,7 @@
 🕊️ Nicobar Pigeon: Nicobar pigeons travel between small islands to feed.
 🕊️ Passenger Pigeon: Passenger pigeons were hunted to extinction by the early 1900s.
 🕊️ Passenger Pigeon: The last passenger pigeon, Martha, died at the Cincinnati Zoo in 1914.
+🕊️ Passenger Pigeon: Martha's body is kept at the Smithsonian Institution.
 🦤 Dodo: Dodos were extinct by the late 1600s, less than a century after Europeans arrived.
 🕊️ Pink Pigeon: Pink pigeons fell to only about 10 birds around 1990.
 🕊️ Eurasian Collared Dove: Eurasian collared doves spread from Turkey across Europe in the 1900s.
@@ -1398,6 +1378,7 @@
 🦎 Water Monitor: Water monitors are excellent swimmers and can stay underwater for up to 30 minutes.
 🦎 Water Monitor: Water monitors live in Bangkok's parks and canals.
 🦎 Water Monitor: Water monitors eat almost anything, including carrion.
+🦎 Lace Monitor: Lace monitors lay eggs in termite mounds, where the termites seal them in.
 🦎 Crocodile Monitor: Crocodile monitors can reach over 2.5 meters long.
 🦎 Parson's Chameleon: Parson's chameleons can reach about 70 centimeters long.
 🦎 Rhinoceros Iguana: Rhinoceros iguanas live on the island of Hispaniola.
@@ -1412,6 +1393,7 @@
 🦎 Green Basilisk: Green basilisks can swim underwater for up to 30 minutes.
 🦎 Australian Water Dragon: Australian water dragons can stay underwater for up to 90 minutes.
 🦎 Chinese Water Dragon: Chinese water dragons can stay underwater for up to 25 minutes.
+🦎 Five-lined Skink: Five-lined skinks can drop their tails to escape predators.
 🦎 Sandfish: Sandfish skinks have special scales that reduce friction in sand.
 🦎 Jaragua Sphaero: The Jaragua sphaero is one of the smallest reptiles in the world, about 16 millimeters long.
 🦎 Jaragua Sphaero: The Jaragua sphaero can curl up on a coin.
@@ -1430,6 +1412,7 @@
 🐢 Sulcata Tortoise: Sulcata tortoises are the third-largest tortoises in the world.
 🐢 Sulcata Tortoise: Sulcata tortoises can weigh over 100 kilograms.
 🐢 Red-footed Tortoise: Red-footed tortoises eat fruit, flowers, and plants.
+🐢 Red-footed Tortoise: Red-footed tortoises bob their heads to recognize each other.
 🐢 Ploughshare Tortoise: Male ploughshare tortoises use their spikes to flip rivals over.
 🐢 Chinese Softshell Turtle: Chinese softshell turtles are farmed for food in Asia.
 🐢 Yangtze Giant Softshell Turtle: Yangtze giant softshell turtles can weigh over 100 kilograms.
@@ -1467,6 +1450,7 @@
 🐸 Golden Mantella: Golden mantellas get toxins from the ants they eat.
 🐸 Indian Dancing Frogs: Fourteen new dancing frog species were described in 2014.
 🐸 Asian Common Toad: Asian common toads have poison glands behind their heads.
+🐸 Chinese Edible Frog: Chinese edible frogs are farmed in Asia for food.
 🐸 Chinese Edible Frog: Chinese edible frogs are also called East Asian bullfrogs.
 🐸 Waxy Monkey Tree Frog: Waxy monkey tree frogs can survive in hot, dry forests.
 🐸 Marsupial Frog: Female marsupial frogs carry eggs in pouches on their backs.
@@ -1509,6 +1493,7 @@
 🐸 Hochstetter's Frog: Hochstetter's frogs belong to an ancient family.
 🐸 African Clawed Frog: African clawed frogs were used for pregnancy tests in the 1940s and 1950s.
 🐸 Kihansi Spray Toad: Kihansi spray toads were declared extinct in the wild in 2009 after a dam reduced the spray.
+🐸 Kihansi Spray Toad: Kihansi spray toads survived in U.S. zoos and have been returned to Tanzania.
 🦈 Blue Shark: A female blue shark can give birth to over 100 pups at once.
 🦈 Basking Shark: Basking sharks are the second-largest fish in the world, reaching about 10 meters.
 🦈 Basking Shark: Basking sharks filter plankton through their huge open mouths.
@@ -1617,6 +1602,7 @@
 🦀 Dungeness Crab: Dungeness crabs molt as they grow.
 🦀 Red King Crab: Red king crabs can span about 1.8 meters across their legs.
 🦀 Red King Crab: Red king crabs were introduced to Norway by Soviet scientists.
+🦀 Sally Lightfoot Crab: Sally Lightfoot crabs clean ticks off marine iguanas.
 🦀 Ghost Crabs: Ghost crabs can run at about 4 meters per second.
 🦀 Boxer Crab: Boxer crabs wave their anemones to defend themselves.
 🦀 European Green Crab: European green crabs are one of the world's worst invasive species.
@@ -1676,6 +1662,7 @@
 🦋 Large Blue: Large blue caterpillars trick red ants into carrying them into their nests.
 🦋 Large Blue: Large blue caterpillars eat ant larvae inside the nest.
 🦋 Large Blue: The large blue went extinct in Britain in 1979 and was reintroduced from Sweden.
+🦋 Julia Butterfly: Julia butterflies fly fast.
 🦋 Postman Butterfly: Postman butterflies eat pollen.
 🦋 Goliath Birdwing: Female Goliath birdwings can have wingspans of about 28 centimeters.
 🦋 Apollo Butterfly: Apollo butterflies are threatened by climate change.
@@ -1702,6 +1689,7 @@
 🪲 Click Beetles: Click beetles can jump about 20 times their body length.
 🪲 Click Beetles: Click beetle larvae are called wireworms.
 🪲 Rove Beetles: Some rove beetles release toxins that burn skin.
+🪲 Golden Tortoise Beetle: Golden tortoise beetles shine like gold.
 🪲 Golden Tortoise Beetle: Golden tortoise beetle larvae cover themselves with their own droppings.
 🪲 Violin Beetle: Violin beetles spray acid.
 🪲 Emerald Ash Borer: Emerald ash borer larvae tunnel under bark.
@@ -1851,6 +1839,7 @@
 🐀 Etruscan Shrew: Etruscan shrews are among the smallest mammals by weight, at about 1.8 grams.
 🐀 Etruscan Shrew: Etruscan shrew hearts beat up to about 1,500 times a minute.
 🐀 Eurasian Water Shrew: Eurasian water shrews dive for food.
+🐀 Russian Desman: Russian desmans are endangered.
 🦇 Spectral Bat: Spectral bats eat birds.
 🦇 Fishing Bat: Fishing bats use echolocation to find ripples.
 🦇 Lesser Long-nosed Bat: Lesser long-nosed bats were removed from the endangered list in 2018.
@@ -2000,6 +1989,7 @@
 🐦 Twelve-wired Bird-of-paradise: Twelve-wired birds-of-paradise live in swamps.
 🐦 Malachite Kingfisher: Malachite kingfishers have blue crests.
 🐦 Scarlet Robin: Scarlet robins pounce on insects.
+🐦 Malachite Sunbird: Malachite sunbirds have long tail feathers.
 🦜 Major Mitchell's Cockatoo: Major Mitchell's cockatoos have pink and white feathers.
 🦜 Major Mitchell's Cockatoo: Major Mitchell's cockatoos can live over 80 years.
 🐧 Erect-crested Penguin: Erect-crested penguins have upright yellow crests.
@@ -2132,6 +2122,7 @@
 🪲 Ground Beetles: Ground beetles hunt at night.
 🪲 Clown Beetles: Clown beetles eat fly larvae.
 🪲 Clown Beetles: Clown beetles are shiny.
+🪲 Sea Skaters: Sea skaters lay eggs on floating objects.
 🦗 Double Drummer Cicada: Double drummer cicadas can reach about 120 decibels.
 🦗 Double Drummer Cicada: Double drummer cicadas have drum-like sacs.
 🦗 Leafhoppers: Leafhoppers jump.
@@ -2172,6 +2163,7 @@
 🐍 West African Gaboon Viper: West African Gaboon vipers have some of the longest fangs of any snake, up to about 5 centimeters.
 🐍 West African Gaboon Viper: West African Gaboon vipers were once treated as a subspecies of the Gaboon viper.
 🐍 Habu: Habu live on Okinawa and the Amami Islands.
+🐍 Habu: Habu are soaked in awamori liquor to make "habushu."
 🐍 Habu: Habu can reach about 2.4 meters long.
 🐍 Malayan Pit Viper: Malayan pit vipers lay eggs and guard them.
 🐍 Hundred-pacer: Hundred-pacers were named from a legend that a bite victim could walk only 100 paces.
@@ -2180,6 +2172,7 @@
 🐍 Woma Python: Woma pythons eat reptiles.
 🐍 Woma Python: Woma pythons live in deserts.
 🐍 Amethystine Python: Amethystine pythons can reach about 5 meters.
+🐍 Kenyan Sand Boa: Kenyan sand boas are small.
 🐍 Dumeril's Boa: Dumeril's boas live in Madagascar.
 🐍 Yellow Anaconda: Yellow anacondas eat birds and fish.
 🐍 Rainbow Boa: Rainbow boas hunt at night.
@@ -2216,6 +2209,7 @@
 🐢 Spur-thighed Tortoise: Spur-thighed tortoises can live over 100 years.
 🐢 Russian Tortoise: Russian tortoises were the first animals to travel around the Moon, in 1968.
 🐢 Speke's Hinge-back Tortoise: Speke's hinge-back tortoises eat plants.
+🐊 Broad-snouted Caiman: Broad-snouted caimans live in marshes.
 🐭 Tuco-tuco: Tuco-tucos rarely leave their burrows.
 🐀 Damaraland Mole-rat: Damaraland mole-rats live in colonies with one breeding queen.
 🐀 Blind Mole-rat: Blind mole-rats bang their heads on tunnel walls to communicate.
@@ -2233,6 +2227,7 @@
 🐭 Lesser Egyptian Jerboa: Lesser Egyptian jerboas can leap about 3 meters.
 🐭 Long-eared Jerboa: Long-eared jerboas were first filmed in 2007.
 🐭 Pocket Mouse: Pocket mice don't drink.
+🐭 Plains Pocket Gopher: Plains pocket gophers make dirt mounds.
 🐭 Mountain Beaver: Mountain beavers are the most primitive living rodents.
 🐿️ Prevost's Squirrel: Prevost's squirrels eat fruit.
 🐿️ Japanese Dwarf Flying Squirrel: Japanese dwarf flying squirrels have huge eyes.
@@ -2287,6 +2282,7 @@
 🐦 House Finch: House finches were released in New York in 1940.
 🐦 Western Meadowlark: The western meadowlark is the state bird of six US states.
 🐦 Western Meadowlark: Western meadowlarks have yellow chests.
+🐦 Red-legged Honeycreeper: Red-legged honeycreepers are tanagers.
 🐦 Black-and-white Warbler: Black-and-white warblers nest on the ground.
 🐦 Ovenbird: Ovenbirds walk on the ground.
 🐦 Short-tailed Shearwater: Short-tailed shearwaters migrate around the Pacific each year.
@@ -2303,6 +2299,7 @@
 🐈 Oncilla: Oncillas look like tiny jaguars.
 🐈 Pampas Cat: Pampas cats vary in color.
 🐈 Bay Cat: Bay cats were first photographed alive in 1998.
+🦊 Darwin's Fox: Darwin's foxes were collected by Charles Darwin.
 🦊 Cape Fox: Cape foxes eat mice.
 🦊 Pale Fox: Pale foxes get water from food.
 🐺 Red Wolf: Red wolves were declared extinct in the wild in 1980.
@@ -2329,6 +2326,7 @@
 🐫 Wild Bactrian Camel: Wild Bactrian camels drink salty water.
 🐫 Wild Bactrian Camel: Wild Bactrian camels are a separate species from domestic camels.
 🐗 Chacoan Peccary: Chacoan peccaries were known only from fossils until 1975.
+🐗 Chacoan Peccary: Chacoan peccaries eat cactus.
 🐒 Geoffroy's Spider Monkey: Geoffroy's spider monkeys have grasping tails.
 🐒 Black-bearded Saki: Black-bearded sakis have bushy tails.
 🐒 Black Lion Tamarin: Black lion tamarins have golden rumps.
@@ -2354,6 +2352,7 @@
 🦅 Spanish Imperial Eagle: Spanish imperial eagles recovered from about 30 pairs.
 🦅 Steppe Eagle: Steppe eagles eat ground squirrels.
 🦅 Tawny Eagle: Tawny eagles live on savannas.
+🦅 Prairie Falcon: Prairie falcons fly fast and low.
 🦅 Pygmy Falcon: Pygmy falcons weigh about 60 grams.
 🦉 Verreaux's Eagle-owl: Verreaux's eagle-owls grunt.
 🦉 Eurasian Pygmy Owl: Eurasian pygmy owls hunt by day.
@@ -2384,6 +2383,7 @@
 🐟 Gag Grouper: Gag groupers are overfished.
 🐟 Dusky Grouper: Dusky groupers can live 50 years.
 🐟 European Sea Bass: European sea bass are called branzino.
+🐟 White Perch: White perch are invasive in the Great Lakes.
 🐟 Chain Pickerel: Chain pickerels have chain-like patterns.
 🐟 Shortnose Sturgeon: Shortnose sturgeon live in rivers.
 🐟 White Sturgeon: White sturgeon can live over 100 years.

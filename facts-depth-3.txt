@@ -40,8 +40,11 @@
 🐦 Whooping Crane: People once taught young whooping cranes new migration routes by leading them with ultralight aircraft.
 🐦 Woodpeckers: A woodpecker's tongue wraps around its skull when not in use.
 🐦 Black-capped Chickadee: Chickadees hide thousands of seeds and remember where they put them.
+🐦 Greater Rhea: Male rheas incubate eggs from several females in one nest.
+🦜 Hyacinth Macaw: Hyacinth macaws can crack open hard palm nuts that people need a hammer to open.
 🐦 Common Cuckoo: Common cuckoos lay their eggs in other birds' nests, tricking them into raising the chick.
 🐦 Marabou Stork: Marabou storks have a pink, inflatable throat pouch.
+🐦 Great Tit: Great tits in Britain learned to peck open milk bottle tops to drink the cream, and the habit spread.
 🦋 Painted Lady Butterfly: Painted ladies are found on every continent except Antarctica and South America.
 🦋 Blue Morpho Butterfly: Blue morpho wings aren't actually blue; tiny scales reflect light to create the color.
 🦋 Atlas Moth: The tips of an atlas moth's wings look like snake heads to scare predators.
@@ -131,7 +134,6 @@
 🐺 Coyote: Coyotes have expanded their range across almost all of North America and into Central America.
 🐆 Mountain Lion: Mountain lions have the largest range of any land mammal in the Western Hemisphere.
 🐈 Bobcat: Bobcats are about twice the size of a house cat.
-🐈 Bobcat: Bobcats are the most common wild cat in North America.
 🐿️ Black-tailed Prairie Dog: Prairie dog calls are so detailed they can describe a predator's type, size, and even color.
 🐿️ Eastern Chipmunk: Chipmunks can carry several nuts at once in their stretchy cheek pouches.
 🦇 Little Brown Bat: A single little brown bat can eat hundreds of mosquito-sized insects in an hour.
@@ -150,7 +152,6 @@
 🐇 Greater Bilby: Bilbies have huge rabbit-like ears and live in burrows in the Australian desert.
 🐜 Numbat: Numbats are the animal emblem of Western Australia.
 🐾 Cuscuses: Spotted cuscuses have big round eyes that help them see at night.
-🐋 Sperm Whale: Sperm whales sleep vertically, floating upright near the surface for short naps.
 🐋 Minke Whale: Minke whales are the smallest of the great whales.
 🐬 Amazon River Dolphin: Amazon river dolphins, or botos, can be bright pink.
 🐾 West Indian Manatee: Manatees replace their teeth throughout life, with new molars moving forward like a conveyor belt.
@@ -191,10 +192,15 @@
 🦔 Tenrecs: Tenrecs look like hedgehogs but are more closely related to elephants and aardvarks.
 🐾 Star-nosed Mole: Star-nosed moles can smell underwater by blowing and re-sniffing bubbles.
 🐭 Hazel Dormouse: The word dormouse may come from a French word meaning "to sleep."
+🐦 House Sparrow: House sparrows take dust baths to keep their feathers clean.
 🐦 European Starling: Starlings in a murmuration react to their seven nearest neighbors, which keeps the flock in sync.
+🦅 Red-tailed Hawk: The screaming hawk call heard in movies is usually a red-tailed hawk, even when shown on an eagle.
 🦅 Turkey Vulture: Turkey vultures have extremely strong stomach acid that kills dangerous germs.
 🐦 Common Murre: Common murre eggs are pointy, which may help them stay put on narrow cliff ledges.
 🐦 Oilbird: Oilbirds are the only nocturnal fruit-eating birds in the world.
+🐦 Common Potoo: Potoos have huge mouths and eerie, ghostly calls.
+🦅 African Fish Eagle: The African fish eagle's ringing call is often called "the voice of Africa."
+🦅 African Fish Eagle: The African fish eagle is the national bird of Zambia, Zimbabwe, and South Sudan.
 🦎 Mudpuppy: Mudpuppies keep their bushy red gills for their entire lives.
 🐟 Blue Tang: Blue tangs have sharp, scalpel-like spines near their tails for defense.
 🐟 Bluestreak Cleaner Wrasse: Cleaner wrasses run "cleaning stations" where big fish line up to have parasites eaten off them.
@@ -291,7 +297,6 @@
 🐒 Barbary Macaque: Barbary macaques are endangered.
 🐾 Pine Marten: Pine martens make dens in tree holes and old bird nests.
 🐾 Virginia Opossum: Opossums are partly resistant to snake venom.
-🦔 North American Porcupine: Porcupine quills have tiny backward-facing barbs that make them hard to remove.
 🦔 North American Porcupine: Baby porcupines are called porcupettes and are born with soft quills that harden within hours.
 🦌 Pronghorn: Pronghorns have large eyes that can spot movement several kilometers away.
 🐺 Coyote: A group of coyotes yipping and howling can sound like many more animals than there are.
@@ -357,6 +362,7 @@
 🦨 Zorilla: Zorillas are sometimes called striped polecats.
 🐇 Springhare: Springhares dig burrows and plug the entrances with soil.
 🐀 Golden-rumped Sengi: The golden patch on a sengi's rump has thick skin that may protect it from predator bites.
+🐗 Red River Hog: Red river hogs have bright orange coats and tufted ears.
 🐗 Red River Hog: Red river hogs have a white stripe running along their backs.
 🐗 Giant Forest Hog: Giant forest hogs have big swollen cheek pads below their eyes.
 🦌 Water Chevrotain: Water chevrotains are small, deer-like animals with white spots and stripes.
@@ -433,6 +439,7 @@
 🦦 European Polecat: Domestic ferrets descend from the European polecat.
 🐈 European Wildcat: European wildcats are very difficult to tame.
 🦌 Roe Deer: Roe deer are among the most common deer in Europe.
+🦌 Roe Deer: Roe deer fawns are often left alone hidden in grass while their mothers feed.
 🦇 Brown Long-eared Bat: Brown long-eared bats have ears almost as long as their bodies.
 🦇 Brown Long-eared Bat: Brown long-eared bats can pick insects off leaves, a technique called gleaning.
 🐕 Golden Jackal: Golden jackals usually mate for life.
@@ -599,7 +606,6 @@
 🪶 Great Cormorant: Cormorant feathers are less waterproof than ducks', helping them sink and dive.
 🪶 Great Cormorant: Fishermen in China and Japan have trained cormorants to catch fish for centuries.
 🦆 Hooded Merganser: Male hooded mergansers can raise and lower a fan-shaped white crest.
-🦆 Hooded Merganser: Hooded mergansers can see well underwater thanks to a special eyelid.
 🦢 Black Swan: Some black swan pairs are made up of two males that raise cygnets together.
 🦢 Trumpeter Swan: Trumpeter swans are the largest native waterfowl in North America.
 🦢 Trumpeter Swan: Trumpeter swans make a loud, horn-like call.
@@ -642,7 +648,6 @@
 🪶 Red-necked Phalarope: Male red-necked phalaropes incubate the eggs and raise the chicks.
 🪶 Eurasian Curlew: The Eurasian curlew is the largest wading bird in Europe.
 🪶 Northern Lapwing: Northern lapwings have a wispy crest on their heads.
-🪶 Crab-plover: Crab-plovers are black and white with long gray legs.
 🪶 American Woodcock: American woodcocks bob their bodies back and forth as they walk, like they're dancing.
 🪶 American Woodcock: American woodcocks can open the tips of their bills underground to grab worms.
 🐦 Ruffed Grouse: Male ruffed grouse "drum" by beating their wings rapidly in the air, making a sound like a motor starting.
@@ -759,6 +764,7 @@
 🐦 Warbling White-eye: In Japan, the white-eye is called mejiro and is a symbol of spring.
 🐦 Eurasian Blackcap: Blackcaps are nicknamed "northern nightingales" for their beautiful song.
 🐦 Common Reed Warbler: A cuckoo chick in a reed warbler nest can grow several times bigger than its foster parents.
+🐦 Yellow Warbler: Yellow warblers sing "sweet, sweet, sweet, I'm so sweet."
 🐦 Yellow Warbler: Yellow warblers have a special alarm call just for cowbirds.
 🐦 Blackpoll Warbler: Blackpoll warblers breed in the boreal forests of Canada and Alaska.
 🐦 Prothonotary Warbler: Prothonotary warblers nest in tree holes, unusual for warblers.
@@ -789,7 +795,6 @@
 🐦 Eurasian Skylark: Skylarks sing while hovering high in the sky, sometimes for over an hour.
 🐦 Horned Lark: Horned larks are the only true larks native to North America.
 🐦 Horned Lark: Horned larks live in deserts, tundra, and farm fields.
-🐦 Horned Lark: Horned larks sing during high display flights.
 🐦 Purple Martin: Purple martins are the largest swallows in North America.
 🐦 Purple Martin: Purple martins winter in Brazil and gather in huge roosts there.
 🐦 Sand Martin: Sand martins nest in colonies with hundreds of burrows.
@@ -883,7 +888,6 @@
 🐊 Orinoco Crocodile: Orinoco crocodiles are critically endangered.
 🐊 Philippine Crocodile: Philippine crocodiles are protected by local communities.
 🐢 Radiated Tortoise: Radiated tortoises have star-like patterns on their shells.
-🐢 Gopher Tortoise: The gopher tortoise is the state reptile of Florida.
 🐢 Sulcata Tortoise: Sulcata tortoises dig burrows to escape the heat.
 🐢 Red-footed Tortoise: Red-footed tortoises have red scales on their legs.
 🐢 Spiny Softshell Turtle: Spiny softshell turtles bury themselves in sand.
@@ -938,6 +942,7 @@
 🐸 Common Midwife Toad: Male midwife toads carry strings of eggs wrapped around their legs.
 🐸 Common Midwife Toad: Male midwife toads keep eggs moist by dipping them in water.
 🐸 Common Midwife Toad: Male midwife toads release tadpoles into water when they hatch.
+🐸 Pool Frog: Pool frogs from Sweden were reintroduced to Norfolk, England.
 🐸 Pool Frog: Pool frogs make loud calls.
 🐸 Pool Frog: Pool frogs live in ponds.
 🐸 Great Crested Newt: Great crested newts have orange bellies with black spots.
@@ -1169,7 +1174,6 @@
 ⭐ Basket Stars: Basket stars are related to brittle stars.
 ⭐ Sunflower Sea Star: Sunflower sea stars were nearly wiped out by sea star wasting disease.
 ⭐ Pacific Blood Star: Pacific blood stars are bright red.
-⭐ Cushion Stars: Cushion stars eat coral.
 ⭐ Purple Sea Urchin: Purple sea urchins dig holes in rocks.
 ⭐ Slate Pencil Urchin: Slate pencil urchins live on reefs.
 ⭐ Fire Urchin: Fire urchins host small crabs and shrimp.
@@ -1447,6 +1451,7 @@
 🦕 Edmontosaurus: Edmontosaurus was a duck-billed dinosaur.
 🐊 Elasmosaurus: Edward Drinker Cope first put Elasmosaurus's head on its tail by mistake.
 🐊 Ichthyosaurus: Mary Anning and her brother found one of the first Ichthyosaurus skeletons.
+🐊 Ichthyosaurus: Ichthyosaurus had huge eyes.
 🐊 Shonisaurus: Shonisaurus is the state fossil of Nevada.
 🐊 Shonisaurus: Shonisaurus fossils are at Berlin–Ichthyosaur State Park.
 🦅 Pteranodon: Pteranodon wasn't a dinosaur; it was a pterosaur.
@@ -1593,7 +1598,6 @@
 🐟 Kissing Gourami: Kissing gouramis scrape algae.
 🐟 Common Molly: Common mollies can live in fresh or salt water.
 🐟 Southern Platyfish: Southern platyfish are popular aquarium fish.
-🐟 Endler's Livebearer: Endler's livebearers are related to guppies.
 🐟 Convict Cichlid: Convict cichlids have black stripes like prison uniforms.
 🐟 Convict Cichlid: Convict cichlid parents guard their young.
 🐟 Lake Malawi Cichlids: Lake Malawi cichlids hold eggs in their mouths.
@@ -1737,6 +1741,7 @@
 🦋 Sara Longwing: Sara longwings have iridescent blue bands.
 🦋 Elephant Hawk-moth: Elephant hawk-moth caterpillars have fake eyes.
 🦋 Tomato Hornworm Moth: Tomato hornworm caterpillars have a horn on their tail.
+🦋 Tomato Hornworm Moth: Tomato hornworms are often killed by parasitic wasps.
 🦋 White-lined Sphinx: White-lined sphinx moths have pink hind wings.
 🦋 Hickory Tussock Moth: Hickory tussock caterpillars are white and black.
 🦋 Hickory Tussock Moth: Hickory tussock caterpillars eat hickory.
@@ -1747,7 +1752,6 @@
 🦋 Hercules Moth: Adult Hercules moths can't eat.
 🦋 Snout Moths: Snout moths have snout-like mouthparts.
 🪲 Atlas Beetle: Atlas beetles are among the largest beetles.
-🪲 Actaeon Beetle: Actaeon beetles are black.
 🪲 Actaeon Beetle: Actaeon beetles have horns.
 🪲 Longhorn Beetles: Longhorn beetles have very long antennae.
 🪲 Giant Fijian Longhorn Beetle: Giant Fijian longhorn beetles are among the largest beetles.
@@ -1759,7 +1763,6 @@
 🪲 Eastern Hercules Beetle: Eastern Hercules beetles eat fruit.
 🪲 Green June Beetle: Green June beetles buzz loudly.
 🪲 Figeater Beetle: Figeater beetles buzz like bumblebees.
-🪲 Flower Chafers: Flower chafers include Goliath beetles.
 🪲 Rose Chafer: Rose chafers are metallic green.
 🪲 Rose Chafer: Rose chafers fly in sunny weather.
 🪲 Boll Weevil: Boll weevils lay eggs in cotton buds.
@@ -2026,7 +2029,7 @@
 🐚 Zebra Mussel: Zebra mussels arrived in ship ballast water.
 🐚 Lion's Paw Scallop: Lion's paw scallops have knobby shells.
 🐚 Lion's Paw Scallop: Lion's paw scallops are red.
-🐚 Electric Flame Scallop: Electric flame scallops aren't true scallops.
+🐚 Electric Flame Scallop: Electric flame scallops flash light.
 🦀 Sponge Crab: Sponge crabs hold sponges with their back legs.
 🦀 Sponge Crab: Sponge crabs are hairy.
 ⭐ Chocolate Chip Sea Star: Chocolate chip sea stars live in seagrass.
@@ -2126,7 +2129,6 @@
 🦢 Tundra Swan: Tundra swans nest in the Arctic.
 🦆 Red-breasted Goose: Red-breasted geese are colorful geese.
 🦆 Eurasian Teal: Eurasian teals migrate.
-🦆 Eurasian Wigeon: Eurasian wigeons graze on grass.
 🦆 Eurasian Wigeon: Eurasian wigeons gather in large flocks.
 🦆 Canvasback: Canvasbacks are fast fliers.
 🦆 Tufted Duck: Tufted ducks live on city lakes.
@@ -2273,7 +2275,6 @@
 🦅 Western Marsh Harrier: Western marsh harriers nearly vanished from Britain.
 🦅 Montagu's Harrier: Volunteers protect Montagu's harrier nests from harvesters.
 🦅 Crested Serpent Eagle: Crested serpent eagles eat snakes.
-🦅 Crested Serpent Eagle: Crested serpent eagles call over forests.
 🦅 Crested Serpent Eagle: Crested serpent eagles have yellow faces.
 🦅 White-bellied Sea Eagle: White-bellied sea eagles honk.
 🦅 White-bellied Sea Eagle: White-bellied sea eagles mate for life.
@@ -2349,7 +2350,6 @@
 🐟 Mangrove Red Snapper: Mangrove red snappers are farmed.
 🐟 Yellowtail Snapper: Yellowtail snappers have yellow stripes.
 🐟 Yellowtail Snapper: Yellowtail snappers live on reefs.
-🐟 Red Grouper: Red groupers are reddish.
 🐟 European Sea Bass: European sea bass are farmed in Greece.
 🐟 European Sea Bass: European sea bass are silver.
 🐟 European Sea Bass: European sea bass enter estuaries.

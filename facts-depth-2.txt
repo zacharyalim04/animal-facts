@@ -27,6 +27,7 @@
 🐦 Red-crowned Crane: Red-crowned cranes perform beautiful dances with leaps, bows, and wing flaps.
 🐦 Black-capped Chickadee: The more "dee" notes in a chickadee's call, the more dangerous the threat.
 🐦 Black-capped Chickadee: Chickadees grow new brain cells each fall to help remember their hidden food.
+🐦 Greater Rhea: Greater rheas are the largest birds in South America.
 🐦 Blue-footed Booby: Bluer feet signal a healthier booby.
 🐦 Northern Gannet: Gannets have air sacs in their faces and chests that cushion the impact when they dive.
 🐦 Hoopoe: Hoopoe nestlings can spray foul-smelling liquid at predators.
@@ -200,6 +201,7 @@
 🦇 Common Vampire Bat: Vampire bat saliva contains a compound that stops blood from clotting.
 🦇 Honduran White Bat: Honduran white bats are fluffy and white with yellow noses and ears.
 🐦 European Starling: Huge flocks of starlings swirl together in amazing shapes called murmurations.
+🐦 Barn Swallow: Barn swallows catch insects in flight and even drink by skimming the water.
 🦅 Osprey: Ospreys turn fish headfirst in their talons to make them more aerodynamic.
 🦅 Turkey Vulture: Turkey vultures pee on their own legs to cool off.
 🐦 Sociable Weaver: Sociable weavers build giant apartment nests that can house hundreds of birds.
@@ -380,7 +382,6 @@
 🐀 Giant Pouched Rat: The rats are light enough that they don't set off the mines.
 🐀 Giant Pouched Rat: Trained giant pouched rats can also detect tuberculosis in samples of human spit.
 🐀 Four-toed Elephant Shrew: Elephant shrews have long, flexible noses that they use to sniff out insects.
-🐗 Red River Hog: Red river hogs have bright orange coats and tufted ears.
 🐗 Red River Hog: Red river hogs can be good swimmers.
 🦌 Water Chevrotain: Water chevrotains dive underwater and stay submerged to escape predators.
 🐒 Black-and-white Ruffed Lemur: Black-and-white ruffed lemurs usually give birth to twins or triplets.
@@ -427,7 +428,6 @@
 🦦 European Polecat: European polecats were hunted nearly to extinction in Britain but have recovered.
 🐈 European Wildcat: Scottish wildcats are critically endangered, mostly because of interbreeding with domestic cats.
 🦌 Roe Deer: Roe deer can delay the development of their embryo for months, the only hoofed mammal known to do this.
-🦌 Roe Deer: Roe deer fawns are often left alone hidden in grass while their mothers feed.
 🐏 Mouflon: Mouflons are thought to be among the ancestors of domestic sheep.
 🦇 Common Pipistrelle: Common pipistrelles are the most common bats in Britain.
 🦇 Common Pipistrelle: Common and soprano pipistrelles look almost identical but call at different frequencies.
@@ -698,6 +698,7 @@
 🦜 Lear's Macaw: Lear's macaws live only in a small area of Bahia, Brazil.
 🦜 Lear's Macaw: Lear's macaws eat mostly licuri palm nuts.
 🦜 Puerto Rican Amazon: The Puerto Rican amazon is the only native parrot left in Puerto Rico.
+🐦 Great Blue Turaco: Great blue turacos eat mostly fruit and leaves.
 🐦 Smooth-billed Ani: Smooth-billed anis are cuckoos that live in groups and share a nest.
 🐦 Eastern Whip-poor-will: Eastern whip-poor-wills time their nesting with the full moon, when hunting is easier.
 🐦 Chimney Swift: Chimney swifts build nests of twigs glued together with their saliva.
@@ -763,7 +764,6 @@
 🐦 Eurasian Blackcap: The change in blackcap migration has happened in just a few decades.
 🐦 Kirtland's Warbler: Kirtland's warblers nest only in young jack pine forests, mostly in Michigan.
 🐦 Kirtland's Warbler: Kirtland's warblers winter in the Bahamas.
-🐦 Yellow Warbler: Yellow warblers sing "sweet, sweet, sweet, I'm so sweet."
 🐦 Yellow Warbler: Yellow warblers sometimes build a new nest on top of cowbird eggs, burying them.
 🐦 Yellow Warbler: Male yellow warblers have reddish streaks on their chests.
 🐦 Blackpoll Warbler: Blackpoll warblers fly nonstop over the Atlantic Ocean for up to three days during autumn migration.
@@ -870,6 +870,7 @@
 🐍 Black Rat Snake: Black rat snakes can climb straight up tree trunks.
 🐍 Black Rat Snake: Black rat snakes are excellent mouse catchers on farms.
 🐍 Tentacled Snake: Tentacled snakes have two small tentacles on their snouts.
+🐍 Tentacled Snake: Tentacled snakes startle fish into swimming toward their mouths.
 🐍 Arafura File Snake: Arafura file snakes are fully aquatic and can't move well on land.
 🐍 Brahminy Blind Snake: Brahminy blind snakes are the only snakes known to be all female.
 🐍 Brahminy Blind Snake: Brahminy blind snakes are often mistaken for earthworms.
@@ -966,7 +967,6 @@
 🐸 Coastal Tailed Frog: Coastal tailed frogs belong to an ancient frog family.
 🐸 European Tree Frog: European tree frogs make loud calls for their size.
 🐸 Marsh Frog: Marsh frogs are the largest frogs in Europe.
-🐸 Pool Frog: Pool frogs from Sweden were reintroduced to Norfolk, England.
 🐸 Great Crested Newt: Male great crested newts grow jagged crests in spring.
 🐸 Smooth Newt: Smooth newts are the most common newts in Britain.
 🐸 Smooth Newt: Male smooth newts grow wavy crests in spring.
@@ -1435,7 +1435,6 @@
 🦕 Edmontosaurus: An Edmontosaurus mummy preserved skin and a fleshy comb.
 🐊 Mosasaurus: Mosasaurus was a giant marine lizard related to monitor lizards and snakes.
 🐊 Ichthyosaurus: Ichthyosaurus looked like a dolphin.
-🐊 Ichthyosaurus: Ichthyosaurus had huge eyes.
 🦅 Pteranodon: Pteranodon had no teeth.
 🦅 Pteranodon: Pteranodon had a long head crest.
 🦅 Quetzalcoatlus: Quetzalcoatlus may have hunted on the ground like a stork.
@@ -1668,6 +1667,7 @@
 🐟 Leaf Scorpionfish: Leaf scorpionfish come in many colors.
 🐟 Sea Robins: Sea robins have big fins.
 🐟 Sea Robins: Sea robins dig in sand.
+🐟 Yellowfin Goatfish: Yellowfin goatfish change color.
 🐟 Longfin Batfish: Longfin batfish approach divers.
 🐟 Longfin Batfish: Longfin batfish eat jellyfish.
 🐟 Longfin Batfish: Longfin batfish are flat.
@@ -1716,7 +1716,6 @@
 🦋 Elephant Hawk-moth: Elephant hawk-moths are bright pink and olive.
 🦋 Oleander Hawk-moth: Oleander hawk-moths are camouflage green.
 🦋 Oleander Hawk-moth: Oleander hawk-moths are large.
-🦋 Tomato Hornworm Moth: Tomato hornworms are often killed by parasitic wasps.
 🦋 Tobacco Hornworm: Tobacco hornworms are used in science labs.
 🦋 White-lined Sphinx: White-lined sphinx moths hover like hummingbirds.
 🦋 Hickory Tussock Moth: Hickory tussock moths are tan.
@@ -2020,7 +2019,6 @@
 🐚 Zebra Mussel: Zebra mussels filter water.
 🦪 Pacific Oyster: Pacific oysters came from Japan.
 🐚 Lion's Paw Scallop: Lion's paw scallops live in the Atlantic.
-🐚 Electric Flame Scallop: Electric flame scallops flash light.
 🐚 Electric Flame Scallop: Electric flame scallops have red tentacles.
 🦀 Sponge Crab: Sponge crabs wear sponges as hats.
 🐚 Acorn Barnacle: Acorn barnacles glue themselves upside down to rocks.
@@ -2337,6 +2335,7 @@
 🐟 Emperor Red Snapper: Emperor red snappers have red bands.
 🐟 Emperor Red Snapper: Emperor red snappers are prized food.
 🐟 Gag Grouper: Gag groupers live on reefs.
+🐟 Gag Grouper: Gag groupers eat fish.
 🐟 Red Grouper: Red groupers dig holes on the seafloor.
 🐟 Red Grouper: Red grouper holes give homes to other animals.
 🐟 Dusky Grouper: Dusky groupers live in the Mediterranean.
@@ -2403,6 +2402,7 @@
 🦎 Jefferson Salamander: Jefferson salamanders have long toes.
 🦎 Blue-spotted Salamander: Blue-spotted salamanders breed in pools.
 🦎 Four-toed Salamander: Four-toed salamanders drop their tails.
+🦎 Four-toed Salamander: Four-toed salamanders are small.
 🦎 Black-bellied Salamander: Black-bellied salamanders are large.
 🦎 Spring Salamander: Spring salamanders are salmon-colored.
 🦎 Coastal Giant Salamander: Coastal giant salamanders bark.

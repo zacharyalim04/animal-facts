@@ -70,6 +70,7 @@
 🐦 Magnificent Frigatebird: Male frigatebirds inflate a giant red throat pouch like a balloon to attract females.
 🐦 Magnificent Frigatebird: Frigatebirds can stay aloft for weeks over the ocean.
 🐦 Hoopoe: The hoopoe is the national bird of Israel.
+🐦 Killdeer: Killdeer fake a broken wing to lure predators away from their nests.
 🐝 Western Honeybee: Honeybees communicate the location of flowers with a "waggle dance."
 🐝 Western Honeybee: To make about half a kilogram of honey, bees visit around 2 million flowers.
 🐝 Western Honeybee: A single worker honeybee makes only about one-twelfth of a teaspoon of honey in her lifetime.
@@ -646,8 +647,11 @@
 🐔 Chicken: There are more chickens on Earth than any other bird, with tens of billions alive at once.
 🐔 Chicken: Mother hens "talk" to their chicks while they're still inside the egg.
 🐔 Chicken: Chickens can recognize over 100 different faces of other chickens.
+🦅 Common Kestrel: Kestrels can hover in one spot while scanning the ground for mice.
 🦅 Turkey Vulture: Turkey vultures find dead animals by smell, which is rare among birds.
 🐦 Common Murre: Murre chicks leap off cliffs before they can fly and are raised at sea by their fathers.
+🐦 Tawny Frogmouth: Tawny frogmouths are often mistaken for owls but are related to nightjars.
+🐦 Tawny Frogmouth: Tawny frogmouths freeze and point their beaks up to look like broken branches.
 🐦 Common Ostrich: Ostriches use their wings like rudders to change direction while running.
 🐦 Common Ostrich: Ostriches don't need to drink often; they get much of their water from plants.
 🐦 Common Ostrich: A single kick from an ostrich is strong enough to hurt a lion.
@@ -707,6 +711,7 @@
 🦝 Raccoon: Urban raccoons have been found to be better at problem solving than rural ones.
 🦥 Brown-throated Sloth: Sloths are about three times faster in water than on land.
 🦌 Sitatunga: Sitatungas hide from danger by submerging in water with only their noses showing.
+🐦 White Stork: About a quarter of the world's white storks breed in Poland.
 🐘 African Savanna Elephant: African savanna elephants are the largest of the three living elephant species.
 🐘 African Savanna Elephant: Both male and female African savanna elephants grow tusks.
 🐘 African Savanna Elephant: An elephant's trunk is a fusion of its nose and upper lip.
@@ -1440,7 +1445,6 @@
 🦜 Palm Cockatoo: Male palm cockatoos drum on hollow trees with sticks they shape themselves.
 🦜 Swift Parrot: Swift parrots feed on eucalyptus nectar.
 🦜 Orange-bellied Parrot: Orange-bellied parrots migrate across Bass Strait each year.
-🐦 Great Blue Turaco: Great blue turacos eat mostly fruit and leaves.
 🐦 Smooth-billed Ani: Several ani females lay eggs in one communal nest.
 🐦 Eastern Whip-poor-will: Eastern whip-poor-wills lay eggs directly on leaf litter.
 🐦 Common Nighthawk: Common nighthawks are not hawks; they're nightjars.
@@ -1531,7 +1535,6 @@
 🐍 Twig Snake: Twig snakes look just like twigs and can stay perfectly still.
 🐍 Mangrove Snake: Mangrove snakes live in trees near water in mangrove swamps.
 🐍 Bullsnake: Bullsnakes hiss very loudly using a special flap in their windpipe.
-🐍 Tentacled Snake: Tentacled snakes startle fish into swimming toward their mouths.
 🐍 Arafura File Snake: Arafura file snakes may eat only once a month or less.
 🐍 Brahminy Blind Snake: Brahminy blind snakes have spread around the world in the soil of potted plants.
 🐍 Sunbeam Snake: Sunbeam snakes have rainbow-colored scales that shine in sunlight.
@@ -1970,7 +1973,6 @@
 🐟 Flying Gurnard: Flying gurnards can't actually fly.
 🐟 Flying Gurnard: Flying gurnards walk on fins.
 🐟 Red Mullet: Red mullet have whiskers.
-🐟 Yellowfin Goatfish: Yellowfin goatfish change color.
 🐟 Bigeye Trevally: Bigeye trevally form huge spiraling schools.
 🐟 Red-lipped Batfish: Red-lipped batfish have a lure on their heads.
 🐟 Sargassum Fish: Sargassum fish swallow fish their own size.
@@ -2367,7 +2369,6 @@
 🐟 Sheepshead: Sheepshead have human-like teeth.
 🐟 Mangrove Red Snapper: Mangrove red snappers live in mangroves.
 🐟 Mangrove Red Snapper: Mangrove red snappers have silver spots.
-🐟 Gag Grouper: Gag groupers eat fish.
 🐟 Dusky Grouper: Dusky groupers start as females.
 🐟 Black Sea Bass: Black sea bass have blue humps.
 🐟 Striped Bass: Striped bass were taken to California by train.
@@ -2401,7 +2402,6 @@
 🐸 Painted Frog: Painted frogs can't stick out their tongues.
 🦎 Blue-spotted Salamander: Blue-spotted salamanders have blue spots.
 🦎 Blue-spotted Salamander: Blue-spotted salamanders live in forests.
-🦎 Four-toed Salamander: Four-toed salamanders are small.
 🦎 Slimy Salamander: Slimy salamanders make sticky slime.
 🦎 Red Hills Salamander: Red Hills salamanders live in burrows.
 🦎 Black-bellied Salamander: Black-bellied salamanders have black bellies.
