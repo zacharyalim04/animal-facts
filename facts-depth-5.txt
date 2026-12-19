@@ -217,6 +217,7 @@
 🦌 Springbok: Springboks can leap up to about 3.5 meters (11 feet) high.
 🐭 Naked Mole-rat: Naked mole-rats can live more than 30 years, far longer than other rodents their size.
 🐭 Naked Mole-rat: Naked mole-rats can survive about 18 minutes without oxygen.
+🐾 Pangolins: When threatened, a pangolin rolls into a tight, armored ball.
 🐾 Pangolins: Pangolin scales are made of keratin, the same material as fingernails.
 🦊 Bat-eared Fox: Bat-eared foxes have more teeth than most mammals, up to 50.
 🦊 Bat-eared Fox: Their enormous ears can be over 13 centimeters long.
@@ -346,6 +347,7 @@
 🦎 Tuatara: Tuatara can live over 100 years.
 🦎 Basilisk Lizards: Basilisk lizards can run across water on their back legs, earning them the nickname "Jesus Christ lizard."
 🦎 Basilisk Lizards: A basilisk's feet have flaps of skin that help it slap the water surface.
+🦎 Texas Horned Lizard: Horned lizards mainly eat harvester ants.
 🦎 Flying Dragons: Flying dragon lizards glide between trees using wing-like flaps of skin supported by their ribs.
 🐍 Green Anaconda: In 2024 scientists described a new species, the northern green anaconda.
 🐍 Reticulated Python: The reticulated python is the world's longest snake, reaching over 6 meters.
@@ -388,46 +390,30 @@
 🐈 Black-footed Cat: The black-footed cat is one of the smallest wild cats and one of the deadliest hunters, catching prey on about 60 percent of attempts.
 🐈 Rusty-spotted Cat: The rusty-spotted cat is the smallest wild cat, weighing about 1 to 1.6 kilograms.
 🐒 Lar Gibbon: Gibbons swing through trees at speeds up to about 55 km/h, a movement called brachiation.
-🐒 Lar Gibbon: Gibbons are the fastest and most agile of all tree-dwelling mammals.
 🐒 Capuchin Monkeys: Capuchin monkeys in Brazil have used stone tools to crack nuts for at least 3,000 years.
 🐒 Capuchin Monkeys: Capuchins rub ants and millipedes on their fur, possibly as natural insect repellent.
-🐒 Spider Monkeys: Spider monkeys have a prehensile tail with a bare patch on the tip that works like a fingertip.
-🐒 Spider Monkeys: Spider monkeys have no thumbs, which helps them swing quickly through trees.
 🐒 Bald Uakari: Bald uakaris have bright red faces, and the redder the face, the healthier the monkey.
-🐒 Hamadryas Baboon: Hamadryas baboons were sacred in ancient Egypt and associated with the god Thoth.
 🐒 Hamadryas Baboon: Hamadryas baboons sleep on cliffs in groups that can number in the hundreds.
 🐒 Vervet Monkey: Vervet monkeys have different alarm calls for leopards, eagles, and snakes.
-🐒 Mantled Guereza: Colobus monkeys have no thumbs or only tiny stubs.
 🐒 Mantled Guereza: Colobus babies are born completely white.
 🐒 Sifakas: Sifakas cross open ground by "dancing" sideways on their hind legs.
-🐒 Sifakas: Sifakas are named after their "shee-fak" alarm call.
-🐒 Indri: The indri is the largest living lemur.
-🐒 Indri: Indri families sing haunting songs with rhythm that can be heard kilometers away.
 🐒 Mouse Lemurs: Madame Berthe's mouse lemur is the world's smallest primate, weighing about 30 grams.
 🦇 Bumblebee Bat: The bumblebee bat of Thailand is one of the smallest mammals, weighing about 2 grams.
-🦔 Tenrecs: Tenrecs look like hedgehogs but are more closely related to elephants and aardvarks.
-🦔 Tenrecs: The streaked tenrec can rub its quills together to make sounds.
 🐾 Star-nosed Mole: The star-nosed mole has 22 fleshy tentacles on its nose packed with touch sensors.
 🐭 Shrews: The Etruscan shrew is one of the smallest mammals by weight, about 2 grams.
 🐭 Hazel Dormouse: Hazel dormice can hibernate for up to about six months.
-🐭 Hazel Dormouse: The word dormouse may come from a French word meaning "to sleep."
 🐭 Mongolian Gerbil: Mongolian gerbils thump their back feet to warn others of danger.
-🐭 Jerboas: The long-eared jerboa has ears that are about two-thirds as long as its body.
-🐭 Jerboas: Jerboas hop like tiny kangaroos and can change direction instantly.
 🐭 Kangaroo Rats: Kangaroo rats can leap about 2.7 meters to escape predators.
 🐇 Patagonian Mara: The Patagonian mara looks like a mix of a rabbit and a deer but is a rodent.
-🐇 Patagonian Mara: Mara pairs mate for life.
 🐭 Agoutis: Agoutis are one of the few animals that can crack open Brazil nut pods, and they bury the seeds, planting new trees.
 🐭 Lowland Paca: Pacas have huge cheekbones that amplify their rumbling calls.
 🐇 Bandicoots: Bandicoots have one of the shortest pregnancies of any mammal, about 12 days.
 🐇 Bandicoots: Bandicoots dig small cone-shaped holes in lawns while hunting insects.
-🦘 Wallabies: Wallabies are smaller relatives of kangaroos.
-🦘 Wallabies: Rock wallabies can leap up steep rock faces with ease.
 🐿️ Greater Glider: Greater gliders can glide up to about 100 meters between trees.
-🐿️ Greater Glider: Greater gliders eat only eucalyptus leaves, like koalas.
 🐕 Dingo: Dingoes have lived in Australia for at least 3,500 years.
 🐔 Chicken: Protein studies found chickens are among the closest living relatives of Tyrannosaurus rex.
 🐦 Rock Pigeon: Homing pigeons can find their way home from over 1,000 kilometers away.
+🐦 Rock Pigeon: Pigeons carried important messages during both World Wars, and some received medals.
 🐦 Rock Pigeon: Pigeons make "crop milk" to feed their chicks, a rare ability among birds.
 🐦 House Sparrow: House sparrows have lived alongside people for at least 10,000 years.
 🐦 House Sparrow: House sparrows take dust baths to keep their feathers clean.
@@ -436,6 +422,7 @@
 🐦 Barn Swallow: Barn swallows catch insects in flight and even drink by skimming the water.
 🐦 Ruby-crowned Kinglet: Ruby-crowned kinglets weigh about as much as two pennies but survive cold northern winters.
 🦅 Osprey: Ospreys dive feet-first into the water to catch fish.
+🦅 Osprey: Ospreys can close their nostrils when diving.
 🦅 Red-tailed Hawk: The screaming hawk call heard in movies is usually a red-tailed hawk, even when shown on an eagle.
 🦅 Red-tailed Hawk: Red-tailed hawks are the most common hawks in North America.
 🦅 Common Kestrel: Kestrels can hover in one spot while scanning the ground for mice.
@@ -604,34 +591,24 @@
 🦌 Sika Deer: Sika deer make a high-pitched whistle as an alarm call.
 🐐 Japanese Serow: The Japanese serow is a goat-antelope protected as a "Special Natural Monument" of Japan.
 🐈 Iriomote Cat: The Iriomote cat lives only on Iriomote Island in Japan, with only around 100 left.
-🐻 Asiatic Black Bear: Asiatic black bears have a white V-shaped "moon" marking on their chests.
-🐻 Asiatic Black Bear: Asiatic black bears build platforms of branches in trees, sometimes called "bear nests."
-🐾 Indian Grey Mongoose: Mongooses are famous for fighting cobras, relying on speed and thick fur.
 🐾 Indian Grey Mongoose: Mongooses have special receptors that make them partly resistant to snake venom.
 🦌 Nilgai: The nilgai is the largest antelope in Asia.
 🦌 Nilgai: The name nilgai means "blue cow" in Hindi.
 🦌 Blackbuck: Male blackbuck have long, spiral horns with up to five twists.
 🐒 Hanuman Langur: Gray langurs are named after the Hindu monkey god Hanuman and are protected in many temples.
 🐒 Lion-tailed Macaque: Lion-tailed macaques have a silver mane and live only in India's Western Ghats mountains.
-🐒 Golden Snub-nosed Monkey: Golden snub-nosed monkeys live in snowy mountain forests of China and huddle together for warmth.
-🐒 Golden Snub-nosed Monkey: Their tiny upturned noses may help prevent frostbite.
 🐾 Chinese Pangolin: Chinese pangolins can eat around 70 million insects in a year.
 🦌 Mongolian Gazelle: Mongolian gazelles gather in herds of tens of thousands on the steppe.
 🐐 Bharal: Bharal, or blue sheep, are a favorite prey of snow leopards.
 🐐 Bharal: Bharal blend in so well with rocky slopes that they freeze to stay hidden.
 🐐 Markhor: The markhor is the national animal of Pakistan and has huge corkscrew horns.
 🦌 Arabian Oryx: The Arabian oryx went extinct in the wild in 1972 and was successfully reintroduced from zoo herds.
-🦌 Arabian Oryx: Arabian oryx can sense rain from far away and travel toward it.
 🐺 Arabian Wolf: Arabian wolves are small desert wolves with large ears to release heat.
 🐾 Aardwolf: The aardwolf is a hyena relative that eats termites, up to about 250,000 in a night.
 🐾 Brown Hyena: Brown hyenas patrol the foggy Skeleton Coast of Namibia, scavenging seal carcasses.
 🦌 Klipspringer: Klipspringers stand on the tips of their hooves, like ballet dancers, to balance on rocks.
 🦌 Kirk's Dik-dik: Dik-diks are tiny antelopes about 30 to 40 centimeters tall.
-🦌 Kirk's Dik-dik: Dik-diks are named after the alarm call females make.
-🦌 Sitatunga: Sitatungas have long, splayed hooves for walking through swamps.
-🦌 Sitatunga: Sitatungas hide from danger by submerging in water with only their noses showing.
 🦌 Common Eland: The eland is one of the largest antelopes, and despite its size it can jump about 2.5 meters.
-🦌 Common Eland: Male elands make a clicking sound when they walk.
 🦌 Greater Kudu: Male greater kudu have spiral horns that can reach about 1.8 meters along the curve.
 🦌 Impala: Impalas can leap about 3 meters high and 10 meters far.
 🦌 Impala: Impalas have scent glands on their back legs that leave trails for the herd to follow.
@@ -762,6 +739,7 @@
 🦡 Honey Badger: Honey badgers have a smelly gland they can use to defend themselves, like skunks.
 🦡 Honey Badger: Captive honey badgers have become famous for escaping enclosures.
 🐾 Rock Hyrax: Rock hyraxes live in colonies of up to about 50 animals.
+🐾 Rock Hyrax: Rock hyraxes can go a long time without drinking.
 🐾 Rock Hyrax: Hyraxes' urine leaves crystallized deposits on rocks called hyraceum.
 🐾 Rock Hyrax: Hyraceum built up over thousands of years has been used by scientists to study past climates.
 🐒 Mandrill: Mandrill males can weigh around 30 kilograms, about three times as much as females.
@@ -847,6 +825,7 @@
 🐺 Coyote: Coyotes eat rodents, rabbits, fruit, insects, and carrion.
 🐆 Mountain Lion: Mountain lions live from Canada to the southern tip of South America.
 🐆 Mountain Lion: Mountain lions can leap up to about 5 meters high.
+🐆 Mountain Lion: Mountain lions often cover leftover prey with leaves and dirt to come back later.
 🐈 Bobcat: Bobcats can run at about 50 kilometers per hour.
 🐈 Canada Lynx: Canada lynx are listed as threatened in the lower 48 United States.
 🐇 Snowshoe Hare: Snowshoe hares can run at about 45 kilometers per hour.
@@ -950,6 +929,7 @@
 🐗 Giant Forest Hog: Giant forest hogs were not described by Western scientists until 1904.
 🦌 Water Chevrotain: Male water chevrotains have small, tusk-like canine teeth instead of antlers.
 🐒 Red Ruffed Lemur: Red ruffed lemurs build nests for their babies, unusual for primates.
+🐒 Black-and-white Ruffed Lemur: Black-and-white ruffed lemurs are critically endangered.
 🐒 Drill: Drills are among Africa's most endangered primates.
 🐒 Olive Baboon: Olive baboons live in troops of up to about 150 animals.
 🐒 Olive Baboon: Olive baboons are the most widespread baboon species.
@@ -958,6 +938,7 @@
 🦍 Cross River Gorilla: The Cross River gorilla is the rarest gorilla, with only about 250 to 300 left.
 🐒 Zanzibar Red Colobus: Zanzibar red colobus monkeys eat charcoal, which may help them digest leaves with toxins.
 🦇 Straw-colored Fruit Bat: About 10 million straw-colored fruit bats gather in Zambia's Kasanka National Park every year.
+🦇 Straw-colored Fruit Bat: Straw-colored fruit bats can fly thousands of kilometers.
 🦇 Egyptian Fruit Bat: Egyptian fruit bats are among the few fruit bats that use echolocation.
 🦇 Egyptian Fruit Bat: Egyptian fruit bats make echolocation clicks with their tongues.
 🦇 Egyptian Fruit Bat: Egyptian fruit bats argue with each other in roosts, and researchers can tell what they are arguing about from their calls.
@@ -1100,6 +1081,7 @@
 🐁 Leadbeater's Possum: Leadbeater's possum was thought to be extinct until it was rediscovered in 1961.
 🐾 Eastern Quoll: Eastern quolls disappeared from mainland Australia in the 1960s but survived in Tasmania.
 🐾 Eastern Quoll: Eastern quolls were reintroduced to the mainland in 2018.
+🐾 Eastern Quoll: Eastern quolls can be fawn or black, always with white spots.
 🐾 Eastern Quoll: Eastern quolls eat insects, small mammals, and fruit.
 🐁 Brown Antechinus: Antechinuses are marsupials, not mice.
 🐁 Brown Antechinus: Brown antechinus mothers carry up to about 10 babies on their nipples.
@@ -1114,6 +1096,7 @@
 🦔 Western Long-beaked Echidna: Attenborough's long-beaked echidna was rediscovered in 2023 after not being recorded for over 60 years.
 🦇 Grey-headed Flying Fox: Grey-headed flying foxes can fly about 50 kilometers in a night to find food.
 🦇 Ghost Bat: Ghost bats eat other bats, birds, frogs, and lizards.
+🐁 Mahogany Glider: Mahogany gliders live only in a small area of northern Queensland.
 🐁 Mahogany Glider: Mahogany gliders were thought extinct until they were rediscovered in 1989.
 🐁 Mahogany Glider: Mahogany gliders can glide about 60 meters.
 🐺 Thylacine: The thylacine, or Tasmanian tiger, was a carnivorous marsupial with dog-like looks and striped back.
@@ -1124,6 +1107,7 @@
 🐬 Orca: Orcas off Spain and Portugal have been ramming and damaging boat rudders since 2020.
 🐬 Orca: In 2018, an orca named Tahlequah carried her dead calf for 17 days.
 🐋 Sperm Whale: Sperm whale clans have their own coda dialects.
+🐋 Sperm Whale: Ambergris, a waxy substance formed in sperm whale intestines, was once valuable in perfume making.
 🐋 Beluga Whale: A beluga named NOC was recorded mimicking human speech.
 🐋 Gray Whale: A gray whale was seen in the Mediterranean Sea in 2021, far from its usual range.
 🐋 Bowhead Whale: Harpoon tips from the 1800s have been found in living bowhead whales.
@@ -1178,6 +1162,7 @@
 🐧 Chinstrap Penguin: Chinstrap penguins can dive about 70 meters for krill.
 🐧 Macaroni Penguin: Macaroni penguins are the most numerous penguin species, with around 6 million breeding pairs.
 🐧 Southern Rockhopper Penguin: Rockhopper penguins can jump about 1.5 meters high.
+🐧 Humboldt Penguin: Humboldt penguins are vulnerable.
 🐧 Magellanic Penguin: A Magellanic penguin named Dindim swam to visit the Brazilian man who rescued him for several years.
 🐧 Fiordland Penguin: Fiordland penguins swim thousands of kilometers to the Southern Ocean after breeding.
 🦅 Northern Goshawk: Goshawks were prized by medieval nobles for falconry.
@@ -1313,6 +1298,7 @@
 🐦 Loggerhead Shrike: Loggerhead shrikes impale toxic lubber grasshoppers and wait days for the toxins to break down before eating them.
 🐦 Red-backed Shrike: Red-backed shrikes disappeared as a regular breeding bird in Britain in the 1990s.
 🐦 Fork-tailed Drongo: Fork-tailed drongos can mimic the alarm calls of other species.
+🐦 Steller's Jay: Steller's jays hide seeds and nuts to eat later.
 🐦 Eurasian Jay: A single Eurasian jay can bury around 5,000 acorns in autumn.
 🐦 Clark's Nutcracker: Clark's nutcrackers can store over 30,000 pine seeds in a single season.
 🐦 Clark's Nutcracker: Clark's nutcrackers have a pouch under their tongues that holds about 100 seeds.
@@ -1566,6 +1552,7 @@
 🐟 Pinecone Fish: Pinecone fish get their light from bacteria.
 🐟 Pinecone Fish: Pinecone fish live in caves.
 🐟 Neon Goby: Neon gobies clean parasites off larger fish.
+🐟 Neon Goby: Neon gobies are tiny.
 🐟 Northern Clingfish: Northern clingfish can hold up to about 150 times their own weight.
 🐟 Atlantic Midshipman: Atlantic midshipman are named for spots that resemble uniform buttons.
 🐟 Fangtooth: Fangtooths have sockets in the roofs of their mouths for their long teeth.
@@ -1579,6 +1566,7 @@
 🐟 Wels Catfish: Wels catfish can reach about 2.7 meters long.
 🐟 Channel Catfish: Channel catfish feed at night.
 🐟 Elephantnose Fish: Elephantnose fish use electric fields to sense their surroundings.
+🐟 Bichirs: Bichirs can crawl on land.
 🐟 Northern Snakehead: Northern snakeheads are invasive in the United States.
 🐟 Bluegill: Some male bluegills sneak into nests to fertilize eggs.
 🐟 Yellow Perch: Yellow perch are common in the Great Lakes.
@@ -1613,6 +1601,7 @@
 🦑 Hawaiian Bobtail Squid: Hawaiian bobtail squid use glowing bacteria to hide their shadows from below.
 🦑 Hawaiian Bobtail Squid: Hawaiian bobtail squid release most of their bacteria each morning.
 🦑 Glass Squids: Some glass squids have light organs around their eyes.
+🦑 Bigfin Squids: Bigfin squids have elbow-like arms that dangle down many meters.
 🦑 Bigfin Squids: Bigfin squids can reach about 8 meters long.
 🦑 Giant Cuttlefish: Male giant cuttlefish pretend to be females to sneak past rivals.
 🦑 Ram's Horn Squid: Ram's horn squid have light organs.
@@ -1664,6 +1653,7 @@
 🐌 Chitons: Chitons have eight shell plates.
 🐌 Triton's Trumpet: Triton's trumpets can reach about 50 centimeters long.
 🐌 Scaly-foot Snail: Scaly-foot snails live on hydrothermal vents.
+🐌 Violet Sea Snail: Violet sea snails eat by-the-wind sailors.
 🐚 Geoduck: Geoducks can live over 160 years.
 🐚 Ocean Quahog: An ocean quahog named Ming lived about 507 years.
 🐚 Noble Pen Shell: Noble pen shells can reach over 1 meter long.
@@ -1823,6 +1813,7 @@
 🦍 Gigantopithecus: Gigantopithecus was the largest ape that ever lived, possibly about 3 meters tall.
 🦌 Bluebuck: The bluebuck was the first large African mammal to go extinct in recorded history.
 🦌 Bluebuck: The bluebuck died out around 1800.
+🦌 Bluebuck: Only a few bluebuck specimens survive in museums.
 🐐 Pyrenean Ibex: The last Pyrenean ibex, named Celia, died in 2000.
 🐐 Pyrenean Ibex: In 2003, a cloned Pyrenean ibex was born, making it the first extinct animal to be brought back.
 🐐 Pyrenean Ibex: The cloned Pyrenean ibex died minutes after birth.
@@ -1988,6 +1979,7 @@
 🐦 Eurasian Woodcock: Eurasian woodcocks can see almost 360 degrees around them.
 🐦 Eurasian Woodcock: Eurasian woodcocks are well camouflaged.
 🐦 Common Moorhen: Common moorhens live in ponds.
+🐦 Corncrake: Corncrakes make a rasping call like running a comb.
 🐦 Corncrake: Corncrakes have declined in Britain.
 🐦 Corncrake: Corncrakes migrate to Africa.
 🐦 Inaccessible Island Rail: Inaccessible Island rails weigh about 35 grams.
@@ -1998,6 +1990,7 @@
 🐦 Goldcrest: Goldcrests are the smallest birds in Britain, weighing about 5–6 grams.
 🐦 Long-tailed Widowbird: Male long-tailed widowbirds have tails about 50 centimeters long.
 🐦 Long-tailed Widowbird: A famous experiment showed females prefer males with longer tails.
+🐦 ʻIʻiwi: ʻIʻiwi are threatened by avian malaria.
 🐦 Kauaʻi ʻŌʻō: The Kauaʻi ʻŌʻō was declared extinct in 2023.
 🐦 Kauaʻi ʻŌʻō: The last male Kauaʻi ʻŌʻō was recorded singing for a mate that never came.
 🐦 Kauaʻi ʻŌʻō: The Kauaʻi ʻŌʻō was last heard in 1987.
@@ -2165,6 +2158,7 @@
 🐝 European Beewolf: European beewolves keep antibiotic bacteria.
 🐝 Sawflies: Sawfly larvae look like caterpillars.
 🐝 Sawflies: Sawflies don't sting.
+🐝 Gall Wasps: Oak galls were used to make ink.
 🐝 Gall Wasps: Gall wasp larvae live inside galls.
 🐝 Fairyflies: Fairyflies lay eggs in other insects' eggs.
 🐝 Africanized Honey Bee: Africanized honey bees escaped from a Brazilian lab in 1957.
@@ -2189,8 +2183,10 @@
 🐍 Dumeril's Boa: Dumeril's boas live in Madagascar.
 🐍 Yellow Anaconda: Yellow anacondas eat birds and fish.
 🐍 Rainbow Boa: Rainbow boas hunt at night.
+🐍 Amazon Tree Boa: Amazon tree boas come in many colors.
 🐍 Ringneck Snake: Ringneck snakes eat salamanders.
 🐍 Smooth Green Snake: Smooth green snakes eat insects.
+🐍 Smooth Snake: Smooth snakes are Britain's rarest snake.
 🐍 Dice Snake: Dice snakes live near water.
 🐍 Beaked Sea Snake: Beaked sea snakes cause most sea snake bites.
 🐍 Olive Sea Snake: Olive sea snakes live on the Great Barrier Reef.
@@ -2225,6 +2221,7 @@
 🐀 Blind Mole-rat: Blind mole-rats bang their heads on tunnel walls to communicate.
 🐭 Garden Dormouse: Garden dormice hibernate.
 🐭 Grasshopper Mouse: Grasshopper mice are carnivores.
+🐭 Cactus Mouse: Cactus mice live in deserts.
 🐭 Cactus Mouse: Cactus mice can go into torpor.
 🐀 Bushy-tailed Woodrat: Bushy-tailed woodrat middens can last thousands of years.
 🐀 Bushy-tailed Woodrat: Scientists use woodrat middens to study ancient climates.
@@ -2285,6 +2282,7 @@
 🐦 Lazuli Bunting: Lazuli buntings are named after lapis lazuli.
 🐦 Rose-breasted Grosbeak: Male rose-breasted grosbeaks have red chests.
 🐦 Rose-breasted Grosbeak: Rose-breasted grosbeaks migrate.
+🐦 European Greenfinch: European greenfinches declined from a parasite disease.
 🐦 Common Redpoll: Common redpolls survive -50°C.
 🐦 House Finch: House finches were released in New York in 1940.
 🐦 Western Meadowlark: The western meadowlark is the state bird of six US states.
@@ -2357,6 +2355,7 @@
 🦅 Steppe Eagle: Steppe eagles eat ground squirrels.
 🦅 Tawny Eagle: Tawny eagles live on savannas.
 🦅 Pygmy Falcon: Pygmy falcons weigh about 60 grams.
+🦉 Verreaux's Eagle-owl: Verreaux's eagle-owls grunt.
 🦉 Eurasian Pygmy Owl: Eurasian pygmy owls hunt by day.
 🦉 Eurasian Scops Owl: Eurasian scops owls beep like sonar.
 🦉 Northern Hawk Owl: Northern hawk owls can spot voles 800 meters away.
@@ -2404,5 +2403,6 @@
 🐸 Agile Frog: Agile frogs leap about 2 meters.
 🦎 Four-toed Salamander: Four-toed salamanders nest in moss.
 🦎 Red Hills Salamander: Red Hills salamanders are Alabama's state amphibian.
+🦎 Seal Salamander: Seal salamanders live in streams.
 🦎 Cave Salamander: Cave salamanders live in caves.
 🦎 Spring Salamander: Spring salamanders have no lungs.

@@ -190,6 +190,10 @@
 🐈 Fishing Cat: Fishing cats have partly webbed paws and dive into water to catch fish.
 🐈 Sand Cat: Sand cats can survive without drinking water, getting moisture from their prey.
 🐒 Siamang: Siamangs have a throat sac that inflates to the size of their heads to make loud calls.
+🐒 Spider Monkeys: Spider monkeys have no thumbs, which helps them swing quickly through trees.
+🐒 Hamadryas Baboon: Hamadryas baboons were sacred in ancient Egypt and associated with the god Thoth.
+🐒 Mantled Guereza: Colobus monkeys have no thumbs or only tiny stubs.
+🐒 Indri: Indri families sing haunting songs with rhythm that can be heard kilometers away.
 🦇 Common Vampire Bat: Vampire bats drink blood but take only about a tablespoon a night.
 🦇 Common Vampire Bat: Vampire bats share blood meals with roost-mates who didn't find food.
 🦇 Common Vampire Bat: Vampire bats can run and hop on the ground using their wings as front legs.
@@ -213,6 +217,7 @@
 🕷️ Golden Silk Orb-weaver: The Joro spider, a golden silk orb-weaver from Asia, can travel by "ballooning" on silk threads in the wind.
 🕷️ Wolf Spiders: Wolf spider mothers carry their babies on their backs.
 🕷️ Wolf Spiders: A wolf spider's eyes reflect light, so you can spot them at night with a flashlight.
+🦌 Kirk's Dik-dik: Dik-diks are named after the alarm call females make.
 🐿️ Groundhog: On Groundhog Day, a groundhog named Punxsutawney Phil "predicts" whether spring will come early.
 🐿️ Groundhog: Groundhogs are good swimmers and climbers.
 🐾 Black-footed Ferret: Black-footed ferrets eat mostly prairie dogs and live in their burrows.
@@ -548,6 +553,7 @@
 🦅 Cooper's Hawk: Cooper's hawks often hunt songbirds at backyard feeders.
 🦅 Cooper's Hawk: Cooper's hawks can fly fast through tangles of branches.
 🦅 Common Buzzard: Common buzzards often walk in fields hunting for earthworms.
+🦅 Black Kite: The black kite may be the most numerous bird of prey in the world.
 🦅 Black Kite: Black kites gather in huge numbers in cities in India.
 🦅 Snail Kite: Snail kites have thin, strongly hooked bills to pull snails from their shells.
 🦅 Snail Kite: Snail kites have adapted to eat larger invasive apple snails.
@@ -662,7 +668,6 @@
 🪶 American Woodcock: American woodcocks have eyes so far back on their heads that they can see behind them.
 🐦 Ruffed Grouse: Ruffed grouse dive into snow to roost and stay warm in winter.
 🐦 Ruffed Grouse: Ruffed grouse grow comb-like scales on their toes in winter that act like snowshoes.
-🐦 Ruffed Grouse: The ruffed grouse is the state bird of Pennsylvania.
 🐦 Greater Prairie-Chicken: The Attwater's prairie-chicken of Texas is one of the most endangered birds in North America.
 🐦 Black Grouse: Male black grouse have lyre-shaped tails and red eyebrows.
 🐦 Black Grouse: Male black grouse gather at leks at dawn to bubble, hiss, and fight.
@@ -930,7 +935,6 @@
 🐢 Flatback Sea Turtle: Flatback sea turtles nest only in Australia.
 🐢 Flatback Sea Turtle: Flatback sea turtles eat sea cucumbers and jellyfish.
 🐸 Golden Poison Frog: The golden poison frog may be the most poisonous animal on Earth.
-🐸 Panamanian Golden Frog: Panamanian golden frogs are a national symbol of Panama.
 🐸 Mimic Poison Frog: Mimic poison frogs were the first frogs shown to be monogamous.
 🐸 White-lipped Tree Frog: White-lipped tree frogs are the largest tree frogs in the world.
 🐸 Water-holding Frog: Aboriginal Australians would dig up water-holding frogs and squeeze them for drinking water.
@@ -981,6 +985,7 @@
 🐸 Greater Siren: Greater sirens have feathery gills.
 🐸 European Cave Salamanders: European cave salamanders have no lungs.
 🐸 Lake Pátzcuaro Salamander: Nuns in Pátzcuaro have helped save these salamanders through a breeding program.
+🐸 Lake Pátzcuaro Salamander: Lake Pátzcuaro salamanders are critically endangered.
 🐸 Mozambique Rain Frog: Mozambique rain frogs are round and short-legged.
 🐸 Desert Rain Frog: Desert rain frogs get water from fog.
 🐸 Banded Rubber Frog: Banded rubber frogs walk instead of hopping.
@@ -1223,7 +1228,6 @@
 🦋 Ulysses Butterfly: Ulysses butterflies are a symbol of tourism in Queensland.
 🦋 Goliath Birdwing: Goliath birdwings live in New Guinea.
 🦋 Rosy Maple Moth: Rosy maple moths are pink and yellow.
-🦋 Rosy Maple Moth: Rosy maple moth caterpillars eat maple leaves.
 🦋 Rosy Maple Moth: Rosy maple moths are small silk moths.
 🦋 Rosy Maple Moth: Rosy maple moths are fuzzy.
 🦋 Io Moth: Io moths have large eyespots on their hind wings.
@@ -1298,7 +1302,6 @@
 🪰 Crane Flies: Crane flies don't bite.
 🐝 European Hornet: European hornets are less aggressive than yellowjackets.
 🐝 Potter Wasps: Potter wasps are solitary.
-🐝 Cuckoo Wasps: Cuckoo wasps are called jewel wasps.
 🐝 Sweat Bees: Sweat bees are metallic green.
 🐝 Sweat Bees: Sweat bees nest in soil.
 🐝 Orchid Bees: Orchid bees have long tongues.
@@ -1515,6 +1518,7 @@
 🦅 Eurasian Sparrowhawk: Female Eurasian sparrowhawks are about twice as heavy as males.
 🦅 Eurasian Sparrowhawk: Eurasian sparrowhawk numbers recovered after DDT was banned.
 🦅 Eurasian Hobby: Eurasian hobbies eat while flying.
+🦅 Swainson's Hawk: Swainson's hawks eat grasshoppers.
 🦅 Swainson's Hawk: Swainson's hawks live in grasslands.
 🦅 Rough-legged Buzzard: Rough-legged buzzards hover over fields.
 🦉 Spectacled Owl: Spectacled owls live in rainforests.
@@ -1550,6 +1554,7 @@
 🐦 New Zealand Fantail: In Māori myth, a fantail caused the death of the hero Māui.
 🐧 Royal Penguin: Royal penguins have white faces.
 🦈 Winghead Shark: Winghead sharks' wide heads may help them sense prey.
+🦈 Winghead Shark: Winghead sharks live in shallow coastal waters of the Indo-Pacific.
 🦈 Winghead Shark: Winghead sharks are endangered by fishing.
 🐟 Smalltooth Sawfish: Smalltooth sawfish swipe their saw-like snouts to stun fish.
 🐟 Atlantic Sturgeon: Atlantic sturgeon have bony plates called scutes instead of scales.
@@ -1848,7 +1853,6 @@
 🐍 Black-headed Python: Black-headed pythons warm up by basking their black heads.
 🐍 Children's Python: Children's pythons are named after zoologist John Children, not kids.
 🐍 Blood Python: Blood pythons are ambush hunters.
-🐍 Kenyan Sand Boa: Kenyan sand boas are popular pets.
 🐍 Dumeril's Boa: Dumeril's boas have bold patterns.
 🐍 Round Island Boa: Round Island boas recovered after goats and rabbits were removed.
 🐍 Round Island Boa: Round Island boas have split upper jaws.
@@ -1995,7 +1999,6 @@
 🦇 Tent-making Bat: Tent-making bats roost in groups.
 🦇 Yellow-winged Bat: Yellow-winged bats hunt insects.
 🦇 Golden-capped Fruit Bat: Golden-capped fruit bats are endangered.
-🦇 Tube-nosed Fruit Bat: Tube-nosed fruit bats have spotted wings.
 🦇 Disk-winged Bat: Disk-winged bats have suction disks on wrists and feet.
 🦇 Disk-winged Bat: Disk-winged bats roost head-up.
 🦇 Disk-winged Bat: Disk-winged bats are small.
@@ -2095,7 +2098,6 @@
 🐦 Blackburnian Warbler: Blackburnian warblers nest in conifers.
 🐦 Black-and-white Warbler: Black-and-white warblers creep along bark.
 🦆 Little Grebe: Little grebes make whinnying trills.
-🦆 Little Grebe: Little grebes build floating nests.
 🐦 Short-tailed Shearwater: Short-tailed shearwaters arrive on almost the same date each year.
 🐦 European Storm Petrel: European storm petrels visit colonies only at night.
 🐦 Southern Giant Petrel: Southern giant petrels are large.
@@ -2185,7 +2187,6 @@
 🦌 Lechwe: Lechwes have long back legs.
 🦌 Lechwe: Lechwes have water-repellent legs.
 🦌 Puku: Pukus whistle.
-🦌 Puku: Pukus live near floodplains.
 🦌 Puku: Pukus graze in herds.
 🦌 Oribi: Oribis bounce when running.
 🦌 Blue Duiker: Blue duikers flash their tails.
@@ -2221,7 +2222,6 @@
 🐒 Mantled Howler: Mantled howlers live in groups.
 🐒 Black-bearded Saki: Black-bearded sakis live in large groups.
 🐒 Dusky Titi: Dusky titis twine their tails together.
-🐒 Dusky Titi: Dusky titis live in pairs.
 🐒 Tufted Capuchin: Tufted capuchins crack nuts with tools.
 🐒 Black Lion Tamarin: Black lion tamarins live in São Paulo state.
 🐒 Black Lion Tamarin: Black lion tamarins are endangered.
@@ -2343,7 +2343,6 @@
 🐟 Black Sea Bass: Black sea bass live near rocks.
 🐟 Black Sea Bass: Black sea bass are popular food.
 🐟 Striped Bass: Striped bass have black stripes.
-🐟 White Perch: White perch aren't perch.
 🐟 White Perch: White perch are temperate basses.
 🐟 White Perch: White perch live in brackish water.
 🐟 Pumpkinseed: Pumpkinseeds eat snails.
@@ -2378,6 +2377,7 @@
 🦎 Long-tailed Salamander: Long-tailed salamanders live in caves.
 🐸 Mountain Chicken Frog: Mountain chicken frogs are among the largest frogs.
 🐸 Mountain Chicken Frog: Mountain chicken frogs were nearly wiped out by chytrid fungus.
+🐸 Sonoran Desert Toad: Sonoran Desert toads are large.
 🐸 Western Toad: Western toads walk instead of hop.
 🐸 Southern Toad: Southern toads have head ridges.
 🐸 Oak Toad: Oak toads peep like chicks.

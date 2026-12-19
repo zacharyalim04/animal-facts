@@ -31,8 +31,6 @@
 🐦‍⬛ Eurasian Magpie: Eurasian magpies are one of the few birds that may recognize themselves in a mirror.
 🐦 Australian Magpie: Australian magpies swoop at people who come near their nests in spring.
 🐦 Australian Magpie: Australian magpies have been seen helping each other remove tracking devices.
-🐦 Blue Jay: Blue jays help spread oak trees by burying acorns.
-🐦 European Robin: The European robin was voted the United Kingdom's national bird.
 🐦 Secretary Bird: The secretary bird appears on the coats of arms of Sudan and South Africa.
 🐦 Hornbills: Female hornbills seal themselves inside tree holes with mud while nesting, and the male passes food through a slit.
 🐦 Hornbills: The helmeted hornbill's casque is solid and has been called "red ivory."
@@ -65,7 +63,6 @@
 🐟 Atlantic Bluefin Tuna: Bluefin tuna can cross the Atlantic Ocean in less than two months.
 🐟 Anglerfish: Deep-sea anglerfish lure prey with a glowing "fishing rod" on their heads.
 🐟 Blobfish: Blobfish have jelly-like bodies that help them float above the seafloor without using much energy.
-🐟 Red-bellied Piranha: Piranhas often travel in groups for protection from predators, not to attack.
 🐟 Arapaima: Arapaima scales are so tough that piranha teeth can't pierce them.
 🐟 Archerfish: Archerfish shoot jets of water to knock insects off leaves above the water.
 🐠 Red Lionfish: Lionfish have venomous spines that deliver a painful sting.
@@ -130,7 +127,6 @@
 🦦 Eurasian Otter: Otters have very dense fur that traps air to keep them warm and dry.
 🐾 Virginia Opossum: Opossums eat thousands of ticks in a season by grooming.
 🦔 North American Porcupine: Porcupines are excellent climbers and spend a lot of time in trees.
-🦌 Pronghorn: Pronghorns are not true antelopes; their closest living relatives are giraffes and okapis.
 🦌 Pronghorn: Pronghorns shed the outer sheath of their horns every year.
 🐺 Coyote: Coyotes have expanded their range across almost all of North America and into Central America.
 🐆 Mountain Lion: Mountain lions have the largest range of any land mammal in the Western Hemisphere.
@@ -190,8 +186,11 @@
 🦦 Giant Otter: Giant otters live in family groups and hunt piranhas and catfish.
 🐈 Pallas's Cat: Pallas's cats have round pupils, unlike most small cats.
 🐈 Pallas's Cat: Pallas's cats have the longest and densest fur of any cat.
+🐒 Spider Monkeys: Spider monkeys have a prehensile tail with a bare patch on the tip that works like a fingertip.
 🦇 Honduran White Bat: Honduran white bats make tents by cutting leaves and huddle underneath in groups.
+🦔 Tenrecs: Tenrecs look like hedgehogs but are more closely related to elephants and aardvarks.
 🐾 Star-nosed Mole: Star-nosed moles can smell underwater by blowing and re-sniffing bubbles.
+🐭 Hazel Dormouse: The word dormouse may come from a French word meaning "to sleep."
 🐦 European Starling: Starlings in a murmuration react to their seven nearest neighbors, which keeps the flock in sync.
 🦅 Turkey Vulture: Turkey vultures have extremely strong stomach acid that kills dangerous germs.
 🐦 Common Murre: Common murre eggs are pointy, which may help them stay put on narrow cliff ledges.
@@ -212,6 +211,13 @@
 🐜 Trap-jaw Ants: Trap-jaw ants can launch themselves into the air by snapping their jaws against the ground.
 🐛 Centipedes: The Amazonian giant centipede can catch bats.
 🐛 Common Pill Bug: Pill bugs roll into a ball to protect themselves.
+🐻 Asiatic Black Bear: Asiatic black bears have a white V-shaped "moon" marking on their chests.
+🐻 Asiatic Black Bear: Asiatic black bears build platforms of branches in trees, sometimes called "bear nests."
+🐒 Golden Snub-nosed Monkey: Golden snub-nosed monkeys live in snowy mountain forests of China and huddle together for warmth.
+🐒 Golden Snub-nosed Monkey: Their tiny upturned noses may help prevent frostbite.
+🦌 Arabian Oryx: Arabian oryx can sense rain from far away and travel toward it.
+🦌 Sitatunga: Sitatungas have long, splayed hooves for walking through swamps.
+🦌 Common Eland: Male elands make a clicking sound when they walk.
 🐐 Mountain Goat: Mountain goats have hooves with rough pads that grip steep cliffs like climbing shoes.
 🐐 Mountain Goat: Mountain goats aren't true goats; they're related to antelopes and sheep.
 🦓 Grevy's Zebra: Grevy's zebras' braying calls sound a bit like a donkey's.
@@ -232,7 +238,6 @@
 🐾 Fossa: Fossas have semi-retractable claws, like cats.
 🦌 Gerenuk: Gerenuks have longer necks than other gazelles.
 🦌 Gerenuk: Gerenuks use their long, narrow muzzles to pluck leaves between thorns.
-🐃 Blue Wildebeest: Thousands of wildebeest drown or are caught by crocodiles each year while crossing the Mara River.
 🐃 Blue Wildebeest: Both male and female wildebeest have curved horns.
 🐃 Blue Wildebeest: Zebras and wildebeest often travel together; they prefer different parts of the same grass.
 🦌 Springbok: Springboks can survive without drinking for long periods.
@@ -287,7 +292,6 @@
 🐾 Pine Marten: Pine martens make dens in tree holes and old bird nests.
 🐾 Virginia Opossum: Opossums are partly resistant to snake venom.
 🦔 North American Porcupine: Porcupine quills have tiny backward-facing barbs that make them hard to remove.
-🦔 North American Porcupine: Porcupines eat bark, leaves, and twigs, and they love salt.
 🦔 North American Porcupine: Baby porcupines are called porcupettes and are born with soft quills that harden within hours.
 🦌 Pronghorn: Pronghorns have large eyes that can spot movement several kilometers away.
 🐺 Coyote: A group of coyotes yipping and howling can sound like many more animals than there are.
@@ -515,7 +519,6 @@
 🐬 Dusky Dolphin: Dusky dolphins have no prominent beak.
 🐬 Hector's Dolphin: Hector's dolphins have rounded dorsal fins shaped like Mickey Mouse's ear.
 🐬 Irrawaddy Dolphin: Irrawaddy dolphins live in coastal waters and in rivers such as the Mekong and Irrawaddy.
-🐬 Irrawaddy Dolphin: Irrawaddy dolphins have rounded heads with no beak.
 🐬 Irrawaddy Dolphin: Irrawaddy dolphins in Myanmar cooperate with fishermen, driving fish toward their nets.
 🐬 Ganges River Dolphin: The Ganges river dolphin is India's national aquatic animal.
 🐬 Commerson's Dolphin: Commerson's dolphins live around the tip of South America and the Kerguelen Islands.
@@ -558,7 +561,6 @@
 🦅 Verreaux's Eagle: Verreaux's eagles nest on cliff ledges.
 🦅 Egyptian Vulture: Egyptian vultures were sacred in ancient Egypt.
 🦅 King Vulture: King vultures have brightly colored heads of orange, purple, red, and yellow.
-🦅 King Vulture: King vultures can smell food partly by following turkey vultures.
 🦅 King Vulture: King vultures soar for hours without flapping.
 🦅 Merlin: Merlins have moved into many North American cities.
 🦅 Northern Harrier: Northern harriers have owl-like faces that help them hunt by sound.
@@ -603,7 +605,6 @@
 🦢 Trumpeter Swan: Trumpeter swans make a loud, horn-like call.
 🪿 Snow Goose: Snow goose numbers have grown so much that they damage Arctic tundra habitat.
 🪿 Nene: The nene, or Hawaiian goose, is the state bird of Hawaii.
-🪿 Egyptian Goose: Egyptian geese are actually more closely related to shelducks than true geese.
 🪿 Egyptian Goose: Egyptian geese have dark brown patches around their eyes.
 🪿 Magpie Goose: Magpie geese have only partly webbed feet.
 🪿 Magpie Goose: Male magpie geese often have two mates.
@@ -645,6 +646,7 @@
 🪶 American Woodcock: American woodcocks bob their bodies back and forth as they walk, like they're dancing.
 🪶 American Woodcock: American woodcocks can open the tips of their bills underground to grab worms.
 🐦 Ruffed Grouse: Male ruffed grouse "drum" by beating their wings rapidly in the air, making a sound like a motor starting.
+🐦 Ruffed Grouse: The ruffed grouse is the state bird of Pennsylvania.
 🐦 Greater Prairie-Chicken: Male greater prairie-chickens inflate orange neck sacs and make a booming sound.
 🐦 Common Pheasant: The common pheasant is the state bird of South Dakota.
 🐦 Himalayan Monal: Male Himalayan monals have iridescent feathers in green, blue, purple, and copper.
@@ -756,7 +758,6 @@
 🐦 Northern Wheatear: Northern wheatears nest in rock crevices and rabbit burrows.
 🐦 Warbling White-eye: In Japan, the white-eye is called mejiro and is a symbol of spring.
 🐦 Eurasian Blackcap: Blackcaps are nicknamed "northern nightingales" for their beautiful song.
-🐦 Common Reed Warbler: Reed warblers weave nests around reed stems.
 🐦 Common Reed Warbler: A cuckoo chick in a reed warbler nest can grow several times bigger than its foster parents.
 🐦 Yellow Warbler: Yellow warblers have a special alarm call just for cowbirds.
 🐦 Blackpoll Warbler: Blackpoll warblers breed in the boreal forests of Canada and Alaska.
@@ -900,13 +901,13 @@
 🐸 Strawberry Poison Frog: Strawberry poison frogs are often red with blue legs, nicknamed "blue jeans frogs."
 🐸 Dyeing Poison Frog: Dyeing poison frog fathers carry tadpoles on their backs to water.
 🐸 Panamanian Golden Frog: Panamanian golden frogs wave their hands to communicate, because their streams are too loud to hear calls.
+🐸 Panamanian Golden Frog: Panamanian golden frogs are a national symbol of Panama.
 🐸 Harlequin Toad: Harlequin toads have bright patterns of yellow, black, and red.
 🐸 Mimic Poison Frog: Mimic poison frogs live in the rainforests of Peru.
 🐸 Lake Titicaca Water Frog: Lake Titicaca water frogs have huge, baggy folds of skin to absorb oxygen from water.
 🐸 Lake Titicaca Water Frog: Lake Titicaca water frogs almost never leave the water.
 🐸 Cranwell's Horned Frog: Cranwell's horned frogs are nicknamed "Pacman frogs" for their huge mouths.
 🐸 Cranwell's Horned Frog: Cranwell's horned frogs try to eat anything that moves past them.
-🐸 Cranwell's Horned Frog: Cranwell's horned frogs bury themselves and wait for prey.
 🐸 White's Tree Frog: White's tree frogs often live in toilets and water tanks in Australia.
 🐸 Water-holding Frog: Water-holding frogs form cocoons of shed skin to stay moist.
 🐸 Turtle Frog: Turtle frog eggs hatch into froglets, skipping the tadpole stage.
@@ -977,7 +978,6 @@
 🦈 Goblin Shark: Goblin sharks have long, flat snouts covered in sensors.
 🦈 Thresher Shark: Thresher sharks have tails as long as their bodies.
 🦈 Lemon Shark: Lemon sharks have yellowish skin that blends with sandy seafloors.
-🦈 Lemon Shark: Lemon sharks can rest on the seafloor while still breathing.
 🦈 Blacktip Reef Shark: Blacktip reef sharks are common on coral reefs of the Indian and Pacific oceans.
 🦈 Blacktip Reef Shark: Blacktip reef sharks are shy and rarely dangerous.
 🦈 Whitetip Reef Shark: Whitetip reef sharks can push into narrow cracks in reefs to catch fish.
@@ -1218,6 +1218,7 @@
 🦋 Goliath Birdwing: Male Goliath birdwings are green, orange, and black.
 🦋 Apollo Butterfly: Female Apollo butterflies get a waxy plug after mating.
 🦋 Comet Moth: Comet moths are one of the largest silk moths.
+🦋 Rosy Maple Moth: Rosy maple moth caterpillars eat maple leaves.
 🦋 Io Moth: Io moth caterpillars have stinging spines.
 🦋 Cecropia Moth: Adult cecropia moths can't eat and live about two weeks.
 🦋 Death's-head Hawkmoth: Death's-head hawkmoths have a skull-like pattern on their backs.
@@ -1234,7 +1235,6 @@
 🦋 Common Clothes Moth: Adult clothes moths don't eat.
 🦋 Common Clothes Moth: Clothes moths are small and golden.
 🦋 Yucca Moths: Yucca moths are the only pollinators of yucca plants.
-🦋 Yucca Moths: Yucca moth caterpillars eat some yucca seeds.
 🦋 Yucca Moths: Yucca moths and yuccas depend on each other.
 🪲 Colorado Potato Beetle: Colorado potato beetles have yellow and black stripes.
 🐞 Harlequin Ladybird: Harlequin ladybirds were introduced to control aphids.
@@ -1249,7 +1249,6 @@
 🪲 Mountain Pine Beetle: Warmer winters help mountain pine beetles spread.
 🦗 Common Green Darner: Common green darners are one of the largest dragonflies in North America.
 🦗 Emperor Dragonfly: Emperor dragonflies patrol ponds.
-🦗 Banded Demoiselle: Banded demoiselles live by slow rivers.
 🦗 Helicopter Damselflies: Helicopter damselflies pluck spiders from webs.
 🦗 Helicopter Damselflies: Helicopter damselflies breed in tree holes.
 🦗 Devil's Flower Mantis: Devil's flower mantises flash colors to scare predators.
@@ -1278,7 +1277,6 @@
 🦟 Fleas: Fleas spread the Black Death.
 🦟 Fleas: Fleas can live months without feeding.
 🦟 Head Louse: Head lice glue eggs to hair.
-🦟 Caddisflies: Caddisflies are moth relatives.
 🦟 Stoneflies: Some stoneflies are active in winter.
 🦟 Stoneflies: Stoneflies indicate clean water.
 🦟 Scorpionflies: Male scorpionflies have curled tails like scorpions.
@@ -1307,6 +1305,7 @@
 🐝 Potter Wasps: Potter wasps build pot-shaped nests from mud.
 🐝 Potter Wasps: Potter wasps fill pots with caterpillars.
 🐝 Cuckoo Wasps: Cuckoo wasps are shiny and metallic.
+🐝 Cuckoo Wasps: Cuckoo wasps are called jewel wasps.
 🐝 Giant Ichneumon Wasps: Giant ichneumon wasps have long egg-laying tubes.
 🐝 Giant Ichneumon Wasps: Giant ichneumon wasps don't sting people.
 🐝 Sweat Bees: Sweat bees lick sweat for salt.
@@ -1718,7 +1717,6 @@
 🦋 Comma Butterfly: Comma numbers recovered in Britain after declining.
 🦋 Purple Emperor: Male purple emperors shimmer purple in sunlight.
 🦋 Purple Emperor: Purple emperors live high in oak treetops.
-🦋 Purple Emperor: Purple emperors were once lured down with rotting meat by collectors.
 🦋 White Admiral: White admirals glide gracefully through woodland.
 🦋 White Admiral: White admiral caterpillars eat honeysuckle.
 🦋 White Admiral: White admirals have white bands on black wings.
@@ -1774,7 +1772,6 @@
 🪲 Lesser Stag Beetle: Lesser stag beetles live in woodlands.
 🪲 Soldier Beetles: Soldier beetles are called bloodsuckers but are harmless.
 🪲 Bess Beetles: Bess beetles have horns.
-🪲 Hide Beetles: Museums use hide beetles to clean skeletons.
 🪲 Mealworm Beetle: Mealworms can eat polystyrene.
 🪲 Deathwatch Beetle: Deathwatch beetles tapped inside Westminster Hall.
 🪲 Common Glow-worm: Female common glow-worms glow to attract males.
@@ -1820,7 +1817,6 @@
 🪲 Dampwood Termites: Dampwood termites don't need soil.
 🪲 Fungus-growing Termites: Fungus-growing termite queens lay thousands of eggs a day.
 🐝 Common Wasp: Common wasps are invasive in New Zealand.
-🐝 Common Wasp: Common wasps eat sugar in late summer.
 🐝 Black-and-yellow Mud Dauber: Mud daubers build nests from mud.
 🐝 Black-and-yellow Mud Dauber: Mud daubers fill nests with spiders.
 🐝 Black-and-yellow Mud Dauber: Mud daubers have thin waists.
@@ -1869,6 +1865,7 @@
 🐍 Blood Python: Blood pythons are short and heavy.
 🐍 Blood Python: Blood pythons live in swamps.
 🐍 Kenyan Sand Boa: Kenyan sand boas have eyes on top of their heads.
+🐍 Kenyan Sand Boa: Kenyan sand boas are popular pets.
 🐍 Dumeril's Boa: Dumeril's boas give birth to live young.
 🐍 Yellow Anaconda: Yellow anacondas are invasive in Florida.
 🐍 Amazon Tree Boa: Amazon tree boas have heat-sensing pits.
@@ -2010,6 +2007,7 @@
 🦇 Eastern Red Bat: Eastern red bats can have up to four pups.
 🦇 Indiana Bat: Indiana bats roost under bark.
 🦇 Tent-making Bat: Tent-making bats have white stripes.
+🦇 Tube-nosed Fruit Bat: Tube-nosed fruit bats have spotted wings.
 🦇 Tube-nosed Fruit Bat: Tube-nosed fruit bats eat fruit.
 🦇 Disk-winged Bat: Disk-winged bats roost in rolled leaves.
 🦔 Lesser Hedgehog Tenrec: Lesser hedgehog tenrecs look like hedgehogs.
@@ -2095,6 +2093,7 @@
 🐦 Black-and-white Warbler: Black-and-white warblers arrive early in spring.
 🐦 Ovenbird: Ovenbirds are warblers.
 🦆 Little Grebe: Little grebes dive when disturbed.
+🦆 Little Grebe: Little grebes build floating nests.
 🦆 Pied-billed Grebe: Pied-billed grebes sink slowly like submarines.
 🦆 Pied-billed Grebe: Pied-billed grebe chicks ride on parents' backs.
 🦆 Red-throated Loon: Red-throated loons can take off from land.
@@ -2112,7 +2111,6 @@
 🐦 Snowy Egret: Snowy egrets have yellow feet.
 🐦 Snowy Egret: Snowy egret plume hunting led to bird protection laws.
 🐦 Purple Heron: Purple herons have snake-like necks.
-🐦 Purple Heron: Purple herons hunt fish.
 🐦 Tricolored Heron: Tricolored herons run after fish.
 🐦 Tricolored Heron: Tricolored herons are slender.
 🐦 Reddish Egret: Reddish egrets are rare.
@@ -2130,7 +2128,6 @@
 🦆 Eurasian Teal: Eurasian teals migrate.
 🦆 Eurasian Wigeon: Eurasian wigeons graze on grass.
 🦆 Eurasian Wigeon: Eurasian wigeons gather in large flocks.
-🦆 Garganey: Garganeys are dabbling ducks.
 🦆 Canvasback: Canvasbacks are fast fliers.
 🦆 Tufted Duck: Tufted ducks live on city lakes.
 🦆 Bufflehead: Buffleheads have big white head patches.
@@ -2185,6 +2182,7 @@
 🦌 Mountain Nyala: Mountain nyalas live only in Ethiopia.
 🦌 Bushbuck: Bushbucks bark when alarmed.
 🦌 Bushbuck: Bushbucks live in thickets.
+🦌 Puku: Pukus live near floodplains.
 🦌 Common Reedbuck: Common reedbucks have forward-curving horns.
 🦌 Common Reedbuck: Common reedbucks live in pairs.
 🦌 Grey Rhebok: Grey rheboks have woolly coats.
@@ -2224,6 +2222,7 @@
 🐒 Geoffroy's Spider Monkey: Geoffroy's spider monkeys split into small groups to forage.
 🐒 Geoffroy's Spider Monkey: Geoffroy's spider monkeys eat fruit.
 🐒 Black-bearded Saki: Black-bearded sakis have puffy beards.
+🐒 Dusky Titi: Dusky titis live in pairs.
 🐒 Tufted Capuchin: Tufted capuchins have tufts on their heads.
 🐒 Tufted Capuchin: Tufted capuchins live in groups.
 🐒 King Colobus: King colobus are endangered.
@@ -2354,6 +2353,7 @@
 🐟 European Sea Bass: European sea bass are farmed in Greece.
 🐟 European Sea Bass: European sea bass are silver.
 🐟 European Sea Bass: European sea bass enter estuaries.
+🐟 White Perch: White perch aren't perch.
 🐟 Smallmouth Bass: Smallmouth bass jump when hooked.
 🐟 Smallmouth Bass: Smallmouth bass are bronze.
 🐟 Pumpkinseed: Pumpkinseeds are invasive in Europe.

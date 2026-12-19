@@ -636,8 +636,12 @@
 🦦 North American River Otter: River otters can stay underwater for up to about eight minutes.
 🐈 Fishing Cat: The fishing cat is the state animal of West Bengal, India.
 🐈 Sand Cat: Sand cats have thick fur on the soles of their feet to protect them from hot sand.
+🐒 Lar Gibbon: Gibbons are the fastest and most agile of all tree-dwelling mammals.
+🦔 Tenrecs: The streaked tenrec can rub its quills together to make sounds.
 🐭 Shrews: Some shrews must eat every few hours or they starve.
 🐭 Shrews: Some shrews shrink their skulls and brains in winter to save energy, then regrow them in spring.
+🦘 Wallabies: Wallabies are smaller relatives of kangaroos.
+🐿️ Greater Glider: Greater gliders eat only eucalyptus leaves, like koalas.
 🐔 Chicken: Chickens are descended from the red junglefowl of Southeast Asia.
 🐔 Chicken: There are more chickens on Earth than any other bird, with tens of billions alive at once.
 🐔 Chicken: Mother hens "talk" to their chicks while they're still inside the egg.
@@ -702,6 +706,7 @@
 🐾 Meerkat: Meerkat babysitters stay behind to watch the pups while the rest of the group forages.
 🦝 Raccoon: Urban raccoons have been found to be better at problem solving than rural ones.
 🦥 Brown-throated Sloth: Sloths are about three times faster in water than on land.
+🦌 Sitatunga: Sitatungas hide from danger by submerging in water with only their noses showing.
 🐘 African Savanna Elephant: African savanna elephants are the largest of the three living elephant species.
 🐘 African Savanna Elephant: Both male and female African savanna elephants grow tusks.
 🐘 African Savanna Elephant: An elephant's trunk is a fusion of its nose and upper lip.
@@ -1363,7 +1368,6 @@
 🦅 Northern Goshawk: Northern goshawks fiercely defend their nests, sometimes attacking people.
 🦅 Common Buzzard: The common buzzard is one of the most widespread birds of prey in Europe.
 🦅 Common Buzzard: Common buzzards make a mewing call like a cat.
-🦅 Black Kite: The black kite may be the most numerous bird of prey in the world.
 🦅 Martial Eagle: Martial eagles hunt guineafowl, monitor lizards, and small antelopes.
 🦅 Crowned Eagle: Crowned eagles are powerful enough to kill monkeys and small antelopes.
 🦅 Crowned Eagle: Crowned eagles have the strongest talons of any African eagle.
@@ -1589,7 +1593,6 @@
 🐸 Alpine Salamander: Alpine salamander pregnancies can last two to four years.
 🐸 Ensatina: Ensatinas have no lungs.
 🐸 Northern Two-lined Salamander: Northern two-lined salamanders live in streams.
-🐸 Lake Pátzcuaro Salamander: Lake Pátzcuaro salamanders are critically endangered.
 🐸 Lake Pátzcuaro Salamander: Lake Pátzcuaro salamanders are used in a traditional cough syrup.
 🐸 Mexican Caecilian: Mexican caecilians give birth to live young.
 🐸 Mexican Caecilian: Mexican caecilians burrow in soil.
@@ -1898,7 +1901,6 @@
 🦅 Griffon Vulture: Griffon vultures feed in large groups.
 🦅 Eurasian Sparrowhawk: Eurasian sparrowhawks hunt in gardens.
 🦅 Eurasian Hobby: Eurasian hobbies migrate to Africa.
-🦅 Swainson's Hawk: Swainson's hawks eat grasshoppers.
 🐦 Goldcrest: Goldcrests migrate across the North Sea.
 🐦 Common Chiffchaff: Common chiffchaffs are among the first migrants to arrive in spring.
 🐦 Common Chiffchaff: Common chiffchaffs are small and olive.
@@ -1913,7 +1915,6 @@
 🐧 Snares Penguin: Snares penguins live only on the Snares Islands.
 🐧 Snares Penguin: Snares penguins are small.
 🦈 Winghead Shark: Winghead sharks have the widest heads of any hammerhead, up to half their body length.
-🦈 Winghead Shark: Winghead sharks live in shallow coastal waters of the Indo-Pacific.
 🐟 Beluga Sturgeon: Beluga sturgeon are critically endangered.
 🐟 Spotted Gar: Spotted gar eggs are poisonous to people.
 🐟 Bowfin: Bowfins are the last survivors of an ancient fish group.
@@ -2387,7 +2388,6 @@
 🐸 Wyoming Toad: Wyoming toads were thought extinct.
 🐸 Palmate Newt: Male palmate newts grow thread tails.
 🐸 Palmate Newt: Palmate newts are small.
-🐸 Sonoran Desert Toad: Sonoran Desert toads are large.
 🐸 Oak Toad: Oak toads are active by day.
 🐸 Squirrel Tree Frog: Squirrel tree frogs change color.
 🐸 Northern Cricket Frog: Northern cricket frogs are tiny.
