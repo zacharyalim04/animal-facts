@@ -144,6 +144,7 @@
 🐟 Archerfish: Archerfish can recognize human faces in experiments.
 🐟 Mudskippers: Mudskippers skip and jump across mudflats using their fins.
 🐠 Mandarinfish: Mandarinfish are one of only two vertebrates known to make their own blue pigment.
+🐟 Goldfish: Goldfish can remember things for months, not just a few seconds.
 🐟 Siamese Fighting Fish: Betta fish breathe air from the surface using a special organ called the labyrinth.
 🐟 Atlantic Cod: Overfishing caused the collapse of Canada's Newfoundland cod fishery in 1992.
 🐟 Giant Oarfish: The giant oarfish is the world's longest bony fish, reaching about 8 meters or more.
@@ -352,8 +353,6 @@
 🦎 Hellbender: Hellbenders are North America's largest salamanders, growing up to about 70 centimeters.
 🦎 Olm: Olms are blind cave salamanders that can live over 100 years.
 🦎 Olm: In Slovenia, people once believed olms were baby dragons.
-🦎 Eastern Newt: Eastern newts go through a bright orange land stage called a red eft.
-🦎 Eastern Newt: Red efts can wander on land for several years before returning to water as adults.
 🪱 Caecilians: Caecilians are legless amphibians that look like big earthworms.
 🐶 Domestic Dog: Dogs can have up to about 300 million scent receptors, compared with about 6 million in humans.
 🫏 Donkey: Donkeys were domesticated in Africa about 7,000 years ago.
@@ -457,17 +456,11 @@
 🐍 Yellow-bellied Sea Snake: The yellow-bellied sea snake spends its entire life at sea and can't move well on land.
 🐍 Ball Python: Ball pythons curl into a tight ball with their heads tucked inside when they're scared.
 🐍 Rubber Boa: Rubber boas raise their blunt tails to look like a head, fooling predators.
-🐸 Common Frog: Common frogs spend winter at the bottom of ponds, breathing through their skin.
 🐸 Common Frog: A single common frog can lay around 2,000 eggs in a clump.
-🐸 Common Toad: Common toads return to the same pond where they were born to breed, sometimes crossing roads.
-🐸 Common Toad: In Britain, volunteers help thousands of toads cross roads each spring on "toad patrols."
-🐸 Natterjack Toad: Natterjack toads run instead of hop.
 🐸 Natterjack Toad: The natterjack's croak can be heard about 2 kilometers away.
 🐸 Tomato Frog: Tomato frogs puff up and release a sticky substance that can glue a predator's mouth shut.
 🐸 Budgett's Frog: Budgett's frogs scream loudly when threatened.
 🐸 Argentine Horned Frog: Pacman frogs have huge mouths and can swallow prey nearly as big as themselves.
-🐸 Gray Tree Frog: Gray tree frogs can freeze solid in winter and survive.
-🐸 Gray Tree Frog: Gray tree frogs can change color from gray to green.
 🐸 Spring Peeper: Spring peepers are tiny, but their chorus of peeps is one of the first sounds of spring.
 🐸 Vietnamese Mossy Frog: Vietnamese mossy frogs look exactly like clumps of moss and roll into a ball when scared.
 🐸 Southern Corroboree Frog: Southern corroboree frogs have bright yellow and black stripes and make their own toxins.
@@ -1149,6 +1142,7 @@
 🪶 Sacred Ibis: Millions of ibis mummies have been found in ancient Egyptian tombs.
 🪶 Eurasian Spoonbill: Eurasian spoonbills returned to breed in Britain in 2010 after hundreds of years.
 🪶 Wood Stork: Wood storks snap their bills shut on fish in about 25 milliseconds, one of the fastest reflexes of any vertebrate.
+🪶 Wood Stork: Wood storks have bald, scaly gray heads.
 🪶 Wood Stork: Wood storks were moved from endangered to threatened in 2014.
 🪶 Saddle-billed Stork: Saddle-billed storks have red-and-black bills with a yellow "saddle" on top.
 🪶 Saddle-billed Stork: Saddle-billed storks are among the tallest storks, about 1.5 meters tall.
@@ -1352,6 +1346,7 @@
 🐍 African Rock Python: The African rock python is Africa's largest snake, reaching over 6 meters.
 🐍 Eastern Coral Snake: Eastern coral snakes are shy and rarely bite people.
 🐍 Boomslang: In 1957, herpetologist Karl Schmidt died after being bitten by a boomslang.
+🐍 Twig Snake: Twig snakes have keyhole-shaped pupils.
 🐍 Mangrove Snake: Mangrove snakes are black with bright yellow bands.
 🐍 Black Rat Snake: Black rat snakes can reach over 2 meters long.
 🐍 Bullsnake: Bullsnakes are excellent burrowers and dig into gopher tunnels.
@@ -1620,6 +1615,7 @@
 🐌 Sea Hares: Sea hares release purple ink.
 🐌 Sea Hares: Sea hares were used to study memory.
 🐌 Sea Hares: Sea hares eat seaweed.
+🐌 Sea Lemons: Sea lemons eat sponges.
 🐌 Lettuce Sea Slug: Lettuce sea slugs have frilly green bodies.
 🐌 Lettuce Sea Slug: Lettuce sea slugs keep chloroplasts from algae they eat.
 🐌 Eastern Emerald Elysia: Eastern emerald elysia steal chloroplasts from algae and can photosynthesize.
@@ -1836,6 +1832,7 @@
 🦇 Pallas's Long-tongued Bat: Pallas's long-tongued bats drink nectar.
 🦇 Mexican Long-tongued Bat: Mexican long-tongued bats have long snouts.
 🦇 Townsend's Big-eared Bat: Townsend's big-eared bats hibernate in caves.
+🦇 Daubenton's Bat: Daubenton's bats live near rivers.
 🦇 New Zealand Long-tailed Bat: New Zealand long-tailed bats were named Bird of the Year in 2021.
 🐋 Ambulocetus: Ambulocetus lived about 49 million years ago.
 🐋 Basilosaurus: Basilosaurus was an early whale mistakenly named "king lizard."
@@ -2035,6 +2032,7 @@
 🐟 Golden Trout: Golden trout are bright gold and red.
 🐟 Muskellunge: Muskellunge are called "fish of 10,000 casts."
 🐟 Muskellunge: Muskellunge can reach about 1.8 meters long.
+🐟 European Perch: European perch are popular with anglers.
 🐟 Zander: Zander hunt at dusk.
 🐟 Zander: Zander are popular food fish.
 🐟 Gudgeon: Gudgeon have whiskers.
@@ -2290,6 +2288,7 @@
 🦆 Common Shelduck: Common shelducks molt in the Wadden Sea.
 🦆 Eurasian Teal: Eurasian teals are the smallest dabbling ducks.
 🦆 Eurasian Wigeon: Eurasian wigeons whistle.
+🦆 Smew: Smews are called white nuns.
 🦆 Ruddy Duck: Ruddy ducks were removed from the UK.
 🐈 Oncilla: Oncillas look like tiny jaguars.
 🐈 Pampas Cat: Pampas cats vary in color.
@@ -2372,6 +2371,7 @@
 🐟 Southern Bluefin Tuna: Southern bluefin tuna can live 40 years.
 🐟 Atlantic Bonito: Atlantic bonito are fished in Turkey.
 🐟 Bluefish: Bluefish bite swimmers.
+🐟 Yellowtail Amberjack: Yellowtail amberjacks are called kingfish.
 🐟 Yellowtail Amberjack: Yellowtail amberjacks are strong.
 🐟 Ladyfish: Ladyfish have eel-like larvae.
 🐟 Red Drum: Red drum make drumming sounds.

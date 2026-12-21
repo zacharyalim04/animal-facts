@@ -27,6 +27,7 @@
 🐦 Shoebill: Shoebills make a loud clattering sound by clapping their bills.
 🐦 Secretary Bird: A secretary bird's kick can strike with a force of about five times its own body weight.
 🐦 Resplendent Quetzal: Male quetzals have tail feathers up to about a meter long.
+🐦 Resplendent Quetzal: The ancient Maya and Aztecs considered quetzal feathers sacred.
 🦅 California Condor: Thanks to breeding programs, there are now hundreds of California condors.
 🦃 Wild Turkey: Wild turkeys roost in trees at night.
 🦃 Wild Turkey: Turkeys can see in color and have a much wider field of view than humans.
@@ -67,7 +68,6 @@
 🐟 Mekong Giant Catfish: Mekong giant catfish have no teeth and eat algae and plants.
 🐠 Parrotfish: Some parrotfish wrap themselves in a mucus "sleeping bag" at night.
 🐟 Reef Stonefish: Stonefish look exactly like rocks or coral, hiding in plain sight.
-🐟 Goldfish: Goldfish can remember things for months, not just a few seconds.
 🐟 Wolf Eel: Wolf eel pairs mate for life and share a den.
 🦑 Common Cuttlefish: Cuttlefish can create moving, flashing patterns on their skin to hypnotize prey.
 🦀 Christmas Island Red Crab: Every year, tens of millions of red crabs migrate from the forest to the sea on Christmas Island.
@@ -210,6 +210,10 @@
 🐦 European Bee-eater: Bee-eaters nest in tunnels they dig into sandy banks.
 🦎 Anoles: Green anoles can change from green to brown.
 🐢 Painted Turtle: Painted turtles can survive months underwater in frozen ponds with very little oxygen.
+🐸 Common Frog: Common frogs spend winter at the bottom of ponds, breathing through their skin.
+🐸 Common Toad: In Britain, volunteers help thousands of toads cross roads each spring on "toad patrols."
+🐸 Gray Tree Frog: Gray tree frogs can freeze solid in winter and survive.
+🐸 Gray Tree Frog: Gray tree frogs can change color from gray to green.
 🦎 Mudpuppy: Mudpuppies are said to bark like dogs, which is how they got their name.
 🐠 Reef Triggerfish: Triggerfish can lock their top spine upright to wedge themselves into rock cracks.
 🐟 Garden Eels: Garden eels live in colonies, poking out of the sand like a field of grass.
@@ -574,6 +578,7 @@
 🦉 Tawny Owl: Tawny owls are fierce defenders of their nests.
 🦉 Northern Spotted Owl: Northern spotted owls have dark eyes, unlike most owls.
 🦉 Blakiston's Fish Owl: Blakiston's fish owls catch fish in rivers that don't freeze in winter.
+🦉 Blakiston's Fish Owl: Blakiston's fish owls are endangered.
 🦉 Short-eared Owl: Short-eared owls' "ear" tufts are so short they are hard to see.
 🦉 Barred Owl: Barred owls have spread west and now compete with spotted owls.
 🦉 Barred Owl: Barred owls have dark brown eyes.
@@ -587,9 +592,9 @@
 🪶 Grey Heron: Grey herons can stand motionless for long periods while waiting for fish.
 🪶 Boat-billed Heron: Boat-billed herons have wide, scoop-shaped bills.
 🪶 Boat-billed Heron: Boat-billed herons live in mangroves and swamps.
+🪶 Scarlet Ibis: Young scarlet ibises are gray-brown and slowly turn red.
 🪶 Roseate Spoonbill: Roseate spoonbills sweep their spoon-shaped bills side to side in water to catch food.
 🪶 Roseate Spoonbill: Roseate spoonbills were nearly wiped out in Florida by plume hunters.
-🪶 Wood Stork: Wood storks have bald, scaly gray heads.
 🪶 Jabiru: Jabirus have a red band around their bare black necks.
 🪶 Jabiru: Jabirus build huge stick nests in tall trees.
 🪶 Black Stork: Black storks are shy forest birds, unlike white storks that nest on rooftops.
@@ -871,7 +876,6 @@
 🐍 Milk Snake: Milk snakes were named from an old myth that they drank milk from cows.
 🐍 Milk Snake: Milk snakes are nonvenomous.
 🐍 Boomslang: Boomslangs are back-fanged, with fangs at the rear of their mouths.
-🐍 Twig Snake: Twig snakes have keyhole-shaped pupils.
 🐍 Twig Snake: Twig snake venom causes serious bleeding, and there is no antivenom.
 🐍 Twig Snake: Twig snakes are also called bird snakes or vine snakes.
 🐍 Rough Green Snake: Rough green snakes turn blue when they die.
@@ -1166,6 +1170,7 @@
 🦀 Boxer Crab: Boxer crabs are also called pom-pom crabs.
 🦀 European Green Crab: European green crabs are sold as food in some places.
 🦀 Porcelain Crabs: Porcelain crabs live in anemones.
+🦀 Halloween Crab: Halloween crabs eat leaves.
 🦞 Slipper Lobsters: Slipper lobsters are eaten as "bugs" in Australia.
 🦞 European Lobster: European lobsters live in rock crevices.
 🦞 Squat Lobsters: Squat lobsters tuck their tails under their bodies.
@@ -1195,7 +1200,6 @@
 ⭐ Sea Apple: Sea apples are colorful sea cucumbers.
 ⭐ Sea Apple: Sea apples filter food.
 🐌 Sea Lemons: Sea lemons smell like fruit.
-🐌 Sea Lemons: Sea lemons eat sponges.
 🐌 Chitons: Chitons cling to rocks.
 🐌 Triton's Trumpet: Triton's trumpets are rare due to shell collection.
 🐌 Scaly-foot Snail: Scaly-foot snails are endangered by deep-sea mining.
@@ -1438,7 +1442,6 @@
 🦇 Mexican Long-tongued Bat: Mexican long-tongued bats drink from hummingbird feeders.
 🦇 Common Noctule: Common noctules roost in trees.
 🦇 Common Noctule: Common noctules fly before dark.
-🦇 Daubenton's Bat: Daubenton's bats live near rivers.
 🦇 Northern Ghost Bat: Northern ghost bats eat insects.
 🦇 Madagascar Sucker-footed Bat: Madagascar sucker-footed bats live only in Madagascar.
 🦇 New Zealand Long-tailed Bat: New Zealand long-tailed bats are one of New Zealand's only native land mammals.
@@ -1608,7 +1611,6 @@
 🐟 European Perch: European perch have dark stripes.
 🐟 European Perch: European perch have spiny back fins.
 🐟 European Perch: European perch swim in schools.
-🐟 European Perch: European perch are popular with anglers.
 🐟 Zander: Zander have big, glassy eyes.
 🐟 Ruffe: Ruffe eat fish eggs.
 🐟 Roach: Roach are among the most common fish in Britain.
@@ -2125,7 +2127,6 @@
 🦆 Bufflehead: Buffleheads nest in flicker holes.
 🦆 Common Goldeneye: Common goldeneyes have golden eyes.
 🦆 Common Goldeneye: Common goldeneyes nest in tree holes.
-🦆 Smew: Smews are called white nuns.
 🦆 Musk Duck: Musk ducks smell musky.
 🦆 Musk Duck: Male musk ducks have lobes under bills.
 🦆 Musk Duck: Musk ducks dive.
@@ -2327,7 +2328,6 @@
 🐟 Southern Bluefin Tuna: Southern bluefin tuna are endangered.
 🐟 Atlantic Bonito: Atlantic bonito have slanted stripes.
 🐟 Bluefish: Bluefish have sharp teeth.
-🐟 Yellowtail Amberjack: Yellowtail amberjacks are called kingfish.
 🐟 Bluefin Trevally: Bluefin trevallies have blue fins.
 🐟 Bluefin Trevally: Bluefin trevallies hunt with eels.
 🐟 Roosterfish: Roosterfish have comb-like fins.

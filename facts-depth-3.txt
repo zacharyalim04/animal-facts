@@ -35,7 +35,6 @@
 🐦 Hornbills: Female hornbills seal themselves inside tree holes with mud while nesting, and the male passes food through a slit.
 🐦 Hornbills: The helmeted hornbill's casque is solid and has been called "red ivory."
 🐦 Resplendent Quetzal: The quetzal is Guatemala's national bird, and its currency is named the quetzal.
-🐦 Resplendent Quetzal: The ancient Maya and Aztecs considered quetzal feathers sacred.
 🦅 Andean Condor: The Andean condor is a national symbol of several South American countries.
 🐦 Whooping Crane: People once taught young whooping cranes new migration routes by leading them with ultralight aircraft.
 🐦 Woodpeckers: A woodpecker's tongue wraps around its skull when not in use.
@@ -182,6 +181,7 @@
 🐸 Hairy Frog: Hairy frogs can break their own toe bones to create claws that poke through their skin.
 🦎 Fire Salamander: Fire salamanders have bright yellow and black warning colors.
 🦎 Fire Salamander: The name fire salamander may come from salamanders crawling out of burning logs.
+🦎 Eastern Newt: Red efts can wander on land for several years before returning to water as adults.
 🪱 Caecilians: Most caecilians live underground and are rarely seen.
 🐸 Coquí: Coquí frogs hatch directly from eggs as tiny frogs, skipping the tadpole stage.
 🐹 Golden Hamster: Hamsters can fill their cheek pouches until their heads look twice as wide.
@@ -205,6 +205,7 @@
 🦆 Common Eider: In Iceland, people collect eider down from nests after the ducklings leave, without harming the birds.
 🐢 Kemp's Ridley Sea Turtle: Kemp's ridley sea turtles nest in large groups during the day, an event called an arribada.
 🐢 Kemp's Ridley Sea Turtle: Kemp's ridley is the smallest and most endangered sea turtle.
+🐸 Natterjack Toad: Natterjack toads run instead of hop.
 🦎 Mudpuppy: Mudpuppies keep their bushy red gills for their entire lives.
 🐟 Blue Tang: Blue tangs have sharp, scalpel-like spines near their tails for defense.
 🐟 Bluestreak Cleaner Wrasse: Cleaner wrasses run "cleaning stations" where big fish line up to have parasites eaten off them.
@@ -219,6 +220,7 @@
 🐝 Paper Wasps: Paper wasps can recognize each other's faces.
 🪲 Titan Beetle: Titan beetle jaws are strong enough to snap pencils.
 🐜 Trap-jaw Ants: Trap-jaw ants can launch themselves into the air by snapping their jaws against the ground.
+🕷️ Golden Silk Orb-weaver: The Joro spider, a golden silk orb-weaver from Asia, can travel by "ballooning" on silk threads in the wind.
 🐛 Centipedes: The Amazonian giant centipede can catch bats.
 🐛 Common Pill Bug: Pill bugs roll into a ball to protect themselves.
 🐻 Asiatic Black Bear: Asiatic black bears have a white V-shaped "moon" marking on their chests.
@@ -585,14 +587,12 @@
 🦉 Tawny Owl: The classic "twit-twoo" owl call is actually a male and female tawny owl calling to each other.
 🦉 Tawny Owl: Tawny owls stay in the same territory their whole adult lives.
 🦉 Blakiston's Fish Owl: Blakiston's fish owl is the largest owl in the world by some measures.
-🦉 Blakiston's Fish Owl: Blakiston's fish owls are endangered.
 🦉 Short-eared Owl: Short-eared owls are among the most widespread owls in the world.
 🦉 Short-eared Owl: Short-eared owls hunt during the day, often over open grasslands.
 🪶 Little Egret: Little egrets stir up mud with their feet to flush out prey.
 🪶 Black Heron: Black herons spread their wings over their heads like an umbrella while fishing.
 🪶 Boat-billed Heron: Boat-billed herons clap their bills loudly.
 🪶 Scarlet Ibis: Scarlet ibises are national birds of Trinidad and Tobago.
-🪶 Scarlet Ibis: Young scarlet ibises are gray-brown and slowly turn red.
 🪶 Sacred Ibis: Sacred ibises have bare black heads and necks.
 🪶 Roseate Spoonbill: Roseate spoonbills have bald, greenish heads.
 🪶 Eurasian Spoonbill: Eurasian spoonbills are white with yellow-tipped black bills.
@@ -981,6 +981,7 @@
 🐸 Marbled Snout-burrower: Female marbled snout-burrowers dig tunnels for tadpoles to reach water.
 🐸 Marbled Snout-burrower: Marbled snout-burrowers are also called shovel-nosed frogs.
 🐸 False Tomato Frog: False tomato frogs are orange-red.
+🐸 False Tomato Frog: False tomato frogs release sticky secretions.
 🦈 Blue Shark: Blue sharks migrate across entire oceans, following currents in a huge loop around the Atlantic.
 🦈 Blue Shark: Blue sharks are one of the most heavily fished sharks in the world.
 🦈 Oceanic Whitetip Shark: Oceanic whitetip sharks were once among the most common large animals on Earth.
@@ -1149,7 +1150,6 @@
 🦀 Pea Crab: Pea crabs steal food from their hosts.
 🦀 Pea Crab: Pea crabs are tiny.
 🦀 Halloween Crab: Halloween crabs live in forests.
-🦀 Halloween Crab: Halloween crabs eat leaves.
 🦞 Slipper Lobsters: Slipper lobsters have flat antennae.
 🦞 Slipper Lobsters: Slipper lobsters dig in sand.
 🦞 European Lobster: European lobsters turn red when cooked.
