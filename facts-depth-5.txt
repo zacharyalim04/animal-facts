@@ -237,6 +237,7 @@
 🐾 Virginia Opossum: The Virginia opossum is the only marsupial native to the United States and Canada.
 🐾 Virginia Opossum: Opossums have 50 teeth, more than any other North American land mammal.
 🦨 Striped Skunk: Skunks can spray their smelly defense up to about 3 meters with good aim.
+🦨 Striped Skunk: Before spraying, skunks give warnings like stamping their feet and raising their tails.
 🦔 North American Porcupine: A porcupine can have around 30,000 quills.
 🦔 North American Porcupine: Porcupine quills have tiny backward barbs that help them stick in an attacker.
 🦌 Pronghorn: Pronghorns are the fastest land animals in the Americas, reaching about 88 km/h (55 mph).
@@ -374,7 +375,6 @@
 🐭 Agoutis: Agoutis are one of the few animals that can crack open Brazil nut pods, and they bury the seeds, planting new trees.
 🐭 Lowland Paca: Pacas have huge cheekbones that amplify their rumbling calls.
 🐇 Bandicoots: Bandicoots have one of the shortest pregnancies of any mammal, about 12 days.
-🐇 Bandicoots: Bandicoots dig small cone-shaped holes in lawns while hunting insects.
 🐿️ Greater Glider: Greater gliders can glide up to about 100 meters between trees.
 🐕 Dingo: Dingoes have lived in Australia for at least 3,500 years.
 🐔 Chicken: Protein studies found chickens are among the closest living relatives of Tyrannosaurus rex.
@@ -521,20 +521,14 @@
 🐛 Common Pill Bug: Pill bugs are crustaceans, more closely related to shrimp than insects.
 🪱 Leeches: Medicinal leeches are still used in hospitals to help restore blood flow after surgery.
 🦎 Axolotl: Scientists study axolotls to learn how to help humans heal wounds and injuries.
-🦌 Sika Deer: In Nara, Japan, over a thousand wild sika deer roam the city, and some bow to visitors for crackers.
-🦌 Sika Deer: Sika deer make a high-pitched whistle as an alarm call.
 🐐 Japanese Serow: The Japanese serow is a goat-antelope protected as a "Special Natural Monument" of Japan.
 🐈 Iriomote Cat: The Iriomote cat lives only on Iriomote Island in Japan, with only around 100 left.
 🐾 Indian Grey Mongoose: Mongooses have special receptors that make them partly resistant to snake venom.
-🦌 Nilgai: The nilgai is the largest antelope in Asia.
-🦌 Nilgai: The name nilgai means "blue cow" in Hindi.
 🦌 Blackbuck: Male blackbuck have long, spiral horns with up to five twists.
 🐒 Hanuman Langur: Gray langurs are named after the Hindu monkey god Hanuman and are protected in many temples.
 🐒 Lion-tailed Macaque: Lion-tailed macaques have a silver mane and live only in India's Western Ghats mountains.
 🐾 Chinese Pangolin: Chinese pangolins can eat around 70 million insects in a year.
 🦌 Mongolian Gazelle: Mongolian gazelles gather in herds of tens of thousands on the steppe.
-🐐 Bharal: Bharal, or blue sheep, are a favorite prey of snow leopards.
-🐐 Bharal: Bharal blend in so well with rocky slopes that they freeze to stay hidden.
 🐐 Markhor: The markhor is the national animal of Pakistan and has huge corkscrew horns.
 🦌 Arabian Oryx: The Arabian oryx went extinct in the wild in 1972 and was successfully reintroduced from zoo herds.
 🐺 Arabian Wolf: Arabian wolves are small desert wolves with large ears to release heat.
@@ -549,7 +543,6 @@
 🦌 Thomson's Gazelle: Thomson's gazelles "stot," bouncing on stiff legs to show predators they're too fit to catch.
 🐒 Patas Monkey: Patas monkeys are the fastest primates, running about 55 km/h.
 🐒 Galagos: Galagos, or bushbabies, can leap over 2 meters in a single jump.
-🐒 Galagos: Bushbabies are named for their cries, which sound like a human baby.
 🐿️ Cape Ground Squirrel: Cape ground squirrels hold their bushy tails over their heads like an umbrella for shade.
 🐈 Iberian Lynx: The Iberian lynx was once the world's most endangered cat, with fewer than 100 in 2002.
 🐈 Iberian Lynx: Thanks to conservation, the Iberian lynx population reached a record 2,663 in 2025.
@@ -573,8 +566,6 @@
 🐾 Pink Fairy Armadillo: The pink fairy armadillo is the smallest armadillo, about 13 centimeters long.
 🐭 Plains Viscacha: Plains viscachas pile sticks, bones, and other objects on their burrow entrances.
 🐾 Spotted-tailed Quoll: Quolls are spotted marsupial predators and the largest are about the size of a house cat.
-🦇 Lesser Short-tailed Bat: New Zealand's lesser short-tailed bat forages on the ground, crawling with its folded wings.
-🦇 Lesser Short-tailed Bat: Bats are New Zealand's only native land mammals.
 🐦 Green Pheasant: The green pheasant is the national bird of Japan.
 🐦 Indian Roller: The Indian roller does acrobatic rolling flights during courtship.
 🐦 Great Indian Bustard: The great Indian bustard is one of the heaviest flying birds and critically endangered.
@@ -844,6 +835,7 @@
 🐾 African Civet: African civets produce a strong-smelling musk called civetone, once used in perfumes.
 🐾 Common Genet: Common genets can squeeze through any gap their heads fit through.
 🐾 Banded Mongoose: Banded mongooses live in groups of about 20 to 40.
+🐾 Banded Mongoose: Banded mongoose pups each get a personal adult "escort" who feeds and protects them.
 🐾 Banded Mongoose: Banded mongooses smash hard eggs and millipedes by throwing them against rocks.
 🐾 Dwarf Mongoose: Dwarf mongooses are the smallest carnivores in Africa.
 🦔 Cape Porcupine: Cape porcupines are the largest porcupines in the world.
@@ -886,6 +878,7 @@
 🦌 Saola: The saola was discovered by scientists in 1992 in Vietnam.
 🦌 Saola: Saolas have large scent glands on their faces.
 🫏 Kiang: Kiangs live on the Tibetan Plateau at elevations up to about 5,300 meters.
+🫏 Kiang: Kiangs have a reddish-brown coat that turns darker and thicker in winter.
 🐎 Przewalski's Horse: Przewalski's horse is the only truly wild horse species alive today.
 🐎 Przewalski's Horse: Przewalski's horses went extinct in the wild in the 1960s.
 🐎 Przewalski's Horse: All living Przewalski's horses descend from about 12 to 15 animals.
@@ -1270,6 +1263,7 @@
 🐦 American Redstart: American redstarts flash orange patches on their tails and wings to scare insects out of hiding.
 🐦 Paradise Tanager: Paradise tanagers have lime-green heads, black backs, red rumps, and turquoise bellies.
 🐦 Paradise Tanager: Paradise tanagers travel in mixed flocks with other species.
+🐦 Paradise Tanager: Paradise tanagers eat fruit and insects.
 🐦 Indigo Bunting: Male indigo buntings aren't actually blue pigment; their color comes from light scattering.
 🐦 Evening Grosbeak: Evening grosbeak numbers have dropped sharply since the 1980s.
 🐦 Red Crossbill: There are several "call types" of red crossbills that may be separate species.
@@ -1511,6 +1505,7 @@
 🐟 Lanternfishes: Lanternfishes are among the most numerous vertebrates on Earth.
 🐟 Tripod Fish: Tripod fish live at depths up to about 4,700 meters.
 🐟 Black Dragonfish: Female black dragonfish have long chin barbels with glowing tips.
+🐟 Black Dragonfish: Baby black dragonfish have eyes on long stalks.
 🐟 Mariana Snailfish: Mariana snailfish live deeper than almost any other fish, over 8,000 meters.
 🐟 Mariana Snailfish: Mariana snailfish were described in 2017.
 🐟 Freshwater Angelfish: Freshwater angelfish have triangle-shaped bodies.
@@ -1525,6 +1520,7 @@
 🐟 Yellow Perch: Yellow perch are common in the Great Lakes.
 🐟 Brook Trout: Brook trout have worm-like markings on their backs.
 🐟 Coho Salmon: Coho salmon turn red when spawning.
+🐟 Coho Salmon: Coho salmon spend about a year in freshwater as young fish.
 🐟 Grayling: Graylings are called "lady of the stream."
 🐟 Common Bream: Common bream have deep, flat bodies.
 🐟 Koi: Koi can live over 50 years.
@@ -1783,6 +1779,7 @@
 🦏 Western Black Rhinoceros: The western black rhino was a subspecies of black rhino.
 🦘 Toolache Wallaby: The toolache wallaby went extinct around 1939.
 🐘 Sri Lankan Elephant: Only about 7% of male Sri Lankan elephants have tusks.
+🐘 Bornean Elephant: Bornean elephants have large ears and long tails.
 🦏 Northern White Rhinoceros: The last male northern white rhino, Sudan, died in 2018.
 🦏 Northern White Rhinoceros: Scientists are trying to save northern white rhinos using IVF and southern white rhino surrogates.
 🐆 Sunda Clouded Leopard: Sunda clouded leopards were recognized as a separate species in 2006.
@@ -2033,12 +2030,14 @@
 🐟 Pacific Sardine: The Pacific sardine collapse in the 1950s closed Cannery Row.
 🐟 Pacific Sardine: Pacific sardines filter plankton.
 🐟 Pacific Sardine: Pacific sardine numbers rise and fall with ocean temperatures.
+🐟 Atlantic Saury: Atlantic sauries skip across the surface.
 🐟 Atlantic Pomfret: Atlantic pomfrets are deep-bodied.
 🐟 Cobia: Cobia follow sharks, rays, and turtles.
 🐟 Cobia: Cobia are farmed in Asia.
 🐟 Greater Amberjack: Greater amberjacks can reach about 1.9 meters.
 🐟 Permit: Permit eat crabs.
 🐟 Red Snapper: Red snapper can live over 50 years.
+🐟 Mutton Snapper: Mutton snapper eat crabs.
 🐟 Nassau Grouper: Nassau groupers can live about 30 years.
 🐟 Oriental Sweetlips: Oriental sweetlips have stripes and spots.
 🐟 Spanish Hogfish: Spanish hogfish change sex.
@@ -2228,6 +2227,7 @@
 🐿️ European Ground Squirrel: European ground squirrels hibernate.
 🐿️ Gunnison's Prairie Dog: Gunnison's prairie dogs hibernate.
 🐿️ Utah Prairie Dog: Utah prairie dogs hibernate.
+🐇 Antelope Jackrabbit: Antelope jackrabbits flash their white sides.
 🐇 Antelope Jackrabbit: Antelope jackrabbits run fast.
 🐇 Amami Rabbit: Amami rabbits live on two islands in Japan.
 🐇 Riverine Rabbit: Riverine rabbits are critically endangered.

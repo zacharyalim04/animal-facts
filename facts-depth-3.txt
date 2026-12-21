@@ -90,7 +90,6 @@
 🐾 Spotted Hyena: Despite looking like dogs, hyenas are more closely related to cats and mongooses.
 🐗 Warthog: The "warts" on a warthog's face are thick pads that protect it during fights.
 🐾 Fossa: Fossas have ankles that can rotate, letting them climb down trees headfirst.
-🦌 Gerenuk: Gerenuks can get most of the water they need from the plants they eat.
 🐃 Blue Wildebeest: Over a million wildebeest travel in a giant loop each year during the Great Migration in Tanzania and Kenya.
 🦌 Springbok: Springboks "pronk," leaping straight up into the air with stiff legs and an arched back.
 🦌 Springbok: The springbok is the national animal of South Africa.
@@ -124,7 +123,6 @@
 🦡 Eurasian Badger: Badgers bring in fresh bedding like grass and leaves to keep their setts cozy.
 🐿️ Eurasian Red Squirrel: Red squirrels bury food in many hidden stores, and the ones they forget can grow into trees.
 🐈 Eurasian Lynx: Lynx were reintroduced to the Alps and other parts of Europe where they had disappeared.
-🐃 European Bison: Many European bison live in the Białowieża Forest on the Poland-Belarus border.
 🦫 Eurasian Beaver: Beavers were hunted to extinction in Britain and have been reintroduced in recent years.
 🐒 Barbary Macaque: Unlike most macaques, Barbary macaques have no visible tail.
 🐾 Pine Marten: Pine martens have a sweet tooth and enjoy berries and even jam.
@@ -160,6 +158,7 @@
 🐾 Dugong: Dugongs have a whale-like fluked tail, while manatees have a paddle-shaped tail.
 🐾 Dugong: Sailors' stories of mermaids may have been inspired by dugongs and manatees.
 🦭 Harbor Seal: Harbor seals can sleep underwater, rising to the surface to breathe without waking up.
+🦭 Harbor Seal: Harbor seal pups can swim within hours of being born.
 🦭 Leopard Seal: Leopard seals are top predators in Antarctica and hunt penguins and other seals.
 🦭 Weddell Seal: Weddell seals use their teeth to keep breathing holes open in the sea ice.
 🦭 Hawaiian Monk Seal: Hawaiian monk seals sometimes get eels stuck in their noses while hunting.
@@ -224,16 +223,20 @@
 🕷️ Golden Silk Orb-weaver: The Joro spider, a golden silk orb-weaver from Asia, can travel by "ballooning" on silk threads in the wind.
 🐛 Centipedes: The Amazonian giant centipede can catch bats.
 🐛 Common Pill Bug: Pill bugs roll into a ball to protect themselves.
+🦌 Sika Deer: Sika deer make a high-pitched whistle as an alarm call.
 🐻 Asiatic Black Bear: Asiatic black bears have a white V-shaped "moon" marking on their chests.
 🐻 Asiatic Black Bear: Asiatic black bears build platforms of branches in trees, sometimes called "bear nests."
+🦌 Nilgai: The name nilgai means "blue cow" in Hindi.
 🐒 Golden Snub-nosed Monkey: Golden snub-nosed monkeys live in snowy mountain forests of China and huddle together for warmth.
 🐒 Golden Snub-nosed Monkey: Their tiny upturned noses may help prevent frostbite.
+🐐 Bharal: Bharal blend in so well with rocky slopes that they freeze to stay hidden.
 🦌 Arabian Oryx: Arabian oryx can sense rain from far away and travel toward it.
 🦌 Sitatunga: Sitatungas have long, splayed hooves for walking through swamps.
 🦌 Common Eland: Male elands make a clicking sound when they walk.
 🐇 European Hare: Unlike rabbits, baby hares are born with fur and open eyes.
 🐐 Mountain Goat: Mountain goats have hooves with rough pads that grip steep cliffs like climbing shoes.
 🐐 Mountain Goat: Mountain goats aren't true goats; they're related to antelopes and sheep.
+🦇 Lesser Short-tailed Bat: New Zealand's lesser short-tailed bat forages on the ground, crawling with its folded wings.
 🐟 Silver Arowana: Arowanas can leap out of the water to snatch insects and even birds from branches.
 🦓 Grevy's Zebra: Grevy's zebras' braying calls sound a bit like a donkey's.
 🐒 Bonobo: Bonobos have pink lips and dark faces, and their hair often parts down the middle.
@@ -477,7 +480,6 @@
 🐗 Mountain Tapir: Mountain tapirs have thick, woolly coats to stay warm.
 🦔 Giant Armadillo: Giant armadillos are rarely seen because they spend most of their time underground.
 🐾 Silky Anteater: Silky anteaters live high in trees and rarely come to the ground.
-🐾 Silky Anteater: Silky anteaters stand on their back legs and hold their claws by their faces to defend themselves.
 🐾 Southern Tamandua: Southern tamanduas have black "vests" on their pale fur.
 🐾 Southern Tamandua: Southern tamanduas have prehensile tails for climbing.
 🦥 Pygmy Three-toed Sloth: Pygmy three-toed sloths are smaller than their mainland relatives, an example of island dwarfism.
@@ -746,6 +748,7 @@
 🐦 Steller's Jay: Steller's jays are the provincial bird of British Columbia.
 🐦 Eurasian Jay: Eurasian jays have bright blue patches on their wings.
 🐦 Clark's Nutcracker: Whitebark pine trees depend on Clark's nutcrackers to plant their seeds.
+🐦 Rook: Rooks nest in noisy colonies called rookeries.
 🐦 Red-billed Chough: Red-billed choughs have curved red bills and red legs.
 🐦 Red-billed Chough: Red-billed choughs perform acrobatic flights along sea cliffs.
 🐦 Bohemian Waxwing: Large flocks of Bohemian waxwings irrupt into Britain in some winters when berries run out in Scandinavia.
@@ -1078,7 +1081,6 @@
 🐟 Telescopefish: Telescopefish have tubular eyes pointing forward.
 🐟 Oscar: Oscars have eyespots on their tails.
 🐟 Freshwater Angelfish: Freshwater angelfish are popular pets.
-🐟 Discus: Discus are round and flat.
 🐟 Discus: Discus live in the Amazon.
 🐟 Clown Loach: Clown loaches have orange and black bands.
 🐟 Bristlenose Catfish: Male bristlenose catfish have bushy tentacles on their faces.
@@ -1129,7 +1131,6 @@
 🦑 Glass Squids: Glass squids live in deep water.
 🦑 Flamboyant Cuttlefish: Flamboyant cuttlefish have toxic flesh.
 🦑 Giant Cuttlefish: Giant cuttlefish are the largest cuttlefish.
-🦑 Striped Pyjama Squid: Striped pyjama squid have black and white stripes.
 🦑 Striped Pyjama Squid: Striped pyjama squid bury in sand.
 🦑 Ram's Horn Squid: Ram's horn squid have spiral shells inside their bodies.
 🦐 Banded Coral Shrimp: Banded coral shrimp have long white antennae.
@@ -1300,7 +1301,6 @@
 🪰 Robber Flies: Robber flies inject venom.
 🪰 Stalk-eyed Flies: Stalk-eyed flies have eyes on long stalks.
 🪰 Stalk-eyed Flies: Male stalk-eyed flies compare eye widths.
-🪰 Tsetse Flies: Tsetse flies spread sleeping sickness.
 🪰 Crane Flies: Crane flies lose legs easily.
 🪰 Botflies: Human botflies lay eggs on mosquitoes.
 🪰 Botflies: Botflies are bee-like.
@@ -1346,7 +1346,6 @@
 🕷️ Crab Spiders: Crab spiders catch bees.
 🕷️ Cellar Spider: Cellar spiders have long legs.
 🕷️ Cellar Spider: Cellar spiders live in houses.
-🕷️ Harvestmen: Harvestmen aren't spiders.
 🕷️ Harvestmen: Harvestmen can't make silk.
 🦂 Vinegaroons: Vinegaroons spray vinegar-like acid.
 🦂 Pseudoscorpions: Pseudoscorpions have venom in claws.
@@ -1747,6 +1746,7 @@
 🦋 Elephant Hawk-moth: Elephant hawk-moth caterpillars have fake eyes.
 🦋 Tomato Hornworm Moth: Tomato hornworm caterpillars have a horn on their tail.
 🦋 Tomato Hornworm Moth: Tomato hornworms are often killed by parasitic wasps.
+🦋 Tobacco Hornworm: Tobacco hornworms are used in science labs.
 🦋 White-lined Sphinx: White-lined sphinx moths have pink hind wings.
 🦋 Hickory Tussock Moth: Hickory tussock caterpillars are white and black.
 🦋 Hickory Tussock Moth: Hickory tussock caterpillars eat hickory.
@@ -1759,7 +1759,6 @@
 🦋 Snout Moths: Snout moths have snout-like mouthparts.
 🪲 Atlas Beetle: Atlas beetles are among the largest beetles.
 🪲 Actaeon Beetle: Actaeon beetles have horns.
-🪲 Longhorn Beetles: Longhorn beetles have very long antennae.
 🪲 Giant Fijian Longhorn Beetle: Giant Fijian longhorn beetles are among the largest beetles.
 🪲 Giant Fijian Longhorn Beetle: Giant Fijian longhorn beetles live only in Fiji.
 🪲 Asian Longhorned Beetle: Asian longhorned beetles arrived in wooden packing material.
@@ -1788,6 +1787,7 @@
 🪲 Railroad Worms: Railroad worms look like trains at night.
 🪲 Ground Beetles: Ground beetles run fast.
 🪲 Water Scavenger Beetles: Water scavenger beetles carry air bubbles.
+🪲 Water Scavenger Beetles: Water scavenger beetles eat plants.
 🪲 Water Scavenger Beetles: Water scavenger beetles swim.
 🪲 Bark Beetles: Bark beetles carry fungi.
 🪲 Checkered Beetles: Checkered beetles eat bark beetles.
@@ -2191,6 +2191,7 @@
 🦌 Grey Rhebok: Grey rheboks have straight horns.
 🦌 Oribi: Oribis whistle.
 🦌 Blue Duiker: Blue duikers eat fallen fruit.
+🦌 Yellow-backed Duiker: Yellow-backed duikers have yellow patches on their backs.
 🦌 Yellow-backed Duiker: Yellow-backed duikers live in rainforests.
 🦌 Dibatag: Dibatags eat leaves.
 🦌 Dorcas Gazelle: Dorcas gazelles feed at night in summer.
@@ -2271,7 +2272,6 @@
 🦅 Western Marsh Harrier: Western marsh harriers fly low over reeds.
 🦅 Western Marsh Harrier: Western marsh harriers pass food in midair.
 🦅 Western Marsh Harrier: Western marsh harriers nearly vanished from Britain.
-🦅 Montagu's Harrier: Volunteers protect Montagu's harrier nests from harvesters.
 🦅 Crested Serpent Eagle: Crested serpent eagles eat snakes.
 🦅 Crested Serpent Eagle: Crested serpent eagles have yellow faces.
 🦅 White-bellied Sea Eagle: White-bellied sea eagles honk.

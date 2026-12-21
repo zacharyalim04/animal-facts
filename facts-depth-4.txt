@@ -98,6 +98,7 @@
 🐒 Aye-aye: The aye-aye taps on tree bark with a long, thin middle finger to find hollow spots where grubs live.
 🦌 Gerenuk: Gerenuks stand on their hind legs to reach leaves high up in bushes.
 🦌 Gerenuk: The name gerenuk comes from a Somali word meaning "giraffe-necked."
+🦌 Gerenuk: Gerenuks can get most of the water they need from the plants they eat.
 🐃 Blue Wildebeest: Wildebeest calves can stand and run within minutes of being born.
 🐭 Naked Mole-rat: Naked mole-rats feel very little pain from acid and certain chemicals.
 🐈 Caracal: The name caracal comes from a Turkish word meaning "black ear."
@@ -126,10 +127,10 @@
 🐾 Binturong: Binturongs have prehensile tails that can grip branches like an extra hand.
 🦌 Lesser Mouse-deer: Lesser mouse deer are among the smallest hoofed mammals, about the size of a rabbit.
 🐿️ Eurasian Red Squirrel: Red squirrels have ear tufts that are most noticeable in winter.
+🐃 European Bison: Many European bison live in the Białowieża Forest on the Poland-Belarus border.
 🦫 Eurasian Beaver: Beavers have orange teeth because they contain iron, which makes them stronger.
 🐒 Barbary Macaque: Male Barbary macaques help take care of babies.
 🐾 Virginia Opossum: Opossums have a prehensile tail and opposable "thumbs" on their back feet.
-🦨 Striped Skunk: Before spraying, skunks give warnings like stamping their feet and raising their tails.
 🦨 Striped Skunk: Skunk spray contains sulfur chemicals called thiols, which give it the rotten smell.
 🦌 Pronghorn: Pronghorns are not true antelopes; their closest living relatives are giraffes and okapis.
 🐺 Coyote: Coyotes have adapted to live in big cities, including Chicago, Los Angeles, and New York.
@@ -231,6 +232,7 @@
 🐾 Indian Grey Mongoose: Mongooses are famous for fighting cobras, relying on speed and thick fur.
 🐗 Wild Boar: Wild boar piglets have striped coats for camouflage.
 🐇 Volcano Rabbit: The volcano rabbit lives only on the slopes of a few volcanoes near Mexico City.
+🦇 Lesser Short-tailed Bat: Bats are New Zealand's only native land mammals.
 🐦 White Stork: White storks often nest on rooftops and church towers.
 🐟 Silver Arowana: Arowana fathers carry their eggs and babies in their mouths.
 🐒 Bonobo: Bonobos are slightly more slender than chimpanzees and have longer legs.
@@ -378,7 +380,6 @@
 🐾 Common Genet: Common genets were probably brought to Europe by people centuries ago.
 🐾 Common Genet: Common genets are mostly nocturnal and expert climbers.
 🐾 Banded Mongoose: Most females in a banded mongoose group give birth on the same night.
-🐾 Banded Mongoose: Banded mongoose pups each get a personal adult "escort" who feeds and protects them.
 🐾 Banded Mongoose: Banded mongooses mob predators together, sometimes forming a writhing mass that looks like one large animal.
 🦨 Zorilla: Zorillas look like skunks and also spray a foul-smelling liquid.
 🦨 Zorilla: Zorillas play dead when attacked.
@@ -411,7 +412,6 @@
 🦌 Siberian Musk Deer: Male musk deer produce musk, which has been used in perfumes for centuries.
 🦌 Saola: Saolas have two long, nearly straight horns.
 🦌 Saola: Saolas are critically endangered, mostly because of wire snares.
-🫏 Kiang: Kiangs have a reddish-brown coat that turns darker and thicker in winter.
 🐏 Argali: Argali are the largest wild sheep in the world.
 🐏 Argali: Argali live in high mountains and grasslands of Central Asia.
 🦌 Tibetan Antelope: Tibetan antelopes, or chiru, have one of the finest wools in the world, called shahtoosh.
@@ -483,6 +483,7 @@
 🦔 Southern Three-banded Armadillo: Three-banded armadillos run on the tips of their front claws.
 🐾 Silky Anteater: The silky anteater is the smallest anteater, about the size of a squirrel.
 🐾 Silky Anteater: Silky anteaters eat thousands of ants a day.
+🐾 Silky Anteater: Silky anteaters stand on their back legs and hold their claws by their faces to defend themselves.
 🦥 Hoffmann's Two-toed Sloth: Two-toed sloths have two claws on their front feet but three on their back feet.
 🦥 Hoffmann's Two-toed Sloth: Two-toed sloths eat leaves, fruit, and sometimes insects.
 🦥 Pygmy Three-toed Sloth: Pygmy three-toed sloths live only on Isla Escudo de Veraguas, a small island off Panama.
@@ -776,7 +777,6 @@
 🐦 Eurasian Blackcap: Some German blackcaps have started migrating to Britain instead of Spain in winter.
 🐦 Common Reed Warbler: Reed warblers weave nests around reed stems.
 🐦 Common Reed Warbler: Reed warblers are often tricked into raising cuckoo chicks.
-🐦 Paradise Tanager: Paradise tanagers eat fruit and insects.
 🐦 Painted Bunting: Male painted buntings are blue, green, and red.
 🐦 Painted Bunting: Female painted buntings are bright green.
 🐦 Indigo Bunting: Indigo buntings learn their songs from nearby males, creating local "dialects."
@@ -1096,11 +1096,11 @@
 🐟 Stoplight Loosejaw: Stoplight loosejaws have no floor to their mouths.
 🐟 Stoplight Loosejaw: Stoplight loosejaws live in deep water.
 🐟 Lanternfishes: Lanternfishes are food for whales, seals, and penguins.
-🐟 Black Dragonfish: Baby black dragonfish have eyes on long stalks.
 🐟 Mariana Snailfish: Mariana snailfish have soft, jelly-like bodies.
 🐟 Telescopefish: Telescopefish can swallow large prey.
 🐟 Telescopefish: Telescopefish live in deep water.
 🐟 Freshwater Angelfish: Freshwater angelfish live in the Amazon.
+🐟 Discus: Discus are round and flat.
 🐟 Neon Tetra: Neon tetras swim in schools.
 🐟 Neon Tetra: Neon tetras live in blackwater streams.
 🐟 Neon Tetra: Neon tetras are among the most popular aquarium fish.
@@ -1123,7 +1123,6 @@
 🐟 Brook Trout: Brook trout are actually a type of char.
 🐟 Chinook Salmon: Chinook salmon are also called king salmon.
 🐟 Coho Salmon: Coho salmon are also called silver salmon.
-🐟 Coho Salmon: Coho salmon spend about a year in freshwater as young fish.
 🐟 Grayling: Graylings have tall, sail-like back fins.
 🐟 Common Bream: Common bream swim in shoals.
 🐟 Grass Carp: Grass carp eat lots of water plants.
@@ -1155,6 +1154,7 @@
 🦑 Flamboyant Cuttlefish: Flamboyant cuttlefish are small.
 🦑 Giant Cuttlefish: Giant cuttlefish change colors in waves.
 🦑 Striped Pyjama Squid: Striped pyjama squid are toxic.
+🦑 Striped Pyjama Squid: Striped pyjama squid have black and white stripes.
 🦑 Ram's Horn Squid: Ram's horn squid shells wash up on beaches.
 🦐 Banded Coral Shrimp: Banded coral shrimp live in pairs.
 🦐 Skeleton Shrimps: Skeleton shrimps sway back and forth.
@@ -1307,6 +1307,7 @@
 🪰 Horse Flies: Female horse flies bite to drink blood.
 🪰 Robber Flies: Robber flies have bearded faces.
 🪰 Stalk-eyed Flies: Stalk-eyed flies pump air into stalks after emerging.
+🪰 Tsetse Flies: Tsetse flies spread sleeping sickness.
 🪰 Crane Flies: Crane flies are also called daddy longlegs.
 🦟 Biting Midges: Biting midges are called no-see-ums.
 🐝 Tarantula Hawks: Tarantula hawks paralyze tarantulas.
@@ -1351,6 +1352,7 @@
 🕷️ Ogre-faced Spider: Ogre-faced spiders throw nets.
 🕷️ Ogre-faced Spider: Ogre-faced spiders hear through their legs.
 🕷️ Ant-mimic Spiders: Ant-mimic spiders look like ants.
+🕷️ Harvestmen: Harvestmen aren't spiders.
 🕷️ Harvestmen: Harvestmen have one body section.
 🕷️ Harvestmen: Harvestmen have two eyes.
 🦂 Vinegaroons: Vinegaroons don't sting.
@@ -1390,7 +1392,6 @@
 🦘 Toolache Wallaby: The toolache wallaby was considered the most elegant wallaby.
 🦘 Toolache Wallaby: Toolache wallabies were very fast runners.
 🐘 Sri Lankan Elephant: Sri Lankan elephants have patches of pale skin.
-🐘 Bornean Elephant: Bornean elephants have large ears and long tails.
 🐘 Bornean Elephant: Bornean elephants live in northeastern Borneo.
 🦏 Northern White Rhinoceros: The last two northern white rhinos live at Ol Pejeta Conservancy in Kenya.
 🐆 Sunda Clouded Leopard: Sunda clouded leopards live only on Borneo and Sumatra.
@@ -1630,7 +1631,6 @@
 🐟 Inconnu: Inconnu are the largest whitefish.
 🐟 Lake Whitefish: Lake whitefish are an important food fish.
 🐟 Alewife: Alewives migrate up rivers to spawn.
-🐟 Atlantic Saury: Atlantic sauries skip across the surface.
 🐟 Atlantic Saury: Atlantic sauries swim in schools.
 🐟 Needlefishes: Needlefishes have long, needle-like jaws.
 🐟 Halfbeaks: Halfbeaks skip across the surface.
@@ -1644,7 +1644,6 @@
 🐟 Florida Pompano: Florida pompano dig for crabs.
 🐟 Red Snapper: Red snapper live near reefs and wrecks.
 🐟 Mutton Snapper: Mutton snapper have a black spot.
-🐟 Mutton Snapper: Mutton snapper eat crabs.
 🐟 Bluestripe Snapper: Bluestripe snappers were introduced to Hawaii.
 🐟 Bluestripe Snapper: Bluestripe snappers are yellow.
 🐟 Nassau Grouper: Nassau groupers are critically endangered.
@@ -1761,6 +1760,7 @@
 🪲 Atlas Beetle: Atlas beetles are kept as pets in Asia.
 🪲 Elephant Beetle: Elephant beetles eat fruit.
 🪲 Actaeon Beetle: Actaeon beetles are black.
+🪲 Longhorn Beetles: Longhorn beetles have very long antennae.
 🪲 Harlequin Beetle: Harlequin beetles carry pseudoscorpions under their wings.
 🪲 Coconut Rhinoceros Beetle: Coconut rhinoceros beetles bore into palm trees.
 🪲 Green June Beetle: Green June beetles are shiny green.
@@ -1987,7 +1987,6 @@
 🐿️ Utah Prairie Dog: Utah prairie dogs are threatened.
 🐿️ Utah Prairie Dog: Utah prairie dogs are the smallest prairie dogs.
 🐇 Antelope Jackrabbit: Antelope jackrabbits have huge ears.
-🐇 Antelope Jackrabbit: Antelope jackrabbits flash their white sides.
 🐇 Antelope Jackrabbit: Antelope jackrabbits live in deserts.
 🐇 Mountain Hare: Mountain hares live in Scotland.
 🐇 Pygmy Rabbit: Pygmy rabbits eat sagebrush.
@@ -2272,6 +2271,7 @@
 🦅 Hen Harrier: Male hen harriers are gray and called gray ghosts.
 🦅 Hen Harrier: Hen harriers are persecuted on grouse moors.
 🦅 Montagu's Harrier: Montagu's harriers migrate to Africa.
+🦅 Montagu's Harrier: Volunteers protect Montagu's harrier nests from harvesters.
 🦅 Crested Serpent Eagle: Crested serpent eagles call over forests.
 🦅 Spanish Imperial Eagle: Spanish imperial eagles eat rabbits.
 🦅 Spanish Imperial Eagle: Spanish imperial eagles are vulnerable.

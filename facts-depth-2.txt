@@ -164,7 +164,6 @@
 🐬 Harbor Porpoise: Harbor porpoises need to eat a lot; they eat almost constantly to stay warm.
 🐾 West Indian Manatee: Manatees spend up to about eight hours a day eating plants.
 🐾 West Indian Manatee: Manatees in Florida gather at warm springs and power plant outflows in winter.
-🦭 Harbor Seal: Harbor seal pups can swim within hours of being born.
 🦭 Harp Seal: Harp seal pups are born with fluffy white fur that helps them absorb sunlight.
 🐢 Leatherback Sea Turtle: Leatherbacks have a rubbery shell instead of a hard one.
 🐢 Leatherback Sea Turtle: Leatherbacks eat jellyfish and have backward-pointing spines in their throats to keep them from slipping out.
@@ -242,6 +241,9 @@
 🐛 Caterpillars: Inside its chrysalis, a caterpillar breaks down into a kind of soup before rebuilding as a butterfly.
 🕷️ Wolf Spiders: Wolf spider mothers carry their babies on their backs.
 🕷️ Wolf Spiders: A wolf spider's eyes reflect light, so you can spot them at night with a flashlight.
+🦌 Sika Deer: In Nara, Japan, over a thousand wild sika deer roam the city, and some bow to visitors for crackers.
+🦌 Nilgai: The nilgai is the largest antelope in Asia.
+🐐 Bharal: Bharal, or blue sheep, are a favorite prey of snow leopards.
 🦌 Kirk's Dik-dik: Dik-diks are named after the alarm call females make.
 🐗 Wild Boar: Wild boars are the ancestors of domestic pigs.
 🐇 European Hare: Hares "box" in spring; it's usually a female fending off an eager male.
@@ -756,7 +758,6 @@
 🐦 Florida Scrub-Jay: The Florida scrub-jay is the only bird found only in Florida.
 🐦 Florida Scrub-Jay: Florida scrub-jays live in family groups where older offspring help raise new chicks.
 🐦 Western Jackdaw: Jackdaws can follow human gaze to find hidden food.
-🐦 Rook: Rooks nest in noisy colonies called rookeries.
 🐦 Rook: Captive rooks have solved puzzles using tools and dropping stones to raise water levels.
 🐦 Cedar Waxwing: Cedar waxwings pass berries down a line of birds, beak to beak.
 🐦 Cedar Waxwing: Cedar waxwings eat mostly fruit.
@@ -1260,6 +1261,7 @@
 🐞 Harlequin Ladybird: Harlequin ladybirds eat native ladybirds.
 🪲 Cockchafer: Cockchafer grubs live underground for three to four years.
 🪲 Cockchafer: Cockchafers are also called May bugs.
+🪲 Rainbow Stag Beetle: Rainbow stag beetles shine in many colors.
 🪲 Giraffe Weevil: Female giraffe weevils roll leaves into tubes for eggs.
 🪲 Blister Beetles: Blister beetles release cantharidin that causes skin blisters.
 🪲 Blister Beetles: "Spanish fly" is a blister beetle.
@@ -1724,7 +1726,6 @@
 🦋 Elephant Hawk-moth: Elephant hawk-moths are bright pink and olive.
 🦋 Oleander Hawk-moth: Oleander hawk-moths are camouflage green.
 🦋 Oleander Hawk-moth: Oleander hawk-moths are large.
-🦋 Tobacco Hornworm: Tobacco hornworms are used in science labs.
 🦋 White-lined Sphinx: White-lined sphinx moths hover like hummingbirds.
 🦋 Hickory Tussock Moth: Hickory tussock moths are tan.
 🐛 Saddleback Caterpillar: Saddleback caterpillars have a green saddle mark.
@@ -1767,7 +1768,6 @@
 🪲 Railroad Worms: Railroad worms eat millipedes.
 🪲 Darkling Beetles: Darkling beetles live in deserts.
 🪲 Darkling Beetles: Darkling beetles release stinky chemicals.
-🪲 Water Scavenger Beetles: Water scavenger beetles eat plants.
 🪲 Water Scavenger Beetles: Water scavenger beetles are black.
 🪲 Pleasing Fungus Beetles: Pleasing fungus beetles eat mushrooms.
 🪲 Pleasing Fungus Beetles: Pleasing fungus beetles live on logs.
@@ -2191,7 +2191,6 @@
 🦌 Oribi: Oribis bounce when running.
 🦌 Blue Duiker: Blue duikers flash their tails.
 🦌 Blue Duiker: Blue duikers live in pairs.
-🦌 Yellow-backed Duiker: Yellow-backed duikers have yellow patches on their backs.
 🦌 Dibatag: Dibatags are vulnerable.
 🦌 Grant's Gazelle: Grant's gazelles can go without drinking.
 🦌 Grant's Gazelle: Grant's gazelles have long horns.
@@ -2327,6 +2326,7 @@
 🐟 Bluefin Trevally: Bluefin trevallies live on reefs.
 🐟 Bluefin Trevally: Bluefin trevallies are called omilu in Hawaii.
 🐟 Common Snook: Common snook change sex.
+🐟 Red Drum: Red drum have a black spot on their tails.
 🐟 Black Drum: Black drum crush oysters.
 🐟 Spotted Seatrout: Spotted seatrout aren't trout.
 🐟 Totoaba: Totoaba fishing nets kill vaquitas.

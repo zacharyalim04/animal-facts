@@ -643,6 +643,7 @@
 🦔 Tenrecs: The streaked tenrec can rub its quills together to make sounds.
 🐭 Shrews: Some shrews must eat every few hours or they starve.
 🐭 Shrews: Some shrews shrink their skulls and brains in winter to save energy, then regrow them in spring.
+🐇 Bandicoots: Bandicoots dig small cone-shaped holes in lawns while hunting insects.
 🦘 Wallabies: Wallabies are smaller relatives of kangaroos.
 🐿️ Greater Glider: Greater gliders eat only eucalyptus leaves, like koalas.
 🐔 Chicken: Chickens are descended from the red junglefowl of Southeast Asia.
@@ -716,6 +717,7 @@
 🦝 Raccoon: Urban raccoons have been found to be better at problem solving than rural ones.
 🦥 Brown-throated Sloth: Sloths are about three times faster in water than on land.
 🦌 Sitatunga: Sitatungas hide from danger by submerging in water with only their noses showing.
+🐒 Galagos: Bushbabies are named for their cries, which sound like a human baby.
 🐦 White Stork: About a quarter of the world's white storks breed in Poland.
 🐘 African Savanna Elephant: African savanna elephants are the largest of the three living elephant species.
 🐘 African Savanna Elephant: Both male and female African savanna elephants grow tusks.
@@ -1743,7 +1745,6 @@
 🦋 Greater Wax Moth: Greater wax moth caterpillars can break down plastic.
 🦋 Greater Wax Moth: Greater wax moths are pests in beehives.
 🪲 Tiger Beetles: Tiger beetles have huge jaws.
-🪲 Rainbow Stag Beetle: Rainbow stag beetles shine in many colors.
 🪲 Whirligig Beetles: Whirligig beetles release bad smells.
 🪲 Click Beetles: Some click beetles glow.
 🪲 Emerald Ash Borer: Emerald ash borers are shiny green.
@@ -2361,7 +2362,6 @@
 🐟 Roosterfish: Roosterfish live near beaches.
 🐟 Roosterfish: Roosterfish are fast.
 🐟 Common Snook: Common snook hide under docks.
-🐟 Red Drum: Red drum have a black spot on their tails.
 🐟 Spotted Seatrout: Spotted seatrout have black spots.
 🐟 Spotted Seatrout: Spotted seatrout live in seagrass.
 🐟 Totoaba: Totoabas are large.
