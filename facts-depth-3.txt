@@ -35,6 +35,8 @@
 🐦 Hornbills: The helmeted hornbill's casque is solid and has been called "red ivory."
 🐦 Resplendent Quetzal: The quetzal is Guatemala's national bird, and its currency is named the quetzal.
 🦅 Andean Condor: The Andean condor is a national symbol of several South American countries.
+🐦 Great Blue Heron: Great blue herons can swallow fish much wider than their narrow necks.
+🐦 Great Blue Heron: Great blue herons hunt by standing still in water and striking lightning-fast.
 🐦 Whooping Crane: People once taught young whooping cranes new migration routes by leading them with ultralight aircraft.
 🐦 Woodpeckers: A woodpecker's tongue wraps around its skull when not in use.
 🐦 Black-capped Chickadee: Chickadees hide thousands of seeds and remember where they put them.
@@ -395,6 +397,7 @@
 🦌 Sambar Deer: Sambar deer were introduced to Australia and New Zealand.
 🦌 Barasingha: Barasingha are also called swamp deer.
 🦌 Reeves's Muntjac: Muntjacs are also called barking deer because of their loud, dog-like barks.
+🦌 Reeves's Muntjac: Male muntjacs have short antlers and long tusk-like canine teeth.
 🦌 Chinese Water Deer: Chinese water deer have no antlers.
 🦌 Chinese Water Deer: Chinese water deer can have up to six fawns at a time, more than any other deer.
 🦌 Père David's Deer: The last herd was kept in the Imperial Hunting Park near Beijing, and most were lost in floods and the Boxer Rebellion.
@@ -466,6 +469,7 @@
 🐀 Muskrat: Muskrats build lodges out of plants and mud, like small beaver lodges.
 🐀 Muskrat: Muskrats can close their lips behind their teeth to gnaw underwater.
 🦇 Hoary Bat: Hoary bats migrate long distances.
+🦇 Pallid Bat: Pallid bats catch scorpions on the ground and seem unaffected by their stings.
 🦇 Pallid Bat: Pallid bats have large ears and pale fur.
 🐈 Jaguarundi: Jaguarundis are more active during the day than most wild cats.
 🐈 Margay: Margays can hang from branches by one back foot.
@@ -636,7 +640,6 @@
 🪶 Common Tern: Common terns dive-bomb people who come near their nests.
 🪶 Sooty Tern: Sooty terns nest in colonies of up to millions of birds.
 🪶 Sooty Tern: Sooty terns are also called "wideawakes" for their loud calls.
-🪶 Horned Puffin: Horned puffins have bright yellow and red bills in summer.
 🪶 Crested Auklet: Crested auklets have a curled crest of feathers on their foreheads.
 🪶 South Polar Skua: South polar skuas have been seen near the South Pole, farther south than almost any other bird.
 🪶 Great Skua: Great skuas are nicknamed "bonxies" in Shetland.
@@ -1033,6 +1036,7 @@
 🐟 Common Sole: Common sole is a famous dish in French cooking.
 🐟 American Shad: American shad are bony fish.
 🐟 European Anchovy: European anchovies are fished in the Black Sea and Mediterranean.
+🐟 European Sardine: European sardines swim in huge schools.
 🐟 Pacific Bluefin Tuna: Pacific bluefin tuna are warm-blooded.
 🐟 Humphead Parrotfish: Humphead parrotfish ram coral with their heads to break it.
 🐟 Yellow Tang: Yellow tangs have sharp spines on their tails.
@@ -1046,6 +1050,7 @@
 🐟 Ornate Ghost Pipefish: Ornate ghost pipefish look like seahorse relatives.
 🐟 Ornate Ghost Pipefish: Ornate ghost pipefish swim head down.
 🐟 Razorfish: Razorfish swim head down in groups.
+🐟 Razorfish: Razorfish are also called shrimpfish.
 🐟 Longhorn Cowfish: Longhorn cowfish blow water to uncover prey.
 🐟 Porcupinefish: Porcupinefish have big eyes for night hunting.
 🐟 Sarcastic Fringehead: Sarcastic fringeheads live in shells and bottles.
@@ -1087,7 +1092,6 @@
 🐟 African Butterflyfish: African butterflyfish have large fins like butterfly wings.
 🐟 African Butterflyfish: African butterflyfish feed at the surface.
 🐟 Northern Snakehead: Northern snakeheads can breathe air.
-🐟 Northern Snakehead: Northern snakehead parents guard their young.
 🐟 Largemouth Bass: Largemouth bass have been introduced around the world.
 🐟 Largemouth Bass: Largemouth bass ambush prey.
 🐟 Bluegill: Bluegills nest in colonies.
@@ -1182,6 +1186,7 @@
 ⭐ Purple Sea Urchin: Purple sea urchins dig holes in rocks.
 ⭐ Slate Pencil Urchin: Slate pencil urchins live on reefs.
 ⭐ Fire Urchin: Fire urchins host small crabs and shrimp.
+⭐ Flower Urchin: Flower urchin venom can be dangerous.
 ⭐ Flower Urchin: Flower urchins live on reefs.
 🐌 Spanish Dancer: Spanish dancers swim by flapping their bodies like a flamenco dancer's skirt.
 🐌 Spanish Dancer: Spanish dancers are red.
@@ -1250,6 +1255,7 @@
 🪲 Giraffe Weevil: Giraffe weevils use their necks to fight.
 🪲 Burying Beetles: The American burying beetle is endangered.
 🪲 Whirligig Beetles: Whirligig beetles spin in circles on water.
+🪲 Whirligig Beetles: Whirligig beetles have eyes split in two to see above and below water.
 🪲 Rove Beetles: Rove beetles are the largest beetle family.
 🪲 Golden Tortoise Beetle: Golden tortoise beetles can change color.
 🪲 Sacred Scarab: Sacred scarabs roll dung balls.
@@ -1281,7 +1287,6 @@
 🪲 Froghoppers: Froghopper young hide in spit-like foam.
 🪲 Froghoppers: Froghoppers are among the best jumpers in the insect world.
 🪲 Lac Insect: Lac is used in varnishes and candy coatings.
-🪲 Earwigs: Earwigs fold their wings like origami.
 🪲 Silverfish: Silverfish eat paper and glue.
 🦟 Fleas: Fleas spread the Black Death.
 🦟 Fleas: Fleas can live months without feeding.
@@ -1345,7 +1350,6 @@
 🕷️ Harvestmen: Harvestmen can't make silk.
 🦂 Vinegaroons: Vinegaroons spray vinegar-like acid.
 🦂 Pseudoscorpions: Pseudoscorpions have venom in claws.
-🦂 Deathstalker: Deathstalker venom is studied for cancer.
 🦂 Arizona Bark Scorpion: Arizona bark scorpions are the most venomous scorpions in North America.
 🦂 Arizona Bark Scorpion: Arizona bark scorpions glow under UV light.
 🕷️ Ticks: Ticks spread Lyme disease.
@@ -1404,7 +1408,6 @@
 🐀 Cape Golden Mole: Cape golden moles are blind.
 🐀 Cape Golden Mole: Cape golden moles eat insects.
 🐀 Armored Shrew: Armored shrews have super-strong backbones.
-🐀 Armored Shrew: Armored shrews are also called hero shrews.
 🐀 Russian Desman: Russian desmans have long, flexible snouts.
 🦇 Spectral Bat: Spectral bats live in pairs.
 🦇 Fishing Bat: Fishing bats catch fish with their feet.
@@ -1503,7 +1506,6 @@
 🦆 Common Merganser: Common mergansers have serrated bills for gripping fish.
 🦆 Common Merganser: Common mergansers are called goosanders in Britain.
 🦆 Northern Pintail: Northern pintails migrate long distances.
-🦆 Torrent Duck: Torrent ducks have spurs on their wings.
 🦆 Torrent Duck: Torrent ducks cling to rocks with strong claws.
 🦆 Muscovy Duck: Muscovy ducks have red, bumpy faces.
 🦆 Muscovy Duck: Muscovy ducks were domesticated in South America.
@@ -1549,7 +1551,6 @@
 🐦 ʻIʻiwi: ʻIʻiwi have curved bills for drinking nectar.
 🐦 Palila: Palila eat mamane seeds that are toxic to most animals.
 🐦 Palila: Palila live only on Mauna Kea.
-🐦 Hooded Crow: Hooded crows are gray and black.
 🐦 Hooded Crow: Hooded crows drop shellfish on rocks.
 🐦 Hooded Crow: Hooded crows replace carrion crows in Ireland and Scotland.
 🐦 Spotted Bowerbird: Spotted bowerbirds mimic sounds.
@@ -1710,6 +1711,7 @@
 🦋 Old World Swallowtail: Old World swallowtails are Britain's largest native butterfly.
 🦋 Old World Swallowtail: Old World swallowtails have tails on their hind wings.
 🦋 Cairns Birdwing: Male Cairns birdwings are green, black, and yellow.
+🦋 Cairns Birdwing: Cairns birdwing caterpillars eat pipevines.
 🦋 Viceroy: Viceroys have a black line across their hind wings that monarchs lack.
 🦋 Queen Butterfly: Queen butterflies are poisonous from milkweed.
 🦋 African Monarch: African monarchs may be the butterfly in ancient Egyptian art.
@@ -1760,6 +1762,7 @@
 🪲 Longhorn Beetles: Longhorn beetles have very long antennae.
 🪲 Giant Fijian Longhorn Beetle: Giant Fijian longhorn beetles are among the largest beetles.
 🪲 Giant Fijian Longhorn Beetle: Giant Fijian longhorn beetles live only in Fiji.
+🪲 Asian Longhorned Beetle: Asian longhorned beetles arrived in wooden packing material.
 🪲 Asian Longhorned Beetle: Asian longhorned beetles have white spots.
 🪲 Asian Longhorned Beetle: Thousands of trees were cut down to stop them.
 🪲 Coconut Rhinoceros Beetle: Coconut rhinoceros beetles have a single horn.
@@ -1850,7 +1853,6 @@
 🐜 Amazon Ants: Amazon ants rely on captured workers.
 🐜 Dracula Ants: Dracula ants live in Madagascar.
 🐜 Yellow Crazy Ant: Yellow crazy ants form supercolonies.
-🐜 Harvester Ants: Harvester ants have the most toxic insect venom known.
 🐜 Green-head Ant: Green-head ants are shiny green.
 🐜 Green-head Ant: Green-head ants sting.
 🐜 Green-head Ant: Green-head ants eat insects.
@@ -1941,7 +1943,6 @@
 🐢 Northern Map Turtle: Northern map turtles eat snails and mussels.
 🐢 Smooth Softshell Turtle: Smooth softshell turtles bury in sand.
 🐢 Asian Forest Tortoise: Asian forest tortoises guard their nests.
-🐢 Elongated Tortoise: Elongated tortoises eat fruit.
 🐢 Elongated Tortoise: Elongated tortoises live in forests.
 🐢 Burmese Star Tortoise: Burmese star tortoises have star patterns.
 🐢 Egyptian Tortoise: Egyptian tortoises are among the smallest tortoises.
@@ -1988,7 +1989,6 @@
 🐀 Bushy-tailed Cloud Rat: Bushy-tailed cloud rats have bushy tails.
 🐀 Bosavi Woolly Rat: Bosavi woolly rats are not afraid of people.
 🐀 Bosavi Woolly Rat: Bosavi woolly rats are among the largest rats.
-🐀 Water Rat: Water rats eat cane toads safely.
 🐀 Water Rat: Water rats have waterproof fur.
 🐹 Roborovski Hamster: Roborovski hamsters are the smallest hamsters.
 🐭 Fat-tailed Gerbil: Fat-tailed gerbils are calm.
@@ -2072,7 +2072,6 @@
 🐦 Eastern Towhee: Eastern towhees sing "drink-your-tea."
 🐦 Eastern Towhee: Eastern towhees have red eyes.
 🐦 Eastern Towhee: Eastern towhees live in thickets.
-🐦 Reed Bunting: Reed buntings live in reedbeds.
 🐦 Ortolan Bunting: Hunting ortolans is banned.
 🐦 Ortolan Bunting: Ortolan buntings are declining.
 🐦 Brambling: Bramblings eat beech nuts.
@@ -2279,6 +2278,7 @@
 🦅 White-bellied Sea Eagle: White-bellied sea eagles mate for life.
 🦅 White-bellied Sea Eagle: White-bellied sea eagles eat fish.
 🦅 Spanish Imperial Eagle: Spanish imperial eagles have white shoulders.
+🦅 Eastern Imperial Eagle: Eastern imperial eagles have golden heads.
 🦅 Tawny Eagle: Tawny eagles are brown.
 🦅 Booted Eagle: Booted eagles are small eagles.
 🦅 Ornate Hawk-eagle: Ornate hawk-eagles have crests.

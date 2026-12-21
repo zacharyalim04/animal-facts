@@ -19,6 +19,7 @@
 🐦 Northern Cardinal: The northern cardinal is the state bird of seven U.S. states, more than any other bird.
 🐦 Northern Cardinal: Male cardinals feed females beak-to-beak during courtship.
 🐦 Blue Jay: Blue jays help spread oak trees by burying acorns.
+🐦 American Robin: American robins eat a lot of fruit in fall and winter, not just worms.
 🐦 European Robin: European robins often follow gardeners to snatch worms from freshly dug soil.
 🐦 European Robin: The European robin was voted the United Kingdom's national bird.
 🐦 Common Kingfisher: Kingfishers beat fish against a branch before swallowing them headfirst.
@@ -32,6 +33,8 @@
 🦅 California Condor: Thanks to breeding programs, there are now hundreds of California condors.
 🦃 Wild Turkey: Wild turkeys roost in trees at night.
 🦃 Wild Turkey: Turkeys can see in color and have a much wider field of view than humans.
+🦆 Mandarin Duck: Mandarin ducks are a symbol of love and loyalty in China.
+🦆 Mandarin Duck: Mandarin ducklings jump from tree-hole nests high above the ground without getting hurt.
 🐦 Woodpeckers: Woodpeckers have stiff tail feathers that work like a prop while they cling to trees.
 🐦 Acorn Woodpecker: Acorn woodpeckers store thousands of acorns in holes they drill into "granary trees."
 🐦 Blue-footed Booby: Male blue-footed boobies show off their bright blue feet in a strutting courtship dance.
@@ -43,6 +46,7 @@
 🐦 Superb Fairywren: Male superb fairywrens turn bright blue in breeding season.
 🐦 Japanese Tit: Japanese tits seem to use word-like call combinations with a kind of grammar.
 🐦 Japanese Tit: Japanese tits make a special call that means "snake!" and makes other tits look at the ground.
+🐦 Snowy Sheathbill: Sheathbills scavenge around penguin colonies and even steal food from penguins.
 🦋 Atlas Moth: Adult atlas moths have no mouths and live only about a week.
 🦋 Hawk Moths: Hummingbird hawk moths hover at flowers just like tiny hummingbirds.
 🦋 Hawk Moths: The death's-head hawk moth can squeak by forcing air through its mouth.
@@ -76,7 +80,6 @@
 🦀 Christmas Island Red Crab: Every year, tens of millions of red crabs migrate from the forest to the sea on Christmas Island.
 🪼 Australian Box Jellyfish: Unlike many jellyfish, box jellyfish can actively swim at several km/h.
 🪼 Portuguese Man o' War: The Portuguese man o' war isn't a jellyfish; it's a colony of tiny animals working together.
-🌺 Sea Anemones: Sea anemones are related to jellyfish and corals.
 🦔 Sea Urchins: Some sea urchins carry shells and pebbles on their spines as a kind of hat.
 🐌 Nudibranchs: Nudibranchs are sea slugs famous for their dazzling colors.
 🦛 Pygmy Hippopotamus: Unlike common hippos, pygmy hippos spend more of their time on land in the forest.
@@ -151,7 +154,6 @@
 🐇 Greater Bilby: In Australia, chocolate Easter bilbies are sold to raise awareness of this endangered animal.
 🐋 Sperm Whale: Sperm whales have the largest brains of any animal on Earth.
 🐋 Sperm Whale: Sperm whales sleep vertically, floating upright near the surface for short naps.
-🐋 Sperm Whale: Moby-Dick, the famous novel, is about a white sperm whale.
 🐋 Beluga Whale: Belugas are nicknamed "canaries of the sea" because of their chirps, whistles, and clicks.
 🐋 Gray Whale: Gray whales give birth in the warm lagoons of Baja California, Mexico.
 🐋 Gray Whale: Some gray whales in Mexico's lagoons approach boats and let people touch them.
@@ -174,7 +176,6 @@
 🦎 Leopard Gecko: Leopard geckos have eyelids, unlike most geckos.
 🦎 Tokay Gecko: Tokay geckos are named after their loud "to-kay" call.
 🦎 Tokay Gecko: Geckos can climb walls and ceilings thanks to millions of tiny hairs on their toes.
-🦎 Texas Horned Lizard: Horned lizards can squirt blood from their eyes to scare off predators like coyotes.
 🐍 Inland Taipan: Inland taipans change color with the seasons, getting darker in winter to absorb heat.
 🐍 Black Mamba: Black mambas get their name from the inky black color inside their mouths.
 🐍 Western Diamondback Rattlesnake: Rattlesnakes are born without a working rattle; they have just a "button."
@@ -208,6 +209,7 @@
 🦅 Osprey: An osprey's outer toe can swivel backward to help grip slippery fish.
 🦅 Lammergeier: Bearded vultures drop bones from great heights to smash them on rocks.
 🦅 Lammergeier: Bearded vultures paint their feathers orange by bathing in iron-rich mud.
+🐦 Anna's Hummingbird: The chirp in an Anna's hummingbird's dive is made by its tail feathers, not its voice.
 🐦 European Bee-eater: Bee-eaters rub bees against branches to remove their stingers before eating them.
 🐦 European Bee-eater: Bee-eaters nest in tunnels they dig into sandy banks.
 🦎 Anoles: Green anoles can change from green to brown.
@@ -332,7 +334,6 @@
 🐾 Wolverine: Wolverines can climb steep, snowy mountains without stopping.
 🐾 Wolverine: Wolverines need deep spring snow to dig their dens.
 🦦 North American River Otter: River otter pups have to be taught to swim.
-🦦 Asian Small-clawed Otter: Asian small-clawed otters use their nimble paws to catch crabs and shellfish.
 🦔 Short-beaked Echidna: A baby echidna is called a puggle.
 🐾 Quokka: Quokkas are small wallabies.
 🐾 Quokka: It's illegal to touch or feed quokkas on Rottnest Island.
@@ -423,7 +424,6 @@
 🐾 Yellow-throated Marten: Yellow-throated martens eat honey and nectar.
 🦦 Smooth-coated Otter: Smooth-coated otter families have become famous in Singapore, where they live in the city.
 🦇 Sunda Colugo: Colugo mothers carry their babies in a pouch made by folding their tail membrane.
-🐿️ Common Treeshrew: Treeshrews are not true shrews and have their own mammal order.
 🐿️ Indian Giant Squirrel: Indian giant squirrels have colorful fur in maroon, orange, cream, and black.
 🐿️ Japanese Giant Flying Squirrel: Japanese giant flying squirrels nest in tree holes, including at shrines and temples.
 🐗 Babirusas: Male babirusas have upper tusks that grow up through the top of their snouts.
@@ -517,7 +517,6 @@
 🦔 Lowland Streaked Tenrec: Lowland streaked tenrecs rub special quills together to make sounds, a behavior called stridulation.
 🐺 Thylacine: Thylacines could open their jaws very wide.
 🐋 Beluga Whale: Belugas shed their skin each summer by rubbing on gravel in shallow water.
-🐋 Gray Whale: Some gray whales in Baja California approach boats to be touched.
 🐋 Bowhead Whale: Bowhead whales sing a huge variety of songs, like a jazz improvisation.
 🐋 Minke Whale: Minke whales make a sound nicknamed the "boing."
 🐬 Vaquita: Vaquitas are the smallest porpoises in the world.
@@ -553,7 +552,6 @@
 🦭 Bearded Seal: Male bearded seals sing long, descending trills under the ice.
 🦭 Bearded Seal: Bearded seals feed on the seafloor, finding clams and crabs with their whiskers.
 🦭 Bearded Seal: Bearded seals are a favorite prey of polar bears.
-🦭 Ringed Seal: Ringed seals give birth in snow caves on the ice.
 🦭 Ross Seal: Ross seals are the least-known seals in Antarctica.
 🦭 Ross Seal: Ross seals make strange siren-like calls.
 🦭 Baikal Seal: Baikal seals live in Lake Baikal in Siberia, the world's deepest lake.
@@ -645,6 +643,7 @@
 🪶 Razorbill: Razorbill chicks jump into the sea before they can fly, followed by their fathers.
 🪶 Black Guillemot: Black guillemots have white wing patches.
 🪶 Black Guillemot: Black guillemots nest in rock crevices and gaps in harbor walls.
+🪶 Horned Puffin: Horned puffins have bright yellow and red bills in summer.
 🪶 Crested Auklet: The citrus smell of crested auklets may help repel ticks.
 🪶 Crested Auklet: Crested auklets breed in huge colonies on Alaskan islands.
 🪶 South Polar Skua: South polar skuas steal food from penguins and other birds.
@@ -972,7 +971,6 @@
 🐸 Water-holding Frog: Water-holding frogs store water in their bladders and under their skin.
 🐸 Gastric-brooding Frog: Gastric-brooding frog mothers stopped producing stomach acid while raising their young.
 🐸 Archey's Frog: Archey's frogs don't croak, and they have no eardrums.
-🐸 Indian Bullfrog: Indian bullfrogs are large and eat small animals, including other frogs.
 🐸 Indian Bullfrog: Indian bullfrogs can leap far across the water.
 🐸 Asian Common Toad: Asian common toads are invasive in Madagascar.
 🐸 Asian Horned Frog: Asian horned frogs look exactly like dead leaves.
@@ -1116,6 +1114,7 @@
 🐟 Upside-down Catfish: Upside-down catfish swim upside down.
 🐟 Channel Catfish: Channel catfish have forked tails.
 🐟 Northern Snakehead: Northern snakeheads can survive out of water for days.
+🐟 Northern Snakehead: Northern snakehead parents guard their young.
 🐟 Largemouth Bass: Largemouth bass are the most popular sport fish in the United States.
 🐟 Largemouth Bass: Largemouth bass can swallow prey half their size.
 🐟 Bluegill: Bluegills have a black flap on their gills.
@@ -1284,7 +1283,6 @@
 🦗 Devil's Flower Mantis: Devil's flower mantises look like flowers.
 🦗 Devil's Flower Mantis: Devil's flower mantises catch flying insects.
 🦗 Chinese Mantis: Chinese mantises are the largest mantises in North America.
-🦗 Giant Wētā: Giant wētā fill a role similar to mice.
 🦗 European Mole Cricket: European mole crickets dig with mole-like front legs.
 🦗 European Mole Cricket: European mole crickets can fly and swim.
 🦗 Painted Grasshopper: Painted grasshoppers are toxic.
@@ -1300,6 +1298,7 @@
 🪲 Froghoppers: Froghopper foam is called cuckoo spit.
 🪲 Cochineal: Cochineal insects live on cactus.
 🪲 Lac Insect: Lac insects make lac, used to make shellac.
+🪲 Earwigs: Earwigs fold their wings like origami.
 🪲 Silverfish: Silverfish can live years without food.
 🦟 Caddisflies: Caddisflies are moth relatives.
 🦟 Stoneflies: Stoneflies drum to communicate.
@@ -1358,6 +1357,7 @@
 🦂 Pseudoscorpions: Pseudoscorpions ride on flies.
 🦂 Pseudoscorpions: Pseudoscorpions eat book lice.
 🦂 Deathstalker: Deathstalkers are among the most dangerous scorpions.
+🦂 Deathstalker: Deathstalker venom is studied for cancer.
 🦂 Deathstalker: Deathstalkers are yellow.
 🦂 Arizona Bark Scorpion: Arizona bark scorpions climb walls.
 🦂 Arizona Bark Scorpion: Arizona bark scorpions gather in groups.
@@ -1372,7 +1372,6 @@
 🐌 Leopard Slug: Leopard slugs have spots.
 🦣 American Mastodon: American mastodons lived in forests from Alaska to Mexico.
 🦣 Columbian Mammoth: Columbian mammoths had less hair than woolly mammoths because they lived in warmer places.
-🦏 Woolly Rhinoceros: Woolly rhinos appear in cave paintings at Chauvet Cave in France.
 🦏 Woolly Rhinoceros: Woolly rhinos used their flat horns to sweep snow off plants.
 🦁 American Lion: The American lion was one of the largest cats that ever lived.
 🦌 Irish Elk: Irish elk skeletons are common in Irish bogs.
@@ -1435,6 +1434,7 @@
 🐀 Eurasian Water Shrew: Eurasian water shrews are venomous.
 🐀 Eurasian Water Shrew: Eurasian water shrews have hairy feet.
 🐀 Eurasian Water Shrew: Eurasian water shrews trap air in their fur.
+🐀 Armored Shrew: Armored shrews are also called hero shrews.
 🐀 Eastern Mole: Eastern moles dig tunnels quickly.
 🐀 Eastern Mole: Eastern moles can smell underwater by blowing bubbles.
 🐀 Eastern Mole: Eastern moles eat earthworms.
@@ -1502,6 +1502,7 @@
 🦢 Brant: Brant are called brent geese in Britain.
 🦆 Long-tailed Duck: Long-tailed ducks have yodeling calls.
 🦆 Northern Pintail: Male northern pintails have long, pointed tails.
+🦆 Torrent Duck: Torrent ducks have spurs on their wings.
 🐦 Great Hornbill: Male great hornbills feed the female and chicks through a slit.
 🐦 Helmeted Hornbill: Helmeted hornbills are critically endangered because of poaching for their casques.
 🐦 Southern Yellow-billed Hornbill: Southern yellow-billed hornbills are nicknamed "flying bananas."
@@ -1543,8 +1544,8 @@
 🐦 Long-tailed Widowbird: Long-tailed widowbirds live in grasslands.
 🐦 ʻIʻiwi: ʻIʻiwi feathers were used in Hawaiian royal cloaks.
 🐦 Palila: Palila are critically endangered.
+🐦 Hooded Crow: Hooded crows are gray and black.
 🐦 Spotted Bowerbird: Spotted bowerbirds have a pink crest.
-🐦 Lesser Bird-of-paradise: Lesser birds-of-paradise were sold to Europe as hat feathers.
 🐦 Lesser Bird-of-paradise: Lesser birds-of-paradise live in New Guinea.
 🐦 Western Parotia: Male western parotias dance like ballerinas.
 🐦 Western Parotia: Male western parotias have six wire-like head plumes.
@@ -1638,7 +1639,6 @@
 🐟 Largehead Hairtail: Largehead hairtails are popular in Asian cooking.
 🐟 Escolar: Escolar contain oily wax esters people can't digest.
 🐟 Escolar: Escolar are related to mackerel.
-🐟 Atlantic Pomfret: Atlantic pomfrets are deep-bodied.
 🐟 Japanese Amberjack: Japanese amberjack are called hamachi or buri.
 🐟 Japanese Amberjack: Japanese amberjack are popular in sushi.
 🐟 Florida Pompano: Florida pompano dig for crabs.
@@ -1796,11 +1796,9 @@
 🦗 Cave Crickets: Cave crickets have very long legs.
 🦗 Tree Wētā: Tree wētā live in tree holes.
 🦗 Oblong-winged Katydid: Pink katydids are caused by a rare gene.
-🦗 True Katydids: True katydids sing "katy-did."
 🦗 True Katydids: True katydids are green.
 🦗 Migratory Locust: Migratory locusts eat crops.
 🦗 Rocky Mountain Locust: Rocky Mountain locusts are preserved in glaciers.
-🦗 Pygmy Grasshoppers: Pygmy grasshoppers swim.
 🦗 Pygmy Grasshoppers: Pygmy grasshoppers eat algae.
 🦗 Monkey Grasshoppers: Monkey grasshoppers have short antennae.
 🦗 Chan's Megastick: Chan's megastick is a stick insect.
@@ -1832,6 +1830,7 @@
 🐜 Giant Amazonian Ants: Giant Amazonian ants have no queens.
 🐜 Yellow Crazy Ant: Yellow crazy ants move erratically.
 🐜 Yellow Crazy Ant: Yellow crazy ants spray acid.
+🐜 Harvester Ants: Harvester ants have the most toxic insect venom known.
 🐜 Harvester Ants: Harvester ants have beards of hairs.
 🦋 Mocker Swallowtail: Female mocker swallowtails mimic several toxic butterflies.
 🦋 Mocker Swallowtail: Male mocker swallowtails are yellow.
@@ -1915,13 +1914,13 @@
 🦎 Earless Dragons: Earless dragons have no ear openings.
 🦎 Earless Dragons: Some earless dragons are endangered.
 🦎 Pygmy Spiny-tailed Skink: Pygmy spiny-tailed skinks live in rock cracks.
-🦎 Pygmy Spiny-tailed Skink: Pygmy spiny-tailed skinks live in family groups.
 🦎 Pygmy Spiny-tailed Skink: Pygmy spiny-tailed skinks are small.
 🐢 Common Musk Turtle: Common musk turtles walk on the bottom.
 🐢 Blanding's Turtle: Blanding's turtles are endangered.
 🐢 River Cooter: River cooters have C-shaped marks.
 🐢 Smooth Softshell Turtle: Smooth softshell turtles are fast swimmers.
 🐢 Asian Forest Tortoise: Female Asian forest tortoises build nest mounds.
+🐢 Elongated Tortoise: Elongated tortoises eat fruit.
 🐢 Elongated Tortoise: Elongated tortoises are endangered.
 🐢 Burmese Star Tortoise: Burmese star tortoises live only in Myanmar.
 🐢 Spur-thighed Tortoise: Spur-thighed tortoises are also called Greek tortoises.
@@ -1966,6 +1965,7 @@
 🐭 Prairie Vole: Prairie voles comfort stressed partners.
 🐭 Collared Lemming: Collared lemmings turn white in winter.
 🐀 Crested Rat: Crested rats are fluffy.
+🐀 Water Rat: Water rats eat cane toads safely.
 🐀 Water Rat: Water rats eat fish.
 🐹 Roborovski Hamster: Roborovski hamsters are fast.
 🐹 Roborovski Hamster: Roborovski hamsters are popular pets.
@@ -2063,6 +2063,7 @@
 🐦 Lark Bunting: The lark bunting is Colorado's state bird.
 🐦 Yellowhammer: Yellowhammers are declining.
 🐦 Reed Bunting: Male reed buntings have black heads.
+🐦 Reed Bunting: Reed buntings live in reedbeds.
 🐦 Ortolan Bunting: Ortolan buntings were eaten whole in France.
 🐦 Lazuli Bunting: Young lazuli buntings make songs from bits of others.
 🐦 Brambling: Bramblings gather in flocks of millions.
@@ -2378,7 +2379,6 @@
 🐸 Sonoran Desert Toad: Sonoran Desert toads stay underground most of the year.
 🐸 Western Toad: Western toads have white back stripes.
 🐸 Fowler's Toad: Fowler's toads cry like sheep.
-🐸 Fowler's Toad: Fowler's toads live on beaches.
 🐸 Southern Toad: Southern toads trill.
 🐸 Southern Toad: Southern toads eat insects.
 🐸 Oak Toad: Oak toads are North America's smallest toads.

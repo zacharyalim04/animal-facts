@@ -9,17 +9,23 @@
 🦜 Kākāpō: Male kākāpō make deep "booming" calls that can travel several kilometers.
 🦜 African Grey Parrot: African grey parrots are among the best talkers of all birds.
 🦜 Sulphur-crested Cockatoo: Sulphur-crested cockatoos in Sydney have learned to open trash bins, and the trick spread between neighborhoods.
+🦜 Rainbow Lorikeet: Rainbow lorikeets have brush-tipped tongues for slurping nectar and pollen.
+🦜 Rainbow Lorikeet: Rainbow lorikeets are some of the most colorful birds in Australia.
 🐦 Laughing Kookaburra: Kookaburras are giant kingfishers, but they rarely eat fish.
 🐦 Satin Bowerbird: Male satin bowerbirds build stick structures called bowers to impress females.
 🐦 Arctic Tern: Arctic terns see more daylight than any other animal because they chase summer at both poles.
 🐦 Australian Magpie: Australian magpies have one of the most complex songs of any bird.
 🐦 Northern Cardinal: Female cardinals sing too, often from the nest.
 🐦 Blue Jay: Blue jays aren't actually blue; their feathers scatter light to look blue.
+🐦 American Robin: American robin eggs are such a distinctive blue that the color is called "robin's egg blue."
 🐦 Common Kingfisher: The design of Japan's bullet train nose was inspired by the beak of a kingfisher.
 🐦 Common Kingfisher: Kingfishers dive into water at high speed to catch fish.
+🐦 Lilac-breasted Roller: Lilac-breasted rollers get their name from the rolling, tumbling flights males perform.
+🐦 Lilac-breasted Roller: Lilac-breasted rollers have up to eight different colors in their feathers.
 🐦 Hornbills: The casque on top of a hornbill's bill is often hollow and may amplify its calls.
 🐦 Hoatzin: Hoatzins digest leaves by fermenting them, which gives them a bad smell and the nickname "stinkbird."
 🐦 Keel-billed Toucan: Toucans can release heat through their bills to stay cool.
+🪿 Canada Goose: Canada geese mate for life.
 🦢 Mute Swan: Mute swans are among the heaviest flying birds.
 🦢 Mute Swan: In the UK, the monarch holds a traditional claim to unmarked mute swans on open water.
 🦢 Mute Swan: Swan wings make a loud throbbing sound in flight.
@@ -212,6 +218,8 @@
 🐦 Barn Swallow: Barn swallows catch insects in flight and even drink by skimming the water.
 🦅 Osprey: Ospreys turn fish headfirst in their talons to make them more aerodynamic.
 🦅 Turkey Vulture: Turkey vultures pee on their own legs to cool off.
+🐦 Great Crested Grebe: Great crested grebes perform a "weed dance," rising up chest-to-chest holding water plants.
+🐦 Great Crested Grebe: Grebe chicks ride on their parents' backs.
 🐦 Sociable Weaver: Sociable weavers build giant apartment nests that can house hundreds of birds.
 🦎 Central Bearded Dragon: Bearded dragons puff up and darken their spiky "beards" when threatened.
 🦎 Central Bearded Dragon: Bearded dragons wave an arm to signal submission to other dragons.
@@ -413,7 +421,6 @@
 🦌 Sambar Deer: Sambar deer are a favorite prey of tigers.
 🦌 Chital: Chital, or spotted deer, keep their white spots throughout their lives.
 🦌 Chital: Chital give a high-pitched alarm bark when they see a predator.
-🦌 Reeves's Muntjac: Male muntjacs have short antlers and long tusk-like canine teeth.
 🦌 Reeves's Muntjac: The Indian muntjac has the lowest chromosome number of any mammal, with only six or seven chromosomes.
 🦌 Chinese Water Deer: England is home to a significant share of the world's Chinese water deer.
 🦌 Chinese Water Deer: Chinese water deer are good swimmers.
@@ -454,6 +461,7 @@
 🦊 Gray Fox: Gray foxes are one of the only canids that can climb trees.
 🦊 Gray Fox: Gray foxes sometimes rest in trees or even raise pups in hollow trunks.
 🦊 Gray Fox: Gray foxes are one of the oldest living canid lineages, dating back millions of years.
+🦊 Swift Fox: Swift foxes spend more time in their dens than most foxes, even in summer.
 🦊 Island Fox: Island foxes are about the size of a house cat.
 🐾 Ringtail: Ringtails are related to raccoons, not cats.
 🦦 American Mink: American minks have oily, waterproof fur.
@@ -468,7 +476,6 @@
 🐀 Muskrat: Muskrats have flat, scaly tails that they use like rudders.
 🦇 Hoary Bat: Hoary bats roost alone in trees rather than in caves.
 🦇 Big Brown Bat: Big brown bats often roost in barns, attics, and other buildings.
-🦇 Pallid Bat: Pallid bats catch scorpions on the ground and seem unaffected by their stings.
 🐈 Jaguarundi: Jaguarundis look more like weasels or otters than cats.
 🐈 Margay: Margays have huge eyes for hunting at night.
 🐈 Geoffroy's Cat: Geoffroy's cats are about the size of a house cat.
@@ -1054,7 +1061,6 @@
 🐟 American Shad: American shad swim up rivers to spawn.
 🐟 American Shad: American shad can hear ultrasound, which helps them avoid dolphins.
 🐟 American Shad: American shad were an important food for early Americans.
-🐟 European Sardine: European sardines swim in huge schools.
 🐟 European Sardine: European sardines are grilled at festivals in Lisbon.
 🐟 European Sardine: European sardines are also called pilchards.
 🐟 Capelin: Capelin are food for whales, seabirds, and cod.
@@ -1069,7 +1075,6 @@
 🐟 Ribbon Eel: Young ribbon eels are black, males are blue, and females are yellow.
 🐟 Ribbon Eel: Ribbon eels have flared nostrils.
 🐟 Ornate Ghost Pipefish: Ornate ghost pipefish hide among sea lilies.
-🐟 Razorfish: Razorfish are also called shrimpfish.
 🐟 Longhorn Cowfish: Longhorn cowfish have box-shaped bodies.
 🐟 Porcupinefish: Porcupinefish inflate into spiky balls.
 🐟 Porcupinefish: Porcupinefish have spines that stand up when they inflate.
@@ -1194,7 +1199,6 @@
 ⭐ Purple Sea Urchin: Sea otters eat purple sea urchins.
 ⭐ Slate Pencil Urchin: Slate pencil urchins have thick, blunt spines.
 ⭐ Fire Urchin: Fire urchins have venomous spines.
-⭐ Flower Urchin: Flower urchin venom can be dangerous.
 🐌 Spanish Dancer: Spanish dancers are large sea slugs.
 🐌 Lettuce Sea Slug: Lettuce sea slugs are popular in aquariums.
 🐌 Eastern Emerald Elysia: Eastern emerald elysia look like leaves.
@@ -1263,7 +1267,6 @@
 🪲 Namib Desert Beetle: Namib desert beetle shells inspired water-collecting materials.
 🪲 Namib Desert Beetle: Namib desert beetles live in one of the driest places on Earth.
 🪲 Burying Beetles: Burying beetle parents feed their young.
-🪲 Whirligig Beetles: Whirligig beetles have eyes split in two to see above and below water.
 🪲 Click Beetles: Click beetles flip into the air with a loud click.
 🪲 Rove Beetles: Rove beetles have short wing covers.
 🪲 Rove Beetles: Some rove beetles live in ant nests.
@@ -1702,7 +1705,6 @@
 🦋 Black Swallowtail: The black swallowtail is the state butterfly of Oklahoma.
 🦋 Old World Swallowtail: Old World swallowtail caterpillars eat milk-parsley.
 🦋 Cairns Birdwing: Female Cairns birdwings are larger than males.
-🦋 Cairns Birdwing: Cairns birdwing caterpillars eat pipevines.
 🦋 Viceroy: Viceroys are also distasteful to birds.
 🦋 African Monarch: African monarchs are poisonous from milkweed.
 🦋 African Monarch: Many butterflies mimic the African monarch.
@@ -1742,7 +1744,6 @@
 🪲 Giant Fijian Longhorn Beetle: Giant Fijian longhorn beetles are rarely seen.
 🪲 Harlequin Beetle: Harlequin beetles have very long front legs.
 🪲 Harlequin Beetle: Harlequin beetles have colorful patterns.
-🪲 Asian Longhorned Beetle: Asian longhorned beetles arrived in wooden packing material.
 🪲 Coconut Rhinoceros Beetle: Coconut rhinoceros beetles invaded Hawaii.
 🪲 Eastern Hercules Beetle: Eastern Hercules beetles are among the largest beetles in the United States.
 🪲 Eastern Hercules Beetle: Eastern Hercules beetles change color with humidity.
@@ -2272,7 +2273,6 @@
 🦅 Short-toed Snake Eagle: Short-toed snake eagles have owl-like heads.
 🦅 Short-toed Snake Eagle: Short-toed snake eagles swallow snakes whole.
 🦅 Crested Serpent Eagle: Crested serpent eagles raise their crests when alarmed.
-🦅 Eastern Imperial Eagle: Eastern imperial eagles have golden heads.
 🦅 Eastern Imperial Eagle: Eastern imperial eagles nest in tall lone trees.
 🦅 Eastern Imperial Eagle: Eastern imperial eagles are vulnerable.
 🦅 Booted Eagle: Booted eagles come in pale and dark forms.
