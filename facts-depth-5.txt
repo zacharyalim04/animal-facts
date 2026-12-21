@@ -321,20 +321,13 @@
 🐢 Galápagos Giant Tortoise: Lonesome George was the last known Pinta Island tortoise and died in 2012.
 🐢 Aldabra Giant Tortoise: Jonathan, an Aldabra-type giant tortoise living on St. Helena, is believed to be the world's oldest known living land animal, hatched around 1832.
 🐢 Aldabra Giant Tortoise: Aldabra giant tortoises can weigh over 250 kilograms.
-🐢 Leopard Tortoise: Leopard tortoises are named for their spotted shells.
 🐢 Leopard Tortoise: Leopard tortoises are the fourth-largest tortoise species in the world.
-🐢 Mata Mata Turtle: The mata mata turtle looks like a pile of leaves and bark, hiding it from fish.
-🐢 Mata Mata Turtle: Mata matas catch fish by opening their mouths quickly and sucking them in.
-🐊 American Crocodile: South Florida is the only place where alligators and crocodiles live side by side in the wild.
-🐊 American Crocodile: American crocodiles are lighter in color than alligators and have a narrower snout.
 🦎 Green Iguana: Iguanas can drop from trees 12 meters high and land unhurt.
 🦎 Green Iguana: Green iguanas can stay underwater for up to about 30 minutes.
 🦎 Marine Iguana: Marine iguanas sneeze out extra salt from glands near their noses.
 🦎 Nano-chameleon: Brookesia nana, discovered in Madagascar, may be the smallest reptile on Earth, about the size of a sunflower seed.
 🦎 Thorny Devil: Thorny devils can drink water through grooves in their skin that channel water to their mouths.
 🦎 Tuatara: Tuatara can live over 100 years.
-🦎 Basilisk Lizards: Basilisk lizards can run across water on their back legs, earning them the nickname "Jesus Christ lizard."
-🦎 Basilisk Lizards: A basilisk's feet have flaps of skin that help it slap the water surface.
 🦎 Texas Horned Lizard: Horned lizards mainly eat harvester ants.
 🦎 Flying Dragons: Flying dragon lizards glide between trees using wing-like flaps of skin supported by their ribs.
 🐍 Green Anaconda: In 2024 scientists described a new species, the northern green anaconda.
@@ -446,26 +439,17 @@
 🐊 Chinese Alligator: The Chinese alligator is one of only two alligator species in the world.
 🐊 Chinese Alligator: Chinese alligators spend about half the year hibernating in burrows.
 🐊 Spectacled Caiman: Spectacled caimans get their name from a bony ridge between their eyes that looks like glasses.
-🦎 Central Bearded Dragon: Bearded dragons puff up and darken their spiky "beards" when threatened.
-🦎 Central Bearded Dragon: Bearded dragons wave an arm to signal submission to other dragons.
 🦎 Shingleback Lizard: Shingleback lizards often stay with the same partner year after year.
-🦎 Shingleback Lizard: Shinglebacks have a short, fat tail shaped like their head, confusing predators.
 🦎 Perentie: The perentie is Australia's largest lizard, growing up to about 2.5 meters.
 🦎 Armadillo Girdled Lizard: The armadillo girdled lizard bites its own tail to roll into a spiny ball.
 🦎 Mexican Beaded Lizard: The Mexican beaded lizard is a venomous cousin of the Gila monster.
 🦎 Chuckwalla: Chuckwallas wedge themselves into rock cracks and puff up so predators can't pull them out.
-🦎 Jackson's Chameleon: Male Jackson's chameleons have three horns like a tiny triceratops.
-🦎 Jackson's Chameleon: Jackson's chameleons give birth to live babies.
 🦎 Satanic Leaf-tailed Gecko: The satanic leaf-tailed gecko has a tail that looks exactly like a dead, chewed leaf.
 🦎 Crested Gecko: Crested geckos were thought to be extinct until they were rediscovered in 1994.
-🦎 Crested Gecko: Crested geckos can't regrow their tails if they drop them.
 🐢 Desert Tortoise: Desert tortoises spend up to 95 percent of their lives in burrows.
-🐢 Desert Tortoise: Desert tortoises can store water in their bladders for months.
 🐢 Common Snapping Turtle: Common snapping turtles can't pull fully into their shells, so they defend themselves by snapping.
 🐢 Pig-nosed Turtle: Pig-nosed turtles have flipper-like legs, like sea turtles, but live in fresh water.
 🐢 Fitzroy River Turtle: The Fitzroy River turtle can breathe through its rear end, absorbing oxygen from water.
-🐢 Kemp's Ridley Sea Turtle: Kemp's ridley sea turtles nest in large groups during the day, an event called an arribada.
-🐢 Kemp's Ridley Sea Turtle: Kemp's ridley is the smallest and most endangered sea turtle.
 🐍 Rough-scaled Bush Viper: Bush vipers have keeled, spiky scales that make them look like tiny dragons.
 🐍 Sidewinder: Sidewinders move sideways in an S-shape, touching only two points of the hot sand at a time.
 🐍 Eastern Indigo Snake: The eastern indigo snake is the longest native snake in the United States, reaching about 2.6 meters.
@@ -686,6 +670,7 @@
 🐃 Blue Wildebeest: Wildebeest can run at about 80 kilometers per hour.
 🦌 Springbok: Springboks can run at around 88 kilometers per hour.
 🐭 Naked Mole-rat: Naked mole-rat colonies can have up to about 300 members.
+🐭 Naked Mole-rat: Naked mole-rats huddle together to stay warm.
 🦊 Fennec Fox: Fennec foxes' ears can be about 15 centimeters long.
 🦊 Fennec Fox: Fennec foxes weigh only about 1 kilogram.
 🦊 Fennec Fox: Fennec foxes eat insects, rodents, eggs, and plants.
@@ -840,6 +825,7 @@
 🦔 Short-beaked Echidna: Echidnas can live for 45 years or more.
 🐿️ Sugar Glider: Sugar gliders glow pink under ultraviolet light.
 🐿️ Sugar Glider: Sugar gliders can enter torpor to save energy when it's cold.
+🐇 Greater Bilby: Australians celebrate the Easter Bilby instead of the Easter Bunny to raise awareness of the endangered bilby.
 🐇 Greater Bilby: Bilbies dig spiral burrows up to about 2 meters deep.
 🐜 Numbat: Numbats have about 50 teeth.
 🦘 Tree Kangaroos: Most tree kangaroo species are endangered.
@@ -1197,6 +1183,7 @@
 🪶 South Polar Skua: South polar skuas dive-bomb people who get near their nests.
 🪶 Red Knot: Red knots fly up to about 15,000 kilometers each way between the Arctic and southern South America.
 🪶 Red Knot: Red knots shrink their digestive organs before long flights.
+🪶 Ruddy Turnstone: Ruddy turnstones eat almost anything, including soap and dead animals.
 🪶 Pied Avocet: Pied avocets returned to breed in Britain in the 1940s after about 100 years.
 🪶 Eurasian Oystercatcher: Eurasian oystercatchers can live over 40 years.
 🪶 Long-billed Curlew: A female long-billed curlew's bill can be about 20 centimeters long.
@@ -1546,6 +1533,7 @@
 🐟 Mariana Snailfish: Mariana snailfish were described in 2017.
 🐟 Freshwater Angelfish: Freshwater angelfish have triangle-shaped bodies.
 🐟 Clown Loach: Clown loaches live in rivers of Borneo and Sumatra.
+🐟 Candiru: Candirus are tiny catfish that feed on blood from fish gills.
 🐟 Wels Catfish: Wels catfish can reach about 2.7 meters long.
 🐟 Channel Catfish: Channel catfish feed at night.
 🐟 Elephantnose Fish: Elephantnose fish use electric fields to sense their surroundings.
@@ -1619,6 +1607,7 @@
 🪼 Crystal Jelly: Green fluorescent protein from crystal jellies won a Nobel Prize in 2008.
 🪼 Golden Jellyfish: Golden jellyfish have algae inside them.
 🪸 Sea Pens: Sea pens are colonies of polyps.
+🪸 Sea Pens: Sea pens anchor in sand.
 🪸 Sea Fans: Sea fans can reach about 2 meters wide.
 🪸 Zoanthids: Zoanthids are colorful polyps.
 ⭐ Sea Lilies: Sea lilies have existed for about 480 million years.
@@ -1696,6 +1685,7 @@
 🦗 Common Green Darner: The common green darner is the state insect of Washington.
 🦗 Wandering Glider: Wandering gliders make the longest migration of any insect, about 18,000 kilometers across the Indian Ocean.
 🦗 Wandering Glider: Wandering gliders are found on every continent except Antarctica.
+🦗 Emperor Dragonfly: Male emperor dragonflies are bright blue.
 🦗 Helicopter Damselflies: Helicopter damselflies have wingspans up to about 19 centimeters.
 🦗 Chinese Mantis: Chinese mantises were introduced to the United States in 1896.
 🦗 Giant Wētā: A giant wētā was once recorded weighing about 71 grams.
@@ -1834,6 +1824,7 @@
 🐒 Golden Bamboo Lemur: Golden bamboo lemurs were discovered in 1985.
 🐀 Giant Golden Mole: Giant golden moles live in forests.
 🐀 Round-eared Sengi: Round-eared sengis run fast.
+🦔 Desert Hedgehog: Desert hedgehogs eat scorpions.
 🦔 African Pygmy Hedgehog: African pygmy hedgehogs roll into balls.
 🐀 Etruscan Shrew: Etruscan shrews are among the smallest mammals by weight, at about 1.8 grams.
 🐀 Etruscan Shrew: Etruscan shrew hearts beat up to about 1,500 times a minute.
@@ -1899,6 +1890,7 @@
 🐊 Shonisaurus: Shonisaurus was a giant ichthyosaur about 15 meters long.
 🦅 Pteranodon: Pteranodon had a wingspan of about 6 meters.
 🦅 Quetzalcoatlus: Quetzalcoatlus was one of the largest flying animals ever, with a wingspan of about 10–11 meters.
+🦅 Rhamphorhynchus: Rhamphorhynchus fossils are found in Germany.
 🐊 Sarcosuchus: Sarcosuchus was a giant crocodile relative about 11–12 meters long.
 🐊 Sarcosuchus: Sarcosuchus lived about 110 million years ago.
 🐊 Deinosuchus: Deinosuchus was a giant alligator relative up to about 10 meters long.
@@ -1966,6 +1958,7 @@
 🐦 Greater Painted-snipe: Greater painted-snipes live in marshes.
 🐦 Eurasian Woodcock: Eurasian woodcocks can see almost 360 degrees around them.
 🐦 Eurasian Woodcock: Eurasian woodcocks are well camouflaged.
+🐦 Wilson's Phalarope: Wilson's phalaropes gather in huge numbers at Mono Lake.
 🐦 Common Moorhen: Common moorhens live in ponds.
 🐦 Corncrake: Corncrakes make a rasping call like running a comb.
 🐦 Corncrake: Corncrakes have declined in Britain.
@@ -2027,6 +2020,7 @@
 🐟 Amazon Molly: Amazon mollies need sperm from other species to start their eggs.
 🐟 Amazon Molly: Amazon mollies are clones of their mothers.
 🐟 Southern Platyfish: Southern platyfish helped scientists study cancer.
+🐟 Boeseman's Rainbowfish: Boeseman's rainbowfish swim in schools.
 🐟 Lake Malawi Cichlids: Lake Malawi has more fish species than any other lake.
 🐟 Lake Malawi Cichlids: Lake Malawi cichlids evolved quickly into hundreds of species.
 🐟 Frontosa: Frontosas have black and white bands.
@@ -2173,6 +2167,7 @@
 🐍 Amethystine Python: Amethystine pythons can reach about 5 meters.
 🐍 Kenyan Sand Boa: Kenyan sand boas are small.
 🐍 Dumeril's Boa: Dumeril's boas live in Madagascar.
+🐍 Round Island Boa: Round Island boas eat geckos.
 🐍 Yellow Anaconda: Yellow anacondas eat birds and fish.
 🐍 Rainbow Boa: Rainbow boas hunt at night.
 🐍 Amazon Tree Boa: Amazon tree boas come in many colors.
@@ -2271,6 +2266,7 @@
 🐦 Marsh Wren: Marsh wrens destroy other birds' eggs.
 🐦 Mistle Thrush: Mistle thrushes sing in storms.
 🐦 Mistle Thrush: Mistle thrushes are called stormcocks.
+🐦 Common Redstart: Common redstarts have black faces.
 🐦 Lark Bunting: Lark buntings sing in flight.
 🐦 Yellowhammer: Yellowhammers are bright yellow.
 🐦 Lazuli Bunting: Lazuli buntings are named after lapis lazuli.
@@ -2305,8 +2301,10 @@
 🐻 Kodiak Bear: Kodiak bears can weigh over 600 kilograms.
 🦝 Olinguito: The olinguito was announced as a new species in 2013.
 🦝 Cacomistle: Cacomistles hunt at night.
+🦝 Crab-eating Raccoon: Crab-eating raccoons are active at night.
 🦡 Sable: Sables hunt chipmunks.
 🦡 Least Weasel: Least weasels are the smallest carnivorans.
+🦡 Steppe Polecat: Steppe polecats live in burrows.
 🦡 Ferret-badger: Ferret-badgers have masks.
 🦡 Masked Palm Civet: Masked palm civets have white masks.
 🦡 Masked Palm Civet: Masked palm civets climb.
@@ -2316,10 +2314,12 @@
 🦌 Black Wildebeest: Black wildebeest are on South Africa's coat of arms.
 🦌 Giant Eland: Giant elands can jump high despite their size.
 🦌 Blue Duiker: Blue duikers are among the smallest antelopes.
+🦌 Mountain Gazelle: Mountain gazelles are Israel's national animal.
 🦌 Goitered Gazelle: Goitered gazelles migrate.
 🐐 Siberian Ibex: Siberian ibexes are hunted by snow leopards.
 🐐 Goral: Gorals live in mountains.
 🐂 Kouprey: Koupreys were described in 1937.
+🦌 Red Brocket: Red brockets have short spike antlers.
 🦌 Taruca: Tarucas are endangered.
 🦌 Javan Mouse-deer: Javan mouse-deer are tiny.
 🐫 Wild Bactrian Camel: Wild Bactrian camels drink salty water.

@@ -164,6 +164,7 @@
 🦭 Weddell Seal: Weddell seals use their teeth to keep breathing holes open in the sea ice.
 🦭 Hawaiian Monk Seal: Hawaiian monk seals sometimes get eels stuck in their noses while hunting.
 🐢 Alligator Snapping Turtle: Alligator snapping turtles are the largest freshwater turtles in North America.
+🐢 Mata Mata Turtle: The mata mata turtle looks like a pile of leaves and bark, hiding it from fish.
 🐊 Gharial: Gharials have a very long, thin snout perfect for catching fish.
 🐊 Gharial: Male gharials have a bulb on the tip of their snout called a ghara, named after an Indian pot.
 🦎 Gila Monster: A medicine for diabetes was developed from a compound found in Gila monster saliva.
@@ -201,6 +202,9 @@
 🐦 Common Potoo: Potoos have huge mouths and eerie, ghostly calls.
 🦅 African Fish Eagle: The African fish eagle's ringing call is often called "the voice of Africa."
 🦅 African Fish Eagle: The African fish eagle is the national bird of Zambia, Zimbabwe, and South Sudan.
+🦆 Common Eider: In Iceland, people collect eider down from nests after the ducklings leave, without harming the birds.
+🐢 Kemp's Ridley Sea Turtle: Kemp's ridley sea turtles nest in large groups during the day, an event called an arribada.
+🐢 Kemp's Ridley Sea Turtle: Kemp's ridley is the smallest and most endangered sea turtle.
 🦎 Mudpuppy: Mudpuppies keep their bushy red gills for their entire lives.
 🐟 Blue Tang: Blue tangs have sharp, scalpel-like spines near their tails for defense.
 🐟 Bluestreak Cleaner Wrasse: Cleaner wrasses run "cleaning stations" where big fish line up to have parasites eaten off them.
@@ -369,7 +373,6 @@
 🦌 Water Chevrotain: Water chevrotains are small, deer-like animals with white spots and stripes.
 🦌 Water Chevrotain: Water chevrotains are one of the most primitive living hoofed animals.
 🐒 Red Ruffed Lemur: Red ruffed lemurs live only on the Masoala Peninsula of Madagascar.
-🐒 Red Ruffed Lemur: Red ruffed lemurs are critically endangered.
 🐒 Red Ruffed Lemur: Red ruffed lemurs are important seed spreaders and pollinators.
 🐒 Black-and-white Ruffed Lemur: Black-and-white ruffed lemurs pollinate the traveler's palm while feeding on its nectar.
 🐒 Olive Baboon: Male olive baboons often form friendships with females and help care for their infants.
@@ -399,7 +402,6 @@
 🦌 Siberian Musk Deer: Musk deer are not true deer; they belong to their own family.
 🦌 Siberian Musk Deer: Musk deer can climb trees with sloping trunks.
 🦌 Saola: The saola is nicknamed the "Asian unicorn" because it is so rarely seen.
-🦌 Saola: Saolas are critically endangered, mostly because of wire snares.
 🫏 Kiang: The kiang is the largest wild ass.
 🫏 Kiang: Kiangs gather in herds of hundreds in winter.
 🐎 Przewalski's Horse: Mongolians call Przewalski's horse "takhi," meaning "spirit."
@@ -473,7 +475,6 @@
 🐾 Silky Anteater: Silky anteaters stand on their back legs and hold their claws by their faces to defend themselves.
 🐾 Southern Tamandua: Southern tamanduas have black "vests" on their pale fur.
 🐾 Southern Tamandua: Southern tamanduas have prehensile tails for climbing.
-🦥 Pygmy Three-toed Sloth: Pygmy three-toed sloths live only on Isla Escudo de Veraguas, a small island off Panama.
 🦥 Pygmy Three-toed Sloth: Pygmy three-toed sloths are smaller than their mainland relatives, an example of island dwarfism.
 🐀 Degu: Degus can shed the skin of their tails to escape predators.
 🦔 Brazilian Porcupine: Brazilian porcupines spend nearly all their lives in trees.
@@ -485,7 +486,6 @@
 🐒 Common Marmoset: Common marmosets gouge holes in trees to feed on gum.
 🦌 Huemul: Huemuls live in the Andes of southern Chile and Argentina.
 🦌 Marsh Deer: Marsh deer are vulnerable.
-🐀 Water Opossum: Female water opossums have a watertight pouch that seals shut when they swim.
 🐀 Water Opossum: Male water opossums also have a pouch, which protects their genitals while swimming.
 🦘 Eastern Grey Kangaroo: Eastern grey kangaroos live in large groups called mobs.
 🦘 Musky Rat-kangaroo: Musky rat-kangaroos hop on all four legs instead of just the back two.
@@ -524,12 +524,14 @@
 🐋 Pygmy Right Whale: Pygmy right whales are the last living members of a whale family once thought extinct.
 🐋 Cuvier's Beaked Whale: Military sonar has been linked to strandings of Cuvier's beaked whales.
 🐋 Pilot Whales: Pilot whales live in tight family groups and sometimes strand together in large numbers.
+🐬 False Killer Whale: False killer whales are large dolphins that look a bit like orcas.
 🐬 Short-beaked Common Dolphin: Common dolphins have an hourglass pattern of yellow and gray on their sides.
 🐬 Dusky Dolphin: Dusky dolphins have no prominent beak.
 🐬 Hector's Dolphin: Hector's dolphins have rounded dorsal fins shaped like Mickey Mouse's ear.
 🐬 Irrawaddy Dolphin: Irrawaddy dolphins live in coastal waters and in rivers such as the Mekong and Irrawaddy.
 🐬 Irrawaddy Dolphin: Irrawaddy dolphins in Myanmar cooperate with fishermen, driving fish toward their nets.
 🐬 Ganges River Dolphin: The Ganges river dolphin is India's national aquatic animal.
+🐬 Ganges River Dolphin: Ganges river dolphins are endangered.
 🐬 Commerson's Dolphin: Commerson's dolphins live around the tip of South America and the Kerguelen Islands.
 🐬 Dall's Porpoise: Dall's porpoises live in the North Pacific.
 🐬 Finless Porpoises: Finless porpoises have no dorsal fin, just a ridge of bumpy skin.
@@ -587,7 +589,6 @@
 🦉 Short-eared Owl: Short-eared owls are among the most widespread owls in the world.
 🦉 Short-eared Owl: Short-eared owls hunt during the day, often over open grasslands.
 🪶 Little Egret: Little egrets stir up mud with their feet to flush out prey.
-🪶 Cattle Egret: Cattle egrets turn orange-buff on the head and back in breeding season.
 🪶 Black Heron: Black herons spread their wings over their heads like an umbrella while fishing.
 🪶 Boat-billed Heron: Boat-billed herons clap their bills loudly.
 🪶 Scarlet Ibis: Scarlet ibises are national birds of Trinidad and Tobago.
@@ -661,6 +662,7 @@
 🐦 Himalayan Monal: The Himalayan monal is the national bird of Nepal.
 🐦 Himalayan Monal: Himalayan monals dig in the ground for roots and insects with their strong bills.
 🐦 Great Argus: Male great arguses have huge wing feathers covered in eye-like spots.
+🐦 Satyr Tragopan: Male satyr tragopans have two small blue horns that pop up during displays.
 🐦 Satyr Tragopan: Satyr tragopans nest in trees, unusual for pheasants.
 🐓 Red Junglefowl: The red junglefowl is the main wild ancestor of the domestic chicken.
 🐓 Red Junglefowl: Red junglefowl look like small, sleek, wild chickens.
@@ -710,7 +712,6 @@
 🐦 Rainbow Bee-eater: Rainbow bee-eaters nest in tunnels in sandy ground.
 🐦 Rainbow Bee-eater: Rainbow bee-eaters have long, thin central tail feathers.
 🐦 Southern Carmine Bee-eater: Southern carmine bee-eaters ride on the backs of kori bustards to catch insects they flush.
-🐦 Southern Carmine Bee-eater: Southern carmine bee-eaters gather near bushfires to catch fleeing insects.
 🐦 European Roller: European rollers are bright turquoise with chestnut backs.
 🐦 Turquoise-browed Motmot: Motmots swing their tails like a pendulum to warn predators that they've been seen.
 🐦 Elegant Trogon: Elegant trogons have coppery-green backs and red bellies.
@@ -816,6 +817,7 @@
 🐦 Regent Honeyeater: Regent honeyeaters are critically endangered, with only a few hundred left.
 🐦 Splendid Fairywren: Male splendid fairywrens in breeding plumage are brilliant blue all over.
 🐦 Pied Butcherbird: Pied butcherbirds have one of the most beautiful songs in Australia.
+🐦 Pied Butcherbird: Pied butcherbird songs have been studied by musicians for their musical qualities.
 🐦 Apostlebird: Apostlebirds build bowl-shaped nests out of mud.
 🐦 White-winged Chough: White-winged choughs build mud nests.
 🐦 Rifleman: Riflemen spiral up tree trunks looking for insects.
@@ -1019,7 +1021,6 @@
 🐟 Atlantic Blue Marlin: Blue marlin slash at schools of fish with their bills.
 🐟 Atlantic Blue Marlin: Female blue marlin are much larger than males.
 🐟 Opah: The opah was the first fish found to keep its whole body warm.
-🐟 Opah: Opah are also called moonfish.
 🐟 Atlantic Tarpon: Atlantic tarpon have huge silver scales.
 🐟 Atlantic Tarpon: Atlantic tarpon leap out of the water when hooked.
 🐟 Bonefish: Bonefish are nicknamed "gray ghosts."
@@ -1035,7 +1036,6 @@
 🐟 Pacific Bluefin Tuna: Pacific bluefin tuna are warm-blooded.
 🐟 Humphead Parrotfish: Humphead parrotfish ram coral with their heads to break it.
 🐟 Yellow Tang: Yellow tangs have sharp spines on their tails.
-🐟 Clown Triggerfish: Clown triggerfish lock their spines in place.
 🐟 Picasso Triggerfish: Picasso triggerfish blow water to uncover prey.
 🐟 Copperband Butterflyfish: Copperband butterflyfish have a fake eyespot near their tails.
 🐟 Emperor Angelfish: Emperor angelfish have blue and yellow stripes as adults.
@@ -1165,6 +1165,7 @@
 🪼 Upside-down Jellyfish: Upside-down jellyfish release stinging mucus.
 🪼 Irukandji Jellyfish: Irukandji jellyfish are box jellyfish.
 🪼 Mauve Stinger: Mauve stingers have purple bells.
+🪼 Crystal Jelly: Crystal jellies eat other jellies.
 🪸 Staghorn Coral: Staghorn coral is grown in nurseries and replanted.
 🪸 Grooved Brain Coral: Grooved brain coral looks like a brain.
 🪸 Sea Pens: Sea pens look like old quill pens.
@@ -1332,6 +1333,7 @@
 🕷️ Brown Recluse: Brown recluse bites can cause skin damage.
 🕷️ Brown Recluse: Brown recluses have six eyes.
 🕷️ Redback Spider: Redback spiders have red stripes on black bodies.
+🕷️ Redback Spider: Redbacks are related to black widows.
 🕷️ Golden Wheel Spider: Golden wheel spiders roll down sand dunes to escape.
 🕷️ Bolas Spiders: Bolas spiders swing sticky balls to catch moths.
 🕷️ Spiny Orb-weaver: Spiny orb-weavers are colorful.
@@ -1354,12 +1356,12 @@
 🐛 Giant Desert Centipede: Giant desert centipedes bite.
 🐛 House Centipede: House centipedes eat cockroaches.
 🐛 House Centipede: House centipedes live in damp houses.
-🐛 Illacme Millipede: Illacme millipedes live in California.
 🐛 Yellow-spotted Millipede: Yellow-spotted millipedes release cyanide.
 🐛 Common Rough Woodlouse: Common rough woodlice live under logs.
 🐌 Pacific Banana Slug: The banana slug is the mascot of UC Santa Cruz.
 🐌 Leopard Slug: Leopard slugs eat other slugs.
 🐛 Springtails: Springtails are among the most numerous animals.
+🦣 Columbian Mammoth: Columbian mammoth fossils are common at the La Brea Tar Pits.
 🐻 Short-faced Bear: Short-faced bears had long legs for walking long distances.
 🦘 Giant Short-faced Kangaroo: Procoptodon had a flat face.
 🦘 Giant Short-faced Kangaroo: Procoptodon may have walked instead of hopping.
@@ -1834,8 +1836,8 @@
 🐝 Squash Bees: Squash bees fly at dawn.
 🐝 Squash Bees: Male squash bees sleep in flowers.
 🐝 Nomad Bees: Nomad bees look like wasps.
+🐝 Nomad Bees: Nomad bees are colorful.
 🐝 Giant Honey Bee: Giant honey bees build single combs in the open.
-🐝 Giant Honey Bee: Giant honey bees are aggressive.
 🐝 Giant Honey Bee: Giant honey bee honey is collected by honey hunters.
 🐝 Eastern Honey Bee: Eastern honey bees cook hornets by surrounding them.
 🐝 Eastern Honey Bee: Eastern honey bees resist varroa mites.
@@ -2023,7 +2025,6 @@
 🦑 Broadclub Cuttlefish: Broadclub cuttlefish live on reefs.
 🐚 Textile Cone: Textile cones have patterns like woven cloth.
 🐚 Textile Cone: Textile cones are venomous.
-🐚 Giant Pacific Chiton: Giant Pacific chitons are the largest chitons.
 🐚 Giant Pacific Chiton: Giant Pacific chitons look like meatloaf.
 🐚 Giant Pacific Chiton: Giant Pacific chitons have hidden shell plates.
 🐚 Zebra Mussel: Zebra mussels arrived in ship ballast water.
@@ -2226,7 +2227,6 @@
 🐒 Black-bearded Saki: Black-bearded sakis have puffy beards.
 🐒 Dusky Titi: Dusky titis live in pairs.
 🐒 Tufted Capuchin: Tufted capuchins have tufts on their heads.
-🐒 Tufted Capuchin: Tufted capuchins live in groups.
 🐒 King Colobus: King colobus are endangered.
 🐒 Silvery Lutung: Silvery lutung babies are bright orange.
 🐒 Purple-faced Langur: Purple-faced langurs live only in Sri Lanka.

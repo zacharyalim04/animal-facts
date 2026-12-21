@@ -498,7 +498,6 @@
 🦦 Sea Otter: Sea otters eat about a quarter of their body weight in food every day.
 🦦 Sea Otter: Sea otters protect kelp forests by eating sea urchins that would otherwise destroy them.
 🦦 Sea Otter: A group of sea otters floating together is called a raft.
-🐾 West Indian Manatee: Manatees in Florida gather at warm springs and power plant outflows in winter.
 🦭 Walrus: Both male and female walruses have long tusks.
 🦭 Walrus: Walruses use their tusks to haul themselves out of the water onto ice.
 🦭 Walrus: Walruses find clams on the seafloor using their sensitive whiskers.
@@ -562,6 +561,7 @@
 🦎 Thorny Devil: Thorny devils have a fake head, a knob on their neck they show predators while hiding the real one.
 🦎 Thorny Devil: Thorny devils eat thousands of ants in a single meal.
 🦎 Leopard Gecko: Leopard geckos store fat in their thick tails.
+🦎 Basilisk Lizards: Basilisk lizards can run across water on their back legs, earning them the nickname "Jesus Christ lizard."
 🐍 King Cobra: The king cobra is the world's longest venomous snake, growing over 5 meters.
 🐍 King Cobra: King cobras mostly eat other snakes.
 🐍 King Cobra: King cobras are the only snakes known to build nests for their eggs.
@@ -662,6 +662,8 @@
 🐧 Emperor Penguin: Emperor penguins can't fly, but they can launch themselves out of the water onto the ice.
 🐧 Emperor Penguin: Emperor penguin chicks are covered in fluffy gray down and stand on their parents' feet to keep warm.
 🦉 Snowy Owl: Snowy owls are among the heaviest owls in North America.
+🦎 Jackson's Chameleon: Male Jackson's chameleons have three horns like a tiny triceratops.
+🐢 Desert Tortoise: Desert tortoises can store water in their bladders for months.
 🐢 Painted Turtle: Painted turtle hatchlings can survive being partly frozen in their nest over winter.
 🦎 Komodo Dragon: Komodo dragons can run up to about 20 km/h in short bursts.
 🦎 Komodo Dragon: Komodo dragons use their forked tongues to "smell" food several kilometers away.
@@ -1613,7 +1615,6 @@
 🦈 Thresher Shark: Thresher sharks slap their tails like whips to stun fish.
 🦈 Lemon Shark: Lemon sharks return to the place they were born to give birth.
 🦈 Whitetip Reef Shark: Whitetip reef sharks hunt in groups at night.
-🦈 Nurse Shark: Nurse sharks have whisker-like barbels near their mouths.
 🦈 Bonnethead: A female bonnethead in a zoo gave birth without a male.
 🦈 Scalloped Hammerhead: Scalloped hammerheads dive deep at night to hunt squid.
 🦈 Pacific Sleeper Shark: Pacific sleeper sharks swim very slowly.
@@ -1813,7 +1814,6 @@
 🐒 Red-faced Spider Monkey: Red-faced spider monkeys have red faces.
 🐒 Panamanian White-faced Capuchin: Panamanian white-faced capuchins rub plants on their fur as insect repellent.
 🐒 Bearded Capuchin: Bearded capuchins live in Brazil's dry forests.
-🐒 Venezuelan Red Howler: Venezuelan red howlers rest for long periods.
 🐒 Sportive Lemurs: Sportive lemurs eat leaves.
 🐹 Bush Hyrax: Bush hyraxes share burrows with rock hyraxes.
 🐀 Round-eared Sengi: Round-eared sengis are elephant relatives.
