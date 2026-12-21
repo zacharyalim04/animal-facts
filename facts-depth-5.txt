@@ -78,10 +78,7 @@
 🪲 Dung Beetles: One species of dung beetle can pull over 1,000 times its own body weight.
 🪲 Hercules Beetle: The Hercules beetle is one of the longest beetles in the world, up to about 17 centimeters including its horn.
 🪲 Goliath Beetles: Goliath beetle larvae can weigh up to about 100 grams, among the heaviest insects.
-🪲 Japanese Rhinoceros Beetle: Rhinoceros beetles are among the strongest animals for their size.
-🪲 Japanese Rhinoceros Beetle: In Japan, children keep rhinoceros beetles as pets and hold friendly beetle wrestling matches.
 🪲 European Stag Beetle: Stag beetle larvae live in rotting wood for up to about seven years before becoming adults.
-🪲 European Stag Beetle: Male stag beetles use their huge antler-like jaws to wrestle rivals.
 🦗 Orchid Mantis: The orchid mantis attracts insects better than real flowers in some experiments.
 🦗 Stick Insects: The Lord Howe Island stick insect was thought extinct until about 24 were found on a rocky sea stack in 2001.
 🦗 Stick Insects: One of the longest insects known is a stick insect from China over 60 centimeters long.
@@ -98,8 +95,6 @@
 🕷️ Jumping Spiders: One jumping spider species, Bagheera kiplingi, eats mostly plants.
 🕷️ Diving Bell Spider: The diving bell spider lives underwater in a bubble of air held in a silk web.
 🕷️ Darwin's Bark Spider: Darwin's bark spider spins the largest known orb webs, stretching up to about 25 meters across rivers.
-🕷️ Orb-weaver Spiders: Many orb-weavers eat their webs each night and spin a new one.
-🕷️ Orb-weaver Spiders: Spider silk is stronger than steel of the same thickness.
 🕷️ Southern Black Widow: Black widow venom is about 15 times stronger than rattlesnake venom, but they inject only a tiny amount.
 🕷️ Sydney Funnel-web Spider: No one has died from a funnel-web bite since an antivenom was introduced in 1981.
 🕷️ Social Velvet Spiders: Some spiders live together in colonies of thousands, sharing giant webs.
@@ -231,6 +226,7 @@
 🐒 Philippine Tarsier: Tarsiers are entirely carnivorous primates, eating insects and small animals.
 🐻 Sun Bear: A sun bear's tongue can be over 20 centimeters long, perfect for licking honey and insects out of trees.
 🐫 Bactrian Camel: A thirsty camel can drink over 100 liters of water in about 10 to 15 minutes.
+🐫 Dromedary Camel: Somalia is home to the largest number of dromedary camels in the world.
 🦏 Sumatran Rhinoceros: The Sumatran rhino is the smallest living rhino and the only Asian rhino with two horns.
 🦇 Indian Flying Fox: Flying foxes are bats that eat fruit and nectar, not insects.
 🦇 Indian Flying Fox: Fruit bats help spread seeds and pollinate many plants, including some we eat.
@@ -512,8 +508,6 @@
 🐝 Northern Giant Hornet: The northern giant hornet is the world's largest hornet, up to about 5 centimeters long.
 🐝 Carpenter Bees: Carpenter bees drill perfectly round tunnels in wood to make their nests.
 🐝 Mason Bees: A single mason bee can pollinate as many flowers as about 100 honeybees.
-🐛 Caterpillars: A caterpillar can grow thousands of times larger before turning into a butterfly.
-🐛 Caterpillars: Inside its chrysalis, a caterpillar breaks down into a kind of soup before rebuilding as a butterfly.
 🦋 Swallowtail Butterflies: Young swallowtail caterpillars look like bird droppings to avoid being eaten.
 🦋 Queen Alexandra's Birdwing: Queen Alexandra's birdwing is the largest butterfly in the world, with a wingspan up to about 28 centimeters.
 🦋 Owl Butterflies: Owl butterflies have huge eyespots on their wings that look like owl eyes.
@@ -526,12 +520,12 @@
 🐜 Honeypot Ants: Honeypot ants store food in the swollen bellies of special worker ants that hang from the nest ceiling.
 🐜 Trap-jaw Ants: Trap-jaw ants snap their jaws shut at over 200 km/h, among the fastest movements in the animal world.
 🦗 Grasshoppers: Grasshoppers can leap about 20 times their body length.
-🦗 Grasshoppers: Grasshoppers "sing" by rubbing their back legs against their wings.
 🦗 Katydids: Some katydids look exactly like leaves, complete with fake bite marks and spots.
 🦗 Leaf Insects: Leaf insects sway like leaves in the breeze and even have patterns that look like brown spots.
 🐞 Assassin Bugs: Some assassin bugs carry the bodies of their prey on their backs as camouflage.
 🐞 Treehoppers: Treehoppers have helmets shaped like thorns, ants, or even tiny sculptures.
 🐜 Antlions: Antlion larvae dig cone-shaped pits in sand and wait at the bottom for ants to fall in.
+🦋 Mayflies: Some adult mayflies live for less than a day.
 🕷️ Peacock Spider: Peacock spiders are only about 4 to 5 millimeters long.
 🕷️ Trapdoor Spiders: Trapdoor spiders hide in burrows with silk-hinged doors and pop out to grab passing insects.
 🕷️ Spitting Spider: Spitting spiders catch prey by spitting a zig-zag of sticky, venomous silk.
@@ -1423,6 +1417,7 @@
 🐸 Pouched Frog: Pouched frog tadpoles develop into froglets inside the pouches.
 🐸 Archey's Frog: Archey's frog is one of the most evolutionarily distinct amphibians on Earth.
 🐸 Archey's Frog: Archey's frogs have barely changed in about 200 million years.
+🐸 Malagasy Rainbow Frog: Malagasy rainbow frogs live in canyons in southern Madagascar.
 🐸 Golden Mantella: Golden mantellas are bright orange poisonous frogs.
 🐸 Golden Mantella: Golden mantellas look like poison dart frogs but aren't related.
 🐸 Golden Mantella: Golden mantellas get toxins from the ants they eat.
@@ -2116,6 +2111,7 @@
 🪲 Sea Skaters: Sea skaters lay eggs on floating objects.
 🦗 Double Drummer Cicada: Double drummer cicadas can reach about 120 decibels.
 🦗 Double Drummer Cicada: Double drummer cicadas have drum-like sacs.
+🦗 Green Grocer Cicada: Green grocer cicadas are bright green.
 🦗 Leafhoppers: Leafhoppers jump.
 🦗 Snowy Tree Cricket: Count snowy tree cricket chirps in 13 seconds and add 40 to get Fahrenheit.
 🦗 Great Green Bush-cricket: Great green bush-crickets can bite.
@@ -2192,6 +2188,7 @@
 🦎 New Mexico Whiptail: New Mexico whiptails formed from two other species.
 🦎 Western Banded Gecko: Western banded geckos wave their tails.
 🦎 Cunningham's Skink: Cunningham's skinks live in family groups.
+🦎 Snake-eyed Skinks: Snake-eyed skinks are small.
 🐢 Blanding's Turtle: Blanding's turtles can live over 80 years.
 🐢 Blanding's Turtle: Blanding's turtles seem to not age.
 🐢 Northern Map Turtle: Northern map turtles have map-like lines.
@@ -2201,6 +2198,7 @@
 🐢 Spur-thighed Tortoise: Spur-thighed tortoises can live over 100 years.
 🐢 Russian Tortoise: Russian tortoises were the first animals to travel around the Moon, in 1968.
 🐢 Speke's Hinge-back Tortoise: Speke's hinge-back tortoises eat plants.
+🐢 Roti Island Snake-necked Turtle: Roti Island snake-necked turtles were taken for the pet trade.
 🐊 Broad-snouted Caiman: Broad-snouted caimans live in marshes.
 🐭 Tuco-tuco: Tuco-tucos rarely leave their burrows.
 🐀 Damaraland Mole-rat: Damaraland mole-rats live in colonies with one breeding queen.
@@ -2353,9 +2351,11 @@
 🦅 Tawny Eagle: Tawny eagles live on savannas.
 🦅 Prairie Falcon: Prairie falcons fly fast and low.
 🦅 Pygmy Falcon: Pygmy falcons weigh about 60 grams.
+🦉 Spotted Eagle-owl: Spotted eagle-owls eat insects.
 🦉 Verreaux's Eagle-owl: Verreaux's eagle-owls grunt.
 🦉 Eurasian Pygmy Owl: Eurasian pygmy owls hunt by day.
 🦉 Eurasian Scops Owl: Eurasian scops owls beep like sonar.
+🦉 Eurasian Scops Owl: Eurasian scops owls migrate to Africa.
 🦉 Northern Hawk Owl: Northern hawk owls can spot voles 800 meters away.
 🦉 Morepork: Moreporks call "more-pork."
 🦉 Australian Masked Owl: Australian masked owls screech.

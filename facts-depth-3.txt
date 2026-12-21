@@ -31,7 +31,6 @@
 🐦‍⬛ Eurasian Magpie: Eurasian magpies are one of the few birds that may recognize themselves in a mirror.
 🐦 Australian Magpie: Australian magpies swoop at people who come near their nests in spring.
 🐦 Australian Magpie: Australian magpies have been seen helping each other remove tracking devices.
-🐦 Secretary Bird: The secretary bird appears on the coats of arms of Sudan and South Africa.
 🐦 Hornbills: Female hornbills seal themselves inside tree holes with mud while nesting, and the male passes food through a slit.
 🐦 Hornbills: The helmeted hornbill's casque is solid and has been called "red ivory."
 🐦 Resplendent Quetzal: The quetzal is Guatemala's national bird, and its currency is named the quetzal.
@@ -238,6 +237,7 @@
 🐒 Bonobo: Bonobos have pink lips and dark faces, and their hair often parts down the middle.
 🐒 Bonobo: Bonobos often hold hands, hug, and kiss.
 🐾 Spotted Hyena: Hyenas can digest bones, skin, and even teeth; only hair and hooves are left in their droppings.
+🐕 African Wild Dog: Wild dog packs let pups eat first at a kill.
 🐕 African Wild Dog: African wild dogs have large, round ears that help them hear and lose heat.
 🦓 Okapi: An okapi's tongue is long enough to lick its own eyelids.
 🐾 Aardvark: Aardvarks close their nostrils while digging to keep out dust and insects.
@@ -442,7 +442,6 @@
 🦦 European Mink: European minks have a white patch on both lips, unlike American minks.
 🦦 European Mink: Escaped American minks have pushed out European minks in many areas.
 🦦 European Polecat: Domestic ferrets descend from the European polecat.
-🐈 European Wildcat: European wildcats are very difficult to tame.
 🦌 Roe Deer: Roe deer are among the most common deer in Europe.
 🦌 Roe Deer: Roe deer fawns are often left alone hidden in grass while their mothers feed.
 🦇 Brown Long-eared Bat: Brown long-eared bats have ears almost as long as their bodies.
@@ -875,7 +874,6 @@
 🦎 Australian Water Dragon: Australian water dragons are common in Brisbane and Sydney parks.
 🦎 Australian Water Dragon: Australian water dragons wave their arms to communicate.
 🦎 Chinese Water Dragon: Chinese water dragons have a third eye on top of their heads that senses light.
-🦎 Chinese Water Dragon: Chinese water dragons are popular pets.
 🦎 Sungazer: The sungazer's scientific name honors Smaug, the dragon from The Hobbit.
 🦎 Fire Skink: Fire skinks live in forests of West Africa.
 🦎 Prehensile-tailed Skink: Prehensile-tailed skinks live in family groups called circuli.
@@ -939,6 +937,7 @@
 🐸 Bornean Foot-flagging Frog: Bornean foot-flagging frogs live only on Borneo.
 🐸 Eastern Spadefoot: Eastern spadefoots have vertical pupils.
 🐸 Green Frog: Green frogs make a call that sounds like a loose banjo string.
+🐸 Green Frog: Green frogs are common in ponds across eastern North America.
 🐸 Crawfish Frog: Crawfish frogs live in crayfish burrows.
 🐸 Crawfish Frog: Crawfish frogs make a loud snoring call.
 🐸 Coastal Tailed Frog: Coastal tailed frogs have no vocal sacs.
@@ -1041,7 +1040,6 @@
 🐟 Copperband Butterflyfish: Copperband butterflyfish have a fake eyespot near their tails.
 🐟 Emperor Angelfish: Emperor angelfish have blue and yellow stripes as adults.
 🐟 Queen Angelfish: Queen angelfish have a blue "crown" on their heads.
-🐟 Queen Angelfish: Queen angelfish eat sponges.
 🐟 Royal Gramma: Royal grammas are purple in front and yellow in back.
 🐟 Banggai Cardinalfish: Banggai cardinalfish hide among sea urchin spines.
 🐟 Ribbon Eel: Ribbon eels change color and sex as they age.
@@ -1101,6 +1099,7 @@
 🐟 Common Bream: Common bream feed on the bottom.
 🐟 Common Bream: Common bream are popular with anglers.
 🐟 Tench: Tench have small red eyes.
+🐟 Tench: Tench live in still ponds.
 🐟 Tench: Tench can survive in low-oxygen water.
 🐟 Koi: Some koi sell for over a million dollars.
 🐟 Pacu: Pacus have human-like teeth.
@@ -1537,7 +1536,6 @@
 🦅 Lappet-faced Vulture: Lappet-faced vultures are endangered.
 🦅 Black Vulture: Black vultures have gray heads.
 🦅 Black Vulture: Black vultures roost in groups.
-🦅 Rough-legged Buzzard: Rough-legged buzzards have feathered legs.
 🦅 Rough-legged Buzzard: Rough-legged buzzards breed in the Arctic.
 🦅 Rough-legged Buzzard: Rough-legged buzzards eat lemmings.
 🦉 Long-eared Owl: Long-eared owls have long ear tufts.
@@ -1632,6 +1630,7 @@
 🐟 Pacific Herring: Pacific herring are food for whales and salmon.
 🐟 Pacific Herring: Pacific herring communicate by farting bubbles.
 🐟 Atlantic Saury: Atlantic sauries have long beaks.
+🐟 Needlefishes: Needlefishes leap out of the water.
 🐟 Needlefishes: Leaping needlefishes have injured people.
 🐟 Halfbeaks: Halfbeaks have long lower jaws.
 🐟 Largehead Hairtail: Largehead hairtails swim upright.
@@ -1752,6 +1751,7 @@
 🐛 Saddleback Caterpillar: Saddleback caterpillar stings are painful.
 🦋 Silver-spotted Skipper: Silver-spotted skippers have silver patches.
 🦋 Silver-spotted Skipper: Silver-spotted skipper caterpillars fling their droppings away.
+🦋 Silver-spotted Skipper: Silver-spotted skippers are common.
 🦋 Hercules Moth: Hercules moths have the largest wing area of any moth.
 🦋 Hercules Moth: Adult Hercules moths can't eat.
 🦋 Snout Moths: Snout moths have snout-like mouthparts.
@@ -2038,7 +2038,6 @@
 🪼 Spotted Lagoon Jelly: Spotted lagoon jellies live in Palau's Jellyfish Lake.
 🪼 Atlantic Sea Nettle: Atlantic sea nettles are white.
 🪼 Flower Hat Jelly: Flower hat jellies sting.
-🪼 Sea Gooseberry: Sea gooseberries are comb jellies.
 🪼 Sea Gooseberry: Sea gooseberries have two long tentacles.
 🪼 Venus's Girdle: Venus's girdles are ribbon-shaped comb jellies.
 🪱 Flatworm: Marine flatworms fence with their penises.
@@ -2094,6 +2093,7 @@
 🐦 Western Tanager: Western tanagers live in forests.
 🐦 Green Honeycreeper: Male green honeycreepers are bright green.
 🐦 Green Honeycreeper: Green honeycreepers eat fruit.
+🐦 Common Yellowthroat: Common yellowthroats sing "witchety-witchety."
 🐦 Black-and-white Warbler: Black-and-white warblers have zebra stripes.
 🐦 Black-and-white Warbler: Black-and-white warblers arrive early in spring.
 🐦 Ovenbird: Ovenbirds are warblers.

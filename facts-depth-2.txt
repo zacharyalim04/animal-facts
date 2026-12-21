@@ -38,6 +38,7 @@
 🦋 Blue Morpho Butterfly: Blue morphos drink juice from rotting fruit instead of nectar.
 🦋 Luna Moth: Adult luna moths don't eat and live only about a week.
 🐜 Leafcutter Ants: Leafcutter ants don't eat the leaves they cut; they use them to grow fungus, which they eat.
+🪲 Japanese Rhinoceros Beetle: In Japan, children keep rhinoceros beetles as pets and hold friendly beetle wrestling matches.
 🦗 Stick Insects: Stick insects sway back and forth to look like twigs moving in the breeze.
 🦗 Crickets: Crickets "hear" with ears on their front legs.
 🐜 Termites: Termite mounds have air channels that work like natural air conditioning.
@@ -48,6 +49,7 @@
 🕷️ Goliath Birdeater: Goliath birdeaters flick tiny irritating hairs from their bellies at threats.
 🕷️ Jumping Spiders: Jumping spiders have excellent eyesight and can see in color.
 🕷️ Jumping Spiders: Peacock spiders from Australia dance and wave colorful flaps to attract mates.
+🕷️ Orb-weaver Spiders: Spider silk is stronger than steel of the same thickness.
 🕷️ Sydney Funnel-web Spider: The Australian Reptile Park milks funnel-web spiders to make antivenom.
 🐌 Snails: Some snails can sleep for up to three years when the weather is too dry.
 🦈 Tiger Shark: Tiger sharks are nicknamed the "garbage cans of the sea" because they'll eat almost anything.
@@ -228,6 +230,8 @@
 🐟 Alligator Gar: Alligator gar eggs are poisonous to people and other animals.
 🐉 Blue Dragon Sea Slug: The blue dragon sea slug floats upside down on the ocean surface.
 🐝 Paper Wasps: Paper wasps build their nests by chewing wood into a papery pulp.
+🐛 Caterpillars: A caterpillar can grow thousands of times larger before turning into a butterfly.
+🐛 Caterpillars: Inside its chrysalis, a caterpillar breaks down into a kind of soup before rebuilding as a butterfly.
 🕷️ Wolf Spiders: Wolf spider mothers carry their babies on their backs.
 🕷️ Wolf Spiders: A wolf spider's eyes reflect light, so you can spot them at night with a flashlight.
 🦌 Kirk's Dik-dik: Dik-diks are named after the alarm call females make.
@@ -251,7 +255,6 @@
 🐾 Spotted Hyena: Hyenas recognize each other by voice.
 🐾 Spotted Hyena: Spotted hyenas can chase prey for several kilometers.
 🐕 African Wild Dog: African wild dogs are endangered, with only a few thousand adults left.
-🐕 African Wild Dog: Wild dog packs let pups eat first at a kill.
 🦓 Okapi: Okapis are endangered because of habitat loss and hunting.
 🦓 Okapi: The Okapi Wildlife Reserve is a UNESCO World Heritage Site.
 🐾 Aardvark: Aardvarks have excellent hearing thanks to their long, rabbit-like ears.
@@ -631,6 +634,7 @@
 🪶 Limpkin: Limpkins eat mainly apple snails.
 🪶 Comb-crested Jacana: Comb-crested jacanas are nicknamed "lotus birds" or "Jesus birds."
 🪶 African Jacana: Female African jacanas mate with several males, which do all the parenting.
+🪶 African Jacana: African jacanas have chestnut bodies and blue foreheads.
 🪶 African Jacana: African jacana chicks can swim and dive soon after hatching.
 🪶 Western Grebe: Western grebes carry their chicks on their backs.
 🪶 Northern Fulmar: Northern fulmars spit a foul-smelling oil at intruders near their nests.
@@ -951,6 +955,7 @@
 🐸 Gastric-brooding Frog: Gastric-brooding frog mothers swallowed their eggs and raised the young in their stomachs.
 🐸 Gastric-brooding Frog: Baby gastric-brooding frogs crawled out of their mother's mouth.
 🐸 Malagasy Rainbow Frog: Malagasy rainbow frogs inflate their bodies when threatened.
+🐸 Golden Mantella: Golden mantellas live in a small area of eastern Madagascar.
 🐸 Malabar Gliding Frog: Malabar gliding frogs glide between trees using their webbed feet.
 🐸 Indian Bullfrog: Indian bullfrogs are invasive in Madagascar.
 🐸 Asian Horned Frog: Asian horned frogs have pointed "horns" above their eyes.
@@ -966,7 +971,6 @@
 🐸 Bornean Flat-headed Frog: Bornean flat-headed frogs live in cold, fast streams with lots of oxygen.
 🐸 Eastern Spadefoot: Eastern spadefoots appear after heavy rains to breed.
 🐸 Pacific Tree Frog: Pacific tree frogs can change color between green and brown.
-🐸 Green Frog: Green frogs are common in ponds across eastern North America.
 🐸 Northern Leopard Frog: Northern leopard frogs hunt in grasslands.
 🐸 California Red-legged Frog: California red-legged frogs are threatened.
 🐸 Crawfish Frog: Crawfish frogs live in prairies.
@@ -1110,7 +1114,6 @@
 🐟 Brown Trout: Brown trout have red and black spots.
 🐟 Brown Trout: Brown trout are popular with fly fishermen.
 🐟 Grayling: Graylings live in clean, fast rivers.
-🐟 Tench: Tench live in still ponds.
 🐟 Koi: Koi were bred from carp in Japan.
 🐟 Pacu: Pacus are related to piranhas.
 🐟 Pacu: Pacus help spread tree seeds.
@@ -1630,7 +1633,6 @@
 🐟 Alewife: Alewives are herring relatives.
 🐟 Pacific Sardine: Pacific sardines swim in huge schools.
 🐟 Atlantic Saury: Atlantic sauries are related to flying fish.
-🐟 Needlefishes: Needlefishes leap out of the water.
 🐟 Needlefishes: Needlefishes have green bones.
 🐟 Halfbeaks: Halfbeaks eat seagrass.
 🐟 Escolar: Escolar live in deep water.
@@ -1725,7 +1727,6 @@
 🦋 Hickory Tussock Moth: Hickory tussock moths are tan.
 🐛 Saddleback Caterpillar: Saddleback caterpillars have a green saddle mark.
 🦋 Silver-spotted Skipper: Silver-spotted skippers fly fast.
-🦋 Silver-spotted Skipper: Silver-spotted skippers are common.
 🦋 Hercules Moth: Hercules moths have long tails.
 🦋 Madagascan Sunset Moth: Madagascan sunset moths fly during the day.
 🦋 Madagascan Sunset Moth: Madagascan sunset moths were once thought to be butterflies.
@@ -2092,7 +2093,6 @@
 🐦 Green Honeycreeper: Green honeycreepers are tanagers.
 🐦 Bananaquit: Bananaquits steal nectar by piercing flowers.
 🐦 Common Yellowthroat: Male common yellowthroats have black masks.
-🐦 Common Yellowthroat: Common yellowthroats sing "witchety-witchety."
 🐦 Common Yellowthroat: Common yellowthroats live in marshes.
 🐦 Blackburnian Warbler: Blackburnian warblers nest in conifers.
 🐦 Black-and-white Warbler: Black-and-white warblers creep along bark.

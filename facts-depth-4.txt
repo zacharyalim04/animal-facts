@@ -26,6 +26,7 @@
 🐦 Shoebill: Shoebills can stand completely still for long periods while waiting for prey.
 🐦 Shoebill: Shoebills make a loud clattering sound by clapping their bills.
 🐦 Secretary Bird: A secretary bird's kick can strike with a force of about five times its own body weight.
+🐦 Secretary Bird: The secretary bird appears on the coats of arms of Sudan and South Africa.
 🐦 Resplendent Quetzal: Male quetzals have tail feathers up to about a meter long.
 🐦 Resplendent Quetzal: The ancient Maya and Aztecs considered quetzal feathers sacred.
 🦅 California Condor: Thanks to breeding programs, there are now hundreds of California condors.
@@ -51,12 +52,14 @@
 🪲 Dung Beetles: Ancient Egyptians honored dung beetles, called scarabs, as symbols of the sun god.
 🪲 Hercules Beetle: Hercules beetles can lift many times their own body weight.
 🪲 Bombardier Beetles: Bombardier beetles spray boiling-hot chemicals from their rear ends at attackers.
+🪲 European Stag Beetle: Male stag beetles use their huge antler-like jaws to wrestle rivals.
 🦗 Stick Insects: Some stick insects can reproduce without males.
 🦗 Desert Locust: A locust swarm can eat as much food in a day as tens of thousands of people.
 🪰 Housefly: Flies see the world in slow motion compared to us, which makes them hard to swat.
 🕷️ Goliath Birdeater: Despite its name, the Goliath birdeater rarely eats birds.
 🕷️ Jumping Spiders: Jumping spiders can leap many times their body length.
 🕷️ Darwin's Bark Spider: Darwin's bark spider silk is one of the toughest biological materials known.
+🕷️ Orb-weaver Spiders: Many orb-weavers eat their webs each night and spin a new one.
 🕷️ Southern Black Widow: Female black widows have a red hourglass marking on their bellies.
 🦈 Tiger Shark: Young tiger sharks have dark stripes that fade as they grow up.
 🦈 Shortfin Mako Shark: Makos can leap several meters out of the water.
@@ -106,7 +109,6 @@
 🐻 Sun Bear: Sun bears are the smallest bears in the world.
 🐻 Sun Bear: Sun bears have been observed copying the facial expressions of other sun bears.
 🐫 Bactrian Camel: Camels have two rows of long eyelashes to protect their eyes from sand.
-🐫 Dromedary Camel: Somalia is home to the largest number of dromedary camels in the world.
 🦏 Indian Rhinoceros: Indian rhinos have skin with folds that make them look like they're wearing armor.
 🦏 Indian Rhinoceros: Indian rhinos have just one horn.
 🦏 Indian Rhinoceros: Indian rhinos are good swimmers and often wallow in water.
@@ -223,7 +225,6 @@
 🦪 Oysters: Oysters can change sex during their lives.
 🐝 Northern Giant Hornet: Japanese honeybees defend against giant hornets by surrounding them in a ball and cooking them with body heat.
 ✨ New Zealand Glowworm: Glowworms hang sticky silk threads to catch insects drawn to their light.
-🦋 Mayflies: Some adult mayflies live for less than a day.
 🐛 Centipedes: Centipedes always have an odd number of pairs of legs.
 🐾 Indian Grey Mongoose: Mongooses are famous for fighting cobras, relying on speed and thick fur.
 🐗 Wild Boar: Wild boar piglets have striped coats for camouflage.
@@ -442,6 +443,7 @@
 🐀 Pyrenean Desman: Pyrenean desmans are aquatic relatives of moles.
 🦦 European Polecat: European polecats store live frogs and toads in their dens, paralyzed by a bite.
 🐈 European Wildcat: European wildcats look like large tabby cats with thick, blunt, black-ringed tails.
+🐈 European Wildcat: European wildcats are very difficult to tame.
 🦌 Roe Deer: Roe deer bark like dogs when alarmed.
 🦌 Roe Deer: Roe deer have a white rump patch that flares when they are frightened.
 🐏 Mouflon: Male mouflons have thick, curling horns.
@@ -907,6 +909,7 @@
 🦎 Green Basilisk: Male green basilisks have tall crests on their heads, backs, and tails.
 🦎 Australian Water Dragon: Australian water dragons drop from branches into water to escape.
 🦎 Chinese Water Dragon: Chinese water dragons are bright green.
+🦎 Chinese Water Dragon: Chinese water dragons are popular pets.
 🦎 Common Agama: Male common agamas have bright orange heads and blue bodies.
 🦎 Spiny-tailed Lizards: Spiny-tailed lizards swing their spiked tails at predators.
 🦎 Spiny-tailed Lizards: Spiny-tailed lizards eat mostly plants.
@@ -969,7 +972,6 @@
 🐸 Water-holding Frog: Water-holding frogs store water in their bladders and under their skin.
 🐸 Gastric-brooding Frog: Gastric-brooding frog mothers stopped producing stomach acid while raising their young.
 🐸 Archey's Frog: Archey's frogs don't croak, and they have no eardrums.
-🐸 Malagasy Rainbow Frog: Malagasy rainbow frogs live in canyons in southern Madagascar.
 🐸 Indian Bullfrog: Indian bullfrogs are large and eat small animals, including other frogs.
 🐸 Indian Bullfrog: Indian bullfrogs can leap far across the water.
 🐸 Asian Common Toad: Asian common toads are invasive in Madagascar.
@@ -1069,6 +1071,7 @@
 🐟 Picasso Triggerfish: Picasso triggerfish have patterns that look like abstract art.
 🐟 Copperband Butterflyfish: Copperband butterflyfish have orange bands.
 🐟 Emperor Angelfish: Young emperor angelfish have blue and white rings.
+🐟 Queen Angelfish: Queen angelfish eat sponges.
 🐟 Queen Angelfish: Queen angelfish live on Caribbean reefs.
 🐟 Royal Gramma: Royal grammas swim upside down under ledges.
 🐟 Royal Gramma: Royal grammas live on Caribbean reefs.
@@ -1522,6 +1525,7 @@
 🦅 Eurasian Hobby: Eurasian hobbies catch dragonflies in flight.
 🦅 Eurasian Hobby: Eurasian hobbies can catch swallows.
 🦅 Swainson's Hawk: Swainson's hawks migrate in huge flocks.
+🦅 Rough-legged Buzzard: Rough-legged buzzards have feathered legs.
 🦅 Striated Caracara: Striated caracaras steal from people.
 🦅 Striated Caracara: Striated caracaras live in the Falklands.
 🦅 Striated Caracara: Striated caracaras are called "Johnny rooks."
@@ -1778,7 +1782,6 @@
 🪲 Water Scorpions: Water scorpions grab prey with front legs.
 🪲 Sea Skaters: Sea skaters walk on water.
 🪲 Sea Skaters: Sea skaters are tiny.
-🦗 Green Grocer Cicada: Green grocer cicadas are bright green.
 🦗 Leafhoppers: Leafhoppers flick tiny balls of brochosomes over their bodies.
 🦗 Leafhoppers: Leafhoppers spread plant diseases.
 🦗 Planthoppers: Planthoppers feed on sap.
@@ -1909,7 +1912,6 @@
 🦎 Cunningham's Skink: Cunningham's skinks wedge into rock cracks.
 🦎 Great Desert Skink: Great desert skinks dig large burrow systems.
 🦎 Great Desert Skink: Great desert skinks use communal toilets.
-🦎 Snake-eyed Skinks: Snake-eyed skinks are small.
 🦎 Earless Dragons: Earless dragons have no ear openings.
 🦎 Earless Dragons: Some earless dragons are endangered.
 🦎 Pygmy Spiny-tailed Skink: Pygmy spiny-tailed skinks live in rock cracks.
@@ -1930,7 +1932,6 @@
 🐢 Northern River Terrapin: Northern river terrapins were thought extinct.
 🐢 Northern River Terrapin: Northern river terrapins are large.
 🐢 Roti Island Snake-necked Turtle: Roti Island snake-necked turtles are critically endangered.
-🐢 Roti Island Snake-necked Turtle: Roti Island snake-necked turtles were taken for the pet trade.
 🐢 Giant South American River Turtle: Giant South American river turtles are the largest side-necked turtles.
 🐢 Yellow-spotted River Turtle: Yellow-spotted river turtles eat fruit.
 🐊 Siamese Crocodile: Siamese crocodiles are critically endangered.
@@ -2031,6 +2032,7 @@
 🪼 Atlantic Sea Nettle: Atlantic sea nettles swarm in Chesapeake Bay.
 🪼 Flower Hat Jelly: Flower hat jellies eat fish.
 🪼 Flower Hat Jelly: Flower hat jellies rest on the seafloor.
+🪼 Sea Gooseberry: Sea gooseberries are comb jellies.
 🪼 Sea Gooseberry: Sea gooseberries shimmer with rainbow colors.
 🪼 Venus's Girdle: Venus's girdles shimmer.
 🪸 Elkhorn Coral: Elkhorn coral has branches like elk antlers.
@@ -2294,12 +2296,10 @@
 🦅 Bat Falcon: Bat falcons are small.
 🦅 Pygmy Falcon: Pygmy falcons live in sociable weaver nests.
 🦅 Collared Falconet: Collared falconets are sparrow-sized.
-🦉 Spotted Eagle-owl: Spotted eagle-owls eat insects.
 🦉 Verreaux's Eagle-owl: Verreaux's eagle-owls are Africa's largest owls.
 🦉 Ural Owl: Ural owls attack people near nests.
 🦉 Western Screech Owl: Western screech owls make bouncing-ball calls.
 🦉 Western Screech Owl: Western screech owls nest in tree holes.
-🦉 Eurasian Scops Owl: Eurasian scops owls migrate to Africa.
 🦉 Flammulated Owl: Flammulated owls eat moths.
 🦉 Flammulated Owl: Flammulated owls throw their voices.
 🦉 Powerful Owl: Powerful owls eat possums.
