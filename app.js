@@ -148,39 +148,119 @@ function photoCredit(a) {
   return a.ph ? ` · <a href="https://www.inaturalist.org/photos/${a.ph[2]}" target="_blank" rel="noopener">Photo: ${esc(a.ph[0])}, ${esc(a.ph[1])}</a>` : "";
 }
 function photo(a) {
-  return a.ph ? `<button class="ph" data-photo="${a.id}" aria-label="Enlarge photo of ${esc(a.name)}"><img src="images/a/${a.id}.webp" alt="${esc(a.name)}" loading="lazy" decoding="async" width="88" height="88"></button>` : "";
+  return a.ph ? `<button class="ph" data-photo="${a.id}" aria-label="See photos of ${esc(a.name)}"><img src="images/a/${a.id}.webp" alt="${esc(a.name)}" loading="lazy" decoding="async" width="88" height="88"></button>` : "";
 }
 
-// Full-screen photo viewer. Shows the saved thumbnail at once, then swaps in the
-// large iNaturalist version when online (trying the file types iNaturalist uses).
-function openPhoto(id) {
+// Full-screen photo viewer with swipeable gallery. Slide 1 is the saved thumbnail
+// (swapped for the large iNaturalist version when online); the rest are extra
+// openly licensed iNaturalist photos listed in data/gallery.json, loaded on demand.
+let GALLERY = null;
+const loadGallery = () => GALLERY || (GALLERY = fetch("data/gallery.json").then((r) => (r.ok ? r.json() : {})).catch(() => { GALLERY = null; return {}; }));
+const S3 = "https://inaturalist-open-data.s3.amazonaws.com/photos/";
+
+async function openPhoto(id) {
   const a = DB.animals.find((x) => x.id === id);
   if (!a || !a.ph) return;
+  const slides = [{ by: a.ph[0], lic: a.ph[1], pid: a.ph[2], ext: null }];
   const box = document.createElement("div");
   box.className = "lightbox";
   box.setAttribute("role", "dialog");
-  box.setAttribute("aria-label", `Photo of ${a.name}`);
+  box.setAttribute("aria-label", `Photos of ${a.name}`);
   box.innerHTML = `<button class="lb-close" aria-label="Close">×</button>
-    <img src="images/a/${a.id}.webp" alt="${esc(a.name)}">
-    <div class="lb-cap"><b>${esc(a.name)}</b> <i>${esc(a.sci)}</i><br>
-    <a href="https://www.inaturalist.org/photos/${a.ph[2]}" target="_blank" rel="noopener">Photo: ${esc(a.ph[0])}, ${esc(a.ph[1])}</a></div>`;
-  const img = box.querySelector("img");
-  const exts = ["jpg", "jpeg", "png"];
-  const tryNext = () => {
-    const ext = exts.shift();
-    if (!ext) return;
-    const big = new Image();
-    big.onload = () => { img.src = big.src; };
-    big.onerror = tryNext;
-    big.src = `https://inaturalist-open-data.s3.amazonaws.com/photos/${a.ph[2]}/large.${ext}`;
+    <div class="lb-track" tabindex="-1"></div>
+    <button class="lb-nav lb-prev" aria-label="Previous photo" hidden>‹</button>
+    <button class="lb-nav lb-next" aria-label="Next photo" hidden>›</button>
+    <div class="lb-dots" aria-hidden="true"></div>
+    <div class="lb-cap"><b>${esc(a.name)}</b> <i>${esc(a.sci)}</i><br><span class="lb-credit"></span></div>`;
+  const track = box.querySelector(".lb-track");
+  const dots = box.querySelector(".lb-dots");
+  const credit = box.querySelector(".lb-credit");
+  const prev = box.querySelector(".lb-prev");
+  const next = box.querySelector(".lb-next");
+  let cur = 0;
+
+  const addSlide = (s, i) => {
+    const fig = document.createElement("figure");
+    fig.className = "lb-slide";
+    const img = document.createElement("img");
+    img.alt = `${a.name}, photo ${i + 1}`;
+    img.decoding = "async";
+    if (i === 0) img.src = `images/a/${a.id}.webp`;
+    fig.appendChild(img);
+    track.appendChild(fig);
+    s.img = img;
   };
-  if (navigator.onLine !== false) tryNext();
+  // Load a slide's large image (the first slide tries the file types iNaturalist uses).
+  const load = (i) => {
+    const s = slides[i];
+    if (!s || s.loading || navigator.onLine === false) return;
+    s.loading = true;
+    const exts = s.ext ? [s.ext] : ["jpg", "jpeg", "png"];
+    const tryNext = () => {
+      const ext = exts.shift();
+      if (!ext) { if (i > 0 && !s.img.src) s.img.closest("figure").classList.add("lb-fail"); return; }
+      const big = new Image();
+      big.onload = () => { s.img.src = big.src; };
+      big.onerror = tryNext;
+      big.src = `${S3}${s.pid}/large.${ext}`;
+    };
+    // Show the quicker medium size first on extra slides so swiping never shows a blank.
+    if (i > 0 && s.ext) { s.img.src = `${S3}${s.pid}/medium.${s.ext}`; }
+    tryNext();
+  };
+  const show = (i) => {
+    cur = Math.max(0, Math.min(slides.length - 1, i));
+    const s = slides[cur];
+    credit.innerHTML = `<a href="https://www.inaturalist.org/photos/${s.pid}" target="_blank" rel="noopener">Photo: ${esc(s.by)}, ${esc(s.lic)}</a>`
+      + (slides.length > 1 ? ` <span class="lb-count">${cur + 1} / ${slides.length}</span>` : "");
+    [...dots.children].forEach((d, j) => d.classList.toggle("on", j === cur));
+    prev.hidden = slides.length < 2 || cur === 0;
+    next.hidden = slides.length < 2 || cur === slides.length - 1;
+    load(cur); load(cur + 1); load(cur - 1);
+  };
+  const go = (i) => {
+    i = Math.max(0, Math.min(slides.length - 1, i));
+    track.scrollTo({ left: i * track.clientWidth, behavior: "smooth" });
+  };
+
+  addSlide(slides[0], 0);
+  let raf = 0;
+  track.addEventListener("scroll", () => {
+    cancelAnimationFrame(raf);
+    raf = requestAnimationFrame(() => {
+      const i = Math.round(track.scrollLeft / Math.max(1, track.clientWidth));
+      if (i !== cur) show(i);
+    });
+  }, { passive: true });
+  prev.addEventListener("click", (e) => { e.stopPropagation(); go(cur - 1); });
+  next.addEventListener("click", (e) => { e.stopPropagation(); go(cur + 1); });
+
   const close = () => { box.remove(); document.removeEventListener("keydown", onKey); };
-  const onKey = (e) => { if (e.key === "Escape") close(); };
-  box.addEventListener("click", (e) => { if (!e.target.closest(".lb-cap a")) close(); });
+  const onKey = (e) => {
+    if (e.key === "Escape") close();
+    else if (e.key === "ArrowRight") go(cur + 1);
+    else if (e.key === "ArrowLeft") go(cur - 1);
+  };
+  // Tapping a photo or the controls keeps the viewer open; tapping anywhere else closes it.
+  box.addEventListener("click", (e) => {
+    if (e.target.closest(".lb-cap a, .lb-nav, .lb-slide img, .lb-dots")) return;
+    close();
+  });
   document.addEventListener("keydown", onKey);
   document.body.appendChild(box);
   box.querySelector(".lb-close").focus();
+  show(0);
+
+  // Add the extra photos once the gallery list arrives (cached after the first time).
+  const extra = (await loadGallery())[a.id] || [];
+  if (!box.isConnected || !extra.length) return;
+  for (const [by, lic, pid, ext] of extra) {
+    const s = { by, lic, pid, ext };
+    slides.push(s);
+    addSlide(s, slides.length - 1);
+  }
+  dots.innerHTML = slides.map(() => "<i></i>").join("");
+  show(cur);
 }
 
 // Mind-blowing facts have a headline plus the full story underneath.
