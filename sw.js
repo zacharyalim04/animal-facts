@@ -1,5 +1,5 @@
 // Offline support: caches the whole app (including every fact) on first visit.
-const VERSION = "5327ed85";
+const VERSION = "561beea1";
 const CACHE = `wild-facts-${VERSION}`;
 const FILES = [
   "./",
