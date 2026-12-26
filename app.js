@@ -151,7 +151,7 @@ let GALLERY = null;
 const loadGallery = () => GALLERY || (GALLERY = fetch("data/gallery.json").then((r) => (r.ok ? r.json() : {})).catch(() => { GALLERY = null; return {}; }));
 const S3 = "https://inaturalist-open-data.s3.amazonaws.com/photos/";
 
-async function openPhoto(id) {
+async function openPhoto(id, start = 0) {
   const a = DB.animals.find((x) => x.id === id);
   if (!a || !a.ph) return;
   const slides = [{ by: a.ph[0], lic: a.ph[1], pid: a.ph[2], ext: null }];
@@ -254,6 +254,7 @@ async function openPhoto(id) {
   }
   dots.innerHTML = slides.map(() => "<i></i>").join("");
   show(cur);
+  if (start > 0) requestAnimationFrame(() => { track.scrollLeft = start * track.clientWidth; show(start); });
 }
 
 // Mind-blowing facts have a headline plus the full story underneath.
@@ -426,28 +427,27 @@ async function fillNewsPage(src) {
 
 
 // ---------- animal cards ----------
-// Collectible card for each animal: diet, predators, range, habitat, size and more.
-// Card data lives in data/profiles.json (written by build.mjs), loaded the first time a card opens.
+// Each animal has a flip card. Front: name, scientific name, a swipeable photo slideshow and where
+// it lives. Back: quick info (diet, predators, habitat, size…) and every stored fact, scrolling
+// inside the card. Card info lives in data/profiles.json (written by build.mjs), loaded on first use.
 let PROFILES = null;
 const loadProfiles = () => PROFILES || (PROFILES = fetch("data/profiles.json").then((r) => (r.ok ? r.json() : {})).catch(() => { PROFILES = null; return {}; }));
-// Card colors by class: [label, main color, light color].
+// Accent color and plain-English name for each class.
 const TYPES = {
-  Mammalia: ["Mammal", "#d9822b", "#f7c66d"], Aves: ["Bird", "#2f8bd6", "#94d3ff"], Reptilia: ["Reptile", "#4a9a36", "#aee070"],
-  Amphibia: ["Amphibian", "#159e8e", "#7fe6d1"], Actinopterygii: ["Ray-finned fish", "#2d5fc4", "#86b6ff"], Elasmobranchii: ["Shark or ray", "#4552a6", "#a0abf5"],
-  Holocephali: ["Chimaera", "#4552a6", "#a0abf5"], Sarcopterygii: ["Lobe-finned fish", "#3d5c9e", "#94b2ea"], Myxini: ["Hagfish", "#5b6f8f", "#adbdd8"],
-  Petromyzonti: ["Lamprey", "#5b6f8f", "#adbdd8"], Insecta: ["Insect", "#87a11a", "#d8ec70"], Arachnida: ["Arachnid", "#7649bd", "#c6a6f7"],
-  Malacostraca: ["Crustacean", "#d4542c", "#ffa985"], Hexanauplia: ["Crustacean", "#d4542c", "#ffa985"], Thecostraca: ["Crustacean", "#d4542c", "#ffa985"],
-  Branchiopoda: ["Crustacean", "#d4542c", "#ffa985"], Chilopoda: ["Centipede", "#9c4f2b", "#e3a673"], Diplopoda: ["Millipede", "#9c4f2b", "#e3a673"],
-  Gastropoda: ["Snail or slug", "#c4508b", "#f7a8cf"], Cephalopoda: ["Cephalopod", "#ab3c76", "#f292c4"], Bivalvia: ["Bivalve", "#ab6b76", "#ebb8bf"],
-  Anthozoa: ["Coral or anemone", "#c04aba", "#f5abf0"], Scyphozoa: ["Jellyfish", "#965ad3", "#dab8ff"], Hydrozoa: ["Hydrozoan", "#965ad3", "#dab8ff"],
-  Cubozoa: ["Box jellyfish", "#965ad3", "#dab8ff"], Asteroidea: ["Sea star", "#dc6535", "#ffb994"], Echinoidea: ["Sea urchin", "#87478b", "#d6a0da"],
-  Holothuroidea: ["Sea cucumber", "#876647", "#d9bc9a"], Ophiuroidea: ["Brittle star", "#9c6637", "#e8bd8e"], Polychaeta: ["Bristle worm", "#ab6b56", "#ebbaa5"],
-  Clitellata: ["Segmented worm", "#9c5c56", "#e3ada5"], Onychophora: ["Velvet worm", "#66578b", "#b8abdb"], Eutardigrada: ["Tardigrade", "#66768b", "#b8c7db"],
-  Demospongiae: ["Sponge", "#c49d22", "#f4df80"], Hexactinellida: ["Glass sponge", "#c49d22", "#f4df80"], Merostomata: ["Horseshoe crab", "#6b6647", "#c8c18e"],
+  Mammalia: ["Mammal", "#c97a2a"], Aves: ["Bird", "#2f7fc4"], Reptilia: ["Reptile", "#4a8a36"], Amphibia: ["Amphibian", "#178f81"],
+  Actinopterygii: ["Ray-finned fish", "#2d5fb4"], Elasmobranchii: ["Shark or ray", "#4552a0"], Holocephali: ["Chimaera", "#4552a0"],
+  Sarcopterygii: ["Lobe-finned fish", "#3d5c94"], Myxini: ["Hagfish", "#5b6f8f"], Petromyzonti: ["Lamprey", "#5b6f8f"],
+  Insecta: ["Insect", "#7a9116"], Arachnida: ["Arachnid", "#7049b0"], Malacostraca: ["Crustacean", "#c4502a"], Hexanauplia: ["Crustacean", "#c4502a"],
+  Thecostraca: ["Crustacean", "#c4502a"], Branchiopoda: ["Crustacean", "#c4502a"], Chilopoda: ["Centipede", "#9c4f2b"], Diplopoda: ["Millipede", "#9c4f2b"],
+  Gastropoda: ["Snail or slug", "#b44c80"], Cephalopoda: ["Cephalopod", "#a33c70"], Bivalvia: ["Bivalve", "#9c6670"],
+  Anthozoa: ["Coral or anemone", "#a8459f"], Scyphozoa: ["Jellyfish", "#8a55c4"], Hydrozoa: ["Hydrozoan", "#8a55c4"], Cubozoa: ["Box jellyfish", "#8a55c4"],
+  Asteroidea: ["Sea star", "#c95c30"], Echinoidea: ["Sea urchin", "#80457f"], Holothuroidea: ["Sea cucumber", "#806247"], Ophiuroidea: ["Brittle star", "#946033"],
+  Polychaeta: ["Bristle worm", "#9c6450"], Clitellata: ["Segmented worm", "#94584f"], Onychophora: ["Velvet worm", "#66578b"], Eutardigrada: ["Tardigrade", "#66768b"],
+  Demospongiae: ["Sponge", "#a8861d"], Hexactinellida: ["Glass sponge", "#a8861d"], Merostomata: ["Horseshoe crab", "#6b6647"],
 };
 const STATUS = {
-  LC: ["Least concern", 1], NT: ["Near threatened", 2], VU: ["Vulnerable", 3], EN: ["Endangered", 4], CR: ["Critically endangered", 5],
-  EW: ["Extinct in the wild", 5], EX: ["Extinct", 5], DD: ["Data deficient", 0], NE: ["Not evaluated", 0],
+  LC: "Least concern", NT: "Near threatened", VU: "Vulnerable", EN: "Endangered", CR: "Critically endangered",
+  EW: "Extinct in the wild", EX: "Extinct", DD: "Data deficient", NE: "Not evaluated",
 };
 const DIET_ICON = { carnivore: "🥩", herbivore: "🌿", omnivore: "🍽️", insectivore: "🐜", piscivore: "🐟", "filter feeder": "🫧", nectarivore: "🌺", frugivore: "🍒", scavenger: "🦴", parasite: "🩸", granivore: "🌾", folivore: "🍃", detritivore: "🍂" };
 const activeIcon = (t) => (/night/i.test(t) && /day/i.test(t) ? "🌗" : /night|noct/i.test(t) ? "🌙" : /dawn|dusk|twilight/i.test(t) ? "🌅" : "☀️");
@@ -457,108 +457,188 @@ function typeOf(a, p) {
   const t = p && TYPES[p.cls];
   if (t) return t;
   const c = catById(a.cat);
-  return [p?.clsC ? p.clsC.replace(/s$/, "") : c.name.replace(/s$/, ""), c.color || "#8a7a5a", "#eadfc4"];
+  return [p?.clsC ? p.clsC.replace(/s$/, "") : c.name.replace(/s$/, ""), c.color || "#8a7a5a"];
 }
 
-function wildCard(ai, p) {
+function wildCard(ai, p, extra) {
   const a = DB.animals[ai];
   p = p || {};
-  const [type, c1, c2] = typeOf(a, p);
-  const st = STATUS[p.st] || null;
-  const stars = st ? st[1] : 0;
-  const row = (ico, label, val, k) => (val ? `<div class="wc-row" style="--k:${k}"><dt><span aria-hidden="true">${ico}</span>${label}</dt><dd>${esc(val)}</dd></div>` : "");
-  const more = a.countries.length > 8 ? ` and ${a.countries.length - 8} more` : "";
-  const found = a.countries.length ? a.countries.slice(0, 8).join(", ") + more : a.regions.map((r) => regionById(r).name).join(", ");
-  const tax = [p.cls && `Class ${p.cls}`, p.ord && `Order ${p.ord}`, p.fam && `Family ${p.fam}`].filter(Boolean).join(" · ");
-  return `<div class="wc-wrap" style="--c1:${c1};--c2:${c2}">
-  <div class="wc-glow" aria-hidden="true"></div>
-  <div class="wc rar-${stars}${p.st === "EX" || p.st === "EW" ? " gone" : ""}">
+  const [type, accent] = typeOf(a, p);
+  const photos = [[a.ph?.[0], a.ph?.[1], a.ph?.[2], null], ...(extra || [])].filter((x) => x[2]);
+  const slides = photos.length
+    ? photos.map(([, , pid, ext], k) => `<figure class="wc-slide"><img ${k ? `src="${S3}${pid}/medium.${ext}" loading="lazy"` : `src="images/a/${a.id}.webp"`} alt="${esc(a.name)}, photo ${k + 1}" decoding="async" draggable="false"></figure>`).join("")
+    : `<figure class="wc-slide wc-noph"><span>${a.emoji}</span></figure>`;
+  const places = a.countries.length ? a.countries : a.regions.map((r) => regionById(r).name);
+  const shown = places.slice(0, 6);
+  const info = (ico, label, val) => (val ? `<div class="wc-i"><dt><span aria-hidden="true">${ico}</span>${label}</dt><dd>${esc(val)}</dd></div>` : "");
+  const all = factsOf(ai);
+  const wild = all.filter((i) => DB.facts[i][3] === MAXD);
+  const stored = all.filter((i) => DB.facts[i][3] !== MAXD).sort((x, y) => DB.facts[x][3] - DB.facts[y][3]);
+  const factItem = (i) => {
+    const f = fact(i);
+    markSeen(f.id);
+    return `<li class="wc-fact">${factText(f)}<div class="actions">${saveBtn(f.id)}<button class="chip-btn" data-share="${i}">${icon("share")}Share</button></div></li>`;
+  };
+  const tax = [p.ordC || p.ord, p.famC && p.famC !== p.ordC ? p.famC : p.fam].filter(Boolean).join(" · ");
+  return `<div class="wc" style="--ac:${accent}">
     <div class="wc-inner">
-      <div class="wc-face wc-back" aria-hidden="true"><div class="wc-body"><div class="wc-emblem"><span>🐾</span></div><b>WILD FACTS</b><small>Animal card</small></div></div>
-      <div class="wc-face wc-front"><div class="wc-body">
-        <div class="wc-top">
-          <span class="wc-type">${esc(type)}</span>
-          <span class="wc-no">No. ${String(ai + 1).padStart(4, "0")}</span>
+      <section class="wc-face wc-front" aria-label="${esc(a.name)}, front of card">
+        <div class="wc-show" data-photos="${photos.length}">
+          <div class="wc-track">${slides}</div>
+          ${photos.length > 1 ? `<div class="wc-dots" aria-hidden="true">${photos.map((x, k) => `<i class="${k ? "" : "on"}"></i>`).join("")}</div><span class="wc-count">1 / ${photos.length}</span>` : ""}
         </div>
-        <div class="wc-art">
-          <div class="wc-rays" aria-hidden="true"></div>
-          ${a.ph ? `<img src="images/a/${a.id}.webp" alt="${esc(a.name)}" decoding="async">` : `<span class="wc-emoji">${a.emoji}</span>`}
-        </div>
-        <div class="wc-title">
+        <div class="wc-cover">
+          <div class="wc-kind">${esc(type)}${tax ? ` · ${esc(tax)}` : ""}</div>
           <h2>${esc(a.name)}</h2>
-          <div class="wc-sci">${sciName(a)}${p.famC || p.ordC ? ` · ${esc(p.famC || p.ordC)}` : ""}</div>
+          <div class="wc-sci">${sciName(a)}</div>
+          <div class="wc-where"><span aria-hidden="true">📍</span>${esc(shown.join(", "))}${places.length > shown.length ? ` <small>+${places.length - shown.length} more</small>` : ""}</div>
+          <button class="wc-flip-btn" data-flip>Flip for facts <span aria-hidden="true">↻</span></button>
         </div>
-        ${st ? `<div class="wc-status st-${p.st}"><span>${esc(st[0])}</span>${stars ? `<span class="wc-stars" title="Rarity: the more endangered, the rarer the card">${"★".repeat(stars)}<i>${"★".repeat(5 - stars)}</i></span>` : ""}</div>` : ""}
-        <div class="wc-stats">
-          <div><span>Size</span><b>${esc(p.size || "–")}</b></div>
-          <div><span>Weight</span><b>${esc(p.weight || "–")}</b></div>
-          <div><span>Lifespan</span><b>${esc(p.life || "–")}</b></div>
+      </section>
+      <section class="wc-face wc-back" aria-label="${esc(a.name)}, back of card">
+        <header class="wc-bhead"><b>${esc(a.name)}</b><button class="wc-flip-btn small" data-flip>↻ Flip back</button></header>
+        <div class="wc-scroll">
+          <dl class="wc-info">
+            ${info(DIET_ICON[(p.dt || "").toLowerCase()] || "🍽️", `Diet${p.dt ? ` · ${esc(cap(p.dt))}` : ""}`, p.diet)}
+            ${info("⚠️", "Predators", p.pred)}
+            ${info("🏞️", "Habitat", p.hab)}
+            ${info("📏", "Size", p.size)}
+            ${info("⚖️", "Weight", p.weight)}
+            ${info("⏳", "Lifespan", p.life)}
+            ${info(activeIcon(p.act || ""), "Active", p.act)}
+            ${info("👥", "Social life", p.social)}
+            ${info("🛡️", "Status", STATUS[p.st])}
+            ${info("🧬", "Type", [type, p.ord && `order ${p.ord}`, p.fam && `family ${p.fam}`].filter(Boolean).join(", "))}
+          </dl>
+          ${wild.length ? `<h3>Mind-blowing facts <small>${wild.length}</small></h3><ul class="wc-facts">${wild.map(factItem).join("")}</ul>` : ""}
+          ${stored.length ? `<h3>More facts <small>${stored.length}</small></h3><ul class="wc-facts">${stored.map(factItem).join("")}</ul>` : ""}
         </div>
-        <dl class="wc-rows">
-          ${row(DIET_ICON[(p.dt || "").toLowerCase()] || "🍽️", `Diet${p.dt ? ` · ${esc(cap(p.dt))}` : ""}`, p.diet, 0)}
-          ${row("⚠️", "Predators", p.pred, 1)}
-          ${row("🧭", "Found in", found, 2)}
-          ${row("🏞️", "Habitat", p.hab, 3)}
-          ${row(activeIcon(p.act || ""), "Active", p.act, 4)}
-          ${row("👥", "Social life", p.social, 5)}
-        </dl>
-        ${tax ? `<div class="wc-foot">${esc(tax)}</div>` : ""}
-        <div class="wc-foil" aria-hidden="true"></div>
-      </div></div>
+      </section>
     </div>
-  </div>
-  <div class="wc-burst" aria-hidden="true">${"<i></i>".repeat(14)}</div>
   </div>`;
 }
 
 async function showCard(ai) {
   const stage = document.getElementById("wc-stage");
   if (!stage) return;
-  const p = (await loadProfiles())[DB.animals[ai].id];
+  const a = DB.animals[ai];
+  const [profiles, gallery] = await Promise.all([loadProfiles(), a.ph ? loadGallery() : {}]);
   if (!stage.isConnected) return;
-  stage.innerHTML = wildCard(ai, p);
-  revealCard(stage);
-  // Swap the small saved photo for a sharper iNaturalist copy when online.
-  const a = DB.animals[ai], img = stage.querySelector(".wc-art img");
-  if (!img || !a.ph || navigator.onLine === false) return;
-  const exts = ["jpg", "jpeg", "png"];
-  const tryNext = () => {
-    const ext = exts.shift();
-    if (!ext) return;
-    const big = new Image();
-    big.onload = () => { img.src = big.src; };
-    big.onerror = tryNext;
-    big.src = `${S3}${a.ph[2]}/medium.${ext}`;
-  };
-  tryNext();
+  stage.innerHTML = wildCard(ai, profiles[a.id], gallery[a.id]);
+  stage.classList.remove("in");
+  void stage.offsetWidth;
+  stage.classList.add("in");
+  setupSlideshow(stage, a);
 }
-// The card spins in face down, flips over with a flash of light, then its details fill in.
-function revealCard(stage) {
-  const inner = stage.querySelector(".wc-inner");
-  if (!inner) return;
-  stage.classList.remove("revealed", "revealing");
-  void stage.offsetWidth; // restart the animation
-  if (matchMedia("(prefers-reduced-motion: reduce)").matches) { stage.classList.add("revealed"); return; }
-  stage.classList.add("revealing");
-  const done = () => { if (!stage.classList.contains("revealing")) return; stage.classList.remove("revealing"); stage.classList.add("revealed"); };
-  inner.addEventListener("animationend", (e) => { if (e.target === inner) done(); });
-  setTimeout(done, 2600);
+
+// Swipe through photos on the front; tapping a photo opens it full screen.
+function setupSlideshow(stage, a) {
+  const show = stage.querySelector(".wc-show");
+  const track = show.querySelector(".wc-track");
+  const dots = [...show.querySelectorAll(".wc-dots i")];
+  const count = show.querySelector(".wc-count");
+  const n = +show.dataset.photos;
+  // Upgrade the first photo to a sharper copy when online.
+  const first = track.querySelector("img");
+  if (first && a.ph && navigator.onLine !== false) {
+    const exts = ["jpg", "jpeg", "png"];
+    const tryNext = () => { const ext = exts.shift(); if (!ext) return; const big = new Image(); big.onload = () => { first.src = big.src; }; big.onerror = tryNext; big.src = `${S3}${a.ph[2]}/medium.${ext}`; };
+    tryNext();
+  }
+  track.querySelectorAll("img").forEach((img) => img.addEventListener("error", () => img.closest("figure").classList.add("wc-fail"), { once: true }));
+  let cur = 0, raf = 0;
+  track.addEventListener("scroll", () => {
+    cancelAnimationFrame(raf);
+    raf = requestAnimationFrame(() => {
+      const i = Math.round(track.scrollLeft / Math.max(1, track.clientWidth));
+      if (i === cur) return;
+      cur = i;
+      dots.forEach((d, k) => d.classList.toggle("on", k === i));
+      if (count) count.textContent = `${i + 1} / ${n}`;
+    });
+  }, { passive: true });
+  track.addEventListener("click", () => openPhoto(a.id, cur));
 }
-// The card tilts toward your finger or cursor, and the foil shine follows it.
+
+function flipCard(force) {
+  const card = document.querySelector("#wc-stage .wc");
+  if (!card) return;
+  const on = force ?? !card.classList.contains("flipped");
+  card.classList.toggle("flipped", on);
+  if (on) card.querySelector(".wc-scroll").scrollTop = 0;
+}
+// The card leans toward your finger or cursor a little.
 document.addEventListener("pointermove", (e) => {
-  const card = e.target.closest?.(".wc-stage.revealed .wc");
+  if (e.pointerType === "touch") return;
+  const card = e.target.closest?.("#wc-stage .wc");
   if (!card) return;
   const r = card.getBoundingClientRect();
   const x = (e.clientX - r.left) / r.width, y = (e.clientY - r.top) / r.height;
-  card.style.setProperty("--rx", `${((0.5 - y) * 10).toFixed(2)}deg`);
-  card.style.setProperty("--ry", `${((x - 0.5) * 12).toFixed(2)}deg`);
-  card.style.setProperty("--mx", `${(x * 100).toFixed(1)}%`);
-  card.style.setProperty("--my", `${(y * 100).toFixed(1)}%`);
+  card.style.setProperty("--rx", `${((0.5 - y) * 6).toFixed(2)}deg`);
+  card.style.setProperty("--ry", `${((x - 0.5) * 8).toFixed(2)}deg`);
 }, { passive: true });
 document.addEventListener("pointerout", (e) => {
   const card = e.target.closest?.(".wc");
   if (card && !card.contains(e.relatedTarget)) ["--rx", "--ry"].forEach((k) => card.style.setProperty(k, "0deg"));
 }, { passive: true });
+
+// Option B: the same information laid out as a small web page instead of a card.
+function animalPageHTML(ai, p, extra) {
+  const a = DB.animals[ai];
+  p = p || {};
+  const [type, accent] = typeOf(a, p);
+  const photos = [[a.ph?.[0], a.ph?.[1], a.ph?.[2], null], ...(extra || [])].filter((x) => x[2]);
+  const slides = photos.length
+    ? photos.map(([, , pid, ext], k) => `<figure class="wc-slide"><img ${k ? `src="${S3}${pid}/medium.${ext}" loading="lazy"` : `src="images/a/${a.id}.webp"`} alt="${esc(a.name)}, photo ${k + 1}" decoding="async" draggable="false"></figure>`).join("")
+    : `<figure class="wc-slide wc-noph"><span>${a.emoji}</span></figure>`;
+  const tile = (ico, label, val, wide) => (val ? `<div class="ap-tile${wide ? " wide" : ""}"><span class="ap-ico" aria-hidden="true">${ico}</span><dt>${label}</dt><dd>${esc(val)}</dd></div>` : "");
+  const all = factsOf(ai);
+  const wild = all.filter((i) => DB.facts[i][3] === MAXD);
+  const stored = all.filter((i) => DB.facts[i][3] !== MAXD).sort((x, y) => DB.facts[x][3] - DB.facts[y][3]);
+  const tax = [p.ordC || p.ord, p.famC && p.famC !== p.ordC ? p.famC : p.fam].filter(Boolean).join(" · ");
+  return `<article class="ap" style="--ac:${accent}">
+    <div class="ap-hero wc-show" data-photos="${photos.length}">
+      <div class="wc-track">${slides}</div>
+      ${photos.length > 1 ? `<div class="wc-dots" aria-hidden="true">${photos.map((x, k) => `<i class="${k ? "" : "on"}"></i>`).join("")}</div><span class="wc-count">1 / ${photos.length}</span>` : ""}
+    </div>
+    <header class="ap-head">
+      <div class="wc-kind">${esc(type)}${tax ? ` · ${esc(tax)}` : ""}</div>
+      <h2>${esc(a.name)}</h2>
+      <div class="wc-sci">${sciName(a)}</div>
+      ${STATUS[p.st] ? `<span class="ap-status st-${p.st}">${esc(STATUS[p.st])}</span>` : ""}
+    </header>
+    <nav class="ap-jump" aria-label="Sections">
+      <button data-jump="ap-glance">At a glance</button>
+      <button data-jump="ap-where">Where</button>
+      ${wild.length ? `<button data-jump="ap-wild">Mind-blowing <small>${wild.length}</small></button>` : ""}
+      ${stored.length ? `<button data-jump="ap-more">More facts <small>${stored.length}</small></button>` : ""}
+    </nav>
+    <section id="ap-glance" class="card ap-sec"><h3>At a glance</h3>
+      <dl class="ap-grid">
+        ${tile("📏", "Size", p.size)}${tile("⚖️", "Weight", p.weight)}${tile("⏳", "Lifespan", p.life)}${tile(activeIcon(p.act || ""), "Active", p.act)}
+        ${tile(DIET_ICON[(p.dt || "").toLowerCase()] || "🍽️", `Diet${p.dt ? ` · ${esc(cap(p.dt))}` : ""}`, p.diet, true)}
+        ${tile("⚠️", "Predators", p.pred, true)}${tile("🏞️", "Habitat", p.hab, true)}${tile("👥", "Social life", p.social, true)}
+      </dl>
+    </section>
+    <section id="ap-where" class="card ap-sec"><h3>Where it lives</h3>
+      <div class="pills">
+        ${a.regions.map((r) => `<a class="pill" href="#/region/${r}">${esc(regionById(r).name)}</a>`).join("")}
+        ${a.countries.map((n) => `<a class="pill" href="#/country/${enc(n)}">${esc(n)}</a>`).join("")}
+      </div>
+    </section>
+    ${wild.length ? `<h3 class="section-title" id="ap-wild">Mind-blowing facts <small>${wild.length}</small></h3>${wild.map((i) => factCard(i, { showAnimal: false })).join("")}` : ""}
+    ${stored.length ? `<h3 class="section-title" id="ap-more">More facts <small>${stored.length}</small></h3>${stored.map((i) => factCard(i, { showAnimal: false })).join("")}` : ""}
+  </article>`;
+}
+async function showAnimalPage(ai) {
+  const box = document.getElementById("ap-box");
+  if (!box) return;
+  const a = DB.animals[ai];
+  const [profiles, gallery] = await Promise.all([loadProfiles(), a.ph ? loadGallery() : {}]);
+  if (!box.isConnected) return;
+  box.innerHTML = animalPageHTML(ai, profiles[a.id], gallery[a.id]);
+  setupSlideshow(box, a);
+}
 
 function renderAnimalSearch(q) {
   const box = document.getElementById("aresults");
@@ -706,27 +786,20 @@ const views = {
     };
   },
 
-  animal(id) {
+  animal(id, style) {
     const ai = DB.animals.findIndex((a) => a.id === id);
     if (ai < 0) return notFound();
     const a = DB.animals[ai];
-    const all = factsOf(ai);
-    const wild = all.filter((i) => DB.facts[i][3] === MAXD);
-    const stored = all.filter((i) => DB.facts[i][3] !== MAXD).sort((x, y) => DB.facts[x][3] - DB.facts[y][3]);
+    const asPage = (style || store.get("animalStyle", "card")) === "page";
+    const about = `<section class="card ety-card"><p class="ety"><b>Name meaning.</b> ${esc(a.ety)}</p>
+        <p class="src" style="margin:10px 0 0">Read more: ${a.src.map((k) => sourceLink(k, a)).join(" · ")}${photoCredit(a)}</p></section>`;
     return {
       title: a.name,
       back: true,
-      html: `
-      <div class="wc-stage" id="wc-stage" data-ai="${ai}"><div class="wc-wait">Opening card…</div></div>
-      <div class="wc-actions">
-        ${a.ph ? `<button class="chip-btn" data-photo="${a.id}">Photos</button>` : ""}
-        <button class="chip-btn" data-replay="${ai}">↻ Replay card</button>
-      </div>
-      <section class="card ety-card"><p class="ety"><b>Name meaning.</b> ${esc(a.ety)}</p>
-        <p class="src" style="margin:10px 0 0">Read more: ${a.src.map((k) => sourceLink(k, a)).join(" · ")}${photoCredit(a)}</p></section>
-      ${wild.length ? `<h3 class="section-title">Mind-blowing facts <small>${wild.length}</small></h3>${wild.map((i) => factCard(i, { showAnimal: false })).join("")}` : ""}
-      ${stored.length ? `<h3 class="section-title">All stored facts <small>${stored.length}</small></h3>${stored.map((i) => factCard(i, { showAnimal: false })).join("")}` : ""}`,
-      after: () => showCard(ai),
+      html: asPage
+        ? `<div id="ap-box"><div class="wc-wait">Loading…</div></div>${about}`
+        : `<div class="wc-stage" id="wc-stage"><div class="wc-wait">Loading card…</div></div>${about}`,
+      after: () => (asPage ? showAnimalPage(ai) : showCard(ai)),
     };
   },
 
@@ -882,6 +955,7 @@ $back.addEventListener("click", () => (history.length > 1 ? history.back() : (lo
 window.addEventListener("hashchange", route);
 
 document.addEventListener("click", async (e) => {
+  if (e.target.closest(".wc-cover") && !e.target.closest("button, a")) { flipCard(true); return; }
   const t = e.target.closest("button");
   if (!t) return;
   if (t.dataset.photo) openPhoto(t.dataset.photo);
@@ -892,7 +966,8 @@ document.addEventListener("click", async (e) => {
     slot.innerHTML = factCard(randomIndex(pool));
     slot.firstElementChild.classList.add("fade");
   } else if (t.dataset.more) moreFacts(t.dataset.more);
-  else if (t.dataset.replay) { const st = document.getElementById("wc-stage"); if (st) revealCard(st); }
+  else if (t.hasAttribute("data-flip")) flipCard();
+  else if (t.dataset.jump) document.getElementById(t.dataset.jump)?.scrollIntoView({ behavior: "smooth", block: "start" });
   else if (t.dataset.copy) { await copy(t.dataset.copy); toast("Address copied"); }
   else if (t.dataset.pickTheme) {
     applyTheme(t.dataset.pickTheme);
