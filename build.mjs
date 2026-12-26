@@ -209,8 +209,37 @@ for (const a of animals) {
   a.ph = [by, p.lic.toUpperCase().replace(/^CC-/, "CC ").replace("CC0", "CC0"), Number(p.src.split("/").pop())];
 }
 
+// Animal card profiles (data/profiles/*.txt) merged with iNaturalist taxonomy (data/taxa.json, from tools/fetch-taxa.py).
+// Written to data/profiles.json, which the app loads when an animal's card opens.
+let taxa = {};
+try { taxa = JSON.parse(readFileSync("data/taxa.json", "utf8")); } catch {}
+const profiles = {};
+const byName = new Map(animals.map((a) => [a.name, a]));
+for (const file of readdirSync("data/profiles").filter((f) => f.endsWith(".txt")).sort()) {
+  for (const raw of readFileSync(`data/profiles/${file}`, "utf8").split("\n")) {
+    const ln = raw.trim();
+    if (!ln || ln.startsWith("#")) continue;
+    const p = ln.split("|").map((x) => x.trim());
+    const a = byName.get(p[0]);
+    if (!a) { console.error(`profile for unknown animal: ${p[0]} (${file})`); continue; }
+    if (p.length !== 11) { console.error(`profile needs 11 fields: ${p[0]} (${file})`); continue; }
+    const [, dt, diet, pred, hab, size, weight, life, act, social, st] = p;
+    profiles[a.id] = { dt, diet, pred, hab, size, weight, life, act, social, st };
+  }
+}
+for (const a of animals) {
+  const t = taxa[a.id];
+  if (!t) continue;
+  const p = (profiles[a.id] ||= {});
+  Object.assign(p, { phy: t.phy, cls: t.cls, clsC: t.clsC, ord: t.ord, ordC: t.ordC, fam: t.fam, famC: t.famC });
+  if (t.st) p.st = t.st;
+  if (t.ext) p.st = "EX";
+}
+writeFileSync("data/profiles.json", JSON.stringify(profiles));
+console.log(`profiles: ${Object.values(profiles).filter((p) => p.diet).length} written, ${Object.keys(profiles).length} with taxonomy`);
+
 const out = {
-  version: createHash("sha1").update(JSON.stringify([animals, facts]) + readFileSync("app.js", "utf8") + readFileSync("styles.css", "utf8") + readFileSync("index.html", "utf8")).digest("hex").slice(0, 8),
+  version: createHash("sha1").update(JSON.stringify([animals, facts, profiles]) + readFileSync("app.js", "utf8") + readFileSync("styles.css", "utf8") + readFileSync("index.html", "utf8")).digest("hex").slice(0, 8),
   sources: Object.fromEntries(Object.entries(SOURCES).map(([k, [name, domain]]) => [k, { name, domain }])),
   categories: Object.entries(CATEGORIES).map(([id, [name, emoji, color]]) => ({ id, name, emoji, color })),
   regions: Object.entries(REGIONS).map(([id, [name, emoji]]) => ({ id, name, emoji })),

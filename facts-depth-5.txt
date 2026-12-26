@@ -282,6 +282,7 @@
 🐬 Vaquita: The vaquita is the world's most endangered marine mammal; 2025 surveys found only about 7 to 10 left.
 🐬 Vaquita: Vaquitas are the smallest porpoises, about 1.5 meters long.
 🐬 Amazon River Dolphin: Botos can bend their necks and swim through flooded forests, weaving between trees.
+🐬 Amazon River Dolphin: Botos are the largest river dolphins in the world.
 🐾 West Indian Manatee: Manatees are sometimes called sea cows, and their closest relatives are elephants.
 🐾 West Indian Manatee: Manatees can't survive in water colder than about 20°C for long periods.
 🐾 Dugong: Dugongs can live around 70 years.
@@ -401,16 +402,8 @@
 🦎 Chuckwalla: Chuckwallas wedge themselves into rock cracks and puff up so predators can't pull them out.
 🦎 Crested Gecko: Crested geckos were thought to be extinct until they were rediscovered in 1994.
 🐢 Desert Tortoise: Desert tortoises spend up to 95 percent of their lives in burrows.
-🐢 Common Snapping Turtle: Common snapping turtles can't pull fully into their shells, so they defend themselves by snapping.
-🐢 Pig-nosed Turtle: Pig-nosed turtles have flipper-like legs, like sea turtles, but live in fresh water.
-🐢 Fitzroy River Turtle: The Fitzroy River turtle can breathe through its rear end, absorbing oxygen from water.
-🐍 Rough-scaled Bush Viper: Bush vipers have keeled, spiky scales that make them look like tiny dragons.
-🐍 Sidewinder: Sidewinders move sideways in an S-shape, touching only two points of the hot sand at a time.
 🐍 Eastern Indigo Snake: The eastern indigo snake is the longest native snake in the United States, reaching about 2.6 meters.
 🐍 Spitting Cobras: Spitting cobras can aim venom at an attacker's eyes from about 2 meters away.
-🐍 Yellow-bellied Sea Snake: The yellow-bellied sea snake spends its entire life at sea and can't move well on land.
-🐍 Ball Python: Ball pythons curl into a tight ball with their heads tucked inside when they're scared.
-🐍 Rubber Boa: Rubber boas raise their blunt tails to look like a head, fooling predators.
 🐸 Common Frog: A single common frog can lay around 2,000 eggs in a clump.
 🐸 Natterjack Toad: The natterjack's croak can be heard about 2 kilometers away.
 🐸 Southern Corroboree Frog: Southern corroboree frogs have bright yellow and black stripes and make their own toxins.
@@ -487,12 +480,7 @@
 🐦 Crested Ibis: The crested ibis was down to just seven wild birds in China in 1981 and has since recovered to thousands.
 🦜 Spix's Macaw: Spix's macaws went extinct in the wild in 2000 and were reintroduced to Brazil in 2022.
 🐦 Capercaillie: Male capercaillies make a clicking, popping display call in spring.
-🐊 Mugger Crocodile: Mugger crocodiles have been seen balancing sticks on their snouts, possibly to lure nesting birds.
-🐢 Indian Star Tortoise: The Indian star tortoise has star-shaped patterns on its shell that help it hide in grass.
-🐢 Hermann's Tortoise: Hermann's tortoises are one of the few tortoises native to Europe.
 🦎 Sand Lizard: Male sand lizards turn bright green in spring.
-🐍 Slow Worm: The slow worm looks like a snake but is actually a legless lizard that can blink.
-🐍 Grass Snake: Grass snakes play dead and release a stinky fluid when caught.
 🦎 Argentine Black and White Tegu: Argentine black-and-white tegus can raise their body temperature during breeding season, a bit like warm-blooded animals.
 🦎 Galápagos Land Iguanas: A pink land iguana species lives only on Wolf Volcano in the Galápagos.
 🐟 Arctic Char: Arctic char live farther north than any other freshwater fish.
@@ -610,6 +598,7 @@
 🐃 Yak: Yaks can't handle heat well and become uncomfortable above about 15°C.
 🐃 Takin: Takins can weigh up to about 350 kilograms.
 🐃 Takin: Takins live in herds that can number up to about 100 in summer.
+🐆 Clouded Leopard: Clouded leopards use their long tails for balance in the trees.
 🐆 Clouded Leopard: The Sunda clouded leopard of Borneo and Sumatra is a separate species.
 🐕 Dhole: Dhole packs can have more than 30 members.
 🦊 Raccoon Dog: Raccoon dogs were introduced to Europe from Asia in the 1900s for the fur trade.
@@ -816,6 +805,7 @@
 🐿️ Common Treeshrew: Treeshrews are not true shrews and have their own mammal order.
 🐿️ Common Treeshrew: Treeshrews are close relatives of primates.
 🐿️ Indian Giant Squirrel: Indian giant squirrels can be up to about 1 meter long, including their tails.
+🐿️ Indian Giant Squirrel: Indian giant squirrels have colorful fur in maroon, orange, cream, and black.
 🐿️ Indian Giant Squirrel: Indian giant squirrels can leap about 6 meters between trees.
 🐿️ Japanese Giant Flying Squirrel: Japanese giant flying squirrels can glide about 160 meters.
 🐿️ Japanese Giant Flying Squirrel: Japanese giant flying squirrels are found only in Japan.
@@ -869,6 +859,7 @@
 🐿️ Thirteen-lined Ground Squirrel: Thirteen-lined ground squirrels hibernate for up to about eight months.
 🐿️ Southern Flying Squirrel: Southern flying squirrels can glide about 45 meters between trees.
 🐿️ Southern Flying Squirrel: Southern flying squirrels glow pink under ultraviolet light.
+🐿️ Southern Flying Squirrel: Southern flying squirrels share nests in winter to stay warm.
 🐿️ American Red Squirrel: American red squirrels drink sugary maple sap by biting into trees.
 🐿️ Yellow-bellied Marmot: Yellow-bellied marmots hibernate for up to eight months a year.
 🐿️ Yellow-bellied Marmot: Yellow-bellied marmots have been studied in Colorado's Rocky Mountains for more than 60 years.
@@ -1223,6 +1214,7 @@
 🐦 Splendid Fairywren: Splendid fairywrens have long, upright tails.
 🐦 Apostlebird: Apostlebirds were named because they were thought to travel in groups of 12, like the apostles.
 🐦 Rifleman: The rifleman is New Zealand's smallest bird, weighing about 6 grams.
+🐦 Rifleman: Riflemen were named after the green uniforms of colonial riflemen.
 🐦 Huia: The last confirmed sighting of a huia was in 1907.
 🐦 Huia: A single huia feather sold for a record price at auction in 2010.
 🐦 New Zealand Bellbird: Captain Cook's naturalist Joseph Banks described the bellbird's song as the most melodious wild music he had ever heard.
@@ -1488,6 +1480,7 @@
 🐙 Wunderpus: The wunderpus was formally described in 2006.
 🐙 Glass Octopus: Only the eyes, optic nerves, and digestive organs of a glass octopus are visible.
 🐙 Blanket Octopuses: Female blanket octopuses can be up to about 40,000 times heavier than males.
+🐙 Blanket Octopuses: Female blanket octopuses unfurl a huge cape-like web when threatened.
 🐙 Blanket Octopuses: Male blanket octopuses are only about 2.4 centimeters long.
 🐙 Seven-arm Octopus: Seven-arm octopuses are one of the largest octopuses, reaching about 3.5 meters.
 🦑 Humboldt Squid: Humboldt squid hunt in groups of up to about 1,200.
@@ -1913,6 +1906,7 @@
 🦅 Eurasian Hobby: Eurasian hobbies catch dragonflies in flight.
 🦅 Swainson's Hawk: Swainson's hawks migrate about 20,000 kilometers round trip to Argentina.
 🦅 Striated Caracara: Striated caracaras are bold and curious.
+🦅 Striated Caracara: Striated caracaras steal from people.
 🦉 Long-eared Owl: Long-eared owls hunt voles.
 🐦 Goldcrest: Goldcrests are the smallest birds in Britain, weighing about 5–6 grams.
 🐦 Long-tailed Widowbird: Male long-tailed widowbirds have tails about 50 centimeters long.
@@ -2033,6 +2027,7 @@
 🐟 Giant Kelpfish: Giant kelpfish sway with kelp.
 🐟 Ocean Pout: Ocean pouts have antifreeze proteins.
 🐟 Ocean Pout: Ocean pouts guard eggs.
+🐟 Lingcod: Some lingcod have blue-green flesh.
 🐟 Pacific Halibut: Pacific halibut can weigh over 200 kilograms.
 🐟 Pacific Halibut: Pacific halibut can live over 50 years.
 🐟 Tonguefishes: Tonguefishes have small mouths.
@@ -2087,6 +2082,7 @@
 🦗 Great Green Bush-cricket: Great green bush-crickets are large.
 🦗 True Katydids: True katydids sing "katy-did."
 🦗 True Katydids: True katydids live high in trees.
+🦗 Migratory Locust: Migratory locusts eat crops.
 🦗 Rocky Mountain Locust: A Rocky Mountain locust swarm in 1875 may have covered about 510,000 square kilometers.
 🦗 Rocky Mountain Locust: Rocky Mountain locusts went extinct around 1902.
 🦗 Pygmy Grasshoppers: Pygmy grasshoppers swim.
@@ -2181,6 +2177,7 @@
 🐊 Broad-snouted Caiman: Broad-snouted caimans live in marshes.
 🐭 Tuco-tuco: Tuco-tucos rarely leave their burrows.
 🐀 Damaraland Mole-rat: Damaraland mole-rats live in colonies with one breeding queen.
+🐀 Damaraland Mole-rat: Damaraland mole-rats dig tunnels.
 🐀 Blind Mole-rat: Blind mole-rats bang their heads on tunnel walls to communicate.
 🐭 Garden Dormouse: Garden dormice hibernate.
 🐭 Grasshopper Mouse: Grasshopper mice are carnivores.
@@ -2287,6 +2284,7 @@
 🦝 Crab-eating Raccoon: Crab-eating raccoons are active at night.
 🦡 Sable: Sables hunt chipmunks.
 🦡 Least Weasel: Least weasels are the smallest carnivorans.
+🦡 Least Weasel: Least weasels fit through mouse holes.
 🦡 Steppe Polecat: Steppe polecats live in burrows.
 🦡 Ferret-badger: Ferret-badgers have masks.
 🦦 Spotted-necked Otter: Spotted-necked otters need clear water.
@@ -2350,6 +2348,7 @@
 🦉 Eurasian Scops Owl: Eurasian scops owls beep like sonar.
 🦉 Eurasian Scops Owl: Eurasian scops owls migrate to Africa.
 🦉 Northern Hawk Owl: Northern hawk owls can spot voles 800 meters away.
+🦉 Powerful Owl: Powerful owls hold prey all day.
 🦉 Morepork: Moreporks call "more-pork."
 🦉 Australian Masked Owl: Australian masked owls screech.
 🦉 Oriental Bay Owl: Oriental bay owls are related to barn owls.
@@ -2379,6 +2378,7 @@
 🐟 Striped Bass: Striped bass swim up rivers to spawn.
 🐟 Striped Bass: Striped bass are game fish.
 🐟 White Perch: White perch are invasive in the Great Lakes.
+🐟 Pumpkinseed: Pumpkinseeds have orange spots.
 🐟 Chain Pickerel: Chain pickerels have chain-like patterns.
 🐟 Shortnose Sturgeon: Shortnose sturgeon live in rivers.
 🐟 White Sturgeon: White sturgeon can live over 100 years.

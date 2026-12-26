@@ -203,7 +203,6 @@
 🦌 Red Deer: Red deer stags roar during the autumn rut to show off their strength.
 🦊 Arctic Fox: Arctic fox fur changes from white in winter to brown or gray in summer.
 🦊 Arctic Fox: Arctic foxes often follow polar bears to eat their leftovers.
-🐾 Ermine: Ermines, also called stoats, turn white in winter, except for a black tip on their tails.
 🦦 Asian Small-clawed Otter: The Asian small-clawed otter is the smallest otter in the world.
 🐈 Fishing Cat: Fishing cats have partly webbed paws and dive into water to catch fish.
 🐈 Sand Cat: Sand cats can survive without drinking water, getting moisture from their prey.
@@ -225,7 +224,6 @@
 🐦 Great Crested Grebe: Great crested grebes perform a "weed dance," rising up chest-to-chest holding water plants.
 🐦 Great Crested Grebe: Grebe chicks ride on their parents' backs.
 🐦 Sociable Weaver: Sociable weavers build giant apartment nests that can house hundreds of birds.
-🐦 Tūī: Tūī have two voice boxes and can sing two notes at once.
 🐦 Zebra Finch: Young zebra finches learn their songs from their fathers.
 🦎 Central Bearded Dragon: Bearded dragons puff up and darken their spiky "beards" when threatened.
 🦎 Central Bearded Dragon: Bearded dragons wave an arm to signal submission to other dragons.
@@ -234,6 +232,7 @@
 🦎 Anoles: Male anoles flash a colorful throat fan called a dewlap.
 🦎 Jackson's Chameleon: Jackson's chameleons give birth to live babies.
 🦎 Crested Gecko: Crested geckos can't regrow their tails if they drop them.
+🐍 Ball Python: Ball pythons curl into a tight ball with their heads tucked inside when they're scared.
 🐸 Common Toad: Common toads return to the same pond where they were born to breed, sometimes crossing roads.
 🐟 Blue Tang: Young blue tangs are bright yellow and turn blue as they grow.
 🐠 Reef Triggerfish: The reef triggerfish called humuhumunukunukuāpuaʻa is the state fish of Hawaii.
@@ -275,6 +274,7 @@
 🐦 Great Indian Bustard: The great Indian bustard is one of the heaviest flying birds and critically endangered.
 🐦 Rufous Hornero: The rufous hornero builds an oven-shaped nest out of mud and is the national bird of Argentina.
 🦅 Red Kite: Red kites were nearly wiped out in England but were reintroduced and are now common.
+🐍 Grass Snake: Grass snakes play dead and release a stinky fluid when caught.
 🐟 European Eel: European eels travel thousands of kilometers to spawn in the Sargasso Sea.
 🐟 European Eel: No one has ever seen European eels spawn in the wild.
 🦛 Pygmy Hippopotamus: Pygmy hippos are endangered, with only a few thousand left in the wild.
@@ -542,6 +542,7 @@
 🐁 Mahogany Glider: Mahogany gliders are endangered.
 🦔 Lowland Streaked Tenrec: Lowland streaked tenrecs have yellow and black stripes and spines.
 🐺 Thylacine: Female and male thylacines both had pouches.
+🐋 Sperm Whale: Sperm whales are the largest toothed predators on Earth.
 🐋 Sperm Whale: Sperm whales only have teeth in their lower jaws.
 🐋 Beluga Whale: Belugas gather by the thousands in estuaries such as Canada's Churchill River in summer.
 🐋 Bowhead Whale: Bowhead whales live in Arctic waters all year.
@@ -711,6 +712,7 @@
 🐦 Black Grouse: Male black grouse have lyre-shaped tails and red eyebrows.
 🐦 Black Grouse: Male black grouse gather at leks at dawn to bubble, hiss, and fight.
 🐦 Black Grouse: Female black grouse are called greyhens and are brown and speckled.
+🐦 Common Pheasant: Tens of millions of pheasants are released each year in the United Kingdom.
 🐦 Great Argus: Charles Darwin used the great argus as an example of sexual selection.
 🐦 Satyr Tragopan: Male satyr tragopans inflate a colorful patterned throat flap called a lappet.
 🐦 Vulturine Guineafowl: Vulturine guineafowl have striking cobalt-blue chests with white stripes.
@@ -1254,7 +1256,6 @@
 🦋 Cracker Butterflies: Cracker butterflies make cracking sounds with their wings.
 🦋 Cracker Butterflies: Cracker butterflies blend with tree bark.
 🦋 Cracker Butterflies: Cracker butterflies eat rotting fruit.
-🦋 Ulysses Butterfly: Ulysses butterflies are a symbol of tourism in Queensland.
 🦋 Goliath Birdwing: Goliath birdwings live in New Guinea.
 🦋 Rosy Maple Moth: Rosy maple moths are pink and yellow.
 🦋 Rosy Maple Moth: Rosy maple moths are small silk moths.
@@ -1565,7 +1566,6 @@
 🐦 Lesser Bird-of-paradise: Lesser birds-of-paradise display in groups.
 🐦 Twelve-wired Bird-of-paradise: Twelve-wired birds-of-paradise are yellow and black.
 🐦 Magnificent Riflebird: Magnificent riflebirds have shiny blue throats.
-🐦 Magnificent Riflebird: Magnificent riflebirds live in rainforests.
 🐦 Scarlet Robin: Scarlet robins aren't related to European robins.
 🐦 Purple Sunbird: Male purple sunbirds are shiny purple.
 🐦 Purple Sunbird: Purple sunbirds build hanging nests.
@@ -1602,7 +1602,6 @@
 🐟 Walking Catfish: Walking catfish breathe air.
 🐟 Walking Catfish: Walking catfish are invasive in Florida.
 🐟 Zebra Pleco: Zebra plecos live only in the Xingu River.
-🐟 Zebra Pleco: Zebra plecos are armored catfish.
 🐟 Tiger Barb: Tiger barbs have four black stripes.
 🐟 Tiger Barb: Tiger barbs swim in schools.
 🐟 Tiger Barb: Tiger barbs are popular aquarium fish.
@@ -2168,6 +2167,7 @@
 🦡 Banded Palm Civet: Banded palm civets have dark bands.
 🐈 Large-spotted Genet: Large-spotted genets have big spots.
 🐈 Large-spotted Genet: Large-spotted genets live near houses.
+🐈 Large-spotted Genet: Large-spotted genets climb.
 🐈 African Linsang: African linsangs build nests.
 🐈 Banded Linsang: Banded linsangs are related to cats.
 🐈 Banded Linsang: Banded linsangs are rarely seen.

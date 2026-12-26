@@ -10,7 +10,6 @@
 🥝 Kiwi: Kiwis are the only birds with nostrils at the tip of their bills.
 🦜 Kākāpō: The kākāpō is the world's heaviest parrot and cannot fly.
 🦜 Kākāpō: Every kākāpō alive has a name and is tracked by conservationists.
-🦜 Kea: The kea is the world's only alpine parrot, living in New Zealand's mountains.
 🦜 Scarlet Macaw: Macaws gather at clay licks along rivers in Peru to eat clay, which may supply them with sodium.
 🦜 Scarlet Macaw: Scarlet macaws mate for life.
 🦜 Scarlet Macaw: The scarlet macaw is the national bird of Honduras.
@@ -187,6 +186,7 @@
 🪱 Caecilians: Most caecilians live underground and are rarely seen.
 🐸 Coquí: Coquí frogs hatch directly from eggs as tiny frogs, skipping the tadpole stage.
 🐹 Golden Hamster: Hamsters can fill their cheek pouches until their heads look twice as wide.
+🐾 Ermine: Ermines, also called stoats, turn white in winter, except for a black tip on their tails.
 🦦 North American River Otter: River otters slide down muddy and snowy banks, apparently for fun.
 🦦 Giant Otter: Giant otters live in family groups and hunt piranhas and catfish.
 🐈 Pallas's Cat: Pallas's cats have round pupils, unlike most small cats.
@@ -207,9 +207,12 @@
 🦅 African Fish Eagle: The African fish eagle's ringing call is often called "the voice of Africa."
 🦅 African Fish Eagle: The African fish eagle is the national bird of Zambia, Zimbabwe, and South Sudan.
 🦆 Common Eider: In Iceland, people collect eider down from nests after the ducklings leave, without harming the birds.
+🐦 Tūī: Tūī have two voice boxes and can sing two notes at once.
 🐦 Sunbirds: Sunbirds are the Old World's answer to hummingbirds, sipping nectar with long, curved bills.
+🐢 Fitzroy River Turtle: The Fitzroy River turtle can breathe through its rear end, absorbing oxygen from water.
 🐢 Kemp's Ridley Sea Turtle: Kemp's ridley sea turtles nest in large groups during the day, an event called an arribada.
 🐢 Kemp's Ridley Sea Turtle: Kemp's ridley is the smallest and most endangered sea turtle.
+🐍 Rubber Boa: Rubber boas raise their blunt tails to look like a head, fooling predators.
 🐸 Natterjack Toad: Natterjack toads run instead of hop.
 🐸 Spring Peeper: Spring peepers are tiny, but their chorus of peeps is one of the first sounds of spring.
 🐸 Vietnamese Mossy Frog: Vietnamese mossy frogs look exactly like clumps of moss and roll into a ball when scared.
@@ -258,6 +261,8 @@
 🐦 Andean Cock-of-the-rock: The Andean cock-of-the-rock is the national bird of Peru, with a bright orange crest that hides its beak.
 🦅 Gyrfalcon: The gyrfalcon is the largest falcon in the world.
 🐦 Little Auk: Millions of little auks breed in Greenland, one of the most abundant seabirds of the Arctic.
+🐢 Hermann's Tortoise: Hermann's tortoises are one of the few tortoises native to Europe.
+🐍 Slow Worm: The slow worm looks like a snake but is actually a legless lizard that can blink.
 🐟 Silver Arowana: Arowanas can leap out of the water to snatch insects and even birds from branches.
 🐒 Bonobo: Bonobos have pink lips and dark faces, and their hair often parts down the middle.
 🐒 Bonobo: Bonobos often hold hands, hug, and kiss.
@@ -369,7 +374,6 @@
 🐾 Cuscuses: Male common spotted cuscuses have blotchy coats, while females are often plain.
 🫏 Donkey: Donkeys are known for being cautious, not stubborn.
 🐹 Golden Hamster: Golden hamsters are nocturnal.
-🦌 Pudús: Male pudús have short, spike-like antlers.
 🐘 African Forest Elephant: Forest elephants are smaller than savanna elephants and have rounder ears.
 🐘 African Forest Elephant: Forest elephant herds are usually smaller than savanna elephant herds, often just a mother and her young.
 🦌 Sable Antelope: Sable antelopes graze in wooded savannas near water.
@@ -430,7 +434,6 @@
 🐎 Przewalski's Horse: Mongolians call Przewalski's horse "takhi," meaning "spirit."
 🐐 Himalayan Tahr: Himalayan tahrs have rubbery hooves that grip smooth rocks.
 🦌 Tibetan Antelope: Shahtoosh shawls are banned because several chiru are killed to make one.
-🦊 Tibetan Fox: Tibetan foxes have strangely square-shaped faces.
 🦊 Tibetan Fox: Tibetan foxes mainly hunt pikas.
 🦊 Corsac Fox: Corsac foxes are more social than most foxes and sometimes share dens.
 🦊 Corsac Fox: Corsac foxes can go long periods without drinking.
@@ -660,7 +663,6 @@
 🪶 Sooty Tern: Sooty terns are also called "wideawakes" for their loud calls.
 🪶 Crested Auklet: Crested auklets have a curled crest of feathers on their foreheads.
 🪶 South Polar Skua: South polar skuas have been seen near the South Pole, farther south than almost any other bird.
-🪶 Great Skua: Great skuas are nicknamed "bonxies" in Shetland.
 🪶 Great Skua: Great skuas eat other seabirds, including puffins.
 🪶 Great Skua: Great skuas strike people on the head to defend their nests.
 🪶 Sanderling: Sanderlings breed in the high Arctic.
@@ -1222,13 +1224,13 @@
 🦋 Karner Blue: Karner blues are endangered.
 🦋 Gulf Fritillary: Gulf fritillaries are bright orange.
 🦋 Gulf Fritillary: Gulf fritillaries migrate into Florida in autumn.
-🦋 Julia Butterfly: Julia butterflies drink the tears of caimans and turtles for salt.
 🦋 Julia Butterfly: Julia butterflies are bright orange.
 🦋 Julia Butterfly: Julia butterfly caterpillars eat passionflower vines.
 🦋 Orange Oakleaf: Orange oakleaf butterflies look exactly like dead leaves when their wings are closed.
 🦋 Orange Oakleaf: Orange oakleaf wing patterns even mimic leaf veins and mold spots.
 🦋 Malachite Butterfly: Malachite butterflies are green and black, like the mineral malachite.
 🦋 Malachite Butterfly: Malachite butterflies eat rotting fruit and bird droppings.
+🦋 Ulysses Butterfly: Ulysses butterflies are a symbol of tourism in Queensland.
 🦋 Goliath Birdwing: Goliath birdwings are among the largest butterflies in the world.
 🦋 Goliath Birdwing: Male Goliath birdwings are green, orange, and black.
 🦋 Apollo Butterfly: Female Apollo butterflies get a waxy plug after mating.
@@ -1353,7 +1355,6 @@
 🕷️ Ticks: Ticks wait on grass to grab hosts.
 🕷️ Red Velvet Mites: Red velvet mites are arachnids.
 🕷️ House Dust Mites: House dust mites eat dead skin.
-🐛 Giant Desert Centipede: Giant desert centipedes bite.
 🐛 House Centipede: House centipedes eat cockroaches.
 🐛 House Centipede: House centipedes live in damp houses.
 🐛 Yellow-spotted Millipede: Yellow-spotted millipedes release cyanide.
@@ -1554,6 +1555,7 @@
 🐦 Twelve-wired Bird-of-paradise: Males brush the female's face with their wires.
 🐦 Magnificent Riflebird: Male magnificent riflebirds form a circle with their wings.
 🐦 Magnificent Riflebird: Magnificent riflebirds make whistling calls.
+🐦 Magnificent Riflebird: Magnificent riflebirds live in rainforests.
 🐦 Western Parotia: Western parotias live in New Guinea.
 🐦 Malachite Kingfisher: Malachite kingfishers are tiny and colorful.
 🐦 Malachite Kingfisher: Malachite kingfishers dive for fish.
@@ -1590,6 +1592,7 @@
 🐟 Piraíba: Piraíba are called "goliath catfish."
 🐟 Walking Catfish: Walking catfish can wriggle across land.
 🐟 Zebra Pleco: Zebra plecos are threatened by a dam.
+🐟 Zebra Pleco: Zebra plecos are armored catfish.
 🐟 Tiger Barb: Tiger barbs nip other fish's fins.
 🐟 Pearl Gourami: Male pearl gouramis build bubble nests.
 🐟 Pearl Gourami: Pearl gouramis breathe air.
@@ -1632,7 +1635,6 @@
 🐟 Halfbeaks: Halfbeaks have long lower jaws.
 🐟 Largehead Hairtail: Largehead hairtails swim upright.
 🐟 Cobia: Cobia grow fast.
-🐟 Greater Amberjack: Greater amberjacks are the largest jacks.
 🐟 Greater Amberjack: Greater amberjacks hunt in groups.
 🐟 Japanese Amberjack: Japanese amberjack have different names at each age.
 🐟 Japanese Amberjack: Japanese amberjack are farmed in Japan.
@@ -1660,7 +1662,6 @@
 🐟 Pennant Bannerfish: Pennant bannerfish look like Moorish idols.
 🐟 Pennant Bannerfish: Pennant bannerfish swim in groups.
 🐟 Garibaldi: Garibaldis are bright orange.
-🐟 Garibaldi: Garibaldis are named after an Italian general.
 🐟 Sergeant Major: Male sergeant majors guard eggs.
 🐟 Sergeant Major: Sergeant majors turn blue when guarding.
 🐟 Sergeant Major: Sergeant majors are common on reefs.
@@ -1763,7 +1764,6 @@
 🪲 Asian Longhorned Beetle: Thousands of trees were cut down to stop them.
 🪲 Coconut Rhinoceros Beetle: Coconut rhinoceros beetles have a single horn.
 🪲 Eastern Hercules Beetle: Male Eastern Hercules beetles have horns.
-🪲 Eastern Hercules Beetle: Eastern Hercules beetles eat fruit.
 🪲 Green June Beetle: Green June beetles buzz loudly.
 🪲 Figeater Beetle: Figeater beetles buzz like bumblebees.
 🪲 Rose Chafer: Rose chafers are metallic green.

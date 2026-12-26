@@ -1,0 +1,5 @@
+# Animal card profiles. One line per animal:
+# Exact Animal Name | diet type | what it eats | main predators | habitat | size | weight | lifespan | active when | social life | IUCN status
+# Diet types: carnivore, herbivore, omnivore, insectivore, piscivore, filter feeder, nectarivore, frugivore, scavenger, parasite
+# IUCN: LC, NT, VU, EN, CR, EW, EX, DD, NE (iNaturalist's status is used instead when it has one)
+Emperor Penguin | carnivore | Fish, krill and squid caught on dives over 500 m deep | Leopard seals and orcas at sea; giant petrels and skuas take eggs and chicks | Antarctic sea ice and the icy Southern Ocean | 1.1–1.3 m tall | 22–45 kg | About 20 years | Day | Breeding colonies of thousands that huddle for warmth | NT

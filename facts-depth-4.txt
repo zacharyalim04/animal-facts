@@ -5,6 +5,7 @@
 🦅 Golden Eagle: The golden eagle is the national bird of Mexico.
 🥝 Kiwi: New Zealanders are nicknamed "Kiwis" after this national bird.
 🥝 Kiwi: Kiwi feathers look and feel more like hair than typical feathers.
+🦜 Kea: The kea is the world's only alpine parrot, living in New Zealand's mountains.
 🦜 Kea: Keas are famously curious and mischievous, often pulling rubber off cars.
 🦜 African Grey Parrot: African greys have been shown to help other parrots without expecting anything in return.
 🦜 Budgerigar: Wild budgies are green and yellow; blue and other colors come from captive breeding.
@@ -158,7 +159,6 @@
 🐋 Beluga Whale: Belugas are nicknamed "canaries of the sea" because of their chirps, whistles, and clicks.
 🐋 Gray Whale: Gray whales give birth in the warm lagoons of Baja California, Mexico.
 🐋 Gray Whale: Some gray whales in Mexico's lagoons approach boats and let people touch them.
-🐬 Amazon River Dolphin: Botos are the largest river dolphins in the world.
 🐬 Harbor Porpoise: When harbor porpoises breathe, they make a puffing sound like a sneeze.
 🦭 Steller Sea Lion: Steller sea lions roar instead of barking like California sea lions.
 🐢 Loggerhead Sea Turtle: Loggerheads have big heads and strong jaws for crushing crabs and clams.
@@ -224,6 +224,8 @@
 🦎 Armadillo Girdled Lizard: The armadillo girdled lizard bites its own tail to roll into a spiny ball.
 🦎 Anoles: Green anoles can change from green to brown.
 🐢 Painted Turtle: Painted turtles can survive months underwater in frozen ponds with very little oxygen.
+🐢 Common Snapping Turtle: Common snapping turtles can't pull fully into their shells, so they defend themselves by snapping.
+🐍 Sidewinder: Sidewinders move sideways in an S-shape, touching only two points of the hot sand at a time.
 🐸 Common Frog: Common frogs spend winter at the bottom of ponds, breathing through their skin.
 🐸 Common Toad: In Britain, volunteers help thousands of toads cross roads each spring on "toad patrols."
 🐸 Tomato Frog: Tomato frogs puff up and release a sticky substance that can glue a predator's mouth shut.
@@ -272,6 +274,8 @@
 🐦 White Stork: White storks often nest on rooftops and church towers.
 🐦 Rock Ptarmigan: Ptarmigans turn white in winter and grow feathers on their feet like snowshoes.
 🐦 Snow Petrel: Snow petrels breed farther south than almost any other bird, nesting on mountains poking through the Antarctic ice.
+🐊 Mugger Crocodile: Mugger crocodiles have been seen balancing sticks on their snouts, possibly to lure nesting birds.
+🐢 Indian Star Tortoise: The Indian star tortoise has star-shaped patterns on its shell that help it hide in grass.
 🐟 Silver Arowana: Arowana fathers carry their eggs and babies in their mouths.
 🦓 Grevy's Zebra: Grevy's zebras' braying calls sound a bit like a donkey's.
 🐒 Bonobo: Bonobos are slightly more slender than chimpanzees and have longer legs.
@@ -324,7 +328,6 @@
 🐃 Yak: Yaks have large lungs and hearts to cope with thin mountain air.
 🐃 Takin: Takins migrate up mountains in summer and down to lower valleys in winter.
 🐆 Clouded Leopard: Clouded leopards have short legs and large paws for climbing.
-🐆 Clouded Leopard: Clouded leopards use their long tails for balance in the trees.
 🐆 Clouded Leopard: Clouded leopards are vulnerable because of deforestation.
 🐕 Dhole: Dholes are endangered, with only a few thousand adults left.
 🐕 Dhole: Dholes have only two molars in each side of the lower jaw, unlike most dogs.
@@ -384,6 +387,7 @@
 🦌 Red Deer: Red deer were introduced to New Zealand and Argentina.
 🦌 Pudús: Pudús live in temperate rainforests of Chile and Argentina.
 🦌 Pudús: Pudús bark when frightened.
+🦌 Pudús: Male pudús have short, spike-like antlers.
 🐘 African Forest Elephant: Forest elephants' tusks are straighter and point downward, helping them move through dense forest.
 🐘 African Forest Elephant: Forest elephants are critically endangered, mostly because of ivory poaching.
 🐘 African Forest Elephant: Forest elephants help forests store more carbon by thinning out small trees and favoring big ones.
@@ -452,6 +456,7 @@
 🦌 Saola: Saolas are critically endangered, mostly because of wire snares.
 🐏 Argali: Argali live in high mountains and grasslands of Central Asia.
 🦌 Tibetan Antelope: Tibetan antelopes, or chiru, have one of the finest wools in the world, called shahtoosh.
+🦊 Tibetan Fox: Tibetan foxes have strangely square-shaped faces.
 🦊 Tibetan Fox: Tibetan foxes sometimes follow brown bears to catch pikas the bears dig out.
 🐈 Marbled Cat: Marbled cats are excellent climbers.
 🐈 Marbled Cat: Marbled cats are rarely seen and very little is known about them.
@@ -462,7 +467,6 @@
 🐾 Asian Palm Civet: Asian palm civets eat coffee cherries, and the beans from their droppings are sold as kopi luwak.
 🐾 Yellow-throated Marten: Yellow-throated martens eat honey and nectar.
 🦇 Sunda Colugo: Colugo mothers carry their babies in a pouch made by folding their tail membrane.
-🐿️ Indian Giant Squirrel: Indian giant squirrels have colorful fur in maroon, orange, cream, and black.
 🐿️ Japanese Giant Flying Squirrel: Japanese giant flying squirrels nest in tree holes, including at shrines and temples.
 🐗 Babirusas: Male babirusas have upper tusks that grow up through the top of their snouts.
 🐗 Babirusas: Babirusas have two-chambered stomachs, unlike other pigs.
@@ -498,7 +502,6 @@
 🐗 White-lipped Peccary: White-lipped peccaries travel long distances through the rainforest.
 🐏 Dall Sheep: Male Dall sheep have thick, curling amber-colored horns.
 🐏 Dall Sheep: Dall sheep can climb steep slopes to escape wolves.
-🐿️ Southern Flying Squirrel: Southern flying squirrels share nests in winter to stay warm.
 🐿️ American Red Squirrel: American red squirrels are very territorial and chatter loudly at intruders.
 🐿️ Fox Squirrel: Fox squirrels are the largest tree squirrels in North America.
 🐿️ Fox Squirrel: Fox squirrels can be orange, gray, or black.
@@ -685,6 +688,7 @@
 🪶 Crested Auklet: Crested auklets breed in huge colonies on Alaskan islands.
 🪶 South Polar Skua: South polar skuas steal food from penguins and other birds.
 🪶 South Polar Skua: South polar skuas migrate as far as the North Pacific and North Atlantic.
+🪶 Great Skua: Great skuas are nicknamed "bonxies" in Shetland.
 🪶 Great Skua: Great skuas chase other seabirds until they drop their food.
 🪶 Red Knot: Red knots depend on horseshoe crab eggs in Delaware Bay to refuel during migration.
 🪶 Sanderling: Sanderlings have no back toe.
@@ -851,7 +855,6 @@
 🐦 Splendid Fairywren: Splendid fairywrens live in groups where helpers assist with chicks.
 🐦 Apostlebird: Apostlebirds live in noisy family groups.
 🐦 White-winged Chough: White-winged choughs live in groups that kidnap young birds from other groups to increase their own size.
-🐦 Rifleman: Riflemen were named after the green uniforms of colonial riflemen.
 🐦 North Island Saddleback: Saddlebacks are loud and noisy forest birds.
 🐦 North Island Kōkako: Kōkako pairs sing duets that can last over an hour.
 🐦 Hihi: Hihi, or stitchbirds, are nectar-feeding birds found only in New Zealand.
@@ -1170,7 +1173,6 @@
 🐙 Coconut Octopus: Coconut octopuses walk on two arms while carrying shells.
 🐙 Glass Octopus: Glass octopuses have rectangular eyes that help reduce their shadow.
 🐙 Glass Octopus: Glass octopuses live in deep, dark water.
-🐙 Blanket Octopuses: Female blanket octopuses unfurl a huge cape-like web when threatened.
 🐙 Blanket Octopuses: Blanket octopuses carry Portuguese man o' war tentacles as weapons.
 🐙 Argonaut: Argonaut shells were once thought to be sails.
 🐙 Argonaut: Argonauts are octopuses.
@@ -1254,6 +1256,7 @@
 🦋 Common Blue: Common blues are the most widespread blue butterflies in Britain.
 🦋 Common Blue: Common blues roost on grass heads at night.
 🦋 Gulf Fritillary: Gulf fritillaries have silver spots on their wing undersides.
+🦋 Julia Butterfly: Julia butterflies drink the tears of caimans and turtles for salt.
 🦋 Orange Oakleaf: Orange oakleaf butterflies have bright orange and blue wings on top.
 🦋 Orange Oakleaf: Orange oakleafs are also called Indian leafwings.
 🦋 Cracker Butterflies: Cracker butterflies rest head down on tree trunks.
@@ -1393,6 +1396,7 @@
 🦂 Arizona Bark Scorpion: Arizona bark scorpions climb walls.
 🦂 Arizona Bark Scorpion: Arizona bark scorpions gather in groups.
 🕷️ Red Velvet Mites: Red velvet mite oil is used in traditional medicine in India.
+🐛 Giant Desert Centipede: Giant desert centipedes bite.
 🐛 Illacme Millipede: Illacme millipedes live in California.
 🐛 Yellow-spotted Millipede: Yellow-spotted millipedes are black.
 🐛 Yellow-spotted Millipede: Yellow-spotted millipedes live in forests.
@@ -1550,7 +1554,6 @@
 🦅 Eurasian Hobby: Eurasian hobbies can catch swallows.
 🦅 Swainson's Hawk: Swainson's hawks migrate in huge flocks.
 🦅 Rough-legged Buzzard: Rough-legged buzzards have feathered legs.
-🦅 Striated Caracara: Striated caracaras steal from people.
 🦅 Striated Caracara: Striated caracaras live in the Falklands.
 🦅 Striated Caracara: Striated caracaras are called "Johnny rooks."
 🦉 Spectacled Owl: Spectacled owls have white "spectacles" around their eyes.
@@ -1658,6 +1661,7 @@
 🐟 Largehead Hairtail: Largehead hairtails are popular in Asian cooking.
 🐟 Escolar: Escolar contain oily wax esters people can't digest.
 🐟 Escolar: Escolar are related to mackerel.
+🐟 Greater Amberjack: Greater amberjacks are the largest jacks.
 🐟 Japanese Amberjack: Japanese amberjack are called hamachi or buri.
 🐟 Japanese Amberjack: Japanese amberjack are popular in sushi.
 🐟 Florida Pompano: Florida pompano dig for crabs.
@@ -1687,6 +1691,7 @@
 🐟 Raccoon Butterflyfish: Raccoon butterflyfish live in pairs.
 🐟 Longnose Butterflyfish: Longnose butterflyfish are yellow.
 🐟 Garibaldi: The garibaldi is California's state marine fish.
+🐟 Garibaldi: Garibaldis are named after an Italian general.
 🐟 Blue-green Chromis: Blue-green chromis dive into coral when scared.
 🐟 Blue-green Chromis: Blue-green chromis are shiny green.
 🐟 Sergeant Major: Sergeant majors have black stripes.
@@ -1716,7 +1721,6 @@
 🐟 Bicolor Blenny: Bicolor blennies are curious.
 🐟 Ocean Pout: Ocean pouts have eel-like bodies.
 🐟 European Eelpout: European eelpouts have green bones.
-🐟 Lingcod: Some lingcod have blue-green flesh.
 🐟 Lingcod: Lingcod have big mouths.
 🐟 Cabezon: Cabezon have big heads.
 🐟 California Grunion: California grunion spawn on beaches at night.
@@ -1779,6 +1783,7 @@
 🪲 Longhorn Beetles: Longhorn beetles have very long antennae.
 🪲 Harlequin Beetle: Harlequin beetles carry pseudoscorpions under their wings.
 🪲 Coconut Rhinoceros Beetle: Coconut rhinoceros beetles bore into palm trees.
+🪲 Eastern Hercules Beetle: Eastern Hercules beetles eat fruit.
 🪲 Green June Beetle: Green June beetles are shiny green.
 🪲 Flower Chafers: Flower chafers include Goliath beetles.
 🪲 Weevils: Weevils are among the largest animal families.
@@ -1811,7 +1816,6 @@
 🦗 Cave Crickets: Cave crickets have very long legs.
 🦗 Oblong-winged Katydid: Pink katydids are caused by a rare gene.
 🦗 True Katydids: True katydids are green.
-🦗 Migratory Locust: Migratory locusts eat crops.
 🦗 Rocky Mountain Locust: Rocky Mountain locusts are preserved in glaciers.
 🦗 Pygmy Grasshoppers: Pygmy grasshoppers eat algae.
 🦗 Monkey Grasshoppers: Monkey grasshoppers have short antennae.
@@ -1960,7 +1964,6 @@
 🦔 Crested Porcupine: Crested porcupines run backward into attackers.
 🦔 Brush-tailed Porcupine: Brush-tailed porcupines live in rainforests.
 🐀 Cape Dune Mole-rat: Cape dune mole-rats drum their feet to communicate.
-🐀 Damaraland Mole-rat: Damaraland mole-rats dig tunnels.
 🐀 Damaraland Mole-rat: Damaraland mole-rats are social.
 🐭 African Dormouse: African dormice have bushy tails.
 🐭 Wood Mouse: Wood mice are among Britain's most common mammals.
@@ -2171,7 +2174,6 @@
 🦡 Tayra: Tayras are related to weasels.
 🦡 Tayra: Tayras are active by day.
 🦡 Sable: Sables live in forests.
-🦡 Least Weasel: Least weasels fit through mouse holes.
 🦡 Steppe Polecat: Steppe polecats eat ground squirrels.
 🦡 Stink Badger: Stink badgers live in Indonesia.
 🦨 Eastern Spotted Skunk: Eastern spotted skunks climb trees.
@@ -2306,7 +2308,6 @@
 🦉 Flammulated Owl: Flammulated owls eat moths.
 🦉 Flammulated Owl: Flammulated owls throw their voices.
 🦉 Powerful Owl: Powerful owls eat possums.
-🦉 Powerful Owl: Powerful owls hold prey all day.
 🦉 Southern Boobook: Southern boobooks call "boo-book."
 🦉 Southern Boobook: Southern boobooks eat insects.
 🦉 Morepork: Moreporks are New Zealand's only native owl still living.
@@ -2347,7 +2348,6 @@
 🐟 Dusky Grouper: Dusky groupers live in caves.
 🐟 Black Sea Bass: Black sea bass change from female to male.
 🐟 Smallmouth Bass: Male smallmouth bass guard nests.
-🐟 Pumpkinseed: Pumpkinseeds have orange spots.
 🐟 Pumpkinseed: Pumpkinseeds are invasive in Europe.
 🐟 Pumpkinseed: Pumpkinseeds guard nests.
 🐟 Black Crappie: Black crappies have black spots.

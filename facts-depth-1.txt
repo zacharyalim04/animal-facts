@@ -674,6 +674,9 @@
 🦎 Satanic Leaf-tailed Gecko: The satanic leaf-tailed gecko has a tail that looks exactly like a dead, chewed leaf.
 🐢 Desert Tortoise: Desert tortoises can store water in their bladders for months.
 🐢 Painted Turtle: Painted turtle hatchlings can survive being partly frozen in their nest over winter.
+🐢 Pig-nosed Turtle: Pig-nosed turtles have flipper-like legs, like sea turtles, but live in fresh water.
+🐍 Rough-scaled Bush Viper: Bush vipers have keeled, spiky scales that make them look like tiny dragons.
+🐍 Yellow-bellied Sea Snake: The yellow-bellied sea snake spends its entire life at sea and can't move well on land.
 🦎 Komodo Dragon: Komodo dragons can run up to about 20 km/h in short bursts.
 🦎 Komodo Dragon: Komodo dragons use their forked tongues to "smell" food several kilometers away.
 🐢 Green Sea Turtle: Green sea turtles can sleep underwater for several hours.
@@ -1328,7 +1331,6 @@
 🐬 Orca: Orcas can swim at about 55 kilometers per hour.
 🐬 Orca: Orcas have been seen hunting great white sharks off South Africa.
 🐬 Orca: Orcas have about 40 to 56 large, interlocking teeth.
-🐋 Sperm Whale: Sperm whales are the largest toothed predators on Earth.
 🐋 Sperm Whale: A sperm whale's clicks are among the loudest sounds made by any animal.
 🐬 Bottlenose Dolphin: Bottlenose dolphins in Laguna, Brazil, help fishermen by driving fish toward their nets.
 🐬 Bottlenose Dolphin: Bottlenose dolphins can swim at about 30 kilometers per hour.
@@ -1439,7 +1441,6 @@
 🪶 Common Snipe: Common snipes make a "drumming" sound with their outer tail feathers during display dives.
 🐦 Greater Sage-Grouse: Greater sage-grouse eat almost nothing but sagebrush leaves in winter.
 🐦 Greater Prairie-Chicken: Greater prairie-chickens raise long neck feathers like horns during displays.
-🐦 Common Pheasant: Tens of millions of pheasants are released each year in the United Kingdom.
 🐦 Golden Pheasant: Male golden pheasants have golden crests, red bodies, and orange capes.
 🐦 Golden Pheasant: Golden pheasants spread their striped capes over their faces when displaying.
 🐦 Golden Pheasant: Golden pheasants are native to mountain forests of western China.
@@ -2265,7 +2266,6 @@
 🦡 Banded Palm Civet: Banded palm civets hunt at night.
 🦡 Banded Palm Civet: Banded palm civets live in forests.
 🦡 Owston's Palm Civet: Owston's palm civets eat earthworms.
-🐈 Large-spotted Genet: Large-spotted genets climb.
 🐈 African Linsang: African linsangs are slender.
 🐈 Fanaloka: Fanalokas store fat in their tails.
 🦡 Ring-tailed Vontsira: Ring-tailed vontsiras have ringed tails.

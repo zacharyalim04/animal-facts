@@ -57,7 +57,9 @@ const DEPTHS = [
   { name: "Mind-blowing", note: "Jaw-dropping facts, with the full story behind each one" },
 ];
 const MAXD = DEPTHS.length;
-let depth = Math.min(MAXD, Math.max(1, +store.get("depth", 3) || 3));
+// Fact of the Day, random facts and notifications always use Mind-blowing facts.
+// The other levels stay stored and are shown on each animal's page.
+const depth = MAXD;
 const depthName = (d) => DEPTHS[d - 1].name;
 // Keeps only facts at the chosen depth. If a small pool has none, widens to the nearest levels.
 function atDepth(pool) {
@@ -67,15 +69,6 @@ function atDepth(pool) {
     if (hit.length) return hit;
   }
   return all;
-}
-function depthControl() {
-  const d = DEPTHS[depth - 1];
-  return `<div class="card depth">
-    <div class="depth-head"><span>How deep?</span><b id="depth-name">${esc(d.name)}</b></div>
-    <input type="range" id="depth" min="1" max="${MAXD}" step="1" value="${depth}" aria-label="How specific the facts are">
-    <div class="depth-scale">${DEPTHS.map((x, k) => `<span class="${k + 1 === depth ? "on" : ""}">${k + 1}</span>`).join("")}</div>
-    <small id="depth-note">${esc(d.note)}</small>
-  </div>`;
 }
 const RANKS = { genus: "Genus", family: "Family", subfamily: "Subfamily", superfamily: "Superfamily", order: "Order", suborder: "Suborder", infraorder: "Infraorder", class: "Class", subclass: "Subclass", infraclass: "Infraclass", phylum: "Phylum", subspecies: "Subspecies" };
 // Genus, species and subspecies names are italic; higher ranks are not.
@@ -272,7 +265,7 @@ function factCard(i, { hero = false, label = "", showAnimal = true } = {}) {
   const f = fact(i);
   markSeen(f.id);
   const a = f.animal;
-  const lvl = `<span class="lvl" title="Depth ${f.d} of ${MAXD}: ${esc(depthName(f.d))}">${"●".repeat(f.d)}<span>${"●".repeat(MAXD - f.d)}</span></span>`;
+  const lvl = "";
   const btns = `<div class="actions">${saveBtn(f.id)}<button class="chip-btn" data-share="${i}">${icon("share")}Share</button>${lvl}</div>`;
   const cat = catById(a.cat);
   if (hero) {
@@ -303,7 +296,7 @@ function factCard(i, { hero = false, label = "", showAnimal = true } = {}) {
 function animalRow(ai) {
   const a = DB.animals[ai];
   return `<a class="row" href="#/animal/${a.id}">
-    <span class="stamp" aria-hidden="true">${a.emoji}</span>
+    ${a.ph ? `<img class="thumb" src="images/a/${a.id}.webp" alt="" loading="lazy" decoding="async" width="44" height="44">` : `<span class="stamp" aria-hidden="true">${a.emoji}</span>`}
     <span class="info"><b>${esc(a.name)}</b><small><span class="sci">${sciName(a)}</span> · ${plural(factsOf(ai).length, "fact")}</small></span>
     <span class="chev">${icon("chev")}</span></a>`;
 }
@@ -431,6 +424,161 @@ async function fillNewsPage(src) {
     : `<div class="empty"><h3>No stories yet</h3>Animal news from the past week shows up here, refreshed every few hours.</div>`;
 }
 
+
+// ---------- animal cards ----------
+// Collectible card for each animal: diet, predators, range, habitat, size and more.
+// Card data lives in data/profiles.json (written by build.mjs), loaded the first time a card opens.
+let PROFILES = null;
+const loadProfiles = () => PROFILES || (PROFILES = fetch("data/profiles.json").then((r) => (r.ok ? r.json() : {})).catch(() => { PROFILES = null; return {}; }));
+// Card colors by class: [label, main color, light color].
+const TYPES = {
+  Mammalia: ["Mammal", "#d9822b", "#f7c66d"], Aves: ["Bird", "#2f8bd6", "#94d3ff"], Reptilia: ["Reptile", "#4a9a36", "#aee070"],
+  Amphibia: ["Amphibian", "#159e8e", "#7fe6d1"], Actinopterygii: ["Ray-finned fish", "#2d5fc4", "#86b6ff"], Elasmobranchii: ["Shark or ray", "#4552a6", "#a0abf5"],
+  Holocephali: ["Chimaera", "#4552a6", "#a0abf5"], Sarcopterygii: ["Lobe-finned fish", "#3d5c9e", "#94b2ea"], Myxini: ["Hagfish", "#5b6f8f", "#adbdd8"],
+  Petromyzonti: ["Lamprey", "#5b6f8f", "#adbdd8"], Insecta: ["Insect", "#87a11a", "#d8ec70"], Arachnida: ["Arachnid", "#7649bd", "#c6a6f7"],
+  Malacostraca: ["Crustacean", "#d4542c", "#ffa985"], Hexanauplia: ["Crustacean", "#d4542c", "#ffa985"], Thecostraca: ["Crustacean", "#d4542c", "#ffa985"],
+  Branchiopoda: ["Crustacean", "#d4542c", "#ffa985"], Chilopoda: ["Centipede", "#9c4f2b", "#e3a673"], Diplopoda: ["Millipede", "#9c4f2b", "#e3a673"],
+  Gastropoda: ["Snail or slug", "#c4508b", "#f7a8cf"], Cephalopoda: ["Cephalopod", "#ab3c76", "#f292c4"], Bivalvia: ["Bivalve", "#ab6b76", "#ebb8bf"],
+  Anthozoa: ["Coral or anemone", "#c04aba", "#f5abf0"], Scyphozoa: ["Jellyfish", "#965ad3", "#dab8ff"], Hydrozoa: ["Hydrozoan", "#965ad3", "#dab8ff"],
+  Cubozoa: ["Box jellyfish", "#965ad3", "#dab8ff"], Asteroidea: ["Sea star", "#dc6535", "#ffb994"], Echinoidea: ["Sea urchin", "#87478b", "#d6a0da"],
+  Holothuroidea: ["Sea cucumber", "#876647", "#d9bc9a"], Ophiuroidea: ["Brittle star", "#9c6637", "#e8bd8e"], Polychaeta: ["Bristle worm", "#ab6b56", "#ebbaa5"],
+  Clitellata: ["Segmented worm", "#9c5c56", "#e3ada5"], Onychophora: ["Velvet worm", "#66578b", "#b8abdb"], Eutardigrada: ["Tardigrade", "#66768b", "#b8c7db"],
+  Demospongiae: ["Sponge", "#c49d22", "#f4df80"], Hexactinellida: ["Glass sponge", "#c49d22", "#f4df80"], Merostomata: ["Horseshoe crab", "#6b6647", "#c8c18e"],
+};
+const STATUS = {
+  LC: ["Least concern", 1], NT: ["Near threatened", 2], VU: ["Vulnerable", 3], EN: ["Endangered", 4], CR: ["Critically endangered", 5],
+  EW: ["Extinct in the wild", 5], EX: ["Extinct", 5], DD: ["Data deficient", 0], NE: ["Not evaluated", 0],
+};
+const DIET_ICON = { carnivore: "🥩", herbivore: "🌿", omnivore: "🍽️", insectivore: "🐜", piscivore: "🐟", "filter feeder": "🫧", nectarivore: "🌺", frugivore: "🍒", scavenger: "🦴", parasite: "🩸", granivore: "🌾", folivore: "🍃", detritivore: "🍂" };
+const activeIcon = (t) => (/night/i.test(t) && /day/i.test(t) ? "🌗" : /night|noct/i.test(t) ? "🌙" : /dawn|dusk|twilight/i.test(t) ? "🌅" : "☀️");
+const cap = (x) => (x ? x[0].toUpperCase() + x.slice(1) : "");
+
+function typeOf(a, p) {
+  const t = p && TYPES[p.cls];
+  if (t) return t;
+  const c = catById(a.cat);
+  return [p?.clsC ? p.clsC.replace(/s$/, "") : c.name.replace(/s$/, ""), c.color || "#8a7a5a", "#eadfc4"];
+}
+
+function wildCard(ai, p) {
+  const a = DB.animals[ai];
+  p = p || {};
+  const [type, c1, c2] = typeOf(a, p);
+  const st = STATUS[p.st] || null;
+  const stars = st ? st[1] : 0;
+  const row = (ico, label, val, k) => (val ? `<div class="wc-row" style="--k:${k}"><dt><span aria-hidden="true">${ico}</span>${label}</dt><dd>${esc(val)}</dd></div>` : "");
+  const more = a.countries.length > 8 ? ` and ${a.countries.length - 8} more` : "";
+  const found = a.countries.length ? a.countries.slice(0, 8).join(", ") + more : a.regions.map((r) => regionById(r).name).join(", ");
+  const tax = [p.cls && `Class ${p.cls}`, p.ord && `Order ${p.ord}`, p.fam && `Family ${p.fam}`].filter(Boolean).join(" · ");
+  return `<div class="wc-wrap" style="--c1:${c1};--c2:${c2}">
+  <div class="wc-glow" aria-hidden="true"></div>
+  <div class="wc rar-${stars}${p.st === "EX" || p.st === "EW" ? " gone" : ""}">
+    <div class="wc-inner">
+      <div class="wc-face wc-back" aria-hidden="true"><div class="wc-body"><div class="wc-emblem"><span>🐾</span></div><b>WILD FACTS</b><small>Animal card</small></div></div>
+      <div class="wc-face wc-front"><div class="wc-body">
+        <div class="wc-top">
+          <span class="wc-type">${esc(type)}</span>
+          <span class="wc-no">No. ${String(ai + 1).padStart(4, "0")}</span>
+        </div>
+        <div class="wc-art">
+          <div class="wc-rays" aria-hidden="true"></div>
+          ${a.ph ? `<img src="images/a/${a.id}.webp" alt="${esc(a.name)}" decoding="async">` : `<span class="wc-emoji">${a.emoji}</span>`}
+        </div>
+        <div class="wc-title">
+          <h2>${esc(a.name)}</h2>
+          <div class="wc-sci">${sciName(a)}${p.famC || p.ordC ? ` · ${esc(p.famC || p.ordC)}` : ""}</div>
+        </div>
+        ${st ? `<div class="wc-status st-${p.st}"><span>${esc(st[0])}</span>${stars ? `<span class="wc-stars" title="Rarity: the more endangered, the rarer the card">${"★".repeat(stars)}<i>${"★".repeat(5 - stars)}</i></span>` : ""}</div>` : ""}
+        <div class="wc-stats">
+          <div><span>Size</span><b>${esc(p.size || "–")}</b></div>
+          <div><span>Weight</span><b>${esc(p.weight || "–")}</b></div>
+          <div><span>Lifespan</span><b>${esc(p.life || "–")}</b></div>
+        </div>
+        <dl class="wc-rows">
+          ${row(DIET_ICON[(p.dt || "").toLowerCase()] || "🍽️", `Diet${p.dt ? ` · ${esc(cap(p.dt))}` : ""}`, p.diet, 0)}
+          ${row("⚠️", "Predators", p.pred, 1)}
+          ${row("🧭", "Found in", found, 2)}
+          ${row("🏞️", "Habitat", p.hab, 3)}
+          ${row(activeIcon(p.act || ""), "Active", p.act, 4)}
+          ${row("👥", "Social life", p.social, 5)}
+        </dl>
+        ${tax ? `<div class="wc-foot">${esc(tax)}</div>` : ""}
+        <div class="wc-foil" aria-hidden="true"></div>
+      </div></div>
+    </div>
+  </div>
+  <div class="wc-burst" aria-hidden="true">${"<i></i>".repeat(14)}</div>
+  </div>`;
+}
+
+async function showCard(ai) {
+  const stage = document.getElementById("wc-stage");
+  if (!stage) return;
+  const p = (await loadProfiles())[DB.animals[ai].id];
+  if (!stage.isConnected) return;
+  stage.innerHTML = wildCard(ai, p);
+  revealCard(stage);
+  // Swap the small saved photo for a sharper iNaturalist copy when online.
+  const a = DB.animals[ai], img = stage.querySelector(".wc-art img");
+  if (!img || !a.ph || navigator.onLine === false) return;
+  const exts = ["jpg", "jpeg", "png"];
+  const tryNext = () => {
+    const ext = exts.shift();
+    if (!ext) return;
+    const big = new Image();
+    big.onload = () => { img.src = big.src; };
+    big.onerror = tryNext;
+    big.src = `${S3}${a.ph[2]}/medium.${ext}`;
+  };
+  tryNext();
+}
+// The card spins in face down, flips over with a flash of light, then its details fill in.
+function revealCard(stage) {
+  const inner = stage.querySelector(".wc-inner");
+  if (!inner) return;
+  stage.classList.remove("revealed", "revealing");
+  void stage.offsetWidth; // restart the animation
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches) { stage.classList.add("revealed"); return; }
+  stage.classList.add("revealing");
+  const done = () => { if (!stage.classList.contains("revealing")) return; stage.classList.remove("revealing"); stage.classList.add("revealed"); };
+  inner.addEventListener("animationend", (e) => { if (e.target === inner) done(); });
+  setTimeout(done, 2600);
+}
+// The card tilts toward your finger or cursor, and the foil shine follows it.
+document.addEventListener("pointermove", (e) => {
+  const card = e.target.closest?.(".wc-stage.revealed .wc");
+  if (!card) return;
+  const r = card.getBoundingClientRect();
+  const x = (e.clientX - r.left) / r.width, y = (e.clientY - r.top) / r.height;
+  card.style.setProperty("--rx", `${((0.5 - y) * 10).toFixed(2)}deg`);
+  card.style.setProperty("--ry", `${((x - 0.5) * 12).toFixed(2)}deg`);
+  card.style.setProperty("--mx", `${(x * 100).toFixed(1)}%`);
+  card.style.setProperty("--my", `${(y * 100).toFixed(1)}%`);
+}, { passive: true });
+document.addEventListener("pointerout", (e) => {
+  const card = e.target.closest?.(".wc");
+  if (card && !card.contains(e.relatedTarget)) ["--rx", "--ry"].forEach((k) => card.style.setProperty(k, "0deg"));
+}, { passive: true });
+
+function renderAnimalSearch(q) {
+  const box = document.getElementById("aresults");
+  if (!box) return;
+  q = q.trim().toLowerCase();
+  if (q.length < 2) { box.innerHTML = ""; return; }
+  const terms = q.split(/\s+/);
+  const hits = DB.animals.map((a, i) => i).filter((i) => {
+    const a = DB.animals[i];
+    const hay = (a.name + " " + a.sci).toLowerCase();
+    return terms.every((t) => hay.includes(t));
+  }).sort((x, y) => {
+    const ax = DB.animals[x].name.toLowerCase(), ay = DB.animals[y].name.toLowerCase();
+    return (ay.startsWith(q) - ax.startsWith(q)) || ax.localeCompare(ay);
+  });
+  box.innerHTML = hits.length
+    ? `<div class="list">${hits.slice(0, 40).map(animalRow).join("")}</div>${hits.length > 40 ? `<p class="muted">${hits.length - 40} more. Keep typing to narrow it down.</p>` : ""}`
+    : `<div class="empty"><h3>No animals match</h3>Try another name, or a scientific name.</div>`;
+}
+
 const views = {
   today() {
     const [g, date] = greeting();
@@ -443,7 +591,6 @@ const views = {
       title: "Wild Facts",
       html: `
       <div class="greet"><h2>${g}</h2><p>${date}</p></div>
-      ${depthControl()}
       <div id="fotd">${factCard(factOfDayIndex(), { hero: true, label: "Fact of the day" })}</div>
       <button class="primary" data-random>${icon("shuffle")}Another fact</button>
       <div id="random-slot"></div>
@@ -480,7 +627,19 @@ const views = {
   },
 
   explore() {
-    return { title: "Animals", html: `<div class="greet"><h2>Animal groups</h2><p>${plural(DB.animals.length, "animal")}, ${DB.facts.length.toLocaleString()} facts</p></div>${categoryGrid()}` };
+    return {
+      title: "Animals",
+      html: `<div class="greet"><h2>Find an animal</h2><p>${plural(DB.animals.length, "animal")}, each with its own card and every stored fact</p></div>
+      <input class="search" id="aq" type="search" placeholder="Search animals: penguin, axolotl, Panthera…" autocomplete="off" value="${esc(store.get("lastaq", ""))}">
+      <div id="aresults"></div>
+      <h3 class="section-title">Animal groups</h3>${categoryGrid()}`,
+      after() {
+        const q = document.getElementById("aq");
+        const run = () => { store.set("lastaq", q.value); renderAnimalSearch(q.value); };
+        q.addEventListener("input", debounce(run, 120));
+        run();
+      },
+    };
   },
 
   cat(id) {
@@ -551,24 +710,23 @@ const views = {
     const ai = DB.animals.findIndex((a) => a.id === id);
     if (ai < 0) return notFound();
     const a = DB.animals[ai];
-    const c = catById(a.cat);
+    const all = factsOf(ai);
+    const wild = all.filter((i) => DB.facts[i][3] === MAXD);
+    const stored = all.filter((i) => DB.facts[i][3] !== MAXD).sort((x, y) => DB.facts[x][3] - DB.facts[y][3]);
     return {
       title: a.name,
       back: true,
       html: `
-      <section class="card hero animal-hero fade">
-        <div class="label">${esc(c.name)} · ${plural(factsOf(ai).length, "fact")}</div>
-        <h2>${esc(a.name)}</h2>
-        <div class="sci big">${sciName(a)}</div>
-        <p class="ety"><b>Name meaning.</b> ${esc(a.ety)}</p>
-        <div class="pills">
-          <a class="pill" href="#/cat/${c.id}">${esc(c.name)}</a>
-          ${a.regions.map((r) => `<a class="pill" href="#/region/${r}">${esc(regionById(r).name)}</a>`).join("")}
-          ${a.countries.map((n) => `<a class="pill" href="#/country/${enc(n)}">${esc(n)}</a>`).join("")}
-        </div>
-        <p class="src" style="margin:14px 0 0">Read more: ${a.src.map((k) => sourceLink(k, a)).join(" · ")}</p>
-      </section>
-      ${factsOf(ai).map((i) => factCard(i, { showAnimal: false })).join("")}`,
+      <div class="wc-stage" id="wc-stage" data-ai="${ai}"><div class="wc-wait">Opening card…</div></div>
+      <div class="wc-actions">
+        ${a.ph ? `<button class="chip-btn" data-photo="${a.id}">Photos</button>` : ""}
+        <button class="chip-btn" data-replay="${ai}">↻ Replay card</button>
+      </div>
+      <section class="card ety-card"><p class="ety"><b>Name meaning.</b> ${esc(a.ety)}</p>
+        <p class="src" style="margin:10px 0 0">Read more: ${a.src.map((k) => sourceLink(k, a)).join(" · ")}${photoCredit(a)}</p></section>
+      ${wild.length ? `<h3 class="section-title">Mind-blowing facts <small>${wild.length}</small></h3>${wild.map((i) => factCard(i, { showAnimal: false })).join("")}` : ""}
+      ${stored.length ? `<h3 class="section-title">All stored facts <small>${stored.length}</small></h3>${stored.map((i) => factCard(i, { showAnimal: false })).join("")}` : ""}`,
+      after: () => showCard(ai),
     };
   },
 
@@ -614,14 +772,9 @@ const views = {
           </button>`).join("")}</div>
       </section>
       <section class="card guide">
-        <h3>Fact depth</h3>
-        <p class="muted" style="margin:0 0 4px">Sets how specific the facts are: Fact of the Day, random facts and notifications. Level 1 is the most familiar, level 5 the most niche, and level 6 is mind-blowing facts with the full story.</p>
-        ${depthControl()}
-      </section>
-      <section class="card guide">
         <h3>Daily facts at 8am, 2pm and 8pm</h3>
         <div class="times"><div>8:00<small>morning</small></div><div>2:00<small>afternoon</small></div><div>8:00<small>evening</small></div></div>
-        <p class="muted">Web apps on iPhone can't schedule their own notifications, so this uses Apple's <b>Shortcuts</b> app. It takes about three minutes to set up, then you'll get a random fact three times a day. The address below matches your depth setting (<b id="depth-inline">${esc(depthName(depth))}</b>), so set the depth first. To change depth later, paste the new address into the shortcut.</p>
+        <p class="muted">Web apps on iPhone can't schedule their own notifications, so this uses Apple's <b>Shortcuts</b> app. It takes about three minutes to set up, then you'll get a random mind-blowing fact three times a day.</p>
       </section>
       <section class="card guide">
         <h3>Step 1: Build the shortcut</h3>
@@ -675,7 +828,7 @@ function renderSearch(q) {
   const box = document.getElementById("results");
   q = q.trim().toLowerCase();
   if (q.length < 2) {
-    box.innerHTML = `<div class="empty"><h3>Search ${DB.facts.length.toLocaleString()} facts</h3>Search by animal, country or any word.</div>`;
+    box.innerHTML = `<div class="empty"><h3>Search ${plural(DB.animals.length, "animal")} and ${DB.facts.length.toLocaleString()} facts</h3>Type an animal to open its card and every stored fact, or search any word.</div>`;
     return;
   }
   const terms = q.split(/\s+/);
@@ -739,6 +892,7 @@ document.addEventListener("click", async (e) => {
     slot.innerHTML = factCard(randomIndex(pool));
     slot.firstElementChild.classList.add("fade");
   } else if (t.dataset.more) moreFacts(t.dataset.more);
+  else if (t.dataset.replay) { const st = document.getElementById("wc-stage"); if (st) revealCard(st); }
   else if (t.dataset.copy) { await copy(t.dataset.copy); toast("Address copied"); }
   else if (t.dataset.pickTheme) {
     applyTheme(t.dataset.pickTheme);
@@ -813,31 +967,6 @@ async function copy(text) {
     ta.value = text; document.body.appendChild(ta); ta.select(); document.execCommand("copy"); ta.remove();
   }
 }
-
-// Depth slider: the label updates while dragging; the setting saves when released.
-document.addEventListener("input", (e) => {
-  if (e.target.id !== "depth") return;
-  const d = DEPTHS[e.target.value - 1];
-  document.querySelectorAll("#depth-name").forEach((el) => (el.textContent = d.name));
-  document.querySelectorAll("#depth-note").forEach((el) => (el.textContent = d.note));
-  e.target.parentElement.querySelectorAll(".depth-scale span").forEach((el, k) => el.classList.toggle("on", k + 1 === +e.target.value));
-});
-document.addEventListener("change", (e) => {
-  if (e.target.id !== "depth") return;
-  depth = +e.target.value;
-  store.set("depth", depth);
-  const box = document.getElementById("fotd");
-  if (box) {
-    box.innerHTML = factCard(factOfDayIndex(), { hero: true, label: "Fact of the day" });
-    const slot = document.getElementById("random-slot");
-    if (slot) slot.innerHTML = "";
-  } else {
-    const y = window.scrollY;
-    route();
-    window.scrollTo(0, y);
-  }
-  toast(`Depth: ${depthName(depth)}`);
-});
 
 // ---------- boot ----------
 (async function boot() {
