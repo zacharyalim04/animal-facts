@@ -399,49 +399,7 @@ a.card.row { border: 1px solid color-mix(in srgb, var(--line) 70%, transparent);
 .wc-kind { font: 700 11px/1.3 system-ui, sans-serif; letter-spacing: .08em; text-transform: uppercase; color: var(--ac); }
 .wc-sci { margin-top: 3px; font-size: 14px; color: var(--muted); }
 
-/* Option A: flip card */
-.wc-stage { display: grid; place-items: center; padding: 14px 0 4px; perspective: 1600px; }
-.wc { --rx: 0deg; --ry: 0deg; position: relative; width: min(100%, 380px); height: min(78vh, 640px);
-  transform: rotateX(var(--rx)) rotateY(var(--ry)); transform-style: preserve-3d; transition: transform .2s ease-out; }
-.wc-stage.in .wc { animation: wc-in .55s cubic-bezier(.2,.8,.3,1.15) both; }
-.wc-inner { position: absolute; inset: 0; transform-style: preserve-3d; transition: transform .7s cubic-bezier(.3,.7,.2,1); }
-.wc.flipped .wc-inner { transform: rotateY(180deg); }
-.wc-face { position: absolute; inset: 0; display: flex; flex-direction: column; overflow: hidden; border-radius: 24px;
-  background: var(--surface); color: var(--ink); border: 1px solid color-mix(in srgb, var(--ac) 35%, var(--line));
-  box-shadow: 0 2px 4px rgba(0,0,0,.06), 0 18px 40px -14px color-mix(in srgb, var(--ac) 55%, rgba(0,0,0,.4));
-  backface-visibility: hidden; -webkit-backface-visibility: hidden; transition: visibility 0s .35s; }
-/* Hide the face turned away halfway through the flip, so it never shows through. */
-.wc.flipped .wc-front, .wc:not(.flipped) .wc-back { visibility: hidden; }
-.wc-back { transform: rotateY(180deg); }
-.wc-front .wc-show { flex: 1 1 auto; min-height: 0; }
-.wc-cover { padding: 14px 18px 16px; cursor: pointer; border-top: 4px solid var(--ac); }
-.wc-cover h2 { margin: 4px 0 0; font: 700 28px/1.1 Georgia, "Times New Roman", serif; }
-.wc-where { margin-top: 10px; font-size: 14px; line-height: 1.4; color: var(--ink); display: flex; gap: 6px; }
-.wc-where small { color: var(--muted); }
-.wc-flip-btn { margin-top: 12px; width: 100%; padding: 11px 14px; border: 0; border-radius: 14px; cursor: pointer;
-  font: 600 15px/1 system-ui, sans-serif; color: #fff; background: var(--ac); box-shadow: 0 6px 14px -6px var(--ac); }
-.wc-flip-btn span { display: inline-block; margin-left: 4px; transition: transform .4s; }
-.wc-flip-btn:hover span { transform: rotate(180deg); }
-.wc-flip-btn.small { width: auto; margin: 0; padding: 8px 12px; font-size: 13px; }
-.wc-bhead { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 12px 14px 12px 18px;
-  border-bottom: 1px solid var(--line); background: color-mix(in srgb, var(--ac) 10%, var(--surface)); }
-.wc-bhead b { font: 700 18px/1.2 Georgia, "Times New Roman", serif; }
-.wc-scroll { flex: 1; overflow-y: auto; overscroll-behavior: contain; -webkit-overflow-scrolling: touch; padding: 6px 16px 18px; }
-.wc-scroll h3 { margin: 18px 0 8px; font-size: 18px; }
-.wc-scroll h3 small { font: 600 13px/1 system-ui, sans-serif; color: var(--muted); margin-left: 4px; }
-.wc-info { margin: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 0 14px; }
-.wc-i { padding: 10px 0; border-bottom: 1px solid var(--line); }
-.wc-i:nth-child(-n+3), .wc-i:nth-child(n+8) { grid-column: 1 / -1; }
-.wc-i dt { display: flex; gap: 6px; align-items: center; font: 700 11px/1.2 system-ui, sans-serif; letter-spacing: .07em; text-transform: uppercase; color: var(--ac); }
-.wc-i dd { margin: 4px 0 0; font-size: 14px; line-height: 1.4; }
-.wc-facts { list-style: none; margin: 0; padding: 0; }
-.wc-fact { padding: 12px 0; border-bottom: 1px solid var(--line); }
-.wc-fact:last-child { border-bottom: 0; }
-.wc-fact .text, .wc-fact .story { margin: 0 0 6px; }
-.wc-fact .actions { margin-top: 6px; }
-@keyframes wc-in { from { opacity: 0; transform: translateY(24px) scale(.94); } to { opacity: 1; transform: none; } }
-
-/* Option B: mini web page */
+/* Animal page */
 .ap-hero { margin: 0 -16px; height: min(62vw, 380px); border-radius: 0 0 24px 24px; }
 .ap-head { padding: 16px 2px 4px; }
 .ap-head h2 { margin: 4px 0 0; font: 700 32px/1.1 Georgia, "Times New Roman", serif; }
@@ -464,5 +422,23 @@ a.card.row { border: 1px solid color-mix(in srgb, var(--line) 70%, transparent);
 .ap-ico { position: absolute; left: 12px; top: 12px; font-size: 22px; }
 .ap-tile dt { font: 700 11px/1.2 system-ui, sans-serif; letter-spacing: .07em; text-transform: uppercase; color: var(--ac); }
 .ap-tile dd { margin: 4px 0 0; font-size: 14px; line-height: 1.4; }
-@media (prefers-reduced-motion: reduce) { .wc-inner, .wc { transition: none; } .wc-stage.in .wc { animation: none; } }
 .ap .fact .ph { display: none; }
+/* Range map */
+.rm-wrap { position: relative; margin: 0 0 12px; border-radius: 14px; overflow: hidden; border: 1px solid var(--line); }
+.rmap { display: block; width: 100%; height: auto; aspect-ratio: 2 / 1; }
+.rmap.land:not(.sea) { aspect-ratio: 1000 / 507; }
+.rm-sea { fill: color-mix(in srgb, #9ec9e8 45%, var(--surface)); }
+.rmap.sea .rm-sea { fill: color-mix(in srgb, var(--ac) 45%, #9ec9e8); }
+.rm-land { fill: color-mix(in srgb, var(--ink) 14%, var(--surface)); stroke: var(--surface); stroke-width: .6; vector-effect: non-scaling-stroke; stroke-linejoin: round; }
+.rmap.land .rm-land { fill: color-mix(in srgb, var(--ac) 70%, var(--surface)); }
+.rm-hit { fill: var(--ac); stroke: color-mix(in srgb, var(--ac) 60%, #000); stroke-width: .8; vector-effect: non-scaling-stroke; stroke-linejoin: round; cursor: pointer;
+  animation: rm-in .8s ease-out both; }
+.rm-hit:hover { fill: color-mix(in srgb, var(--ac) 80%, #fff); }
+.rm-dot circle { fill: var(--ac); stroke: #fff; stroke-width: 1.2; vector-effect: non-scaling-stroke; }
+.rm-dot .rm-ring { fill: none; stroke: var(--ac); stroke-width: 1.5; transform-box: fill-box; transform-origin: center; animation: rm-pulse 2s ease-out infinite; }
+.rm-seadot circle:not(.rm-ring) { fill: color-mix(in srgb, var(--ac) 45%, transparent); stroke: var(--ac); stroke-dasharray: 3 2; }
+.rm-zoom { position: absolute; right: 8px; bottom: 8px; padding: 6px 10px; border-radius: 999px; border: 1px solid var(--line); cursor: pointer;
+  background: color-mix(in srgb, var(--surface) 88%, transparent); color: var(--ink); font: 600 12px/1 system-ui, sans-serif; backdrop-filter: blur(6px); }
+@keyframes rm-in { from { opacity: 0; } to { opacity: 1; } }
+@keyframes rm-pulse { 0% { transform: scale(.6); opacity: .9; } 100% { transform: scale(1.8); opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .rm-dot .rm-ring, .rm-hit { animation: none; } }

@@ -426,10 +426,58 @@ async function fillNewsPage(src) {
 }
 
 
-// ---------- animal cards ----------
-// Each animal has a flip card. Front: name, scientific name, a swipeable photo slideshow and where
-// it lives. Back: quick info (diet, predators, habitat, size…) and every stored fact, scrolling
-// inside the card. Card info lives in data/profiles.json (written by build.mjs), loaded on first use.
+// ---------- range map ----------
+// data/world.json (from tools/build-map.py): country outlines plus dots for islands and seas,
+// keyed by the place names animals use. The map zooms to the highlighted places.
+let WORLD = null;
+const loadWorld = () => WORLD || (WORLD = fetch("data/world.json").then((r) => (r.ok ? r.json() : null)).catch(() => { WORLD = null; return null; }));
+const MAP_ALIAS = { Scotland: ["United Kingdom"], Congo: ["Republic of the Congo", "Democratic Republic of the Congo"], Korea: ["North Korea", "South Korea"], "New Guinea": ["Papua New Guinea"] };
+const shapeBox = {};
+function boxOf(w, key) {
+  if (shapeBox[key]) return shapeBox[key];
+  const n = w.c[key].match(/-?\d+(\.\d+)?/g).map(Number);
+  let x0 = Infinity, y0 = Infinity, x1 = -Infinity, y1 = -Infinity;
+  for (let i = 0; i < n.length; i += 2) { x0 = Math.min(x0, n[i]); x1 = Math.max(x1, n[i]); y0 = Math.min(y0, n[i + 1]); y1 = Math.max(y1, n[i + 1]); }
+  return (shapeBox[key] = [x0, y0, x1, y1]);
+}
+function rangeMap(w, a) {
+  const places = a.countries.flatMap((c) => MAP_ALIAS[c] || [c]);
+  const land = places.includes("Worldwide"), sea = places.includes("Worldwide oceans");
+  const hit = [...new Set(places.filter((k) => w.c[k]))];
+  const dots = places.filter((k) => w.dots[k]).map((k) => [k, ...w.dots[k]]);
+  // Tiny shapes also get a dot so they can be seen.
+  for (const k of hit) { const [x0, y0, x1, y1] = boxOf(w, k); if ((x1 - x0) * (y1 - y0) < 40) dots.push([k, (x0 + x1) / 2, (y0 + y1) / 2, 1]); }
+  let box = null;
+  const grow = (x0, y0, x1, y1) => { box = box ? [Math.min(box[0], x0), Math.min(box[1], y0), Math.max(box[2], x1), Math.max(box[3], y1)] : [x0, y0, x1, y1]; };
+  hit.forEach((k) => grow(...boxOf(w, k)));
+  dots.forEach(([, x, y, sz]) => grow(x - sz * 9, y - sz * 9, x + sz * 9, y + sz * 9));
+  let vb = [0, 0, w.w, w.h];
+  if (box && !land && !sea) {
+    let [x0, y0, x1, y1] = box;
+    let bw = Math.max(x1 - x0, 150) * 1.3, bh = Math.max(y1 - y0, 75) * 1.3;
+    if (bw < bh * 2) bw = bh * 2; else bh = bw / 2;
+    bw = Math.min(bw, w.w); bh = Math.min(bh, w.h);
+    const cx = (x0 + x1) / 2, cy = (y0 + y1) / 2;
+    vb = [Math.max(0, Math.min(w.w - bw, cx - bw / 2)), Math.max(0, Math.min(w.h - bh, cy - bh / 2)), bw, bh];
+  }
+  const set = new Set(hit);
+  const base = Object.keys(w.c).filter((k) => !set.has(k) || land).map((k) => w.c[k]).join("");
+  const r = Math.max(2.2, vb[2] / 85);
+  return {
+    zoomed: vb[2] < w.w,
+    svg: `<svg class="rmap${sea ? " sea" : ""}${land ? " land" : ""}" viewBox="${vb.map((v) => v.toFixed(1)).join(" ")}" data-vb="${vb.join(" ")}" data-world="0 0 ${w.w} ${w.h}" role="img" aria-label="Map of where the ${esc(a.name)} lives">
+      <rect class="rm-sea" x="-50" y="-50" width="${w.w + 100}" height="${w.h + 100}"/>
+      <path class="rm-land" d="${base}"/>
+      ${land ? "" : hit.map((k) => `<path class="rm-hit" data-country="${esc(k)}" d="${w.c[k]}"><title>${esc(k)}</title></path>`).join("")}
+      ${dots.map(([k, x, y, sz]) => `<g class="rm-dot${sz > 1 ? " rm-seadot" : ""}"><circle class="rm-ring" cx="${x}" cy="${y}" r="${sz > 1 ? sz * 7 : r * 2.2}"/><circle cx="${x}" cy="${y}" r="${sz > 1 ? sz * 5 : r}"><title>${esc(k)}</title></circle></g>`).join("")}
+    </svg>`,
+  };
+}
+
+// ---------- animal pages ----------
+// Each animal has its own page: a photo slideshow, name, status, quick info (diet, predators,
+// habitat, size…), where it lives, and every stored fact. The quick info lives in
+// data/profiles.json (written by build.mjs), loaded the first time an animal page opens.
 let PROFILES = null;
 const loadProfiles = () => PROFILES || (PROFILES = fetch("data/profiles.json").then((r) => (r.ok ? r.json() : {})).catch(() => { PROFILES = null; return {}; }));
 // Accent color and plain-English name for each class.
@@ -444,6 +492,16 @@ const TYPES = {
   Asteroidea: ["Sea star", "#c95c30"], Echinoidea: ["Sea urchin", "#80457f"], Holothuroidea: ["Sea cucumber", "#806247"], Ophiuroidea: ["Brittle star", "#946033"],
   Polychaeta: ["Bristle worm", "#9c6450"], Clitellata: ["Segmented worm", "#94584f"], Onychophora: ["Velvet worm", "#66578b"], Eutardigrada: ["Tardigrade", "#66768b"],
   Demospongiae: ["Sponge", "#a8861d"], Hexactinellida: ["Glass sponge", "#a8861d"], Merostomata: ["Horseshoe crab", "#6b6647"],
+  Chondrichthyes: ["Shark or ray", "#4552a0"], Placodermi: ["Armored fish", "#4b5d7a"], Leptocardii: ["Lancelet", "#5b6f8f"],
+  Dinosauria: ["Dinosaur", "#8a6d2a"], Dinocaridida: ["Ancient arthropod", "#7a6a4a"], Trilobita: ["Trilobite", "#7a6a4a"],
+  Polyplacophora: ["Chiton", "#8a6670"], Crinoidea: ["Sea lily", "#a05a7a"], Pycnogonida: ["Sea spider", "#6a5a8a"],
+  Ascidiacea: ["Sea squirt", "#8a5f9c"], Thaliacea: ["Salp", "#5f7f9c"], Tentaculata: ["Comb jelly", "#4f8fa0"],
+  Enteropneusta: ["Acorn worm", "#94704f"], Entognatha: ["Springtail", "#7a9116"],
+};
+// Animals whose class iNaturalist leaves blank: [label, color] by phylum.
+const PHYLA = {
+  Ctenophora: ["Comb jelly", "#4f8fa0"], Porifera: ["Sponge", "#a8861d"], Tardigrada: ["Tardigrade", "#66768b"], Onychophora: ["Velvet worm", "#66578b"],
+  Nemertea: ["Ribbon worm", "#a0584f"], Chaetognatha: ["Arrow worm", "#5f7f9c"], Bryozoa: ["Moss animal", "#7a8a4a"], Platyhelminthes: ["Flatworm", "#a0584f"],
 };
 const STATUS = {
   LC: "Least concern", NT: "Near threatened", VU: "Vulnerable", EN: "Endangered", CR: "Critically endangered",
@@ -454,84 +512,13 @@ const activeIcon = (t) => (/night/i.test(t) && /day/i.test(t) ? "🌗" : /night|
 const cap = (x) => (x ? x[0].toUpperCase() + x.slice(1) : "");
 
 function typeOf(a, p) {
-  const t = p && TYPES[p.cls];
+  const t = p && (TYPES[p.cls] || PHYLA[p.phy]);
   if (t) return t;
   const c = catById(a.cat);
   return [p?.clsC ? p.clsC.replace(/s$/, "") : c.name.replace(/s$/, ""), c.color || "#8a7a5a"];
 }
 
-function wildCard(ai, p, extra) {
-  const a = DB.animals[ai];
-  p = p || {};
-  const [type, accent] = typeOf(a, p);
-  const photos = [[a.ph?.[0], a.ph?.[1], a.ph?.[2], null], ...(extra || [])].filter((x) => x[2]);
-  const slides = photos.length
-    ? photos.map(([, , pid, ext], k) => `<figure class="wc-slide"><img ${k ? `src="${S3}${pid}/medium.${ext}" loading="lazy"` : `src="images/a/${a.id}.webp"`} alt="${esc(a.name)}, photo ${k + 1}" decoding="async" draggable="false"></figure>`).join("")
-    : `<figure class="wc-slide wc-noph"><span>${a.emoji}</span></figure>`;
-  const places = a.countries.length ? a.countries : a.regions.map((r) => regionById(r).name);
-  const shown = places.slice(0, 6);
-  const info = (ico, label, val) => (val ? `<div class="wc-i"><dt><span aria-hidden="true">${ico}</span>${label}</dt><dd>${esc(val)}</dd></div>` : "");
-  const all = factsOf(ai);
-  const wild = all.filter((i) => DB.facts[i][3] === MAXD);
-  const stored = all.filter((i) => DB.facts[i][3] !== MAXD).sort((x, y) => DB.facts[x][3] - DB.facts[y][3]);
-  const factItem = (i) => {
-    const f = fact(i);
-    markSeen(f.id);
-    return `<li class="wc-fact">${factText(f)}<div class="actions">${saveBtn(f.id)}<button class="chip-btn" data-share="${i}">${icon("share")}Share</button></div></li>`;
-  };
-  const tax = [p.ordC || p.ord, p.famC && p.famC !== p.ordC ? p.famC : p.fam].filter(Boolean).join(" · ");
-  return `<div class="wc" style="--ac:${accent}">
-    <div class="wc-inner">
-      <section class="wc-face wc-front" aria-label="${esc(a.name)}, front of card">
-        <div class="wc-show" data-photos="${photos.length}">
-          <div class="wc-track">${slides}</div>
-          ${photos.length > 1 ? `<div class="wc-dots" aria-hidden="true">${photos.map((x, k) => `<i class="${k ? "" : "on"}"></i>`).join("")}</div><span class="wc-count">1 / ${photos.length}</span>` : ""}
-        </div>
-        <div class="wc-cover">
-          <div class="wc-kind">${esc(type)}${tax ? ` · ${esc(tax)}` : ""}</div>
-          <h2>${esc(a.name)}</h2>
-          <div class="wc-sci">${sciName(a)}</div>
-          <div class="wc-where"><span aria-hidden="true">📍</span>${esc(shown.join(", "))}${places.length > shown.length ? ` <small>+${places.length - shown.length} more</small>` : ""}</div>
-          <button class="wc-flip-btn" data-flip>Flip for facts <span aria-hidden="true">↻</span></button>
-        </div>
-      </section>
-      <section class="wc-face wc-back" aria-label="${esc(a.name)}, back of card">
-        <header class="wc-bhead"><b>${esc(a.name)}</b><button class="wc-flip-btn small" data-flip>↻ Flip back</button></header>
-        <div class="wc-scroll">
-          <dl class="wc-info">
-            ${info(DIET_ICON[(p.dt || "").toLowerCase()] || "🍽️", `Diet${p.dt ? ` · ${esc(cap(p.dt))}` : ""}`, p.diet)}
-            ${info("⚠️", "Predators", p.pred)}
-            ${info("🏞️", "Habitat", p.hab)}
-            ${info("📏", "Size", p.size)}
-            ${info("⚖️", "Weight", p.weight)}
-            ${info("⏳", "Lifespan", p.life)}
-            ${info(activeIcon(p.act || ""), "Active", p.act)}
-            ${info("👥", "Social life", p.social)}
-            ${info("🛡️", "Status", STATUS[p.st])}
-            ${info("🧬", "Type", [type, p.ord && `order ${p.ord}`, p.fam && `family ${p.fam}`].filter(Boolean).join(", "))}
-          </dl>
-          ${wild.length ? `<h3>Mind-blowing facts <small>${wild.length}</small></h3><ul class="wc-facts">${wild.map(factItem).join("")}</ul>` : ""}
-          ${stored.length ? `<h3>More facts <small>${stored.length}</small></h3><ul class="wc-facts">${stored.map(factItem).join("")}</ul>` : ""}
-        </div>
-      </section>
-    </div>
-  </div>`;
-}
-
-async function showCard(ai) {
-  const stage = document.getElementById("wc-stage");
-  if (!stage) return;
-  const a = DB.animals[ai];
-  const [profiles, gallery] = await Promise.all([loadProfiles(), a.ph ? loadGallery() : {}]);
-  if (!stage.isConnected) return;
-  stage.innerHTML = wildCard(ai, profiles[a.id], gallery[a.id]);
-  stage.classList.remove("in");
-  void stage.offsetWidth;
-  stage.classList.add("in");
-  setupSlideshow(stage, a);
-}
-
-// Swipe through photos on the front; tapping a photo opens it full screen.
+// Swipeable photo slideshow; tapping a photo opens it full screen.
 function setupSlideshow(stage, a) {
   const show = stage.querySelector(".wc-show");
   const track = show.querySelector(".wc-track");
@@ -560,30 +547,7 @@ function setupSlideshow(stage, a) {
   track.addEventListener("click", () => openPhoto(a.id, cur));
 }
 
-function flipCard(force) {
-  const card = document.querySelector("#wc-stage .wc");
-  if (!card) return;
-  const on = force ?? !card.classList.contains("flipped");
-  card.classList.toggle("flipped", on);
-  if (on) card.querySelector(".wc-scroll").scrollTop = 0;
-}
-// The card leans toward your finger or cursor a little.
-document.addEventListener("pointermove", (e) => {
-  if (e.pointerType === "touch") return;
-  const card = e.target.closest?.("#wc-stage .wc");
-  if (!card) return;
-  const r = card.getBoundingClientRect();
-  const x = (e.clientX - r.left) / r.width, y = (e.clientY - r.top) / r.height;
-  card.style.setProperty("--rx", `${((0.5 - y) * 6).toFixed(2)}deg`);
-  card.style.setProperty("--ry", `${((x - 0.5) * 8).toFixed(2)}deg`);
-}, { passive: true });
-document.addEventListener("pointerout", (e) => {
-  const card = e.target.closest?.(".wc");
-  if (card && !card.contains(e.relatedTarget)) ["--rx", "--ry"].forEach((k) => card.style.setProperty(k, "0deg"));
-}, { passive: true });
-
-// Option B: the same information laid out as a small web page instead of a card.
-function animalPageHTML(ai, p, extra) {
+function animalPageHTML(ai, p, extra, world) {
   const a = DB.animals[ai];
   p = p || {};
   const [type, accent] = typeOf(a, p);
@@ -595,6 +559,11 @@ function animalPageHTML(ai, p, extra) {
   const all = factsOf(ai);
   const wild = all.filter((i) => DB.facts[i][3] === MAXD);
   const stored = all.filter((i) => DB.facts[i][3] !== MAXD).sort((x, y) => DB.facts[x][3] - DB.facts[y][3]);
+  const glance = [
+    tile("📏", "Size", p.size), tile("⚖️", "Weight", p.weight), tile("⏳", "Lifespan", p.life), tile(activeIcon(p.act || ""), "Active", p.act),
+    tile(DIET_ICON[(p.dt || "").toLowerCase()] || "🍽️", `Diet${p.dt ? ` · ${esc(cap(p.dt))}` : ""}`, p.diet, true),
+    tile("⚠️", "Predators", p.pred, true), tile("🏞️", "Habitat", p.hab, true), tile("👥", "Social life", p.social, true),
+  ].join("");
   const tax = [p.ordC || p.ord, p.famC && p.famC !== p.ordC ? p.famC : p.fam].filter(Boolean).join(" · ");
   return `<article class="ap" style="--ac:${accent}">
     <div class="ap-hero wc-show" data-photos="${photos.length}">
@@ -608,19 +577,14 @@ function animalPageHTML(ai, p, extra) {
       ${STATUS[p.st] ? `<span class="ap-status st-${p.st}">${esc(STATUS[p.st])}</span>` : ""}
     </header>
     <nav class="ap-jump" aria-label="Sections">
-      <button data-jump="ap-glance">At a glance</button>
+      ${glance ? `<button data-jump="ap-glance">At a glance</button>` : ""}
       <button data-jump="ap-where">Where</button>
       ${wild.length ? `<button data-jump="ap-wild">Mind-blowing <small>${wild.length}</small></button>` : ""}
       ${stored.length ? `<button data-jump="ap-more">More facts <small>${stored.length}</small></button>` : ""}
     </nav>
-    <section id="ap-glance" class="card ap-sec"><h3>At a glance</h3>
-      <dl class="ap-grid">
-        ${tile("📏", "Size", p.size)}${tile("⚖️", "Weight", p.weight)}${tile("⏳", "Lifespan", p.life)}${tile(activeIcon(p.act || ""), "Active", p.act)}
-        ${tile(DIET_ICON[(p.dt || "").toLowerCase()] || "🍽️", `Diet${p.dt ? ` · ${esc(cap(p.dt))}` : ""}`, p.diet, true)}
-        ${tile("⚠️", "Predators", p.pred, true)}${tile("🏞️", "Habitat", p.hab, true)}${tile("👥", "Social life", p.social, true)}
-      </dl>
-    </section>
+    ${glance ? `<section id="ap-glance" class="card ap-sec"><h3>At a glance</h3><dl class="ap-grid">${glance}</dl></section>` : ""}
     <section id="ap-where" class="card ap-sec"><h3>Where it lives</h3>
+      ${world ? (() => { const m = rangeMap(world, a); return `<div class="rm-wrap">${m.svg}${m.zoomed ? `<button class="rm-zoom" data-mapzoom>Show whole world</button>` : ""}</div>`; })() : ""}
       <div class="pills">
         ${a.regions.map((r) => `<a class="pill" href="#/region/${r}">${esc(regionById(r).name)}</a>`).join("")}
         ${a.countries.map((n) => `<a class="pill" href="#/country/${enc(n)}">${esc(n)}</a>`).join("")}
@@ -634,9 +598,9 @@ async function showAnimalPage(ai) {
   const box = document.getElementById("ap-box");
   if (!box) return;
   const a = DB.animals[ai];
-  const [profiles, gallery] = await Promise.all([loadProfiles(), a.ph ? loadGallery() : {}]);
+  const [profiles, gallery, world] = await Promise.all([loadProfiles(), a.ph ? loadGallery() : {}, loadWorld()]);
   if (!box.isConnected) return;
-  box.innerHTML = animalPageHTML(ai, profiles[a.id], gallery[a.id]);
+  box.innerHTML = animalPageHTML(ai, profiles[a.id], gallery[a.id], world);
   setupSlideshow(box, a);
 }
 
@@ -709,7 +673,7 @@ const views = {
   explore() {
     return {
       title: "Animals",
-      html: `<div class="greet"><h2>Find an animal</h2><p>${plural(DB.animals.length, "animal")}, each with its own card and every stored fact</p></div>
+      html: `<div class="greet"><h2>Find an animal</h2><p>${plural(DB.animals.length, "animal")}, each with its own page and every stored fact</p></div>
       <input class="search" id="aq" type="search" placeholder="Search animals: penguin, axolotl, Panthera…" autocomplete="off" value="${esc(store.get("lastaq", ""))}">
       <div id="aresults"></div>
       <h3 class="section-title">Animal groups</h3>${categoryGrid()}`,
@@ -786,20 +750,17 @@ const views = {
     };
   },
 
-  animal(id, style) {
+  animal(id) {
     const ai = DB.animals.findIndex((a) => a.id === id);
     if (ai < 0) return notFound();
     const a = DB.animals[ai];
-    const asPage = (style || store.get("animalStyle", "card")) === "page";
     const about = `<section class="card ety-card"><p class="ety"><b>Name meaning.</b> ${esc(a.ety)}</p>
         <p class="src" style="margin:10px 0 0">Read more: ${a.src.map((k) => sourceLink(k, a)).join(" · ")}${photoCredit(a)}</p></section>`;
     return {
       title: a.name,
       back: true,
-      html: asPage
-        ? `<div id="ap-box"><div class="wc-wait">Loading…</div></div>${about}`
-        : `<div class="wc-stage" id="wc-stage"><div class="wc-wait">Loading card…</div></div>${about}`,
-      after: () => (asPage ? showAnimalPage(ai) : showCard(ai)),
+      html: `<div id="ap-box"><div class="wc-wait">Loading…</div></div>${about}`,
+      after: () => showAnimalPage(ai),
     };
   },
 
@@ -901,7 +862,7 @@ function renderSearch(q) {
   const box = document.getElementById("results");
   q = q.trim().toLowerCase();
   if (q.length < 2) {
-    box.innerHTML = `<div class="empty"><h3>Search ${plural(DB.animals.length, "animal")} and ${DB.facts.length.toLocaleString()} facts</h3>Type an animal to open its card and every stored fact, or search any word.</div>`;
+    box.innerHTML = `<div class="empty"><h3>Search ${plural(DB.animals.length, "animal")} and ${DB.facts.length.toLocaleString()} facts</h3>Type an animal to open its page and every stored fact, or search any word.</div>`;
     return;
   }
   const terms = q.split(/\s+/);
@@ -954,8 +915,21 @@ function route() {
 $back.addEventListener("click", () => (history.length > 1 ? history.back() : (location.hash = "#/today")));
 window.addEventListener("hashchange", route);
 
+function animateViewBox(svg, to) {
+  const from = svg.getAttribute("viewBox").split(" ").map(Number);
+  const t0 = performance.now(), dur = matchMedia("(prefers-reduced-motion: reduce)").matches ? 0 : 600;
+  const step = (now) => {
+    const k = dur ? Math.min(1, (now - t0) / dur) : 1, e = 1 - Math.pow(1 - k, 3);
+    svg.setAttribute("viewBox", from.map((v, i) => (v + (to[i] - v) * e).toFixed(1)).join(" "));
+    if (k < 1) requestAnimationFrame(step);
+  };
+  requestAnimationFrame(step);
+}
+document.addEventListener("click", (e) => {
+  const c = e.target.closest?.(".rm-hit");
+  if (c && DB.countries[c.dataset.country]) location.hash = `#/country/${enc(c.dataset.country)}`;
+});
 document.addEventListener("click", async (e) => {
-  if (e.target.closest(".wc-cover") && !e.target.closest("button, a")) { flipCard(true); return; }
   const t = e.target.closest("button");
   if (!t) return;
   if (t.dataset.photo) openPhoto(t.dataset.photo);
@@ -966,7 +940,13 @@ document.addEventListener("click", async (e) => {
     slot.innerHTML = factCard(randomIndex(pool));
     slot.firstElementChild.classList.add("fade");
   } else if (t.dataset.more) moreFacts(t.dataset.more);
-  else if (t.hasAttribute("data-flip")) flipCard();
+  else if (t.hasAttribute("data-mapzoom")) {
+    const svg = t.parentElement.querySelector("svg");
+    const out = t.dataset.out !== "1";
+    animateViewBox(svg, (out ? svg.dataset.world : svg.dataset.vb).split(" ").map(Number));
+    t.dataset.out = out ? "1" : "0";
+    t.textContent = out ? "Zoom back in" : "Show whole world";
+  }
   else if (t.dataset.jump) document.getElementById(t.dataset.jump)?.scrollIntoView({ behavior: "smooth", block: "start" });
   else if (t.dataset.copy) { await copy(t.dataset.copy); toast("Address copied"); }
   else if (t.dataset.pickTheme) {
