@@ -648,6 +648,7 @@ const views = {
         <div class="card stat"><b>${seen.size.toLocaleString()}</b><span>read so far</span></div>
         <div class="card stat"><b>${streak}</b><span>day streak</span></div>
       </div>
+      <a class="card row learn-promo" href="#/learn"><span class="stamp" aria-hidden="true">🔬</span><span class="info"><b>New: Zoology 101</b><small>Learn the basics of animal science in ${(window.LESSONS || []).length} short lessons</small></span><span class="chev">${icon("chev")}</span></a>
       <h3 class="section-title">Browse by group</h3>
       ${categoryGrid()}
       <h3 class="section-title">Browse by region</h3>
@@ -847,6 +848,78 @@ const views = {
   },
 };
 
+// ---------- Learn: Zoology 101 ----------
+function lessonDone() { return new Set(store.get("lessonsDone", [])); }
+
+views.learn = function (id) {
+  const L = window.LESSONS || [];
+  const done = lessonDone();
+  if (!id) {
+    return {
+      title: "Learn",
+      html: `<div class="greet"><h2>Zoology 101</h2><p>An introduction to animal science in ${L.length} short lessons</p></div>
+      <div class="card learn-intro"><p>Zoology is the science of animals. These lessons cover the basics: how animals are named and sorted, how their bodies work, what they eat, how they grow up, how they evolve and how we protect them. Each lesson ends with a quick quiz and links to animals in the app.</p>
+        <div class="learn-progress"><span style="width:${Math.round(done.size / L.length * 100)}%"></span></div>
+        <small class="muted">${done.size} of ${L.length} lessons finished</small></div>
+      <div class="list">${L.map((l, i) => `<a class="row lesson-row" href="#/learn/${l.id}">
+        <span class="stamp lesson-num" aria-hidden="true">${l.emoji}</span>
+        <span class="info"><b>${i + 1}. ${esc(l.title)}${done.has(l.id) ? ` <span class="done-tick" aria-label="finished">✓</span>` : ""}</b><small>${esc(l.blurb)}</small></span>
+        <span class="chev">${icon("chev")}</span></a>`).join("")}</div>
+      <h3 class="section-title">Glossary</h3>
+      <div class="card glossary">${(window.GLOSSARY || []).map(([t, d]) => `<p><b>${esc(t)}</b> ${esc(d)}</p>`).join("")}</div>`,
+    };
+  }
+  const i = L.findIndex((l) => l.id === id);
+  if (i < 0) return notFound();
+  const l = L[i], next = L[i + 1], prev = L[i - 1];
+  const byName = new Map(DB.animals.map((a, ai) => [a.name.toLowerCase(), ai]));
+  const ex = l.examples.map((n) => byName.get(n.toLowerCase())).filter((x) => x !== undefined);
+  const sec = (s) => `<section class="card lesson-sec"><h3>${esc(s.h)}</h3>
+    ${(s.p || []).map((t) => `<p>${esc(t)}</p>`).join("")}
+    ${s.list ? `<dl class="terms">${s.list.map(([t, d]) => `<div><dt>${esc(t)}</dt><dd>${esc(d)}</dd></div>`).join("")}</dl>` : ""}
+    ${s.after ? `<p class="muted">${esc(s.after)}</p>` : ""}</section>`;
+  const quiz = l.quiz.map((q, qi) => `<div class="quiz-q" data-q="${qi}"><p><b>${qi + 1}. ${esc(q.q)}</b></p>
+    <div class="quiz-a">${q.a.map((a, ai) => `<button class="chip-btn" data-quiz="${l.id}" data-qi="${qi}" data-ai="${ai}">${esc(a)}</button>`).join("")}</div>
+    <p class="quiz-fb" aria-live="polite"></p></div>`).join("");
+  return {
+    title: "Learn",
+    back: true,
+    html: `<div class="greet"><p class="lesson-kicker">Lesson ${i + 1} of ${L.length}</p><h2>${l.emoji} ${esc(l.title)}</h2><p>${esc(l.blurb)}</p></div>
+      ${l.sections.map(sec).join("")}
+      ${ex.length ? `<h3 class="section-title">Meet some examples</h3><div class="list">${ex.map(animalRow).join("")}</div>` : ""}
+      <h3 class="section-title">Quick quiz</h3>
+      <section class="card quiz" id="quiz">${quiz}<p class="quiz-score muted" id="quiz-score"></p></section>
+      <div class="lesson-nav">
+        ${prev ? `<a class="chip-btn" href="#/learn/${prev.id}">${icon("back")}${esc(prev.title)}</a>` : `<a class="chip-btn" href="#/learn">All lessons</a>`}
+        ${next ? `<a class="chip-btn next" href="#/learn/${next.id}">${esc(next.title)}${icon("chev")}</a>` : `<a class="chip-btn next" href="#/learn">All lessons${icon("chev")}</a>`}
+      </div>`,
+  };
+};
+
+function answerQuiz(t) {
+  const l = (window.LESSONS || []).find((x) => x.id === t.dataset.quiz);
+  const q = l.quiz[+t.dataset.qi];
+  const box = t.closest(".quiz-q");
+  if (box.dataset.answered) return;
+  box.dataset.answered = "1";
+  const right = +t.dataset.ai === q.c;
+  box.dataset.right = right ? "1" : "0";
+  box.querySelectorAll("button").forEach((b) => {
+    b.disabled = true;
+    if (+b.dataset.ai === q.c) b.classList.add("right");
+    else if (b === t) b.classList.add("wrong");
+  });
+  box.querySelector(".quiz-fb").textContent = right ? "Correct!" : `Not quite. The answer is: ${q.a[q.c]}.`;
+  const all = [...document.querySelectorAll(".quiz-q")];
+  if (all.every((b) => b.dataset.answered)) {
+    const score = all.filter((b) => b.dataset.right === "1").length;
+    document.getElementById("quiz-score").textContent = `You got ${score} of ${all.length}. ${score === all.length ? "Perfect score! " : ""}Lesson finished.`;
+    const done = lessonDone();
+    done.add(l.id);
+    store.set("lessonsDone", [...done]);
+  }
+}
+
 function categoryGrid() {
   return `<div class="grid">${DB.categories.map((c) => {
     const n = DB.animals.filter((a) => a.cat === c.id).length;
@@ -947,6 +1020,7 @@ document.addEventListener("click", async (e) => {
     t.dataset.out = out ? "1" : "0";
     t.textContent = out ? "Zoom back in" : "Show whole world";
   }
+  else if (t.dataset.quiz) answerQuiz(t);
   else if (t.dataset.jump) document.getElementById(t.dataset.jump)?.scrollIntoView({ behavior: "smooth", block: "start" });
   else if (t.dataset.copy) { await copy(t.dataset.copy); toast("Address copied"); }
   else if (t.dataset.pickTheme) {

@@ -102,14 +102,12 @@
 🦌 Gerenuk: Gerenuks can get most of the water they need from the plants they eat.
 🐃 Blue Wildebeest: Wildebeest calves can stand and run within minutes of being born.
 🐭 Naked Mole-rat: Naked mole-rats feel very little pain from acid and certain chemicals.
-🐃 Cape Buffalo: Cape buffalo herds will band together to defend members against lions.
 🐈 Caracal: The name caracal comes from a Turkish word meaning "black ear."
 🐒 Mandrill: Mandrills have cheek pouches for storing food while they forage.
 🐺 Ethiopian Wolf: Ethiopian wolves live only in the highlands of Ethiopia.
 🦌 Bongo: Bongos are large forest antelopes with bright reddish coats and white stripes.
 🐒 Gelada: Geladas sleep on steep cliff ledges in the Ethiopian highlands to stay safe from predators.
 🐅 Sumatran Tiger: Sumatran tigers live only on the Indonesian island of Sumatra.
-🐅 Sumatran Tiger: Sumatran tigers have webbing between their toes that makes them speedy swimmers.
 🐒 Slow Lorises: Slow lorises can hold onto branches for hours thanks to a special network of blood vessels in their limbs.
 🐒 Philippine Tarsier: Each of a tarsier's eyes is about as big as its whole brain.
 🐻 Sun Bear: Sun bears are the smallest bears in the world.
@@ -186,6 +184,100 @@
 🐸 American Bullfrog: Bullfrogs will eat almost anything they can fit in their mouths, including other frogs.
 🦎 Japanese Giant Salamander: Japanese giant salamanders breathe mainly through their wrinkly skin.
 🦎 Hellbender: Hellbenders absorb oxygen through the wrinkly folds of their skin.
+🐀 Brown Rat: A female brown rat can have about five litters a year.
+🐁 House Mouse: House mice began living alongside people in the Middle East thousands of years ago.
+🐁 House Mouse: House mice can survive on very little water, getting moisture from food.
+🐀 Black Rat: Black rats are also called roof rats because they climb well and nest high up.
+🐀 Black Rat: Black rats have longer tails than brown rats, longer than their bodies.
+🐿️ California Ground Squirrel: California ground squirrels live in burrows in grasslands, farms and parks.
+🐜 Northern Tamandua: Northern tamanduas are tree-climbing anteaters with a gripping tail.
+🦦 Small Indian Mongoose: Small Indian mongooses were brought to islands to kill rats in sugarcane fields.
+🐒 Blue Monkey: Blue monkeys have white "eyebrows" that make them look like they're frowning.
+🐐 Iberian Ibex: Male Iberian ibex have long, curved, ridged horns.
+🐐 Iberian Ibex: Iberian ibex graze on grasses and herbs.
+🦦 Long-tailed Weasel: Long-tailed weasels can kill rabbits much bigger than themselves.
+🦦 Long-tailed Weasel: In snowy places, long-tailed weasels turn white in winter.
+🐒 Black-tufted-ear Marmoset: Black-tufted-ear marmosets gnaw holes in trees to drink sap and gum.
+🐦 Yellow-rumped Warbler: Yellow-rumped warblers have a bright yellow patch on their rumps.
+🐦 Yellow-rumped Warbler: Birdwatchers nickname yellow-rumped warblers "butter-butts."
+🐦 Double-crested Cormorant: Double-crested cormorants get their name from two small tufts that appear in breeding season.
+🐦 Eurasian Coot: The phrase "bald as a coot" comes from the coot's white forehead shield.
+🐦 Black-headed Gull: Black-headed gulls actually have chocolate-brown heads, not black.
+🐦 Black-headed Gull: Black-headed gulls nest in noisy colonies on marshes and lakes.
+🐦 Vermilion Flycatcher: Male vermilion flycatchers are bright red with dark brown backs.
+🐦 Black-necked Stilt: For their body size, black-necked stilts have some of the longest legs of any bird.
+🐦 Great Kiskadee: Great kiskadees live from southern Texas to Argentina.
+🐦 California Scrub-Jay: California scrub-jays are bright blue with gray-brown backs.
+🐦 California Scrub-Jay: California scrub-jays bury acorns to eat later.
+🐦 Carrion Crow: Carrion crows eat almost anything, including insects, seeds, eggs and roadkill.
+🐦 Carrion Crow: Carrion crows sometimes drop shellfish on rocks to break them.
+🐦 Laughing Gull: Laughing gulls have black heads in summer.
+🐦 Laughing Gull: Laughing gulls steal food from pelicans and people.
+🐦 Blue-gray Gnatcatcher: Blue-gray gnatcatchers make a thin, wheezy call.
+🐦 Blue-gray Gnatcatcher: Blue-gray gnatcatchers build nests decorated with lichen.
+🐦 Spotted Sandpiper: Spotted sandpipers fly with stiff, shallow wingbeats.
+🦎 Peters's Rock Agama: Peters's rock agamas live in groups with one dominant male.
+🦎 Moorish Gecko: Moorish geckos are also called crocodile geckos because of their bumpy skin.
+🦎 Moorish Gecko: Moorish geckos live around the Mediterranean.
+🦎 Moorish Gecko: Moorish geckos hunt insects near lights at night.
+🦎 Common House Gecko: Common house geckos hunt insects near lights.
+🦎 Indian Garden Lizard: Indian garden lizards have a crest of spines along their backs.
+🦎 Eastern Fence Lizard: Eastern fence lizards are often seen on fences, logs and rocks.
+🦎 Eastern Fence Lizard: Eastern fence lizards are fast climbers.
+🦎 Northern Curly-tailed Lizard: Northern curly-tailed lizards live in the Bahamas, Cuba and Florida.
+🐢 Florida Softshell Turtle: Florida softshell turtles eat fish, snails, frogs and insects.
+🦎 Zebra-tailed Lizard: Zebra-tailed lizards have black-and-white bands under their tails.
+🦎 Greater Short-horned Lizard: Greater short-horned lizards have short horns on the backs of their heads.
+🦎 Western Spiny-tailed Iguana: Western spiny-tailed iguanas have been introduced to Texas and Florida.
+🐍 Diamondback Watersnake: Diamondback watersnakes eat fish and frogs.
+🐍 Diamondback Watersnake: Diamondback watersnakes are not venomous.
+🐸 American Green Tree Frog: American green tree frogs are bright green with a white stripe along each side.
+🐸 Southern Leopard Frog: Southern leopard frogs live in ponds and marshes.
+🐸 Southern Leopard Frog: Southern leopard frogs eat insects and spiders.
+🐸 Greenhouse Frog: Greenhouse frogs are native to Cuba and the Bahamas.
+🐸 Greenhouse Frog: Greenhouse frogs make chirping calls like crickets.
+🐸 Asian Painted Frog: Asian painted frogs are also called banded bullfrogs.
+🐸 Painted Reed Frog: Painted reed frogs call from reeds at night.
+🦎 Western Tiger Salamander: Western tiger salamanders spend most of their lives underground.
+🦎 Long-toed Salamander: Long-toed salamanders have a yellow or green stripe down their backs.
+🦎 Long-toed Salamander: Long-toed salamanders have a very long fourth toe on their back feet.
+🦎 Long-toed Salamander: Long-toed salamanders live from Alaska to California.
+🐠 Threadfin Butterflyfish: Threadfin butterflyfish have a long thread trailing from their back fin.
+🐟 Blue-spotted Cornetfish: Blue-spotted cornetfish have long, thin bodies like flutes.
+🐟 Blue-spotted Cornetfish: Blue-spotted cornetfish suck up small fish with their tube-shaped snouts.
+🐠 Caribbean Bluehead Wrasse: Male bluehead wrasses have blue heads and green bodies.
+🐟 Round Goby: Round gobies come from the Black and Caspian seas.
+🐟 Freshwater Drum: Freshwater drums get their name from the drumming sounds they make.
+🐟 Freshwater Drum: Freshwater drums eat snails, mussels and insects.
+🐠 Clark's Anemonefish: Clark's anemonefish are orange or black with white bands.
+🐠 Freckled Hawkfish: Freckled hawkfish have brown and red freckles on their faces.
+🐠 Freckled Hawkfish: Freckled hawkfish don't have swim bladders.
+🦈 Grey Reef Shark: Grey reef sharks live on coral reefs in the Indo-Pacific.
+🦈 Grey Reef Shark: Grey reef sharks often swim in groups during the day.
+🦈 Caribbean Reef Shark: Caribbean reef sharks are often seen by divers.
+🦈 Horn Shark: Horn sharks have blunt heads with ridges above their eyes.
+🦈 Angelshark: Angelsharks were once common in Europe but are now critically endangered.
+🐟 Thornback Ray: Thornback rays eat crabs, shrimp and fish.
+🐟 Marbled Torpedo: Marbled torpedoes bury themselves in sand.
+🦈 Tasselled Wobbegong: Tasselled wobbegongs ambush fish.
+🦈 Tasselled Wobbegong: Tasselled wobbegongs live in northern Australia and New Guinea.
+🦈 Broadnose Sevengill Shark: Broadnose sevengill sharks have one dorsal fin.
+🦈 Smooth Hammerhead: Smooth hammerheads can live in cooler water than other hammerheads.
+🦈 Smooth Hammerhead: Smooth hammerheads migrate toward the poles in summer.
+🐙 California Two-spot Octopus: California two-spot octopuses eat crabs, snails and clams.
+🦞 Red Swamp Crayfish: Red swamp crayfish are farmed and eaten in Louisiana and China.
+🦞 Signal Crayfish: Signal crayfish have white patches on their claws, like signal flags.
+🦀 Edible Crab: Edible crabs have reddish-brown shells with a "pie-crust" edge.
+🦀 Edible Crab: Edible crabs have black-tipped claws.
+🦀 Blue Land Crab: Male blue land crabs have one claw much bigger than the other.
+🦞 California Spiny Lobster: California spiny lobsters have no big claws.
+🦀 Velvet Swimming Crab: Velvet swimming crabs have shells covered in short, velvety hairs.
+🕷️ Joro Spider: Joro spiders come from East Asia.
+🕷️ Western Black Widow: Western black widows build tangled, messy webs.
+🕷️ Noble False Widow: Noble false widows build webs on houses and walls.
+🪲 European Firebug: European firebugs feed on seeds of lime trees and mallows.
+🪲 European Rhinoceros Beetle: European rhinoceros beetles have a long horn on their heads.
+🪲 European Rhinoceros Beetle: European rhinoceros beetles fly at dusk.
 🦌 Pudús: Pudús sometimes climb fallen logs or stand on their hind legs to reach leaves.
 🐃 Musk Ox: Musk ox underwool, called qiviut, is about eight times warmer than sheep's wool.
 🐇 Arctic Hare: Arctic hares huddle in groups to stay warm.
@@ -299,7 +391,6 @@
 🐃 Blue Wildebeest: Around half a million wildebeest calves are born in about three weeks on the Serengeti plains.
 🐃 Blue Wildebeest: Thousands of wildebeest drown or are caught by crocodiles each year while crossing the Mara River.
 🦌 Springbok: Springboks have a fold of skin along their backs that opens to show a fan of white hair when they pronk.
-🐭 Naked Mole-rat: Naked mole-rats' teeth make up about a quarter of their jaw muscles' work.
 🐭 Naked Mole-rat: Naked mole-rats eat underground roots and tubers.
 🦊 Fennec Fox: Fennec foxes dig dens in sand that can have several entrances.
 🐾 Pangolins: Pangolins have poor eyesight and find food mainly by smell.
@@ -391,7 +482,6 @@
 🦌 Red Deer: Red deer were introduced to New Zealand and Argentina.
 🦌 Pudús: Pudús live in temperate rainforests of Chile and Argentina.
 🦌 Pudús: Pudús bark when frightened.
-🦌 Pudús: Male pudús have short, spike-like antlers.
 🐘 African Forest Elephant: Forest elephants' tusks are straighter and point downward, helping them move through dense forest.
 🐘 African Forest Elephant: Forest elephants are critically endangered, mostly because of ivory poaching.
 🐘 African Forest Elephant: Forest elephants help forests store more carbon by thinning out small trees and favoring big ones.
@@ -555,7 +645,6 @@
 🦇 Grey-headed Flying Fox: Grey-headed flying foxes are Australia's largest bats.
 🦘 Tasmanian Pademelon: Tasmanian pademelons are small, stocky wallabies.
 🦘 Tasmanian Pademelon: Pademelons make tunnels through thick undergrowth.
-🦔 Lowland Streaked Tenrec: Lowland streaked tenrecs can detach their spines into a predator.
 🐺 Thylacine: Thylacines could open their jaws very wide.
 🐋 Beluga Whale: Belugas can swim backward.
 🐋 Bowhead Whale: Bowhead whales sing a huge variety of songs, like a jazz improvisation.
@@ -1256,7 +1345,6 @@
 🦋 Common Blue: Common blues are the most widespread blue butterflies in Britain.
 🦋 Common Blue: Common blues roost on grass heads at night.
 🦋 Gulf Fritillary: Gulf fritillaries have silver spots on their wing undersides.
-🦋 Julia Butterfly: Julia butterflies drink the tears of caimans and turtles for salt.
 🦋 Orange Oakleaf: Orange oakleaf butterflies have bright orange and blue wings on top.
 🦋 Orange Oakleaf: Orange oakleafs are also called Indian leafwings.
 🦋 Cracker Butterflies: Cracker butterflies rest head down on tree trunks.
@@ -1327,7 +1415,6 @@
 🪲 Bed Bug: Bed bugs can live months without feeding.
 🪲 Aphids: Ants farm aphids for honeydew.
 🪲 Aphids: Aphids are eaten by ladybirds.
-🪲 Froghoppers: Froghoppers are among the best jumpers in the insect world.
 🪲 Froghoppers: Froghopper foam is called cuckoo spit.
 🪲 Cochineal: Cochineal insects live on cactus.
 🪲 Lac Insect: Lac insects make lac, used to make shellac.
@@ -1397,7 +1484,6 @@
 🦂 Arizona Bark Scorpion: Arizona bark scorpions climb walls.
 🦂 Arizona Bark Scorpion: Arizona bark scorpions gather in groups.
 🕷️ Red Velvet Mites: Red velvet mite oil is used in traditional medicine in India.
-🕷️ Red Velvet Mites: Red velvet mites are arachnids.
 🐛 Giant Desert Centipede: Giant desert centipedes bite.
 🐛 Illacme Millipede: Illacme millipedes live in California.
 🐛 Yellow-spotted Millipede: Yellow-spotted millipedes are black.
@@ -1651,7 +1737,6 @@
 🐟 European Bullhead: European bullheads have wide heads.
 🐟 Baikal Oilfish: Baikal oilfish give birth to live young.
 🐟 Baikal Oilfish: Baikal oilfish live only in Lake Baikal.
-🐟 Inconnu: Inconnu means "unknown" in French.
 🐟 Inconnu: Inconnu are the largest whitefish.
 🐟 Lake Whitefish: Lake whitefish are an important food fish.
 🐟 Alewife: Alewives migrate up rivers to spawn.
@@ -1826,7 +1911,6 @@
 🦗 Carolina Mantis: Carolina mantises are gray or green.
 🦗 Carolina Mantis: Carolina mantises are native.
 🪳 Madagascar Hissing Cockroach: Madagascar hissing cockroaches hiss by pushing air through breathing holes.
-🪳 Madagascar Hissing Cockroach: Madagascar hissing cockroaches are popular pets.
 🪳 Madagascar Hissing Cockroach: Male Madagascar hissing cockroaches have horns.
 🪳 American Cockroach: American cockroaches came from Africa.
 🪳 German Cockroach: German cockroaches are pests worldwide.
@@ -1942,7 +2026,6 @@
 🐢 Spur-thighed Tortoise: Spur-thighed tortoises are also called Greek tortoises.
 🐢 Russian Tortoise: Russian tortoises dig burrows.
 🐢 Russian Tortoise: Russian tortoises are popular pets.
-🐢 Painted Terrapin: Male painted terrapins turn white heads with red stripes in breeding season.
 🐢 Painted Terrapin: Painted terrapins live in estuaries.
 🐢 Northern River Terrapin: Northern river terrapins were thought extinct.
 🐢 Northern River Terrapin: Northern river terrapins are large.
@@ -1960,7 +2043,6 @@
 🐀 Chinchilla Rat: Chinchilla rats live in the Andes.
 🐇 Mountain Viscacha: Mountain viscachas sunbathe on rocks.
 🐭 Tuco-tuco: Tuco-tucos are named for their "tuc-tuc" calls.
-🐭 Tuco-tuco: Tuco-tucos dig tunnels.
 🐹 Rock Cavy: Rock cavies are related to guinea pigs.
 🦔 Crested Porcupine: Crested porcupines live in Italy.
 🦔 Crested Porcupine: Crested porcupines run backward into attackers.
@@ -2169,7 +2251,6 @@
 🦝 Olinguito: Olinguitos live in cloud forests.
 🦝 Olinguito: Olinguitos eat figs.
 🦝 Mountain Coati: Mountain coatis have long snouts.
-🦝 Cozumel Raccoon: Cozumel raccoons live only on Cozumel.
 🦝 Cozumel Raccoon: Cozumel raccoons are pygmy raccoons.
 🦡 Tayra: Tayras are related to weasels.
 🦡 Tayra: Tayras are active by day.
@@ -2294,7 +2375,6 @@
 🦅 Saker Falcon: Saker falcons are prized in Arab falconry.
 🦅 Saker Falcon: Saker falcons are linked to the Turul, a mythical bird of Hungary.
 🦅 Saker Falcon: Saker falcons are endangered.
-🦅 Lanner Falcon: Lanner falcons hunt in pairs.
 🦅 Prairie Falcon: Prairie falcons nest on cliffs.
 🦅 Aplomado Falcon: Aplomado falcons chase prey on foot.
 🦅 Aplomado Falcon: Aplomado falcons have striped faces.

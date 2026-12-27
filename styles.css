@@ -442,3 +442,33 @@ a.card.row { border: 1px solid color-mix(in srgb, var(--line) 70%, transparent);
 @keyframes rm-in { from { opacity: 0; } to { opacity: 1; } }
 @keyframes rm-pulse { 0% { transform: scale(.6); opacity: .9; } 100% { transform: scale(1.8); opacity: 0; } }
 @media (prefers-reduced-motion: reduce) { .rm-dot .rm-ring, .rm-hit { animation: none; } }
+
+/* ---------- Learn: Zoology 101 ---------- */
+.learn-intro p { margin: 0 0 12px; line-height: 1.55; }
+.learn-progress { height: 8px; border-radius: 99px; background: var(--soft); overflow: hidden; margin-bottom: 6px; }
+.learn-progress span { display: block; height: 100%; background: var(--accent); border-radius: inherit; }
+.lesson-row .lesson-num { font-size: 22px; }
+.done-tick { color: var(--accent); font-weight: 800; }
+.lesson-kicker { text-transform: uppercase; letter-spacing: .08em; font-size: 12px; font-weight: 700; color: var(--accent) !important; margin: 0 0 6px !important; }
+.lesson-sec h3 { margin: 0 0 10px; font-family: var(--serif); font-size: 21px; font-weight: 600; }
+.lesson-sec p { margin: 0 0 10px; line-height: 1.6; }
+.lesson-sec p:last-child { margin-bottom: 0; }
+.terms { margin: 4px 0 10px; display: flex; flex-direction: column; gap: 8px; }
+.terms div { background: var(--soft); border-radius: 12px; padding: 10px 12px; }
+.terms dt { font-weight: 700; margin-bottom: 2px; }
+.terms dd { margin: 0; line-height: 1.5; font-size: 15px; }
+.glossary p { margin: 0 0 10px; line-height: 1.5; }
+.glossary p:last-child { margin: 0; }
+.glossary b { display: block; }
+.quiz-q { padding: 4px 0 12px; border-bottom: 1px solid var(--line); margin-bottom: 12px; }
+.quiz-q p { margin: 0 0 8px; }
+.quiz-a { display: flex; flex-direction: column; gap: 8px; align-items: stretch; }
+.quiz-a .chip-btn { justify-content: flex-start; text-align: left; width: 100%; }
+.quiz-a .chip-btn:disabled { cursor: default; opacity: .75; }
+.quiz-a .chip-btn.right { background: #2f8a4c; color: #fff; opacity: 1; }
+.quiz-a .chip-btn.wrong { background: #c0473b; color: #fff; opacity: 1; }
+.quiz-fb { font-weight: 650; min-height: 1em; margin: 8px 0 0 !important; }
+.quiz-score { margin: 0; font-weight: 650; }
+.lesson-nav { display: flex; justify-content: space-between; gap: 10px; margin: 18px 0 8px; }
+.lesson-nav .chip-btn { text-decoration: none; max-width: 48%; }
+.lesson-nav .next { margin-left: auto; text-align: right; }

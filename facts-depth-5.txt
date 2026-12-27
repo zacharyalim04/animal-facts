@@ -196,6 +196,7 @@
 🐼 Giant Panda: In 2016 the giant panda was moved from Endangered to Vulnerable thanks to conservation efforts.
 🐅 Amur Tiger: Amur tiger numbers dropped to around 40 in the 1940s but have since recovered to several hundred.
 🐅 Sumatran Tiger: Sumatran tigers are the smallest living tiger subspecies.
+🐅 Sumatran Tiger: Sumatran tigers have webbing between their toes that makes them speedy swimmers.
 🦧 Sumatran Orangutan: In 2017 scientists described a new species, the Tapanuli orangutan, also from Sumatra.
 🐒 Proboscis Monkey: Male proboscis monkeys have huge noses that may help amplify their calls to attract mates.
 🐒 Proboscis Monkey: Proboscis monkeys live only on the island of Borneo.
@@ -339,6 +340,83 @@
 🦎 Olm: Olms are blind cave salamanders that can live over 100 years.
 🦎 Olm: In Slovenia, people once believed olms were baby dragons.
 🪱 Caecilians: Caecilians are legless amphibians that look like big earthworms.
+🐀 Brown Rat: Brown rats can swim well and tread water for days.
+🐁 House Mouse: House mice can jump about 30 cm high.
+🐿️ California Ground Squirrel: California ground squirrels have a mottled gray-brown coat and a bushy tail.
+🐿️ California Ground Squirrel: California ground squirrels hibernate in cold places and rest through hot summers in deserts.
+🐜 Northern Tamandua: Northern tamanduas can eat about 9,000 ants a day.
+🦦 Small Indian Mongoose: Small Indian mongooses are fast, reaching about 32 km per hour.
+🦌 Hartebeest: Hartebeest can run up to about 70 km per hour.
+🦌 Hartebeest: Hartebeest live in grasslands and savannas of Africa.
+🦇 Proboscis Bat: Proboscis bats have long, pointed noses.
+🦇 Proboscis Bat: Proboscis bats roost in neat lines on tree trunks over rivers.
+🦇 Proboscis Bat: Proboscis bats hunt insects over water.
+🦇 Proboscis Bat: Proboscis bats weigh only about 4 grams.
+🐇 White-tailed Jackrabbit: White-tailed jackrabbits can leap over 5 meters in one bound.
+🐇 White-tailed Jackrabbit: White-tailed jackrabbits can run about 55 km per hour.
+🐇 White-tailed Jackrabbit: In winter, white-tailed jackrabbits turn white in the north.
+🐿️ Pallas's Squirrel: Pallas's squirrels have been introduced to Japan, France, the Netherlands and Argentina.
+🦭 Long-nosed Fur Seal: Long-nosed fur seals dive to about 200 meters for fish and squid.
+🦭 South American Sea Lion: Male South American sea lions have a thick, lion-like mane.
+🦭 South American Sea Lion: Males can weigh up to about 350 kg, much more than females.
+🐦 Yellow-rumped Warbler: Yellow-rumped warblers are among the most common warblers in North America.
+🐦 Double-crested Cormorant: Double-crested cormorants dive to catch fish, using their feet to swim.
+🐦 Common Wood-Pigeon: Common wood-pigeons have a white patch on their necks and white bars on their wings.
+🐦 Black-necked Stilt: Black-necked stilts wade in shallow water to catch insects and small fish.
+🐦 California Scrub-Jay: California scrub-jays live in oak woodlands and suburbs.
+🐦 White-throated Sparrow: White-throated sparrows sing "Oh-sweet-Canada-Canada-Canada."
+🐦 Eastern Phoebe: Eastern phoebes say their name: "fee-bee."
+🐦 Blue-gray Gnatcatcher: Blue-gray gnatcatchers flick their tails to flush insects.
+🦎 Peters's Rock Agama: Peters's rock agamas eat ants, termites and grasshoppers.
+🐍 Gopher Snake: Gopher snakes can grow longer than 2 meters.
+🦎 Indian Garden Lizard: Indian garden lizards eat insects.
+🦎 Indian Garden Lizard: Indian garden lizards can change color.
+🦎 Eastern Fence Lizard: Eastern fence lizards eat insects and spiders.
+🦎 Northern Curly-tailed Lizard: Northern curly-tailed lizards spend most of their time on the ground.
+🐢 Florida Softshell Turtle: Florida softshell turtles have leathery shells instead of hard ones.
+🐢 Florida Softshell Turtle: Florida softshell turtles can grow up to about 60 cm long.
+🦎 Zebra-tailed Lizard: Zebra-tailed lizards are among the fastest lizards in North America.
+🦎 Western Spiny-tailed Iguana: Western spiny-tailed iguanas eat plants, insects and small animals.
+🐸 Southern Leopard Frog: Southern leopard frogs have dark spots on green or brown skin.
+🐸 Southern Leopard Frog: Southern leopard frogs can leap far to escape predators.
+🐸 Giant Toad: Giant toads are close relatives of cane toads, split into a separate species in 2016.
+🐸 Giant Toad: Giant toads have big poison glands behind their eyes.
+🐸 Spiny Toad: Spiny toads were once thought to be the same species as the common toad.
+🐸 Greenhouse Frog: Greenhouse frogs are tiny frogs, only about 2 to 3 cm long.
+🐸 Eastern Narrow-mouthed Toad: Eastern narrow-mouthed toads are small and plump with pointed snouts.
+🐸 Painted Reed Frog: Painted reed frogs are small, about 3 cm long.
+🐸 Western Leopard Toad: Western leopard toads have bold reddish-brown patches outlined in black.
+🐠 Threadfin Butterflyfish: Threadfin butterflyfish eat coral polyps, worms and algae.
+🐟 Blue-spotted Cornetfish: Blue-spotted cornetfish can grow up to about 1.5 meters long.
+🐟 Blue-spotted Cornetfish: Blue-spotted cornetfish have a long tail filament.
+🐠 Caribbean Bluehead Wrasse: Bluehead wrasses eat small crustaceans.
+🐡 Longspined Porcupinefish: Longspined porcupinefish are slow swimmers.
+🐟 Round Goby: Round gobies reached the Great Lakes in ship ballast water around 1990.
+🐠 Clark's Anemonefish: Clark's anemonefish eat plankton and algae.
+🦈 Caribbean Reef Shark: Caribbean reef sharks can grow to about 3 meters long.
+🐟 Thornback Ray: Thornback rays are among the most common rays in European seas.
+🐟 Marbled Torpedo: Marbled torpedoes are electric rays.
+🐟 Marbled Torpedo: Marbled torpedoes can make an electric shock up to about 200 volts.
+🦈 Smooth Hammerhead: Smooth hammerheads eat fish, squid and rays.
+🐚 Small Giant Clam: Small giant clams are also called maxima clams.
+🐚 Small Giant Clam: Small giant clams can grow up to about 35 cm long.
+🐚 Fluted Giant Clam: Fluted giant clams lie on sand and rubble instead of boring into rock.
+🐚 Fluted Giant Clam: Fluted giant clams can grow up to about 40 cm long.
+🐙 Common Sydney Octopus: Common Sydney octopuses live along the south-east coast of Australia and in New Zealand.
+🐙 Common Sydney Octopus: Common Sydney octopuses eat crabs, snails and fish.
+🐙 East Pacific Red Octopus: East Pacific red octopuses eat crabs, snails and clams.
+🦞 Signal Crayfish: Signal crayfish were brought to Europe in the 1960s for farming.
+🦀 Edible Crab: Edible crabs live in the North Atlantic.
+🦀 Mangrove Tree Crab: Mangrove tree crabs are small, about 2.5 cm wide.
+🦞 California Spiny Lobster: California spiny lobsters have long, spiny antennae.
+🕷️ Joro Spider: Joro spiders are big orb-weavers with yellow, blue-black and red markings.
+🕷️ Joro Spider: Joro spiders arrived in Georgia in the US around 2013 and are spreading.
+🕷️ Giant Golden Orbweaver: Females can have a leg span of about 20 cm.
+🕷️ Giant Golden Orbweaver: Giant golden orbweavers spin golden webs up to about 2 meters wide.
+🕷️ Noble False Widow: Noble false widows have spread to Britain and Ireland.
+🐞 Convergent Lady Beetle: Convergent lady beetles eat aphids.
+🐞 Convergent Lady Beetle: Convergent lady beetles are sold to gardeners.
+🪲 European Rhinoceros Beetle: European rhinoceros beetle larvae live in rotting wood and compost.
 🐶 Domestic Dog: Dogs can have up to about 300 million scent receptors, compared with about 6 million in humans.
 🫏 Donkey: Donkeys were domesticated in Africa about 7,000 years ago.
 🫏 Donkey: A donkey's loud bray can be heard over 3 kilometers away.
@@ -514,6 +592,7 @@
 🐃 Blue Wildebeest: Wildebeest can run at about 80 kilometers per hour.
 🦌 Springbok: Springboks can run at around 88 kilometers per hour.
 🐭 Naked Mole-rat: Naked mole-rats can close their lips behind their front teeth so they can dig without getting dirt in their mouths.
+🐭 Naked Mole-rat: Naked mole-rats' teeth make up about a quarter of their jaw muscles' work.
 🐭 Naked Mole-rat: Naked mole-rat colonies can have up to about 300 members.
 🐭 Naked Mole-rat: Naked mole-rats huddle together to stay warm.
 🦊 Fennec Fox: Fennec foxes' ears can be about 15 centimeters long.
@@ -2281,6 +2360,7 @@
 🦝 Olinguito: The olinguito was announced as a new species in 2013.
 🦝 Cacomistle: Cacomistles hunt at night.
 🦝 Crab-eating Raccoon: Crab-eating raccoons are active at night.
+🦝 Cozumel Raccoon: Cozumel raccoons live only on Cozumel.
 🦡 Sable: Sables hunt chipmunks.
 🦡 Least Weasel: Least weasels are the smallest carnivorans.
 🦡 Least Weasel: Least weasels fit through mouse holes.

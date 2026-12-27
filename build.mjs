@@ -239,7 +239,7 @@ writeFileSync("data/profiles.json", JSON.stringify(profiles));
 console.log(`profiles: ${Object.values(profiles).filter((p) => p.diet).length} written, ${Object.keys(profiles).length} with taxonomy`);
 
 const out = {
-  version: createHash("sha1").update(JSON.stringify([animals, facts, profiles]) + readFileSync("app.js", "utf8") + readFileSync("styles.css", "utf8") + readFileSync("index.html", "utf8")).digest("hex").slice(0, 8),
+  version: createHash("sha1").update(JSON.stringify([animals, facts, profiles]) + readFileSync("app.js", "utf8") + readFileSync("learn.js", "utf8") + readFileSync("styles.css", "utf8") + readFileSync("index.html", "utf8")).digest("hex").slice(0, 8),
   sources: Object.fromEntries(Object.entries(SOURCES).map(([k, [name, domain]]) => [k, { name, domain }])),
   categories: Object.entries(CATEGORIES).map(([id, [name, emoji, color]]) => ({ id, name, emoji, color })),
   regions: Object.entries(REGIONS).map(([id, [name, emoji]]) => ({ id, name, emoji })),

@@ -1,0 +1,101 @@
+# New species (batch y): Name | Scientific name | rank | meaning
+Brown Rat | Rattus norvegicus | | Latin rattus "rat"; norvegicus "of Norway," a mistaken guess about where it came from.
+House Mouse | Mus musculus | | Latin mus "mouse"; musculus "little mouse."
+Black Rat | Rattus rattus | | Latin rattus "rat," repeated.
+California Ground Squirrel | Otospermophilus beecheyi | | Greek otos "ear" + sperma "seed" + philos "loving"; honors Frederick Beechey, a British explorer.
+Northern Tamandua | Tamandua mexicana | | Tamandua from a Tupi word for anteater; mexicana "of Mexico."
+Small Indian Mongoose | Urva auropunctata | | Urva from a Nepali name; Latin auro "gold" + punctata "spotted."
+Blue Monkey | Cercopithecus mitis | | Greek kerkos "tail" + pithekos "ape"; Latin mitis "gentle."
+Hartebeest | Alcelaphus buselaphus | | Greek alke "elk" + elaphos "deer"; bous "ox" + elaphos "deer."
+Iberian Ibex | Capra pyrenaica | | Latin capra "goat"; pyrenaica "of the Pyrenees."
+Proboscis Bat | Rhynchonycteris naso | | Greek rhynchos "snout" + nykteris "bat"; Latin naso "big nose."
+Long-tailed Weasel | Neogale frenata | | Greek neo "new" + gale "weasel"; Latin frenata "bridled," for its face markings.
+White-tailed Jackrabbit | Lepus townsendii | | Latin lepus "hare"; honors naturalist John Kirk Townsend.
+Black-tufted-ear Marmoset | Callithrix penicillata | | Greek kallos "beauty" + thrix "hair"; Latin penicillata "with brush-like tufts."
+Pallas's Squirrel | Callosciurus erythraeus | | Greek kallos "beauty" + skiouros "squirrel"; erythraeus "red."
+Long-nosed Fur Seal | Arctocephalus forsteri | | Greek arktos "bear" + kephale "head"; honors naturalist Johann Reinhold Forster.
+South American Sea Lion | Otaria flavescens | | Greek otarion "little ear"; Latin flavescens "yellowish."
+Yellow-rumped Warbler | Setophaga coronata | | Greek ses "moth" + phagos "eating"; Latin coronata "crowned."
+Double-crested Cormorant | Nannopterum auritum | | Greek nannos "dwarf" + pteron "wing"; Latin auritum "eared."
+Eurasian Coot | Fulica atra | | Latin fulica "coot"; atra "black."
+Black-headed Gull | Chroicocephalus ridibundus | | Greek chroizo "color" + kephale "head"; Latin ridibundus "laughing."
+Common Wood-Pigeon | Columba palumbus | | Latin columba "dove"; palumbus "wood-pigeon."
+Vermilion Flycatcher | Pyrocephalus rubinus | | Greek pyr "fire" + kephale "head"; Latin rubinus "red."
+Black-necked Stilt | Himantopus mexicanus | | Greek himantopous "strap-legged"; mexicanus "of Mexico."
+Great Kiskadee | Pitangus sulphuratus | | Pitangus from a Tupi name; Latin sulphuratus "sulfur-yellow."
+California Scrub-Jay | Aphelocoma californica | | Greek apheles "smooth" + kome "hair"; californica "of California."
+Carrion Crow | Corvus corone | | Latin corvus "raven"; Greek korone "crow."
+Laughing Gull | Leucophaeus atricilla | | Greek leukophaios "dusky white"; Latin atricilla "black tail."
+White-throated Sparrow | Zonotrichia albicollis | | Greek zone "band" + thrix "hair"; Latin albicollis "white neck."
+Eastern Phoebe | Sayornis phoebe | | Honors naturalist Thomas Say + Greek ornis "bird"; phoebe for its call.
+Blue-gray Gnatcatcher | Polioptila caerulea | | Greek polios "gray" + ptilon "feather"; Latin caerulea "blue."
+Spotted Sandpiper | Actitis macularius | | Greek aktites "coast dweller"; Latin macularius "spotted."
+Peters's Rock Agama | Agama lionotus | | Greek agama, a name for lizards; leon "lion" + notos "back."
+Gopher Snake | Pituophis catenifer | | Greek pitys "pine" + ophis "snake"; Latin catenifer "chain-bearing."
+Moorish Gecko | Tarentola mauritanica | | Named after Taranto, Italy; mauritanica "of Mauritania" (North Africa).
+Common House Gecko | Hemidactylus frenatus | | Greek hemi "half" + daktylos "finger"; Latin frenatus "bridled."
+Indian Garden Lizard | Calotes versicolor | | Greek kalotes "beauty"; Latin versicolor "changing color."
+Eastern Fence Lizard | Sceloporus undulatus | | Greek skelos "leg" + poros "pore"; Latin undulatus "wavy."
+Northern Curly-tailed Lizard | Leiocephalus carinatus | | Greek leios "smooth" + kephale "head"; Latin carinatus "keeled."
+Florida Softshell Turtle | Apalone ferox | | Greek hapalos "soft"; Latin ferox "fierce."
+Zebra-tailed Lizard | Callisaurus draconoides | | Greek kallos "beauty" + sauros "lizard"; draconoides "dragon-like."
+Greater Short-horned Lizard | Phrynosoma hernandesi | | Greek phrynos "toad" + soma "body"; honors naturalist Francisco Hernández.
+Western Spiny-tailed Iguana | Ctenosaura pectinata | | Greek ktenos "comb" + saura "lizard"; Latin pectinata "comb-like."
+Diamondback Watersnake | Nerodia rhombifer | | Greek nerodes "watery"; Latin rhombifer "bearing diamonds."
+American Green Tree Frog | Dryophytes cinereus | | Greek drys "tree" + phyton "plant"; Latin cinereus "ash-gray."
+Southern Leopard Frog | Lithobates sphenocephalus | | Greek lithos "stone" + bates "walker"; sphen "wedge" + kephale "head."
+Giant Toad | Rhinella horribilis | | Greek rhinos "nose"; Latin horribilis "dreadful."
+Spiny Toad | Bufo spinosus | | Latin bufo "toad"; spinosus "spiny."
+Greenhouse Frog | Eleutherodactylus planirostris | | Greek eleutheros "free" + daktylos "finger"; Latin planirostris "flat snout."
+Eastern Narrow-mouthed Toad | Gastrophryne carolinensis | | Greek gaster "belly" + phrynos "toad"; carolinensis "of Carolina."
+Asian Painted Frog | Kaloula pulchra | | Greek kalos "beautiful"; Latin pulchra "pretty."
+Painted Reed Frog | Hyperolius marmoratus | | Greek hyper "above" + olios "small"; Latin marmoratus "marbled."
+Western Tiger Salamander | Ambystoma mavortium | | Greek amblys "blunt" + stoma "mouth"; Latin mavortium "of Mars, the war god."
+Long-toed Salamander | Ambystoma macrodactylum | | Greek amblys "blunt" + stoma "mouth"; makros "long" + daktylos "finger."
+Western Leopard Toad | Sclerophrys pantherina | | Greek skleros "hard" + phrys "toad"; Latin pantherina "panther-like."
+Green Sunfish | Lepomis cyanellus | | Greek lepis "scale" + poma "lid"; Latin cyanellus "bluish."
+Threadfin Butterflyfish | Chaetodon auriga | | Greek chaite "hair" + odous "tooth"; Latin auriga "charioteer," for the whip-like thread.
+Atlantic Blue Tang | Acanthurus coeruleus | | Greek akantha "thorn" + oura "tail"; Latin coeruleus "blue."
+Blue-spotted Cornetfish | Fistularia commersonii | | Latin fistula "pipe"; honors naturalist Philibert Commerson.
+Mediterranean Rainbow Wrasse | Coris julis | | Greek koris "bug"; julis, an old Greek name for this fish.
+Caribbean Bluehead Wrasse | Thalassoma bifasciatum | | Greek thalassa "sea" + soma "body"; Latin bifasciatum "two-banded."
+Longspined Porcupinefish | Diodon holocanthus | | Greek di "two" + odon "tooth"; holos "whole" + akantha "thorn."
+Round Goby | Neogobius melanostomus | | Greek neo "new" + Latin gobius "goby"; Greek melas "black" + stoma "mouth."
+Freshwater Drum | Aplodinotus grunniens | | Greek haploos "single" + noton "back"; Latin grunniens "grunting."
+Clark's Anemonefish | Amphiprion clarkii | | Greek amphi "both sides" + prion "saw"; honors naturalist William Clark.
+Pacific Trumpetfish | Aulostomus chinensis | | Greek aulos "flute" + stoma "mouth"; chinensis "of China."
+Freckled Hawkfish | Paracirrhites forsteri | | Greek para "beside" + Latin cirrus "curl"; honors naturalist Johann Reinhold Forster.
+Grey Reef Shark | Carcharhinus amblyrhynchos | | Greek karcharos "sharp" + rhinos "nose"; amblys "blunt" + rhynchos "snout."
+Caribbean Reef Shark | Carcharhinus perezi | | Greek karcharos "sharp" + rhinos "nose"; honors Cuban naturalist Laureano Pérez Arcas.
+Horn Shark | Heterodontus francisci | | Greek heteros "different" + odous "tooth"; francisci "of San Francisco."
+Angelshark | Squatina squatina | | Latin squatina "angelshark," repeated.
+Thornback Ray | Raja clavata | | Latin raia "ray"; clavata "studded with nails."
+Marbled Torpedo | Torpedo marmorata | | Latin torpedo "numbness"; marmorata "marbled."
+Tasselled Wobbegong | Eucrossorhinus dasypogon | | Greek eu "well" + krossoi "tassels" + rhinos "nose"; dasys "hairy" + pogon "beard."
+Broadnose Sevengill Shark | Notorynchus cepedianus | | Greek notos "back" + rhynchos "snout"; honors naturalist Lacépède.
+Smooth Hammerhead | Sphyrna zygaena | | Greek sphyra "hammer"; zygaina, the old Greek name for hammerhead.
+Small Giant Clam | Tridacna maxima | | Greek tri "three" + daknein "to bite"; Latin maxima "greatest."
+Fluted Giant Clam | Tridacna squamosa | | Greek tri "three" + daknein "to bite"; Latin squamosa "scaly."
+Common Sydney Octopus | Octopus tetricus | | Greek okto "eight" + pous "foot"; Latin tetricus "gloomy."
+East Pacific Red Octopus | Octopus rubescens | | Greek okto "eight" + pous "foot"; Latin rubescens "reddening."
+California Two-spot Octopus | Octopus bimaculoides | | Greek okto "eight" + pous "foot"; Latin bimaculoides "like two spots."
+Red Swamp Crayfish | Procambarus clarkii | | Greek pro "before" + kammaros "lobster"; honors naturalist John H. Clark.
+Signal Crayfish | Pacifastacus leniusculus | | Pacific + Greek astakos "lobster"; Latin leniusculus "rather smooth."
+Edible Crab | Cancer pagurus | | Latin cancer "crab"; Greek pagouros "crab."
+Blue Land Crab | Cardisoma guanhumi | | Greek kardia "heart" + soma "body"; guanhumi from a Tupi name.
+Mangrove Tree Crab | Aratus pisonii | | Aratus from a Tupi name; honors naturalist Willem Piso.
+California Spiny Lobster | Panulirus interruptus | | Anagram of Palinurus, a helmsman in Roman myth; Latin interruptus "broken," for its grooves.
+Velvet Swimming Crab | Necora puber | | Necora, an invented name; Latin puber "downy."
+Joro Spider | Trichonephila clavata | | Greek thrix "hair" + nein "spin" + philos "loving"; Latin clavata "club-shaped."
+Giant Golden Orbweaver | Nephila pilipes | | Greek nein "spin" + philos "loving"; Latin pilipes "hairy-footed."
+Western Black Widow | Latrodectus hesperus | | Greek latris "maid" + dektes "biter"; hesperos "western."
+Brown Widow | Latrodectus geometricus | | Greek latris "maid" + dektes "biter"; Latin geometricus "geometric," for its pattern.
+Noble False Widow | Steatoda nobilis | | Greek steatodes "fat-like"; Latin nobilis "noble."
+Green Lynx Spider | Peucetia viridans | | Peucetia, an ancient region of Italy; Latin viridans "turning green."
+Woodlouse Spider | Dysdera crocata | | Greek dys "bad" + dere "neck"; Latin crocata "saffron-colored."
+Dark Fishing Spider | Dolomedes tenebrosus | | Greek dolomedes "wily"; Latin tenebrosus "dark."
+Ebony Jewelwing | Calopteryx maculata | | Greek kalos "beautiful" + pteryx "wing"; Latin maculata "spotted."
+European Firebug | Pyrrhocoris apterus | | Greek pyrrhos "flame-colored" + koris "bug"; apteros "wingless."
+Large Milkweed Bug | Oncopeltus fasciatus | | Greek onkos "bulk" + pelte "shield"; Latin fasciatus "banded."
+Convergent Lady Beetle | Hippodamia convergens | | Hippodamia, a queen in Greek myth; Latin convergens "coming together."
+European Rhinoceros Beetle | Oryctes nasicornis | | Greek oryktes "digger"; Latin nasus "nose" + cornu "horn."
