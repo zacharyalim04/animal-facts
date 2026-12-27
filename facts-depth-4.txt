@@ -16,7 +16,6 @@
 🐦 Greater Bird-of-Paradise: Male birds-of-paradise perform elaborate dances to show off their feathers.
 🐦 Greater Bird-of-Paradise: The superb bird-of-paradise turns into a black oval with a blue "smiley face" during its display.
 🦩 Lesser Flamingo: Over a million lesser flamingos can gather at some lakes in East Africa.
-🐦 Laysan Albatross: Laysan albatross pairs perform elaborate courtship dances with bill clacking and sky-pointing.
 🐦 Northern Cardinal: The northern cardinal is the state bird of seven U.S. states, more than any other bird.
 🐦 Northern Cardinal: Male cardinals feed females beak-to-beak during courtship.
 🐦 Blue Jay: Blue jays help spread oak trees by burying acorns.
@@ -80,7 +79,6 @@
 🦑 Common Cuttlefish: Cuttlefish can create moving, flashing patterns on their skin to hypnotize prey.
 🦀 Christmas Island Red Crab: Every year, tens of millions of red crabs migrate from the forest to the sea on Christmas Island.
 🦀 Hermit Crabs: Hermit crabs live in empty shells and move to bigger ones as they grow.
-🪼 Australian Box Jellyfish: Unlike many jellyfish, box jellyfish can actively swim at several km/h.
 🪼 Portuguese Man o' War: The Portuguese man o' war isn't a jellyfish; it's a colony of tiny animals working together.
 🪼 Comb Jellies: Comb jellies swim using rows of tiny beating hairs that scatter light into rainbows.
 🦔 Sea Urchins: Some sea urchins carry shells and pebbles on their spines as a kind of hat.
@@ -104,6 +102,7 @@
 🦌 Gerenuk: Gerenuks can get most of the water they need from the plants they eat.
 🐃 Blue Wildebeest: Wildebeest calves can stand and run within minutes of being born.
 🐭 Naked Mole-rat: Naked mole-rats feel very little pain from acid and certain chemicals.
+🐃 Cape Buffalo: Cape buffalo herds will band together to defend members against lions.
 🐈 Caracal: The name caracal comes from a Turkish word meaning "black ear."
 🐒 Mandrill: Mandrills have cheek pouches for storing food while they forage.
 🐺 Ethiopian Wolf: Ethiopian wolves live only in the highlands of Ethiopia.
@@ -238,13 +237,18 @@
 🦎 Texas Blind Salamander: The Texas blind salamander lives in underground water in caves and has no working eyes.
 🐠 Reef Triggerfish: Triggerfish can lock their top spine upright to wedge themselves into rock cracks.
 🐟 Garden Eels: Garden eels live in colonies, poking out of the sand like a field of grass.
+🐟 Remoras: Remoras have a sucker on their heads that lets them hitchhike on sharks, whales, and turtles.
+🐟 Rainbow Trout: Rainbow trout that migrate to the ocean are called steelhead.
 🐟 Mexican Tetra: Mexican blind cavefish have lost their eyes after living in total darkness for generations.
 🐟 Hagfish: Hagfish can tie themselves in knots to clean off slime or tear food.
+🐟 Gouramis: Gouramis can breathe air from the surface, like their betta cousins.
 🐉 Blue Dragon Sea Slug: Blue dragons eat Portuguese man o' war and store their stinging cells.
 🦞 Caribbean Spiny Lobster: Caribbean spiny lobsters migrate in single-file lines across the seafloor.
 ⭐ Sand Dollars: Sand dollars are flat sea urchins covered in tiny moving spines.
 🌲 Christmas Tree Worm: Christmas tree worms have colorful spiral plumes that zip back into their tubes when startled.
 🐚 Cone Snails: Cone snails harpoon fish with venomous teeth.
+🐚 Flamingo Tongue Snail: The flamingo tongue snail's bright spots are on its soft body, not its plain shell.
+🪼 Salps: Salps are jelly-like animals more closely related to us than to jellyfish.
 🐝 Northern Giant Hornet: Japanese honeybees defend against giant hornets by surrounding them in a ball and cooking them with body heat.
 🐝 Carpenter Bees: Carpenter bees drill perfectly round tunnels in wood to make their nests.
 🦋 Swallowtail Butterflies: Young swallowtail caterpillars look like bird droppings to avoid being eaten.
@@ -396,7 +400,6 @@
 🦌 Scimitar-horned Oryx: Some historians think oryxes seen from the side, with one horn hiding the other, inspired the unicorn legend.
 🦌 Addax: Addaxes have wide, flat hooves that help them walk on soft sand.
 🦌 Addax: Addaxes can go almost indefinitely without drinking, getting water from plants.
-🦌 Addax: Addaxes have twisted, spiral horns.
 🦌 Addax: Addaxes' coats turn almost white in summer to reflect sunlight.
 🦌 Addax: Addaxes live in the Sahara, one of the harshest places on Earth.
 🦌 Common Waterbuck: Waterbucks have a white ring on their rumps, like a target.
@@ -417,7 +420,6 @@
 🫏 African Wild Ass: The African wild ass is the wild ancestor of the domestic donkey.
 🫏 African Wild Ass: Somali wild asses have zebra-like stripes on their legs.
 🐺 Striped Hyena: Striped hyenas live from North and East Africa across the Middle East to India.
-🐕 Black-backed Jackal: Black-backed jackals have a dark, silver-flecked saddle along their backs.
 🐾 African Civet: African civets are not cats; they belong to a family called viverrids.
 🐾 Common Genet: Common genets are mostly nocturnal and expert climbers.
 🐾 Banded Mongoose: Most females in a banded mongoose group give birth on the same night.
@@ -527,7 +529,6 @@
 🦥 Hoffmann's Two-toed Sloth: Two-toed sloths eat leaves, fruit, and sometimes insects.
 🦥 Pygmy Three-toed Sloth: Pygmy three-toed sloths live only on Isla Escudo de Veraguas, a small island off Panama.
 🦥 Pygmy Three-toed Sloth: Pygmy three-toed sloths are critically endangered.
-🐒 Northern Muriqui: Muriquis are the largest monkeys in the Americas.
 🐒 Night Monkeys: Night monkey fathers carry and care for their babies most of the time.
 🐒 White-faced Saki: White-faced sakis use their strong teeth to crack hard seeds.
 🐒 Common Marmoset: Common marmosets have white ear tufts.
@@ -554,8 +555,8 @@
 🦇 Grey-headed Flying Fox: Grey-headed flying foxes are Australia's largest bats.
 🦘 Tasmanian Pademelon: Tasmanian pademelons are small, stocky wallabies.
 🦘 Tasmanian Pademelon: Pademelons make tunnels through thick undergrowth.
+🦔 Lowland Streaked Tenrec: Lowland streaked tenrecs can detach their spines into a predator.
 🐺 Thylacine: Thylacines could open their jaws very wide.
-🐋 Beluga Whale: Belugas shed their skin each summer by rubbing on gravel in shallow water.
 🐋 Beluga Whale: Belugas can swim backward.
 🐋 Bowhead Whale: Bowhead whales sing a huge variety of songs, like a jazz improvisation.
 🐋 Minke Whale: Minke whales make a sound nicknamed the "boing."
@@ -698,7 +699,6 @@
 🪶 Eurasian Oystercatcher: Oystercatchers rarely eat oysters; they mainly eat mussels and cockles.
 🪶 Spoon-billed Sandpiper: Spoon-billed sandpipers are critically endangered.
 🪶 Red-necked Phalarope: Red-necked phalaropes spend the winter at sea.
-🪶 Eurasian Curlew: The Eurasian curlew's bubbling call is a classic sound of moorlands.
 🪶 Long-billed Curlew: Long-billed curlews have the longest bills of any North American shorebird.
 🪶 Long-billed Curlew: Long-billed curlews nest in grasslands, not on the coast.
 🪶 Long-billed Curlew: Long-billed curlews probe for crabs and worms deep in mud.
@@ -1327,6 +1327,7 @@
 🪲 Bed Bug: Bed bugs can live months without feeding.
 🪲 Aphids: Ants farm aphids for honeydew.
 🪲 Aphids: Aphids are eaten by ladybirds.
+🪲 Froghoppers: Froghoppers are among the best jumpers in the insect world.
 🪲 Froghoppers: Froghopper foam is called cuckoo spit.
 🪲 Cochineal: Cochineal insects live on cactus.
 🪲 Lac Insect: Lac insects make lac, used to make shellac.
@@ -1396,6 +1397,7 @@
 🦂 Arizona Bark Scorpion: Arizona bark scorpions climb walls.
 🦂 Arizona Bark Scorpion: Arizona bark scorpions gather in groups.
 🕷️ Red Velvet Mites: Red velvet mite oil is used in traditional medicine in India.
+🕷️ Red Velvet Mites: Red velvet mites are arachnids.
 🐛 Giant Desert Centipede: Giant desert centipedes bite.
 🐛 Illacme Millipede: Illacme millipedes live in California.
 🐛 Yellow-spotted Millipede: Yellow-spotted millipedes are black.
@@ -1638,7 +1640,6 @@
 🐟 Muskellunge: Muskellunge ambush prey.
 🐟 European Perch: European perch have dark stripes.
 🐟 European Perch: European perch have spiny back fins.
-🐟 European Perch: European perch swim in schools.
 🐟 Zander: Zander have big, glassy eyes.
 🐟 Ruffe: Ruffe eat fish eggs.
 🐟 Roach: Roach are among the most common fish in Britain.
@@ -1650,6 +1651,7 @@
 🐟 European Bullhead: European bullheads have wide heads.
 🐟 Baikal Oilfish: Baikal oilfish give birth to live young.
 🐟 Baikal Oilfish: Baikal oilfish live only in Lake Baikal.
+🐟 Inconnu: Inconnu means "unknown" in French.
 🐟 Inconnu: Inconnu are the largest whitefish.
 🐟 Lake Whitefish: Lake whitefish are an important food fish.
 🐟 Alewife: Alewives migrate up rivers to spawn.
@@ -1792,7 +1794,6 @@
 🪲 Hide Beetles: Museums use hide beetles to clean skeletons.
 🪲 Deathwatch Beetle: Deathwatch tapping was thought to predict death.
 🪲 Common Glow-worm: Common glow-worms are beetles.
-🪲 Railroad Worms: Railroad worms glow green along their sides and red on their heads.
 🪲 Ground Beetles: Ground beetles eat slugs.
 🪲 Darkling Beetles: Darkling beetles include mealworm beetles.
 🪲 Pleasing Fungus Beetles: Pleasing fungus beetles are shiny.
@@ -1825,6 +1826,7 @@
 🦗 Carolina Mantis: Carolina mantises are gray or green.
 🦗 Carolina Mantis: Carolina mantises are native.
 🪳 Madagascar Hissing Cockroach: Madagascar hissing cockroaches hiss by pushing air through breathing holes.
+🪳 Madagascar Hissing Cockroach: Madagascar hissing cockroaches are popular pets.
 🪳 Madagascar Hissing Cockroach: Male Madagascar hissing cockroaches have horns.
 🪳 American Cockroach: American cockroaches came from Africa.
 🪳 German Cockroach: German cockroaches are pests worldwide.
@@ -1878,7 +1880,6 @@
 🐍 Central American Indigo Snake: Central American indigo snakes eat venomous snakes.
 🐍 Aesculapian Snake: Aesculapian snakes are on the symbol of medicine.
 🐍 Aesculapian Snake: Aesculapian snakes climb trees.
-🐍 Smooth Snake: Smooth snakes live on heathland.
 🐍 Oriental Rat Snake: Oriental rat snakes eat rats.
 🐍 Red-tailed Green Rat Snake: Red-tailed green rat snakes puff up when threatened.
 🐍 Peringuey's Adder: Peringuey's adders bury themselves in sand.
@@ -1941,6 +1942,7 @@
 🐢 Spur-thighed Tortoise: Spur-thighed tortoises are also called Greek tortoises.
 🐢 Russian Tortoise: Russian tortoises dig burrows.
 🐢 Russian Tortoise: Russian tortoises are popular pets.
+🐢 Painted Terrapin: Male painted terrapins turn white heads with red stripes in breeding season.
 🐢 Painted Terrapin: Painted terrapins live in estuaries.
 🐢 Northern River Terrapin: Northern river terrapins were thought extinct.
 🐢 Northern River Terrapin: Northern river terrapins are large.
@@ -1955,10 +1957,10 @@
 🐊 Australian Freshwater Crocodile: Australian freshwater crocodiles are shy.
 🐊 Broad-snouted Caiman: Broad-snouted caimans eat snails.
 🐊 West African Slender-snouted Crocodile: West African slender-snouted crocodiles eat fish.
-🐀 Chinchilla Rat: Chinchilla rats have soft, chinchilla-like fur.
 🐀 Chinchilla Rat: Chinchilla rats live in the Andes.
 🐇 Mountain Viscacha: Mountain viscachas sunbathe on rocks.
 🐭 Tuco-tuco: Tuco-tucos are named for their "tuc-tuc" calls.
+🐭 Tuco-tuco: Tuco-tucos dig tunnels.
 🐹 Rock Cavy: Rock cavies are related to guinea pigs.
 🦔 Crested Porcupine: Crested porcupines live in Italy.
 🦔 Crested Porcupine: Crested porcupines run backward into attackers.
@@ -2021,7 +2023,6 @@
 🦑 Broadclub Cuttlefish: Broadclub cuttlefish mimic mangrove leaves.
 🦑 Pharaoh Cuttlefish: Pharaoh cuttlefish are fished for food.
 🦑 Pharaoh Cuttlefish: Pharaoh cuttlefish live in the Red Sea.
-🐚 Geography Cone: Geography cones release insulin to slow fish.
 🐚 Geography Cone: Geography cones have map-like patterns.
 🐚 Giant Pacific Chiton: Giant Pacific chitons are the largest chitons.
 🐚 Zebra Mussel: Zebra mussels are invasive in the Great Lakes.
@@ -2045,7 +2046,6 @@
 🪼 Flower Hat Jelly: Flower hat jellies eat fish.
 🪼 Flower Hat Jelly: Flower hat jellies rest on the seafloor.
 🪼 Sea Gooseberry: Sea gooseberries are comb jellies.
-🪼 Sea Gooseberry: Sea gooseberries shimmer with rainbow colors.
 🪼 Venus's Girdle: Venus's girdles shimmer.
 🪸 Elkhorn Coral: Elkhorn coral has branches like elk antlers.
 🪸 Black Coral: Black corals are often white or red when alive.
@@ -2294,6 +2294,7 @@
 🦅 Saker Falcon: Saker falcons are prized in Arab falconry.
 🦅 Saker Falcon: Saker falcons are linked to the Turul, a mythical bird of Hungary.
 🦅 Saker Falcon: Saker falcons are endangered.
+🦅 Lanner Falcon: Lanner falcons hunt in pairs.
 🦅 Prairie Falcon: Prairie falcons nest on cliffs.
 🦅 Aplomado Falcon: Aplomado falcons chase prey on foot.
 🦅 Aplomado Falcon: Aplomado falcons have striped faces.
@@ -2316,7 +2317,6 @@
 🐟 European Sprat: European sprats are small herring relatives.
 🐟 European Sprat: European sprats swim in huge schools.
 🐟 European Sprat: European sprats live in the Baltic Sea.
-🐟 Peruvian Anchoveta: Peruvian anchoveta are ground into fishmeal.
 🐟 Rainbow Smelt: Rainbow smelt shimmer.
 🐟 Pacific Cod: Pacific cod are fished in Alaska.
 🐟 Haddock: Haddock have a dark "thumbprint" spot.

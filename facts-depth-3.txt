@@ -95,7 +95,6 @@
 🐭 Naked Mole-rat: Naked mole-rats live in colonies with a single breeding queen, similar to bees and ants.
 🦊 Fennec Fox: Fennec foxes are the smallest foxes in the world.
 🦊 Fennec Fox: A fennec fox's huge ears help release body heat and listen for insects underground.
-🐃 Cape Buffalo: Cape buffalo herds will band together to defend members against lions.
 🐈 Caracal: The long black tufts on a caracal's ears may help with communication.
 🐈 Serval: Servals are among the most successful hunters of all cats, catching prey on about half their attempts.
 🦡 Honey Badger: Honey badgers have loose, thick skin that lets them twist around and bite an attacker.
@@ -224,6 +223,7 @@
 🐟 Antarctic Icefish: Antarctic icefish have clear blood with no red blood cells.
 🐟 Sturgeons: Sturgeons have been around since the time of the dinosaurs.
 🐟 Alligator Gar: Alligator gars can breathe air and live in water with very little oxygen.
+🐟 Guppy: Guppies give birth to live babies instead of laying eggs.
 🦀 Fiddler Crabs: Male fiddler crabs have one giant claw they wave to attract females.
 🦀 Pom-pom Crab: Pom-pom crabs carry tiny sea anemones in their claws like cheerleaders' pom-poms.
 🐌 Sea Angels: Sea angels are tiny, see-through swimming snails without shells.
@@ -263,6 +263,7 @@
 🐦 Little Auk: Millions of little auks breed in Greenland, one of the most abundant seabirds of the Arctic.
 🐢 Hermann's Tortoise: Hermann's tortoises are one of the few tortoises native to Europe.
 🐍 Slow Worm: The slow worm looks like a snake but is actually a legless lizard that can blink.
+🐟 Arctic Char: Arctic char live farther north than any other freshwater fish.
 🐟 Silver Arowana: Arowanas can leap out of the water to snatch insects and even birds from branches.
 🐒 Bonobo: Bonobos have pink lips and dark faces, and their hair often parts down the middle.
 🐒 Bonobo: Bonobos often hold hands, hug, and kiss.
@@ -313,6 +314,7 @@
 🐫 Dromedary Camel: Dromedaries can carry heavy loads across deserts.
 🦏 Indian Rhinoceros: Indian rhinos graze on grasses, fruit, and water plants.
 🦏 Indian Rhinoceros: Kaziranga National Park is a UNESCO World Heritage Site.
+🦏 Sumatran Rhinoceros: Sumatran rhinos make whistles and songs similar to those of humpback whales.
 🐾 Malayan Tapir: Tapirs are excellent swimmers and often escape predators by going into water.
 🐆 Clouded Leopard: Clouded leopards are among the smallest big cats.
 🐕 Dhole: Dholes have reddish coats and bushy, black-tipped tails.
@@ -333,6 +335,7 @@
 🐒 Barbary Macaque: Barbary macaques are endangered.
 🐾 Pine Marten: Pine martens make dens in tree holes and old bird nests.
 🐾 Virginia Opossum: Opossums are partly resistant to snake venom.
+🦔 North American Porcupine: Porcupine quills have a natural antibiotic coating.
 🦔 North American Porcupine: Baby porcupines are called porcupettes and are born with soft quills that harden within hours.
 🦌 Pronghorn: Pronghorns have large eyes that can spot movement several kilometers away.
 🐺 Coyote: A group of coyotes yipping and howling can sound like many more animals than there are.
@@ -420,6 +423,7 @@
 🦌 Barasingha: Barasingha are also called swamp deer.
 🦌 Reeves's Muntjac: Muntjacs are also called barking deer because of their loud, dog-like barks.
 🦌 Reeves's Muntjac: Male muntjacs have short antlers and long tusk-like canine teeth.
+🦌 Reeves's Muntjac: The Indian muntjac has the lowest chromosome number of any mammal, with only six or seven chromosomes.
 🦌 Chinese Water Deer: Chinese water deer have no antlers.
 🦌 Chinese Water Deer: Chinese water deer can have up to six fawns at a time, more than any other deer.
 🦌 Père David's Deer: The last herd was kept in the Imperial Hunting Park near Beijing, and most were lost in floods and the Boxer Rebellion.
@@ -530,7 +534,6 @@
 🦇 Ghost Bat: Ghost bats have pale fur and thin wings that look ghostly at night.
 🦘 Tasmanian Pademelon: Pademelons thump the ground with their back feet to warn others.
 🦔 Lowland Streaked Tenrec: Lowland streaked tenrecs are the only mammals known to stridulate.
-🦔 Lowland Streaked Tenrec: Lowland streaked tenrecs can detach their spines into a predator.
 🐋 Beluga Whale: Belugas live in Arctic and sub-Arctic waters.
 🐬 Amazon River Dolphin: Amazon river dolphins are the largest river dolphins.
 🐬 Amazon River Dolphin: Amazon river dolphins are endangered.
@@ -1200,6 +1203,7 @@
 🐌 Abalones: Abalones cling to rocks.
 🐌 Chitons: Chitons have iron-tipped teeth.
 🐌 Scaly-foot Snail: Scaly-foot snails have iron scales on their feet.
+🐚 Geoduck: Geoduck is pronounced "gooey-duck."
 🐚 Noble Pen Shell: Noble pen shells are critically endangered.
 🧽 Giant Barrel Sponge: Giant barrel sponges are called "redwoods of the reef."
 🧽 Giant Barrel Sponge: Giant barrel sponges filter water.
@@ -1286,7 +1290,6 @@
 🪲 Stink Bugs: Brown marmorated stink bugs gather in houses.
 🪲 Bed Bug: Bed bugs are resistant to many pesticides.
 🪲 Froghoppers: Froghopper young hide in spit-like foam.
-🪲 Froghoppers: Froghoppers are among the best jumpers in the insect world.
 🪲 Silverfish: Silverfish eat paper and glue.
 🦟 Fleas: Fleas spread the Black Death.
 🦟 Fleas: Fleas have springy pads in their legs.
@@ -1344,6 +1347,7 @@
 🕷️ European Garden Spider: European garden spiders eat their old webs.
 🕷️ European Garden Spider: European garden spiders are common in autumn.
 🕷️ Crab Spiders: Crab spiders catch bees.
+🕷️ Ant-mimic Spiders: Some ant-mimic spiders feed young milk.
 🕷️ Cellar Spider: Cellar spiders have long legs.
 🕷️ Cellar Spider: Cellar spiders live in houses.
 🕷️ Harvestmen: Harvestmen can't make silk.
@@ -1353,7 +1357,6 @@
 🦂 Arizona Bark Scorpion: Arizona bark scorpions glow under UV light.
 🕷️ Ticks: Ticks spread Lyme disease.
 🕷️ Ticks: Ticks wait on grass to grab hosts.
-🕷️ Red Velvet Mites: Red velvet mites are arachnids.
 🕷️ House Dust Mites: House dust mites eat dead skin.
 🐛 House Centipede: House centipedes eat cockroaches.
 🐛 House Centipede: House centipedes live in damp houses.
@@ -1618,9 +1621,9 @@
 🐟 Three-spined Stickleback: Sticklebacks evolve fast.
 🐟 European Bullhead: European bullheads live under stones.
 🐟 Baikal Oilfish: Baikal oilfish are see-through.
+🐟 Arctic Grayling: Arctic graylings have huge sail-like back fins.
 🐟 Arctic Grayling: Arctic graylings live in cold northern rivers.
 🐟 Arctic Grayling: Arctic graylings are popular with fly fishermen.
-🐟 Inconnu: Inconnu means "unknown" in French.
 🐟 Inconnu: Inconnu are called sheefish.
 🐟 Lake Whitefish: Lake whitefish have small mouths.
 🐟 Lake Whitefish: Lake whitefish live in cold lakes.
@@ -1817,7 +1820,6 @@
 🦗 Giant Asian Mantis: Giant Asian mantises are large.
 🦗 Giant Asian Mantis: Giant Asian mantises are green.
 🦗 Carolina Mantis: Carolina mantises are South Carolina's state insect.
-🪳 Madagascar Hissing Cockroach: Madagascar hissing cockroaches are popular pets.
 🪳 American Cockroach: American cockroaches can fly.
 🪳 Giant Burrowing Cockroach: Giant burrowing cockroaches dig deep burrows.
 🪳 Giant Burrowing Cockroach: Giant burrowing cockroaches are kept as pets.
@@ -1951,7 +1953,6 @@
 🐢 Speke's Hinge-back Tortoise: Speke's hinge-back tortoises can close the back of their shells.
 🐢 Speke's Hinge-back Tortoise: Speke's hinge-back tortoises hide in rocks.
 🐢 Speke's Hinge-back Tortoise: Speke's hinge-back tortoises live in savannas.
-🐢 Painted Terrapin: Male painted terrapins turn white heads with red stripes in breeding season.
 🐢 Painted Terrapin: Painted terrapins are critically endangered.
 🐢 Roti Island Snake-necked Turtle: Roti Island snake-necked turtles live on one island.
 🐢 Twist-necked Turtle: Twist-necked turtles have very flat shells.
@@ -1965,8 +1966,8 @@
 🐊 West African Slender-snouted Crocodile: West African slender-snouted crocodiles are critically endangered.
 🐊 West African Slender-snouted Crocodile: West African slender-snouted crocodiles live in forest rivers.
 🐀 Chinchilla Rat: Chinchilla rats eat plants.
+🐇 Mountain Viscacha: Mountain viscachas look like rabbits with long tails.
 🐇 Mountain Viscacha: Mountain viscachas live in the Andes.
-🐭 Tuco-tuco: Tuco-tucos dig tunnels.
 🐹 Rock Cavy: Rock cavies climb trees.
 🐹 Rock Cavy: Rock cavies live in rocky areas.
 🦔 Crested Porcupine: Crested porcupines rattle hollow tail quills to warn predators.
@@ -2297,7 +2298,6 @@
 🦅 Lesser Kestrel: Lesser kestrels nest in colonies on old buildings.
 🦅 Lesser Kestrel: Lesser kestrels have pale claws.
 🦅 Saker Falcon: Saker falcons hunt ground squirrels.
-🦅 Lanner Falcon: Lanner falcons hunt in pairs.
 🦅 Lanner Falcon: Lanner falcons live in deserts.
 🦅 Eleonora's Falcon: Eleonora's falcons breed in late summer.
 🦅 Eleonora's Falcon: Eleonora's falcons migrate to Madagascar.

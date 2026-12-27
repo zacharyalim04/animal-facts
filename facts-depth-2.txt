@@ -240,12 +240,15 @@
 🐟 Garden Eels: Garden eels hide back into their burrows when they sense danger.
 🐟 Pacific Viperfish: Viperfish have fangs so long they don't fit inside their mouths.
 🐉 Weedy Seadragon: Weedy seadragons sway like seaweed to hide in kelp forests.
+🐠 Boxfish: Boxfish have bony, box-shaped bodies that inspired a car design.
+🐟 Northern Pike: Northern pike ambush prey with sudden bursts of speed from weedy hiding spots.
 🐟 Mexican Tetra: Blind cavefish can sense their surroundings through water pressure changes.
 🐟 Hagfish: Hagfish can release huge amounts of slime in seconds to clog predators' gills.
 🐟 Alligator Gar: Alligator gar eggs are poisonous to people and other animals.
 🐉 Blue Dragon Sea Slug: The blue dragon sea slug floats upside down on the ocean surface.
 🦐 Pacific Cleaner Shrimp: Cleaner shrimp climb into fishes' mouths to pick out parasites without being eaten.
 🦀 Decorator Crabs: Decorator crabs stick seaweed, sponges, and anemones to their shells as camouflage.
+⛵ By-the-wind Sailor: By-the-wind sailors, or Velella, have a little sail that sends them drifting across the ocean.
 🐝 Paper Wasps: Paper wasps build their nests by chewing wood into a papery pulp.
 🐛 Caterpillars: A caterpillar can grow thousands of times larger before turning into a butterfly.
 🐛 Caterpillars: Inside its chrysalis, a caterpillar breaks down into a kind of soup before rebuilding as a butterfly.
@@ -275,6 +278,7 @@
 🐦 Rufous Hornero: The rufous hornero builds an oven-shaped nest out of mud and is the national bird of Argentina.
 🦅 Red Kite: Red kites were nearly wiped out in England but were reintroduced and are now common.
 🐍 Grass Snake: Grass snakes play dead and release a stinky fluid when caught.
+🐟 Tigerfish: African tigerfish have been filmed leaping out of the water to catch swallows in flight.
 🐟 European Eel: European eels travel thousands of kilometers to spawn in the Sargasso Sea.
 🐟 European Eel: No one has ever seen European eels spawn in the wild.
 🦛 Pygmy Hippopotamus: Pygmy hippos are endangered, with only a few thousand left in the wild.
@@ -334,7 +338,6 @@
 🐫 Dromedary Camel: Australia has the world's largest population of feral dromedary camels.
 🐫 Dromedary Camel: Camels can close their nostrils between breaths to keep out sand.
 🦏 Indian Rhinoceros: Indian rhinos are also called greater one-horned rhinos.
-🦏 Sumatran Rhinoceros: Sumatran rhinos make whistles and songs similar to those of humpback whales.
 🐾 Malayan Tapir: Tapirs are sometimes called "living fossils" because they have changed little in millions of years.
 🦇 Indian Flying Fox: Some Indian flying fox colonies have thousands of bats.
 🦇 Indian Flying Fox: Flying foxes wrap their wings around themselves when they sleep.
@@ -352,6 +355,7 @@
 🐾 European Mole: Molehills are made of soil pushed up as moles dig tunnels.
 🐾 European Mole: Moles' velvety fur can lie in any direction, so they can move backward in tunnels easily.
 🐈 Eurasian Lynx: Eurasian lynx live mostly alone.
+🐃 European Bison: European bison are taller and less shaggy than American bison.
 🦫 Eurasian Beaver: Eurasian beavers now number more than a million.
 🐿️ Alpine Marmot: Alpine marmots live in family groups in burrows.
 🐿️ Alpine Marmot: Alpine marmots eat grasses, herbs, and flowers.
@@ -362,7 +366,6 @@
 🦦 Eurasian Otter: Eurasian otters are found across Europe, Asia, and North Africa.
 🐾 Virginia Opossum: Baby opossums ride on their mother's back once they leave the pouch.
 🦨 Striped Skunk: Skunks warn predators by stamping their feet, hissing, and raising their tails before they spray.
-🦔 North American Porcupine: Porcupine quills have a natural antibiotic coating.
 🐺 Coyote: Coyotes now live in every US state except Hawaii.
 🐺 Coyote: Coyotes can breed with wolves and dogs.
 🐺 Coyote: Coyotes mate for life.
@@ -446,7 +449,6 @@
 🦌 Sambar Deer: Sambar deer are a favorite prey of tigers.
 🦌 Chital: Chital, or spotted deer, keep their white spots throughout their lives.
 🦌 Chital: Chital give a high-pitched alarm bark when they see a predator.
-🦌 Reeves's Muntjac: The Indian muntjac has the lowest chromosome number of any mammal, with only six or seven chromosomes.
 🦌 Chinese Water Deer: England is home to a significant share of the world's Chinese water deer.
 🦌 Chinese Water Deer: Chinese water deer are good swimmers.
 🐐 Himalayan Tahr: Himalayan tahrs are wild goats with thick, shaggy manes.
@@ -720,6 +722,7 @@
 🐦 Australian Brushturkey: Male brushturkeys build huge compost mounds that heat their eggs.
 🐦 California Quail: The California quail is the state bird of California.
 🐦 California Quail: California quail have a "chi-ca-go" call.
+🐦 Common Quail: Common quails are the only European gamebirds that migrate long distances.
 🦚 Congo Peafowl: The Congo peafowl is the only peafowl native to Africa.
 🕊️ Mourning Dove: Mourning doves are named for their sad, cooing call.
 🕊️ Mourning Dove: Mourning doves' wings make a whistling sound when they take off.
@@ -1228,7 +1231,6 @@
 🐌 Triton's Trumpet: Triton's trumpet shells are used as horns.
 🐌 Scaly-foot Snail: Scaly-foot snails have iron shells.
 🐌 Violet Sea Snail: Violet sea snails live on the ocean surface.
-🐚 Geoduck: Geoduck is pronounced "gooey-duck."
 🐚 Shipworm: Shipworms inspired tunnel boring machines.
 🐚 Shipworm: Shipworms have small shells.
 🐚 Blue Mussel: Blue mussels are farmed for food.
@@ -1349,7 +1351,6 @@
 🕷️ Wasp Spider: Wasp spiders are spreading north.
 🕷️ Ogre-faced Spider: Ogre-faced spiders have huge eyes.
 🕷️ Ant-mimic Spiders: Ant-mimic spiders wave legs as antennae.
-🕷️ Ant-mimic Spiders: Some ant-mimic spiders feed young milk.
 🕷️ Pirate Spiders: Pirate spiders eat other spiders.
 🕷️ Cellar Spider: Cellar spiders vibrate webs.
 🦂 Vinegaroons: Vinegaroons have whip-like tails.
@@ -1641,7 +1642,6 @@
 🐟 Gudgeon: Gudgeon live on river bottoms.
 🐟 Gudgeon: Gudgeon are small.
 🐟 Three-spined Stickleback: Sticklebacks have three spines.
-🐟 Arctic Grayling: Arctic graylings have huge sail-like back fins.
 🐟 Inconnu: Inconnu migrate far up rivers.
 🐟 Atlantic Menhaden: Atlantic menhaden are ground for fish oil.
 🐟 Alewife: Alewives invaded the Great Lakes.
@@ -1954,7 +1954,6 @@
 🐊 Cuvier's Dwarf Caiman: Cuvier's dwarf caimans live in forests.
 🐊 West African Slender-snouted Crocodile: West African slender-snouted crocodiles have narrow snouts.
 🐀 Chinchilla Rat: Chinchilla rats live in colonies.
-🐇 Mountain Viscacha: Mountain viscachas look like rabbits with long tails.
 🐇 Mountain Viscacha: Mountain viscachas are related to chinchillas.
 🐀 Damaraland Mole-rat: Damaraland mole-rats eat tubers.
 🐀 Blind Mole-rat: Blind mole-rats dig with their teeth.
@@ -2047,6 +2046,7 @@
 🌸 Bubble-tip Anemone: Bubble-tip anemones sting.
 🐦 Wattled Starling: Breeding male wattled starlings lose head feathers and grow black wattles.
 🐦 Bali Myna: Bali mynas are white with blue eye skin.
+🐦 Bali Myna: Bali mynas are Bali's official animal.
 🐦 Phainopepla: Phainopeplas eat mistletoe berries.
 🐦 Phainopepla: Male phainopeplas are glossy black.
 🐦 Brown Creeper: Brown creepers blend with bark.

@@ -685,6 +685,8 @@
 🦎 Axolotl: Wild axolotls are usually dark brown or greenish with gold speckles.
 🐠 Moorish Idol: Moorish idols have a long, trailing fin and were once believed to bring good luck.
 🐉 Weedy Seadragon: Weedy seadragons are the marine emblem of the Australian state of Victoria.
+🐟 Lampreys: Lampreys have no jaws, just a round sucker mouth full of teeth.
+🐟 Nile Tilapia: Some tilapia mothers carry their eggs and babies in their mouths for protection.
 🦋 Peppered Moth: Peppered moths in England turned darker during the Industrial Revolution to blend in with sooty trees.
 🐜 Ants: There are estimated to be about 20 quadrillion ants on Earth.
 🐜 Ants: Ants leave scent trails to guide their nestmates to food.
@@ -738,6 +740,7 @@
 🐦 Red-billed Quelea: The red-billed quelea is thought to be the most numerous wild bird on Earth, with over a billion birds.
 🐦 Northern Bald Ibis: Northern bald ibises are critically endangered, with most wild birds living in Morocco.
 🐦 White Stork: About a quarter of the world's white storks breed in Poland.
+🐟 Ayu: In Japan, people use trained cormorants to catch ayu fish in a tradition called ukai.
 🐘 African Savanna Elephant: African savanna elephants are the largest of the three living elephant species.
 🐘 African Savanna Elephant: Both male and female African savanna elephants grow tusks.
 🐘 African Savanna Elephant: An elephant's trunk is a fusion of its nose and upper lip.
@@ -1063,7 +1066,6 @@
 🐻 Brown Bear: The brown bear is the national animal of Finland.
 🐻 Brown Bear: Brown bears live in parts of Spain, Italy, Romania, and Slovakia.
 🐻 Brown Bear: Brown bears have long claws, up to about 10 centimeters, that are good for digging.
-🐃 European Bison: European bison are taller and less shaggy than American bison.
 🐿️ Alpine Marmot: Alpine marmots sunbathe on rocks.
 🦌 Reindeer: Reindeer have been herded by people for thousands of years.
 🦌 Reindeer: The Sámi people of northern Scandinavia have herded reindeer for generations.
@@ -1447,7 +1449,6 @@
 🐦 Golden Pheasant: Despite their bright colors, golden pheasants are hard to spot in the wild.
 🐦 Great Argus: Male great arguses clear "dance floors" on the forest floor to display.
 🐦 Vulturine Guineafowl: Vulturine guineafowl have bare blue heads like a vulture's.
-🐦 Common Quail: Common quails are the only European gamebirds that migrate long distances.
 🐦 Common Quail: Common quails make a "wet-my-lips" call.
 🕊️ Victoria Crowned Pigeon: Victoria crowned pigeons are among the largest pigeons in the world.
 🕊️ Victoria Crowned Pigeon: Victoria crowned pigeons live on the forest floor of New Guinea.
@@ -2184,7 +2185,6 @@
 🌸 Bubble-tip Anemone: Bubble-tip anemones have bubble tips.
 🌸 Giant Green Anemone: Giant green anemones eat mussels.
 🐦 Wattled Starling: Wattled starlings nest in colonies.
-🐦 Bali Myna: Bali mynas are Bali's official animal.
 🐦 Wallcreeper: Wallcreepers climb cliffs.
 🐦 Eurasian Nuthatch: Eurasian nuthatches wedge nuts in bark to crack them.
 🐦 Eurasian Nuthatch: Eurasian nuthatches have black eye stripes.

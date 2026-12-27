@@ -25,6 +25,7 @@
 🐦 Bee Hummingbird: A bee hummingbird weighs less than a dime.
 🐦 Wandering Albatross: The wandering albatross has the longest wingspan of any living bird, up to about 3.5 meters.
 🐦 Laysan Albatross: An albatross named Wisdom, first banded in 1956, is the oldest known wild bird and was still laying eggs in her 70s.
+🐦 Laysan Albatross: Laysan albatross pairs perform elaborate courtship dances with bill clacking and sky-pointing.
 🐦 Arctic Tern: An Arctic tern can fly over 70,000 kilometers in a single year.
 🐦 Bar-tailed Godwit: A bar-tailed godwit flew about 13,560 kilometers nonstop from Alaska to Tasmania, a world record.
 🐦 Bar-tailed Godwit: Bar-tailed godwits fly for over 10 days without stopping to eat, drink, or rest.
@@ -149,6 +150,7 @@
 🦐 Antarctic Krill: Krill swarms can be so dense they turn the ocean red or pink.
 🦐 Antarctic Krill: Krill are a main food for whales, penguins, and seals in Antarctica.
 🪼 Australian Box Jellyfish: Box jellyfish have 24 eyes.
+🪼 Australian Box Jellyfish: Unlike many jellyfish, box jellyfish can actively swim at several km/h.
 🪼 Lion's Mane Jellyfish: The lion's mane jellyfish is the largest known jellyfish; its tentacles can exceed 30 meters.
 🪼 Immortal Jellyfish: The immortal jellyfish can turn back into a young polyp when stressed, restarting its life cycle.
 🪸 Corals: Coral reefs cover less than 1 percent of the ocean floor but support about 25 percent of marine species.
@@ -416,17 +418,9 @@
 🐟 Antarctic Icefish: Icefish make antifreeze proteins to keep their blood from freezing.
 🐟 Antarctic Icefish: A huge icefish breeding colony with about 60 million nests was discovered under Antarctica's Weddell Sea in 2021.
 🐟 Pipefish: Pipefish are long, skinny relatives of seahorses, and the males carry the eggs.
-🐠 Boxfish: Boxfish have bony, box-shaped bodies that inspired a car design.
-🐟 Remoras: Remoras have a sucker on their heads that lets them hitchhike on sharks, whales, and turtles.
-🐟 Rainbow Trout: Rainbow trout that migrate to the ocean are called steelhead.
-🐟 Northern Pike: Northern pike ambush prey with sudden bursts of speed from weedy hiding spots.
 🐟 Common Carp: Koi are colorful carp bred in Japan, and some live for over 100 years.
-🐟 Lampreys: Lampreys have no jaws, just a round sucker mouth full of teeth.
 🐟 Sturgeons: Beluga sturgeon can live over 100 years and weigh over 1,000 kilograms.
 🐟 American Paddlefish: The American paddlefish uses its long snout to sense plankton's electric fields.
-🐟 Gouramis: Gouramis can breathe air from the surface, like their betta cousins.
-🐟 Guppy: Guppies give birth to live babies instead of laying eggs.
-🐟 Nile Tilapia: Some tilapia mothers carry their eggs and babies in their mouths for protection.
 🦐 Peacock Mantis Shrimp: The peacock mantis shrimp's club is so strong it can crack aquarium glass.
 🦀 Yeti Crab: Yeti crabs grow bacteria on their hairy arms and wave them around to "farm" food.
 🦐 Barnacles: Barnacles are crustaceans that glue themselves headfirst to rocks and ships.
@@ -434,10 +428,7 @@
 🐚 Scallops: Scallops can have up to around 200 tiny eyes along the edge of their shells.
 🦪 Oysters: A single adult oyster can filter about 190 liters of water a day.
 🦪 Oysters: Oysters can change sex during their lives.
-🐚 Flamingo Tongue Snail: The flamingo tongue snail's bright spots are on its soft body, not its plain shell.
 🕷️ Sea Spiders: Sea spiders pump blood using their guts.
-⛵ By-the-wind Sailor: By-the-wind sailors, or Velella, have a little sail that sends them drifting across the ocean.
-🪼 Salps: Salps are jelly-like animals more closely related to us than to jellyfish.
 🐝 Northern Giant Hornet: The northern giant hornet is the world's largest hornet, up to about 5 centimeters long.
 🐝 Mason Bees: A single mason bee can pollinate as many flowers as about 100 honeybees.
 🦋 Queen Alexandra's Birdwing: Queen Alexandra's birdwing is the largest butterfly in the world, with a wingspan up to about 28 centimeters.
@@ -483,10 +474,7 @@
 🦎 Sand Lizard: Male sand lizards turn bright green in spring.
 🦎 Argentine Black and White Tegu: Argentine black-and-white tegus can raise their body temperature during breeding season, a bit like warm-blooded animals.
 🦎 Galápagos Land Iguanas: A pink land iguana species lives only on Wolf Volcano in the Galápagos.
-🐟 Arctic Char: Arctic char live farther north than any other freshwater fish.
-🐟 Ayu: In Japan, people use trained cormorants to catch ayu fish in a tradition called ukai.
 🐟 Nile Perch: Nile perch can grow about 2 meters long and weigh over 200 kilograms.
-🐟 Tigerfish: African tigerfish have been filmed leaping out of the water to catch swallows in flight.
 🐟 Murray Cod: The Murray cod is Australia's largest freshwater fish and can live over 40 years.
 🐟 Barramundi: Barramundi are born male and many become female as they grow older.
 🐟 Atlantic Herring: Herring communicate in the dark by releasing bubbles from their rear ends, called "fast repetitive ticks."
@@ -712,6 +700,7 @@
 🦌 Scimitar-horned Oryx: The scimitar-horned oryx was declared extinct in the wild in 2000.
 🦌 Scimitar-horned Oryx: Scimitar-horned oryxes bred in zoos have been released in Chad since 2016.
 🦌 Addax: The addax is one of the most endangered antelopes, with fewer than 100 thought to remain in the wild.
+🦌 Addax: Addaxes have twisted, spiral horns.
 🦌 Nyala: Male and female nyala look so different they were once thought to be separate species.
 🦌 Nyala: Male nyalas are dark gray with shaggy manes and spiral horns, while females are chestnut with white stripes.
 🦌 Lesser Kudu: Lesser kudus have 11 to 15 thin white stripes on their sides.
@@ -727,6 +716,7 @@
 🫏 African Wild Ass: African wild asses are critically endangered, with fewer than about 600 left.
 🫏 African Wild Ass: African wild asses can lose up to 30 percent of their body water and recover quickly by drinking.
 🐺 Striped Hyena: Striped hyenas sometimes share dens with wolves in Israel's Negev Desert.
+🐕 Black-backed Jackal: Black-backed jackals have a dark, silver-flecked saddle along their backs.
 🐕 Black-backed Jackal: Black-backed jackals eat rodents, insects, fruit, and carrion.
 🐺 African Golden Wolf: The African golden wolf was long thought to be a jackal until DNA studies in 2015 showed it was a separate species.
 🐺 African Golden Wolf: African golden wolves eat rodents, insects, birds, and fruit.
@@ -893,6 +883,7 @@
 🐀 Pacarana: The pacarana is a large, slow-moving rodent that can weigh about 15 kilograms.
 🐀 Pacarana: Pacarana means "false paca" in Tupi.
 🐀 Pacarana: Pacaranas are the only living member of their rodent family.
+🐒 Northern Muriqui: Muriquis are the largest monkeys in the Americas.
 🐒 Northern Muriqui: Northern muriquis are critically endangered, with fewer than 1,000 left.
 🐒 Night Monkeys: Night monkeys are the only truly nocturnal monkeys.
 🐒 White-faced Saki: White-faced sakis can leap about 10 meters between trees.
@@ -942,6 +933,7 @@
 🐬 Orca: In 2018, an orca named Tahlequah carried her dead calf for 17 days.
 🐋 Sperm Whale: Sperm whale clans have their own coda dialects.
 🐋 Sperm Whale: Ambergris, a waxy substance formed in sperm whale intestines, was once valuable in perfume making.
+🐋 Beluga Whale: Belugas shed their skin each summer by rubbing on gravel in shallow water.
 🐋 Beluga Whale: A beluga named NOC was recorded mimicking human speech.
 🐋 Gray Whale: Some gray whales in Baja California approach boats to be touched.
 🐋 Gray Whale: A gray whale was seen in the Mediterranean Sea in 2021, far from its usual range.
@@ -1069,6 +1061,7 @@
 🪶 Ruddy Turnstone: Ruddy turnstones eat almost anything, including soap and dead animals.
 🪶 Pied Avocet: Pied avocets returned to breed in Britain in the 1940s after about 100 years.
 🪶 Eurasian Oystercatcher: Eurasian oystercatchers can live over 40 years.
+🪶 Eurasian Curlew: The Eurasian curlew's bubbling call is a classic sound of moorlands.
 🪶 Long-billed Curlew: A female long-billed curlew's bill can be about 20 centimeters long.
 🪶 Piping Plover: Two piping plovers named Monty and Rose became famous for nesting in Chicago in 2019.
 🪶 Crab-plover: Crab-plovers have heavy, dagger-like bills for eating crabs.
@@ -1982,6 +1975,7 @@
 🐟 Golden Trout: Golden trout are bright gold and red.
 🐟 Muskellunge: Muskellunge are called "fish of 10,000 casts."
 🐟 Muskellunge: Muskellunge can reach about 1.8 meters long.
+🐟 European Perch: European perch swim in schools.
 🐟 European Perch: European perch are popular with anglers.
 🐟 Zander: Zander hunt at dusk.
 🐟 Zander: Zander are popular food fish.
@@ -2066,6 +2060,7 @@
 🪲 Common Furniture Beetle: Furniture beetle larvae live in wood for years.
 🪲 Common Furniture Beetle: Furniture beetles are small.
 🪲 Common Glow-worm: Common glow-worm larvae eat snails.
+🪲 Railroad Worms: Railroad worms glow green along their sides and red on their heads.
 🪲 Railroad Worms: Railroad worms are beetle larvae.
 🪲 Ground Beetles: Ground beetles hunt at night.
 🪲 Pleasing Fungus Beetles: Pleasing fungus beetles are colorful.
@@ -2139,6 +2134,7 @@
 🐍 Ringneck Snake: Ringneck snakes eat salamanders.
 🐍 Smooth Green Snake: Smooth green snakes eat insects.
 🐍 Smooth Snake: Smooth snakes are Britain's rarest snake.
+🐍 Smooth Snake: Smooth snakes live on heathland.
 🐍 Dice Snake: Dice snakes live near water.
 🐍 Beaked Sea Snake: Beaked sea snakes cause most sea snake bites.
 🐍 Olive Sea Snake: Olive sea snakes live on the Great Barrier Reef.
@@ -2175,6 +2171,7 @@
 🐢 Painted Terrapin: Painted terrapins nest on beaches.
 🐢 Roti Island Snake-necked Turtle: Roti Island snake-necked turtles were taken for the pet trade.
 🐊 Broad-snouted Caiman: Broad-snouted caimans live in marshes.
+🐀 Chinchilla Rat: Chinchilla rats have soft, chinchilla-like fur.
 🐭 Tuco-tuco: Tuco-tucos rarely leave their burrows.
 🐀 Damaraland Mole-rat: Damaraland mole-rats live in colonies with one breeding queen.
 🐀 Damaraland Mole-rat: Damaraland mole-rats dig tunnels.
@@ -2221,8 +2218,10 @@
 🐭 Northern Short-tailed Shrew: Northern short-tailed shrews use echolocation.
 🦔 Lesser Hedgehog Tenrec: Lesser hedgehog tenrecs hibernate.
 🦑 Strawberry Squid: Strawberry squid are covered in light organs.
+🐚 Geography Cone: Geography cones release insulin to slow fish.
 🐚 Giant Pacific Chiton: Giant Pacific chitons can live 40 years.
 🐚 Acorn Barnacle: Acorn barnacles close up at low tide.
+🪼 Sea Gooseberry: Sea gooseberries shimmer with rainbow colors.
 🪼 Venus's Girdle: Venus's girdles can be over 1 meter long.
 🪱 Flatworm: Marine flatworms are colorful.
 🧽 Carnivorous Harp Sponge: Carnivorous harp sponges are shaped like harps.
@@ -2353,6 +2352,7 @@
 🦉 Australian Masked Owl: Australian masked owls screech.
 🦉 Oriental Bay Owl: Oriental bay owls are related to barn owls.
 🐟 Peruvian Anchoveta: Peruvian anchoveta support the world's largest single-species fishery.
+🐟 Peruvian Anchoveta: Peruvian anchoveta are ground into fishmeal.
 🐟 Peruvian Anchoveta: Peruvian anchoveta crash during El Niño.
 🐟 Peruvian Anchoveta: Peruvian anchoveta feed on plankton.
 🐟 Eulachon: Eulachon are called candlefish.
