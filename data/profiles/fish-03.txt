@@ -19,7 +19,7 @@ Sixline Wrasse | carnivore | Tiny shrimp and worms | Larger fish | Coral reefs o
 Bicolor Angelfish | omnivore | Algae, worms and small animals | Larger fish | Coral reefs of the Indo-Pacific | 15 cm long | Under 100 g | About 10 years | Day | Harems | LC
 Regal Angelfish | omnivore | Sponges and sea squirts | Larger fish | Coral reefs of the Indo-Pacific | 25 cm long | Under 500 g | About 15 years | Day | Pairs | LC
 Powder Blue Tang | herbivore | Algae | Larger fish and sharks | Coral reefs of the Indian Ocean | 23 cm long | Under 500 g | About 10 years | Day | Schools | LC
-Unicornfishes | herbivore | Algae and plankton | Sharks and larger fish | Coral reefs of the Indo-Pacific | 30–100 cm long | Up to 4 kg | Over 40 years | Day | Schools; some grow a horn | -
+Unicornfishes | herbivore | Algae and plankton | Sharks and larger fish | Coral reefs of the Indo-Pacific | 30–100 cm long | Up to 4 kg | Over 40 years | Day | Schools; some grow a horn | VAR
 Convict Surgeonfish | herbivore | Algae | Larger fish | Coral reefs of the Indo-Pacific | 15–27 cm long | Under 500 g | About 10 years | Day | Schools that swamp other fishes' territories | LC
 Foxface Rabbitfish | herbivore | Algae | Few; venomous spines | Coral reefs of the western Pacific | 20–25 cm long | Under 500 g | About 7–10 years | Day | Pairs | LC
 Raccoon Butterflyfish | omnivore | Anemone tentacles, worms and algae | Larger fish | Coral reefs of the Indo-Pacific | 20 cm long | Under 200 g | About 10 years | Night | Pairs | LC
@@ -38,7 +38,7 @@ Zebra Lionfish | carnivore | Shrimp and small fish | Few; venomous spines | Cora
 Tasselled Scorpionfish | carnivore | Fish and shrimp | Few; venomous spines | Coral reefs of the Indo-Pacific | 30–36 cm long | Under 1 kg | Unknown | Night | Solitary; ambush hunter | LC
 Leaf Scorpionfish | carnivore | Shrimp and small fish | Few; camouflaged | Coral reefs of the Indo-Pacific | 10 cm long | Under 50 g | Unknown | Day and night | Solitary; sways like a leaf | LC
 Devil Scorpionfish | carnivore | Fish and shrimp | Few; venomous spines | Coral reefs of the Indo-Pacific | 20–30 cm long | Under 500 g | Unknown | Night | Solitary; flashes bright fins | LC
-Sea Robins | carnivore | Crabs, shrimp and small fish | Sharks and larger fish | Seabeds worldwide | 30–60 cm long | Up to 2 kg | About 10 years | Day | Solitary; walks on leg-like fins and croaks | -
+Sea Robins | carnivore | Crabs, shrimp and small fish | Sharks and larger fish | Seabeds worldwide | 30–60 cm long | Up to 2 kg | About 10 years | Day | Solitary; walks on leg-like fins and croaks | VAR
 Flying Gurnard | carnivore | Crabs, clams and small fish | Sharks and larger fish | Sandy seabeds of the Atlantic | 30–50 cm long | Under 2 kg | Unknown | Day | Solitary; flashes huge wing-like fins | LC
 Red Mullet | carnivore | Worms, shrimp and clams | Larger fish | Sandy seabeds of the Mediterranean and eastern Atlantic | 15–30 cm long | Under 1 kg | About 11 years | Day | Schools; has chin whiskers | LC
 Yellowfin Goatfish | carnivore | Worms and shrimp found with chin barbels | Larger fish | Coral reefs of the Indo-Pacific | 25–38 cm long | Under 1 kg | About 10 years | Night | Schools | LC
@@ -48,12 +48,12 @@ Red-lipped Batfish | carnivore | Shrimp, crabs and small fish | Larger fish | Se
 Spotted Handfish | carnivore | Shrimp, worms and clams | Introduced sea stars | Derwent River estuary, Tasmania | 12–15 cm long | Under 100 g | About 10 years | Day | Walks on hand-like fins | -
 Sargassum Fish | carnivore | Fish and shrimp | Larger fish and birds | Floating sargassum seaweed in warm oceans | 15–20 cm long | Under 100 g | About 1–2 years | Day and night | Solitary; climbs through seaweed | LC
 Striated Frogfish | carnivore | Fish and shrimp lured with a worm-like rod | Few; camouflaged | Reefs of warm oceans worldwide | 15–25 cm long | Under 500 g | About 20 years | Day and night | Solitary | LC
-Psychedelic Frogfish | carnivore | Shrimp and small fish | Larger fish | Coral reefs of Ambon, Indonesia | 6–15 cm long | Under 100 g | Unknown | Day | Solitary; bounces across the seabed | -
-Sea Toads | carnivore | Fish and shrimp | Unknown | Deep seabeds worldwide | 15–40 cm long | Under 1 kg | Unknown | Day and night | Solitary; can hold its breath for minutes | -
-Triplefins | carnivore | Tiny shrimp and worms | Larger fish | Rocky reefs worldwide, especially New Zealand | 3–25 cm long | Under 50 g | About 2–5 years | Day | Solitary | -
+Psychedelic Frogfish | carnivore | Shrimp and small fish | Larger fish | Coral reefs of Ambon, Indonesia | 6–15 cm long | Under 100 g | Unknown | Day | Solitary; bounces across the seabed | NE
+Sea Toads | carnivore | Fish and shrimp | Unknown | Deep seabeds worldwide | 15–40 cm long | Under 1 kg | Unknown | Day and night | Solitary; can hold its breath for minutes | VAR
+Triplefins | carnivore | Tiny shrimp and worms | Larger fish | Rocky reefs worldwide, especially New Zealand | 3–25 cm long | Under 50 g | About 2–5 years | Day | Solitary | VAR
 Lawnmower Blenny | herbivore | Algae | Larger fish | Coral reefs of the Indo-Pacific | 10–14 cm long | Under 30 g | About 5 years | Day | Solitary; mows algae from rocks | LC
 Bicolor Blenny | omnivore | Algae and plankton | Larger fish | Coral reefs of the Indo-Pacific | 10 cm long | Under 20 g | About 5 years | Day | Solitary; lives in holes | LC
-Leaping Blennies | omnivore | Algae and tiny animals | Crabs and birds | Rocky shores of the Pacific | 5–10 cm long | Under 20 g | About 2 years | Day | Groups; lives out of water | -
+Leaping Blennies | omnivore | Algae and tiny animals | Crabs and birds | Rocky shores of the Pacific | 5–10 cm long | Under 20 g | About 2 years | Day | Groups; lives out of water | VAR
 Giant Kelpfish | carnivore | Shrimp, crabs and small fish | Larger fish and seabirds | Kelp forests of California and Mexico | 30–60 cm long | Under 1 kg | Unknown | Day | Solitary; changes color to match kelp | LC
 Ocean Pout | carnivore | Clams, sea urchins and crabs | Seals and larger fish | Cold seabeds of the North Atlantic | 50–100 cm long | Up to 5 kg | About 18 years | Day and night | Makes antifreeze | LC
 European Eelpout | carnivore | Worms, snails and small fish | Seals, birds and larger fish | Coasts of the North Sea and Baltic Sea | 30–50 cm long | Under 500 g | About 10 years | Night | Gives birth to live young | LC
@@ -63,7 +63,7 @@ California Grunion | carnivore | Plankton | Seabirds and larger fish | Sandy bea
 Pacific Sanddab | carnivore | Shrimp, squid and small fish | Seals, sea lions and larger fish | Sandy seabeds from Alaska to Mexico | 25–40 cm long | Under 1 kg | About 10 years | Day and night | Solitary | LC
 Turbot | carnivore | Fish, crabs and clams | Seals | Sandy seabeds of the north-east Atlantic, Baltic and Mediterranean | 50–100 cm long | Up to 25 kg | About 25 years | Day and night | Solitary | LC
 Pacific Halibut | carnivore | Fish, octopuses and crabs | Sea lions, orcas and sharks | Cold North Pacific | 1.5–2.7 m long | Up to 230 kg | Over 50 years | Day and night | Solitary | LC
-Tonguefishes | carnivore | Worms and small crabs | Larger fish | Sandy seabeds of warm oceans | 10–50 cm long | Under 1 kg | Unknown | Night | Solitary; both eyes on one side | -
+Tonguefishes | carnivore | Worms and small crabs | Larger fish | Sandy seabeds of warm oceans | 10–50 cm long | Under 1 kg | Unknown | Night | Solitary; both eyes on one side | VAR
 Sharptail Mola | carnivore | Jellyfish, squid and fish | Sharks and sea lions | Open warm oceans worldwide | 2–3 m long | Up to 2,000 kg | Unknown | Day | Solitary | LC
 Slender Sunfish | carnivore | Squid and plankton | Tuna, sharks and dolphins | Open tropical oceans | 0.5–1 m long | Under 20 kg | Unknown | Day | Schools | LC
 European Sprat | filter feeder | Plankton | Cod, seabirds, seals and dolphins | North-east Atlantic, Baltic and Mediterranean | 10–16 cm long | Under 20 g | About 5 years | Day and night | Huge schools | LC
@@ -77,7 +77,7 @@ Alaska Pollock | carnivore | Krill, shrimp and small fish | Seals, sea lions and
 Whiting | carnivore | Shrimp and small fish | Cod, seals and seabirds | North-east Atlantic and Mediterranean | 30–70 cm long | Under 3 kg | About 20 years | Day and night | Schools | LC
 Ling | carnivore | Fish, lobsters and octopuses | Seals and sharks | Rocky seabeds of the north-east Atlantic | 1–2 m long | Up to 45 kg | About 25 years | Day and night | Solitary | LC
 European Hake | carnivore | Fish and squid | Sharks and larger fish | North-east Atlantic and Mediterranean | 30–140 cm long | Up to 15 kg | About 20 years | Night | Schools | LC
-Grenadier | carnivore | Shrimp, worms and fish | Larger deep-sea fish and sharks | Deep seabeds worldwide | 10 cm to 1.5 m long | Varies | Over 50 years | Day and night | Solitary; also called rattail | -
+Grenadier | carnivore | Shrimp, worms and fish | Larger deep-sea fish and sharks | Deep seabeds worldwide | 10 cm to 1.5 m long | Varies | Over 50 years | Day and night | Solitary; also called rattail | VAR
 Summer Flounder | carnivore | Fish, squid and shrimp | Sharks and seals | Coastal waters of the western Atlantic | 40–95 cm long | Up to 12 kg | About 20 years | Day | Solitary; both eyes on its left side | LC
 Spanish Mackerel | carnivore | Small fish and squid | Sharks, dolphins and tuna | Coastal waters of the western Atlantic | 40–90 cm long | 1–5 kg | About 12 years | Day | Schools | LC
 King Mackerel | carnivore | Fish and squid | Sharks and dolphins | Coastal waters of the western Atlantic | 0.6–1.8 m long | 5–40 kg | About 26 years | Day | Schools | LC
@@ -125,4 +125,4 @@ Common Barbel | omnivore | Insect larvae, worms and snails | Pike and otters | F
 Asp | carnivore | Fish | Pike and catfish | Rivers of central and eastern Europe | 50–100 cm long | Up to 12 kg | About 15 years | Day | Solitary | LC
 Flathead Catfish | carnivore | Fish, crayfish and frogs | Few as adults | Large rivers of the central USA | 1–1.5 m long | Up to 56 kg | About 20 years | Night | Solitary | LC
 Blue Catfish | omnivore | Fish, crabs, clams and plants | Few as adults | Large rivers of the Mississippi basin | 1–1.65 m long | Up to 65 kg | About 20 years | Night | Solitary | LC
-Banjo Catfish | omnivore | Worms, insects and plants | Larger fish | Rivers of South America | 5–40 cm long | Varies | About 10 years | Night | Solitary; shaped like a banjo | -
+Banjo Catfish | omnivore | Worms, insects and plants | Larger fish | Rivers of South America | 5–40 cm long | Varies | About 10 years | Night | Solitary; shaped like a banjo | VAR

@@ -23,7 +23,7 @@ Cownose Ray | carnivore | Clams, oysters, crabs and snails | Hammerhead sharks a
 Atlantic Torpedo | piscivore | Fish such as flounder, eels and herring | Large sharks | Sandy bottoms and open water of the Atlantic | Up to 1.8 m long | Up to 90 kg | About 20 years | Night | Solitary | LC
 Lesser Electric Ray | carnivore | Worms, small eels and crustaceans | Sharks | Sandy shallows of the western Atlantic | 25–45 cm long | 0.3–1 kg | About 10 years | Night | Solitary | CR
 Common Skate | carnivore | Fish, crabs, lobsters and octopuses | Large sharks and seals | Deep seabeds of the north-eastern Atlantic | Up to 2.85 m long | Up to 100 kg | About 50 years | Day and night | Solitary | CR
-Ocellate River Stingray | carnivore | Insects, snails, crabs and fish | Caimans and large catfish | Rivers of South America | 50–100 cm wide | 10–35 kg | About 15 years | Night | Solitary | -
+Ocellate River Stingray | carnivore | Insects, snails, crabs and fish | Caimans and large catfish | Rivers of South America | 50–100 cm wide | 10–35 kg | About 15 years | Night | Solitary | LC
 Elephant Fish | carnivore | Clams, snails, crabs and worms | Sharks and seals | Sandy bottoms of southern Australia and New Zealand | 70–125 cm long | 3–9 kg | About 15 years | Day and night | Groups | LC
 Banded Wobbegong | carnivore | Fish, octopuses, lobsters and crabs | Larger sharks | Rocky reefs and kelp of southern Australia | 1.5–2.9 m long | 20–70 kg | About 20 years | Night | Solitary | LC
 Atlantic Sharpnose Shark | carnivore | Fish, shrimp, crabs and worms | Larger sharks | Coastal waters of the western Atlantic and Gulf of Mexico | 0.6–1.1 m long | 3–7 kg | About 10 years | Day and night | Schools | LC

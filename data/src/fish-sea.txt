@@ -216,7 +216,7 @@
 @ Four-eyed Fish | 🐟 | south-america | Brazil, Venezuela, Colombia | britannica
 - The four-eyed fish has eyes split in two, letting it see above and below the water at the same time.
 
-@ Pygmy Goby | 🐟 | oceans, asia | Philippines, Indonesia | britannica
+@ Pygmy Goby | 🐟 | oceans, asia, oceania | Australia, Indonesia, Philippines | britannica
 - Pygmy gobies are among the shortest-lived vertebrates, living only about two months.
 
 # category: sea-creatures

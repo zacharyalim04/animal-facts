@@ -200,13 +200,15 @@ const ranked = facts
 ranked.forEach((r, rank) => { facts[r.i].d = 1 + Math.floor((rank * 5) / ranked.length); });
 
 // Photos (fetched by tools/fetch-photos.py): ph = [photographer, licence, iNaturalist photo id].
+// Wikimedia Commons photos (tools/fetch-commons.py): ph = [photographer, licence, large URL, file page, medium URL].
 let photos = {};
 try { photos = JSON.parse(readFileSync("data/photos.json", "utf8")); } catch {}
 for (const a of animals) {
   const p = photos[a.id];
   if (!p) continue;
   const by = (p.by.match(/^\(c\)\s*(.*?),\s*(some|no) rights/) || [, p.by.split(",")[0]])[1].trim();
-  a.ph = [by, p.lic.toUpperCase().replace(/^CC-/, "CC ").replace("CC0", "CC0"), Number(p.src.split("/").pop())];
+  const lic = p.lic.toUpperCase().replace(/^CC-/, "CC ");
+  a.ph = p.img ? [p.by, lic, p.img, p.src, p.med] : [by, lic, Number(p.src.split("/").pop())];
 }
 
 // Animal card profiles (data/profiles/*.txt) merged with iNaturalist taxonomy (data/taxa.json, from tools/fetch-taxa.py).

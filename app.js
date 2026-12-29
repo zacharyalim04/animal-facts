@@ -138,7 +138,7 @@ function placeLine(a) {
 
 // ---------- components ----------
 function photoCredit(a) {
-  return a.ph ? ` · <a href="https://www.inaturalist.org/photos/${a.ph[2]}" target="_blank" rel="noopener">Photo: ${esc(a.ph[0])}, ${esc(a.ph[1])}</a>` : "";
+  return a.ph ? ` · <a href="${photoPage(a.ph[2], a.ph[3])}" target="_blank" rel="noopener">Photo: ${esc(a.ph[0])}, ${esc(a.ph[1])}</a>` : "";
 }
 function photo(a) {
   return a.ph ? `<button class="ph" data-photo="${a.id}" aria-label="See photos of ${esc(a.name)}"><img src="images/a/${a.id}.webp" alt="${esc(a.name)}" loading="lazy" decoding="async" width="88" height="88"></button>` : "";
@@ -150,11 +150,16 @@ function photo(a) {
 let GALLERY = null;
 const loadGallery = () => GALLERY || (GALLERY = fetch("data/gallery.json").then((r) => (r.ok ? r.json() : {})).catch(() => { GALLERY = null; return {}; }));
 const S3 = "https://inaturalist-open-data.s3.amazonaws.com/photos/";
+// A photo id is either an iNaturalist photo number or, for Wikimedia Commons photos,
+// the large image URL (the medium URL and the file page come alongside it).
+const isURL = (pid) => typeof pid === "string";
+const medURL = (pid, ext) => (isURL(pid) ? ext : `${S3}${pid}/medium.${ext}`);
+const photoPage = (pid, page) => (isURL(pid) ? page : `https://www.inaturalist.org/photos/${pid}`);
 
 async function openPhoto(id, start = 0) {
   const a = DB.animals.find((x) => x.id === id);
   if (!a || !a.ph) return;
-  const slides = [{ by: a.ph[0], lic: a.ph[1], pid: a.ph[2], ext: null }];
+  const slides = [{ by: a.ph[0], lic: a.ph[1], pid: a.ph[2], ext: isURL(a.ph[2]) ? a.ph[4] : null, page: a.ph[3] }];
   const box = document.createElement("div");
   box.className = "lightbox";
   box.setAttribute("role", "dialog");
@@ -188,23 +193,23 @@ async function openPhoto(id, start = 0) {
     const s = slides[i];
     if (!s || s.loading || navigator.onLine === false) return;
     s.loading = true;
-    const exts = s.ext ? [s.ext] : ["jpg", "jpeg", "png"];
+    const exts = isURL(s.pid) ? [null] : s.ext ? [s.ext] : ["jpg", "jpeg", "png"];
     const tryNext = () => {
-      const ext = exts.shift();
-      if (!ext) { if (i > 0 && !s.img.src) s.img.closest("figure").classList.add("lb-fail"); return; }
+      if (!exts.length) { if (i > 0 && !s.img.src) s.img.closest("figure").classList.add("lb-fail"); return; }
       const big = new Image();
       big.onload = () => { s.img.src = big.src; };
       big.onerror = tryNext;
-      big.src = `${S3}${s.pid}/large.${ext}`;
+      const ext = exts.shift();
+      big.src = isURL(s.pid) ? s.pid : `${S3}${s.pid}/large.${ext}`;
     };
     // Show the quicker medium size first on extra slides so swiping never shows a blank.
-    if (i > 0 && s.ext) { s.img.src = `${S3}${s.pid}/medium.${s.ext}`; }
+    if (i > 0 && s.ext) { s.img.src = medURL(s.pid, s.ext); }
     tryNext();
   };
   const show = (i) => {
     cur = Math.max(0, Math.min(slides.length - 1, i));
     const s = slides[cur];
-    credit.innerHTML = `<a href="https://www.inaturalist.org/photos/${s.pid}" target="_blank" rel="noopener">Photo: ${esc(s.by)}, ${esc(s.lic)}</a>`
+    credit.innerHTML = `<a href="${photoPage(s.pid, s.page)}" target="_blank" rel="noopener">Photo: ${esc(s.by)}, ${esc(s.lic)}</a>`
       + (slides.length > 1 ? ` <span class="lb-count">${cur + 1} / ${slides.length}</span>` : "");
     [...dots.children].forEach((d, j) => d.classList.toggle("on", j === cur));
     prev.hidden = slides.length < 2 || cur === 0;
@@ -247,8 +252,8 @@ async function openPhoto(id, start = 0) {
   // Add the extra photos once the gallery list arrives (cached after the first time).
   const extra = (await loadGallery())[a.id] || [];
   if (!box.isConnected || !extra.length) return;
-  for (const [by, lic, pid, ext] of extra) {
-    const s = { by, lic, pid, ext };
+  for (const [by, lic, pid, ext, page] of extra) {
+    const s = { by, lic, pid, ext, page };
     slides.push(s);
     addSlide(s, slides.length - 1);
   }
@@ -505,7 +510,7 @@ const PHYLA = {
 };
 const STATUS = {
   LC: "Least concern", NT: "Near threatened", VU: "Vulnerable", EN: "Endangered", CR: "Critically endangered",
-  EW: "Extinct in the wild", EX: "Extinct", DD: "Data deficient", NE: "Not evaluated",
+  EW: "Extinct in the wild", EX: "Extinct", DD: "Data deficient", NE: "Not evaluated", VAR: "Status varies by species",
 };
 const DIET_ICON = { carnivore: "🥩", herbivore: "🌿", omnivore: "🍽️", insectivore: "🐜", piscivore: "🐟", "filter feeder": "🫧", nectarivore: "🌺", frugivore: "🍒", scavenger: "🦴", parasite: "🩸", granivore: "🌾", folivore: "🍃", detritivore: "🍂" };
 const activeIcon = (t) => (/night/i.test(t) && /day/i.test(t) ? "🌗" : /night|noct/i.test(t) ? "🌙" : /dawn|dusk|twilight/i.test(t) ? "🌅" : "☀️");
@@ -528,8 +533,8 @@ function setupSlideshow(stage, a) {
   // Upgrade the first photo to a sharper copy when online.
   const first = track.querySelector("img");
   if (first && a.ph && navigator.onLine !== false) {
-    const exts = ["jpg", "jpeg", "png"];
-    const tryNext = () => { const ext = exts.shift(); if (!ext) return; const big = new Image(); big.onload = () => { first.src = big.src; }; big.onerror = tryNext; big.src = `${S3}${a.ph[2]}/medium.${ext}`; };
+    const exts = isURL(a.ph[2]) ? [a.ph[4]] : ["jpg", "jpeg", "png"];
+    const tryNext = () => { const ext = exts.shift(); if (!ext) return; const big = new Image(); big.onload = () => { first.src = big.src; }; big.onerror = tryNext; big.src = medURL(a.ph[2], ext); };
     tryNext();
   }
   track.querySelectorAll("img").forEach((img) => img.addEventListener("error", () => img.closest("figure").classList.add("wc-fail"), { once: true }));
@@ -551,9 +556,9 @@ function animalPageHTML(ai, p, extra, world) {
   const a = DB.animals[ai];
   p = p || {};
   const [type, accent] = typeOf(a, p);
-  const photos = [[a.ph?.[0], a.ph?.[1], a.ph?.[2], null], ...(extra || [])].filter((x) => x[2]);
+  const photos = [[a.ph?.[0], a.ph?.[1], a.ph?.[2], isURL(a.ph?.[2]) ? a.ph[4] : null], ...(extra || [])].filter((x) => x[2]);
   const slides = photos.length
-    ? photos.map(([, , pid, ext], k) => `<figure class="wc-slide"><img ${k ? `src="${S3}${pid}/medium.${ext}" loading="lazy"` : `src="images/a/${a.id}.webp"`} alt="${esc(a.name)}, photo ${k + 1}" decoding="async" draggable="false"></figure>`).join("")
+    ? photos.map(([, , pid, ext], k) => `<figure class="wc-slide"><img ${k ? `src="${medURL(pid, ext)}" loading="lazy"` : `src="images/a/${a.id}.webp"`} alt="${esc(a.name)}, photo ${k + 1}" decoding="async" draggable="false"></figure>`).join("")
     : `<figure class="wc-slide wc-noph"><span>${a.emoji}</span></figure>`;
   const tile = (ico, label, val, wide) => (val ? `<div class="ap-tile${wide ? " wide" : ""}"><span class="ap-ico" aria-hidden="true">${ico}</span><dt>${label}</dt><dd>${esc(val)}</dd></div>` : "");
   const all = factsOf(ai);
@@ -1045,9 +1050,9 @@ async function photoFile(a) {
   const name = a.name.replace(/[^\w-]+/g, "-").toLowerCase();
   let blob = null;
   if (navigator.onLine !== false) {
-    for (const ext of ["jpg", "jpeg", "png"]) {
+    for (const ext of isURL(a.ph[2]) ? [a.ph[4]] : ["jpg", "jpeg", "png"]) {
       try {
-        const r = await fetch(`https://inaturalist-open-data.s3.amazonaws.com/photos/${a.ph[2]}/medium.${ext}`, { signal: AbortSignal.timeout(2500) });
+        const r = await fetch(medURL(a.ph[2], ext), { signal: AbortSignal.timeout(2500) });
         if (r.ok) { blob = await r.blob(); break; }
       } catch { break; }
     }

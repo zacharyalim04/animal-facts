@@ -407,7 +407,7 @@ a.card.row { border: 1px solid color-mix(in srgb, var(--line) 70%, transparent);
 .ap-status.st-NT { background: #eef3d9; color: #5d6b15; } .ap-status.st-VU { background: #fbf0cf; color: #8a6400; }
 .ap-status.st-EN { background: #fde3cf; color: #a3470d; } .ap-status.st-CR { background: #fbd9d6; color: #a51d16; }
 .ap-status.st-EW { background: #ece1f6; color: #5f2d8c; } .ap-status.st-EX { background: #2a2622; color: #f1e8da; }
-.ap-status.st-DD, .ap-status.st-NE { background: var(--soft); color: var(--muted); }
+.ap-status.st-DD, .ap-status.st-NE, .ap-status.st-VAR { background: var(--soft); color: var(--muted); }
 .ap-jump { position: sticky; top: 60px; z-index: 5; display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none; margin: 10px -16px 4px; padding: 10px 16px;
   background: color-mix(in srgb, var(--bg) 92%, transparent); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); }
 .ap-jump::-webkit-scrollbar { display: none; }

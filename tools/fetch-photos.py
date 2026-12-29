@@ -45,6 +45,13 @@ def pick_photo(taxon):
         ph = tp.get("photo", {})
         if ph.get("license_code") in OK:
             return ph
+    # Fall back to the best-voted openly licensed observation photo of this taxon.
+    obs = api(f"observations?taxon_id={taxon['id']}&photos=true&photo_license={','.join(sorted(OK))}"
+              f"&order_by=votes&per_page=20")["results"]
+    for o in obs:
+        for ph in o.get("photos", []):
+            if ph.get("license_code") in OK:
+                return ph
     return None
 
 def find_taxon(animal, name=None):
